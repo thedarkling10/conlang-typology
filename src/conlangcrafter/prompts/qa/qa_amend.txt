@@ -1,0 +1,11 @@
+Here is a hypothetical language's {content_type}:
+=== START ===
+{content}
+=== END ===
+
+Here is a quality assessment (JSON) with an overall_score (1–10) and a list of issues to correct:
+=== START ===
+{judgement}
+=== END ===
+
+Correct the issues identified above (and any other errors or inconsistencies), outputting an amended version of the {content_type} (without === START === / === END === lines). Output only the amended text. Give no additional explanation or discussion.
