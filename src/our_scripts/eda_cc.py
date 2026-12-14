@@ -4,7 +4,7 @@ import csv
 import pandas as pd
 import matplotlib.pyplot as plt
 
-dir_proj = r'conlangcrafter\output\languages'
+dir_proj = os.path.join("conlangcrafter", "output", "languages")
 path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
 num_of_lang = 0
 model_list = []
@@ -17,34 +17,34 @@ for lang in os.listdir(path):
         with open(os.path.join(lang_dir, "memory", "phonology", "phonology.txt"), encoding = "utf-8") as f:
             phonology = f.read()
 
-            with open(os.path.join(lang_dir, "memory", "lexicon", "lexicon.csv"), encoding = "utf-8") as g:
-                lexicon = g.read()
+        with open(os.path.join(lang_dir, "memory", "lexicon", "lexicon.csv"), encoding = "utf-8") as g:
+            lexicon = g.read()
 
-                lex_is_qa_report = '"overall_score"' in lexicon
-                lex_rows = list(csv.reader(lexicon.splitlines()))
-                lex_has_header = lex_rows[0][0] == "word"
+        lex_is_qa_report = '"overall_score"' in lexicon
+        lex_rows = list(csv.reader(lexicon.splitlines()))
+        lex_has_header = lex_rows[0][0] == "word"
 
-                if lex_is_qa_report:
-                    lexicon_size = 0
-                elif lex_has_header:
-                    lexicon_size = len(lex_rows) - 1
-                else:
-                    lexicon_size = len(lex_rows)
+        if lex_is_qa_report:
+            lexicon_size = 0
+        elif lex_has_header:
+            lexicon_size = len(lex_rows) - 1
+        else:
+            lexicon_size = len(lex_rows)
 
-                dictionar = json.load(open(os.path.join(lang_dir, "metadata.json")))
-                model_list.append({
-                    "id": lang,
-                    "model": dictionar['model'],
-                    "has_consonants": "## Consonants" in phonology,
-                    "has_vowels":  "## Vowels" in phonology,
-                    "has_phonotactics": "## Phonotactics" in phonology,
-                    "has_suprasegmentals": "## Suprasegmentals" in phonology ,
-                    "has_word_shapes_and_lexical_statistics": "## Word Shapes and Lexical Statistics" in phonology,
-                    "phonology_length": len(phonology),
-                    "lexicon_is_qa_report" : lex_is_qa_report,
-                    "lexicon_has_header": lex_has_header,
-                    "lexicon_size": lexicon_size,
-                })
+        dictionar = json.load(open(os.path.join(lang_dir, "metadata.json")))
+        model_list.append({
+            "id": lang,
+            "model": dictionar['model'],
+            "has_consonants": "## Consonants" in phonology,
+            "has_vowels":  "## Vowels" in phonology,
+            "has_phonotactics": "## Phonotactics" in phonology,
+            "has_suprasegmentals": "## Suprasegmentals" in phonology ,
+            "has_word_shapes_and_lexical_statistics": "## Word Shapes and Lexical Statistics" in phonology,
+            "phonology_length": len(phonology),
+            "lexicon_is_qa_report" : lex_is_qa_report,
+            "lexicon_has_header": lex_has_header,
+            "lexicon_size": lexicon_size,
+        })
 
 
 print('number of conlangs saved from hf:\n')

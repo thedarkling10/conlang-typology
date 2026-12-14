@@ -1,0 +1,58 @@
+id,model,Consonant Inventories,Vowel Quality Inventories,CV ratio,1A,2A
+01862491,Gemini-2.5-Pro,11,4,2.75,Small,Small
+026310cd,DeepSeek-R1,20,10,2.0,Average,Large
+036e7547,Gemini-2.5-Pro,39,7,5.57,Large,Large
+112ae3ad,Gemini-2.5-Flash,56,3,18.67,Large,Small
+133abde0,Gemini-2.5-Flash,58,12,4.83,Large,Large
+1416fbce,DeepSeek-R1,31,10,3.1,Moderately large,Large
+1477e3b6,Gemini-2.5-Flash,23,6,3.83,Average,Average
+1a7dd42d,Gemini-2.5-Pro,20,6,3.33,Average,Average
+22528bbd,DeepSeek-R1,40,5,8.0,Large,Average
+39d04b6c,Gemini-2.5-Flash,20,14,1.43,Average,Large
+48ee034e,DeepSeek-R1,26,9,2.89,Moderately large,Large
+4c62c9fd,DeepSeek-R1,9,8,1.12,Small,Large
+4d03e65f,Gemini-2.5-Pro,19,5,3.8,Average,Average
+4e130fe5,DeepSeek-R1,36,3,12.0,Large,Small
+50a63a1d,Gemini-2.5-Pro,32,5,6.4,Moderately large,Average
+557af57c,Gemini-2.5-Flash,13,3,4.33,Small,Small
+57d7b215,Gemini-2.5-Flash,40,5,8.0,Large,Average
+5a42086b,DeepSeek-R1,30,8,3.75,Moderately large,Large
+5cf6d32c,DeepSeek-R1,36,3,12.0,Large,Small
+61819566,Gemini-2.5-Flash,33,6,5.5,Moderately large,Average
+635df719,DeepSeek-R1,29,12,2.42,Moderately large,Large
+6c6979b3,Gemini-2.5-Flash,32,6,5.33,Moderately large,Average
+6f6583d7,DeepSeek-R1,40,5,8.0,Large,Average
+7523695a,Gemini-2.5-Pro,6,3,2.0,Small,Small
+79c63bc1,DeepSeek-R1,25,4,6.25,Average,Small
+7ae4b8dd,Gemini-2.5-Flash,33,7,4.71,Moderately large,Large
+7ed10e1c,Gemini-2.5-Pro,34,5,6.8,Large,Average
+932e082f,Gemini-2.5-Flash,11,5,2.2,Small,Average
+938ab265,DeepSeek-R1,14,3,4.67,Small,Small
+93b94c05,Gemini-2.5-Pro,30,9,3.33,Moderately large,Large
+94474f60,Gemini-2.5-Flash,51,5,10.2,Large,Average
+9474c01f,DeepSeek-R1,21,4,5.25,Average,Small
+99eac435,DeepSeek-R1,14,6,2.33,Small,Average
+a6de1736,DeepSeek-R1,20,5,4.0,Average,Average
+ae64d7a5,DeepSeek-R1,35,3,11.67,Large,Small
+b575e4e4,Gemini-2.5-Pro,31,5,6.2,Moderately large,Average
+b8cbf1db,Gemini-2.5-Flash,62,12,5.17,Large,Large
+bc20c261,DeepSeek-R1,24,3,8.0,Average,Small
+bd412d52,DeepSeek-R1,36,3,12.0,Large,Small
+c2fca30e,DeepSeek-R1,13,16,0.81,Small,Large
+c8333b2c,Gemini-2.5-Flash,21,5,4.2,Average,Average
+c9027b63,Gemini-2.5-Flash,9,3,3.0,Small,Small
+ccecb90b,DeepSeek-R1,10,5,2.0,Small,Average
+cd945aa0,Gemini-2.5-Flash,71,12,5.92,Large,Large
+d0ad3a11,Gemini-2.5-Flash,33,3,11.0,Moderately large,Small
+d1a82216,DeepSeek-R1,14,3,4.67,Small,Small
+d3a0d45e,Gemini-2.5-Pro,16,5,3.2,Moderately small,Average
+d9fc15ce,Gemini-2.5-Flash,15,6,2.5,Moderately small,Average
+da825390,DeepSeek-R1,32,11,2.91,Moderately large,Large
+df60bc39,Gemini-2.5-Flash,10,6,1.67,Small,Average
+e04aa62b,DeepSeek-R1,37,5,7.4,Large,Average
+e572d246,Gemini-2.5-Pro,16,5,3.2,Moderately small,Average
+e8722ab8,Gemini-2.5-Pro,22,4,5.5,Average,Small
+f404d936,Gemini-2.5-Pro,9,4,2.25,Small,Small
+f51e0347,DeepSeek-R1,23,5,4.6,Average,Average
+f7de0a01,Gemini-2.5-Flash,23,5,4.6,Average,Average
+f837d75b,Gemini-2.5-Pro,34,6,5.67,Large,Average
