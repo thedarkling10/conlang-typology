@@ -14,6 +14,12 @@ dir_proj = os.path.join("conlangcrafter", "output", "languages")
 path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
 results = []
 
+eda = pd.read_csv(os.path.join(os.path.dirname(__file__), "results", "csv", "eda_overview.csv"), dtype = {"id": str})
+usable_ids = []
+for i in range(len(eda)):
+    if eda["usable"][i] == True:
+        usable_ids.append(eda["id"][i])
+
 marks_to_remove = [
     "\u02D0","\u02D1", "\u0306", #lungime long, half long, extra short
     "\u0303", #nazaliizare
@@ -69,6 +75,9 @@ def vowel_category(n):
 for lang in os.listdir(path):
     lang_dir = os.path.join(path, lang)
     if os.path.isdir(lang_dir):
+        if lang not in usable_ids:
+            continue
+
         with open(os.path.join(lang_dir, "memory", "phonology", "phonology.txt"), encoding = "utf-8") as f:
             phonology = f.read()
 
@@ -103,14 +112,20 @@ for lang in os.listdir(path):
 df = pd.DataFrame(results)
 df.to_csv(os.path.join(os.path.dirname(__file__), "results", "csv", "phonology_inventory.csv"), index = False)
 
-print('\nnumber of langs with a complete phonology\n')
+print('\nnumber of usable langs\n')
 print(len(df))
 
 print('\nconsonants, vowels and C/V ratio for each lang\n')
 print(df)
 
 print('\naverage for each model\n')
-print(df.groupby("model")[["Consonant Inventories", "Vowel Quality Inventories", "CV ratio"]].mean())
+print(df.groupby("model")[["Consonant Inventories", "Vowel Quality Inventories"]].mean())
+print(df.groupby("model")[["CV ratio"]].mean())
+
+print('\naverage for all usable langs\n')
+print(df[["Consonant Inventories", "Vowel Quality Inventories"]].mean())
+print(df[["CV ratio"]].mean())
+
 
 df.boxplot(column = "Consonant Inventories", by = "model")
 plt.title("Number of consonants per model")

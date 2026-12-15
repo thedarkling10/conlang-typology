@@ -5,7 +5,6 @@ id,model,Consonant Inventories,Vowel Quality Inventories,CV ratio,1A,2A
 112ae3ad,Gemini-2.5-Flash,56,3,18.67,Large,Small
 133abde0,Gemini-2.5-Flash,58,12,4.83,Large,Large
 1416fbce,DeepSeek-R1,31,10,3.1,Moderately large,Large
-1477e3b6,Gemini-2.5-Flash,23,6,3.83,Average,Average
 1a7dd42d,Gemini-2.5-Pro,20,6,3.33,Average,Average
 22528bbd,DeepSeek-R1,40,5,8.0,Large,Average
 39d04b6c,Gemini-2.5-Flash,20,14,1.43,Average,Large
@@ -26,7 +25,6 @@ id,model,Consonant Inventories,Vowel Quality Inventories,CV ratio,1A,2A
 79c63bc1,DeepSeek-R1,25,4,6.25,Average,Small
 7ae4b8dd,Gemini-2.5-Flash,33,7,4.71,Moderately large,Large
 7ed10e1c,Gemini-2.5-Pro,34,5,6.8,Large,Average
-932e082f,Gemini-2.5-Flash,11,5,2.2,Small,Average
 938ab265,DeepSeek-R1,14,3,4.67,Small,Small
 93b94c05,Gemini-2.5-Pro,30,9,3.33,Moderately large,Large
 94474f60,Gemini-2.5-Flash,51,5,10.2,Large,Average
