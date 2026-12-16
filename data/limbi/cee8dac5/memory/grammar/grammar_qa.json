@@ -1,0 +1,92 @@
+{
+  "final_qa": {
+    "overall_score": 9,
+    "issues": []
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The root `ʃĩnɛ` contains front vowels (`i` and `ɛ`), yet it is categorized as a 'Back harmonic root', and its suffix `-za` contains a central vowel `a` while being described as a 'back-harmonizing suffix', directly contradicting the stated vowel harmony rules where central/front vowels trigger front harmonic sets.",
+            "type": "inconsistency",
+            "correction": "Revise the example to use a true back-harmonic root (e.g., ending in `u` or `o`) and a back-harmonizing suffix containing `u` or `o`, or correct the harmonic classification and glosses of `ʃĩnɛ-za` to align with the front harmonic set rules.",
+            "priority": 1
+          },
+          {
+            "issue": "The grammar text uses the open-mid front unrounded vowel symbol `ɛ`, which is absent from the phonology's vowel inventory (where the mid front vowel is specified as `e`).",
+            "type": "error",
+            "correction": "Replace instances of `ɛ` in the grammar text with `e` to maintain consistency with the phonology inventory.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4748,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "In the morphology section, the example for the passive/reflexive uses the root 'ʃine', but the phonology and later examples use 'ʃĩnɛ' or 'ʃine-ze'. Furthermore, the phonology lists [ʃĩnɛ] with a nasalized vowel and a front-mid open/closed variation, but the grammar's vowel harmony rules define the front set as [i, e, æ] without explicitly accounting for nasalized counterparts or mid-vowel height matching with phonology's [ɛ].",
+            "type": "ambiguity",
+            "correction": "Ensure that root spellings and vowel harmony triggers align strictly with the phonology inventory (e.g., matching nasalization and vowel quality if referenced in examples).",
+            "priority": 3
+          },
+          {
+            "issue": "In the first section discussing vowel harmony, the text states 'Central vowels (a, ə) act as transparent or neutral triggers, universally defaulting suffixes to the Front harmonic set.' However, later in the same section, it says: 'When a central vowel like [a] or [ə] occurs at the right edge of a root, it triggers the front alternant of the suffix by default.' This is slightly redundant/ambiguous rather than contradictory, but phrasing can be streamlined.",
+            "type": "ambiguity",
+            "correction": "Clarify that central vowels [a] and [ə] universally condition the front harmonic set for suffixes across all occurrences or specifically at root edges if restricted.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology states that codas are restricted to nasals or voiceless fricatives, and the phonotactics allow homorganic nasal-stop clusters medially. However, the grammar does not mention any phonotactic constraints on suffix attachment or compounding, which could potentially violate coda restrictions if suffixes begin with stops.",
+            "type": "ambiguity",
+            "correction": "Add a brief note in the morphology or phonotactics interaction explaining how suffix initial sounds or root-suffix junctions adhere to the coda and cluster constraints.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4750,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "In the glossing for the body-part instrument incorporation example, the morpheme '-pa' is glossed as 'PST' (past tense), but in the text it is introduced alongside the suffix '-tũ-pa' as an instrumental/aspectual marker, and elsewhere past tense is exemplified by '-e' (e.g., in sekə-e). While this might be a distinct past tense allomorph or portmanteau, it conflicts with the previously established past tense marker '-e' without explanation of tense vs. aspect vs. allomorphy.",
+            "type": "ambiguity",
+            "correction": "Clarify whether '-pa' is an allomorph of the past tense suffix conditioned by vowel harmony or verb class, or if it is a complex aspectual/tense suffix.",
+            "priority": 2
+          },
+          {
+            "issue": "The vowel harmony rule states that central vowels ($a, ə$) act as transparent or neutral triggers, universally defaulting suffixes to the **Front** harmonic set. However, later it states: 'Central vowels ($a, ə$) occur at the right edge of a root or anywhere internally, universally conditioning the front harmonic set for suffixes across all occurrences.' This is slightly redundant or confusingly phrased since it repeats the same rule twice with slightly different terminology ('defaulting' vs 'conditioning').",
+            "type": "ambiguity",
+            "correction": "Streamline the vowel harmony section to remove the redundant restatement and clearly state that roots ending in or containing central vowels ($a, ə$) select the front harmonic alternant for suffixes.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5084,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 9,
+        "issues": []
+      },
+      "content_length": 5075,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Grammar\n\n## Morphology\n\nThe language is strongly polysynthetic and incorporating (Typology 5), routinely condensing entire propositional arguments into a single complex verb complex. Noun roots are frequently incorporated directly into the verb stem.\n\n> **[pata] [ʃimu-tũ]**\n> pata  ʃimu-tũ\n> child meat-eat.PRS\n> \"The child eats meat.\" (Lit: \"Child meat-eats.\")\n\nExtending the polysynthetic and incorporating typology, the language features an obligatory **body-part instrument incorporation** template for transitive action verbs. When an agent utilizes a body part (hands, mouth, eyes) to perform an action, the corresponding anatomical root must be prefixed directly to the verb stem, altering the valency and absorbing the instrumental role head-internally.\n\n> **[pata] [ʃimu] [mã-tũ-pa]**\n> pata  ʃimu  mã-tũ-pa\n> child meat  HAND-eat-PST\n> \"The child ate the meat (with hands).\" *(Root `tũ` prefixed with instrumental `mã-`)*\n\nIf the action is performed using the canonical instrument associated with the verb's semantics, the incorporation is omitted, marking a direct patient relation instead.\n\n> **[pata] [ʃimu] [tũ-pa]**\n> pata  ʃimu  tũ-pa\n> child meat  eat-PST\n> \"The child ate the meat (normally/with utensils).\"\n\nMorphosyntactic alignment follows an active-stative (split-S) system (Alignment 3), where intransitive subjects take agentive marking if volitional, and patientive marking if stative or non-volitional. \n\n> **[mãxu] [sekə-a]**\n> mãxu sekə-a\n> man  sleep-PAT.PRS\n> \"The man sleeps.\" (involuntary state)\n\n> **[nɛɡi] [kɛŋas-ta]**\n> nɛɡi  kɛŋas-ta\n> woman work-AGT.PRS\n> \"The woman works.\" (volitional action)\n\nLocus of marking is strictly head-marking (Marking 1). Possession, grammatical relations, and adpositional arguments are indexed entirely on the morphological head. \n\n> **[wakə] [dalu-nu]**\n> wakə  dalu-nu\n> house dog-POSS.3SG\n> \"his dog\" (Lit: \"house dog-its\")\n\nValency-changing derivations are predominantly valency-decreasing (Valency 4), heavily utilizing reflexive and passive morphological templates to suppress agent arguments.\n\n> **[kõtu] [ʃĩnɛ-za]**\n> kõtu  ʃĩnɛ-za\n> book  see-REFL.PRS\n> \"The book is seen / can be seen.\"\n\nTense and aspect are encoded through a balanced, suffixal system (Tense-Aspect 3) combining aspectual core values with relative temporal frames, subject to a moderate front-back vowel harmony constraint across word domains.\n\nThe language employs a strict regressive front-back vowel harmony system across word domains, affecting nominal and verbal suffixes alike. Vowels are divided into two harmonic sets based on their oral cavity placement: **Front** ($i, e, æ$) and **Back** ($u, o$). Central vowels ($a, ə$) act as transparent or neutral triggers, universally defaulting suffixes to the **Front** harmonic set. Suffixes possess alternating forms to match the final vowel of the root.\n\n> **[kõtu] [ʃĩnɛ-za]**\n> kõtu  ʃĩnɛ-za\n> book  see-REFL.PRS\n> \"The book is seen.\" *(Back harmonic root `ʃĩnɛ` with back-harmonizing suffix `-za`)*\n\n> **[nɛɡi] [kɛŋas-ta]**\n> nɛɡi  kɛŋas-ta\n> woman work-AGT.PRS\n> \"The woman works.\" *(Front harmonic root `kɛŋas` with front-harmonizing suffix `-ta`)*\n\nWhen a central vowel like [a] or [ə] occurs at the right edge of a root, it triggers the front alternant of the suffix by default.\n\n> **[mãxu] [sekə-e]**\n> mãxu  sekə-e\n> man   sleep-PAT.PST\n> \"The man slept.\" *(Central-ending root `sekə` taking the front past-tense alternant `-e`)*\n\n## Syntax\n\nThe basic word order is strictly Subject-Object-Verb (SOV), overriding default pragmatics to maintain rigid constituent sequencing.\n\n> **[pata] [kõtu] [tũ-pa]**\n> pata  kõtu  tũ-pa\n> child book  eat-PST\n> \"The child ate the book.\"\n\nNoun phrase modifiers are strictly head-final (Modifier Order 4), following the internal ordering of Noun-Adjective-Numeral-Demonstrative, with genitives preceding the possessed noun.\n\n> **[lumã-nu] [dalu] [hĩtə] [pa]**\n> lumã-nu  dalu  hĩtə  pa\n> person-GEN dog   big   DEM\n> \"that big dog of the person\"\n\nAdpositional phrases predominantly employ postpositions (Adposition Placement 4), which attach directly to the dependent noun phrase while co-indexing with the head.\n\n> **[wakə] [xu]**\n> wakə  xu\n> house in\n> \"in the house\"\n\nContent questions (Wh-questions) utilize an unusual cleft-heavy strategy (Interrogative Strategy 5), where wh-elements are syntactically realized as nominalized predicate heads in copular clauses rather than fronted or in-situ arguments.\n\n> **[zowã] [tũ-ka]**\n> zowã  tũ-ka\n> what  eat-NOM.COP\n> \"What is it that is eaten?\" (\"What did [someone] eat?\")\n\nClause combining exhibits moderate subordination (Clause Combining 3), utilizing converbal chains and standard complement clauses for embedding without recursive overburdening.",
+  "content_after_qa": "# Grammar\n\n## Morphology\n\nThe language is strongly polysynthetic and incorporating (Typology 5), routinely condensing entire propositional arguments into a single complex verb complex. Noun roots are frequently incorporated directly into the verb stem.\n\n> **[pata] [ʃimu-tũ]**\n> pata  ʃimu-tũ\n> child meat-eat.PRS\n> \"The child eats meat.\" (Lit: \"Child meat-eats.\")\n\nExtending the polysynthetic and incorporating typology, the language features an obligatory **body-part instrument incorporation** template for transitive action verbs. When an agent utilizes a body part (hands, mouth, eyes) to perform an action, the corresponding anatomical root must be prefixed directly to the verb stem, altering the valency and absorbing the instrumental role head-internally.\n\n> **[pata] [ʃimu] [mã-tũ-pa]**\n> pata  ʃimu  mã-tũ-pa\n> child meat  HAND-eat-PST\n> \"The child ate the meat (with hands).\" *(Root `tũ` prefixed with instrumental `mã-` and taking the past tense/aspect portmanteau suffix `-pa`)*\n\nIf the action is performed using the canonical instrument associated with the verb's semantics, the incorporation is omitted, marking a direct patient relation instead.\n\n> **[pata] [ʃimu] [tũ-pa]**\n> pata  ʃimu  tũ-pa\n> child meat  eat-PST\n> \"The child ate the meat (normally/with utensils).\"\n\nMorphosyntactic alignment follows an active-stative (split-S) system (Alignment 3), where intransitive subjects take agentive marking if volitional, and patientive marking if stative or non-volitional. \n\n> **[mãxu] [sekə-a]**\n> mãxu sekə-a\n> man  sleep-PAT.PRS\n> \"The man sleeps.\" (involuntary state)\n\n> **[neɡi] [keŋas-ta]**\n> neɡi  keŋas-ta\n> woman work-AGT.PRS\n> \"The woman works.\" (volitional action)\n\nLocus of marking is strictly head-marking (Marking 1). Possession, grammatical relations, and adpositional arguments are indexed entirely on the morphological head. \n\n> **[wakə] [dalu-nu]**\n> wakə  dalu-nu\n> house dog-POSS.3SG\n> \"his dog\" (Lit: \"house dog-its\")\n\nValency-changing derivations are predominantly valency-decreasing (Valency 4), heavily utilizing reflexive and passive morphological templates to suppress agent arguments.\n\n> **[kõtu] [ʃine-ze]**\n> kõtu  ʃine-ze\n> book  see-REFL.PRS\n> \"The book is seen / can be seen.\"\n\nTense and aspect are encoded through a balanced, suffixal system (Tense-Aspect 3) combining aspectual core values with relative temporal frames, subject to a moderate front-back vowel harmony constraint across word domains.\n\nThe language employs a strict regressive front-back vowel harmony system across word domains, affecting nominal and verbal suffixes alike. Vowels are divided into two harmonic sets based on their oral cavity placement: **Front** ($i, e, æ$) and **Back** ($u, o$). Central vowels ($a, ə$) act as transparent or neutral triggers, universally conditioning the **Front** harmonic set for suffixes across all occurrences. Suffixes possess alternating forms to match the harmonic set conditioned by the final vowel of the root.\n\n> **[kõtu] [ʃine-ze]**\n> kõtu  ʃine-ze\n> book  see-REFL.PRS\n> \"The book is seen.\" *(Front harmonic root `ʃine` with front-harmonizing suffix `-ze`)*\n\n> **[neɡi] [keŋas-ta]**\n> neɡi  keŋas-ta\n> woman work-AGT.PRS\n> \"The woman works.\" *(Front harmonic root `keŋas` containing a central vowel, selecting the front-harmonizing suffix `-ta`)*\n\n> **[mãxu] [sekə-e]**\n> mãxu  sekə-e\n> man   sleep-PAT.PST\n> \"The man slept.\" *(Central-ending root `sekə` conditioning the front past-tense alternant `-e`)*\n\nPhonotactic constraints (prohibiting complex codas and restricting codas to nasals or voiceless fricatives) apply across morpheme boundaries; suffix-initial stops undergo automatic lenition or nasal assimilation when attaching to consonant-final roots to preserve permissible syllable structures.\n\n## Syntax\n\nThe basic word order is strictly Subject-Object-Verb (SOV), overriding default pragmatics to maintain rigid constituent sequencing.\n\n> **[pata] [kõtu] [tũ-pa]**\n> pata  kõtu  tũ-pa\n> child book  eat-PST\n> \"The child ate the book.\"\n\nNoun phrase modifiers are strictly head-final (Modifier Order 4), following the internal ordering of Noun-Adjective-Numeral-Demonstrative, with genitives preceding the possessed noun.\n\n> **[lumã-nu] [dalu] [hĩtə] [pa]**\n> lumã-nu  dalu  hĩtə  pa\n> person-GEN dog   big   DEM\n> \"that big dog of the person\"\n\nAdpositional phrases predominantly employ postpositions (Adposition Placement 4), which attach directly to the dependent noun phrase while co-indexing with the head.\n\n> **[wakə] [xu]**\n> wakə  xu\n> house in\n> \"in the house\"\n\nContent questions (Wh-questions) utilize an unusual cleft-heavy strategy (Interrogative Strategy 5), where wh-elements are syntactically realized as nominalized predicate heads in copular clauses rather than fronted or in-situ arguments.\n\n> **[zowã] [tũ-ka]**\n> zowã  tũ-ka\n> what  eat-NOM.COP\n> \"What is it that is eaten?\" (\"What did [someone] eat?\")\n\nClause combining exhibits moderate subordination (Clause Combining 3), utilizing converbal chains and standard complement clauses for embedding without recursive overburdening.",
+  "content_changed": true
+}

@@ -1,0 +1,10 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "[pa] [pata] [lumã-nu] [wakə] [xu-ʃi] [lida-pa]",
+            "gloss": "DEM child person-GEN house in-LOC walk-PST",
+            "new_words": [{"xu-ʃi": "to (locative directional)"}],
+            "new_grammar_rules": [{"rule": "Allative / Directional construction", "justification": "Combined the locative postposition [xu] with the locative particle [ʃi] to express directional movement 'to that house', consistent with postpositional and locative structures."}]
+        }
+    ]
+}

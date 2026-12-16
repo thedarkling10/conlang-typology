@@ -1,0 +1,18 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "çwá fɬátu tsù ʃùta wà-kàlu",
+            "gloss": "child house? toward yesterday? 3ANIM.S/A-walk",
+            "new_words": [
+                {"kàlu": "walk (provisional verb stem, coined with low tone and only the vowels i, a, u; no lexicon entry for 'walk' was available; to be confirmed against the lexicon)"},
+                {"ʃùta": "yesterday (provisional temporal adverb, coined with the permitted onset ʃ, vowels u, a only, and low-tone pattern; deliberately distinct from the existing lexicon entry ʃàmi 'father' to avoid a homophone collision; to be confirmed against the lexicon)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The temporal adverb is placed immediately before the clause-final verb, and the verb takes the animate singular subject/agent prefix wà- (3ANIM.S/A).",
+                    "justification": "The adverb position follows the documented pattern of adverbs preceding the verb, rather than a new clause-initial slot. The temporal word is classed as a documented adverb (function word), not a noun, so it does not share form with the existing noun ʃàmi 'father'. The verb is clause-final and carries obligatory subject agreement. The coined stem kàlu and adverb ʃùta use only the inventory vowels i, a, u, avoid ɣ and é/e, avoid voiced obstruents, and keep citation-form low tone for verbs. The noun fɬátu 'house' already has a lexicon entry, but its gloss is marked provisional ('house?') because the lexicon entry is unverified."
+                }
+            ]
+        }
+    ]
+}

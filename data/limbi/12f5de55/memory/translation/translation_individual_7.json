@@ -1,0 +1,13 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ktʃàlù sù ʃmáŋ wà-xɾùtù",
+            "gloss": "woman and man 3ANIM.S/A-talk (valency unverified)",
+            "new_words": [
+                {"ktʃàlù": "woman (animate noun; provisional coinage, no existing lexicon item covers 'woman', requires approval)"},
+                {"xɾùtù": "talk, speak (verb root; provisional coinage, no existing lexicon item covers 'talk', requires approval; valency unverified, provisionally treated as intransitive with subject prefix only)"}
+            ],
+            "new_grammar_rules": []
+        }
+    ]
+}

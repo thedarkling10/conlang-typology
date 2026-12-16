@@ -1,0 +1,348 @@
+{
+  "input_sentence": "She will give him water.",
+  "lexicon_available": true,
+  "sentence_index": 3,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The gloss states that 'nɲúwa' is 'not established in the lexicon', but the lexicon does contain the entry \"nɲúwa\" 'water (inferred)'. The gloss contradicts the provided lexicon.",
+          "type": "glossing_error",
+          "correction": "Gloss nɲúwa as 'water (inferred; inanimate assumed, unverified)' in line with the lexicon entry, without claiming it is absent from the lexicon.",
+          "priority": 2
+        },
+        {
+          "issue": "The 'new_words' field lists 'nɲúwa' as a new word, but it already exists in the lexicon, so it is not new.",
+          "type": "consistency_error",
+          "correction": "Remove nɲúwa from new_words, since it is an existing lexical item, or report it only as an existing item used with its provisional status.",
+          "priority": 2
+        },
+        {
+          "issue": "The stress on nɲúwa falls on the second syllable. The phonology specifies that when no syllable is heavy, stress falls on the initial syllable, and this word has no nasal coda. The stress placement therefore violates the stated rule. The form originates in the lexicon, but the translation reproduces it without noting the conflict.",
+          "type": "phonological_violation",
+          "correction": "Flag the stress conflict in the gloss or lexicon entry, or revise the form so that stress falls on the initial syllable (e.g., nɲúwa with initial stress marking is inconsistent with the rule, so the lexical form should be checked).",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss and free translation render the subject as 'she', but wà- is only specified as 3rd person animate. The grammar does not mark gender, so 'she' adds an unsupported distinction.",
+              "type": "glossing_error",
+              "correction": "Gloss the subject as '3ANIM.S/A' and translate it as 'he/she' or 'they (animate)', following the grammar's own examples.",
+              "priority": 2
+            },
+            {
+              "issue": "Both the subject (wà-) and the indexed recipient (-là) are third-person animate, and no overt noun phrase identifies either. The grammar says such clauses are disambiguated by word order, but here there is no overt NP, so the sentence is ambiguous between 'X gives water to Y' and 'Y gives water to X'. The translation does not acknowledge this.",
+              "type": "semantic_error",
+              "correction": "Note the ambiguity in the rule justification, or add an overt animate NP before the verb (or subject NP) to disambiguate the referents.",
+              "priority": 2
+            },
+            {
+              "issue": "The recipient role is glossed as 'OBJ/3ANIM.O', but the new rule treats the object suffix as indexing a recipient in a ditransitive clause. The gloss does not mark the recipient role, and the English translation omits any indication of the recipient.",
+              "type": "glossing_error",
+              "correction": "Gloss -là as '3ANIM.O (recipient)' and include the recipient in the free translation, e.g. 'She will give water to him/her.'",
+              "priority": 3
+            },
+            {
+              "issue": "The noun nɲúwa 'water' is used without flagging that its meaning and animacy are provisional (listed in the lexicon as 'inferred' and 'unverified'). The translation relies on its inanimate status to justify the unindexed theme.",
+              "type": "lexical_error",
+              "correction": "Mark nɲúwa as a provisional lexical item in the translation notes, since the inanimate classification that the rules depend on is unverified.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb tsɾìpa and the new particle tʃà are not flagged as provisional new lexicon entries for the glossary. The new_words field gives glosses but no formal lexicon entries, and the new future particle is a significant grammatical addition.",
+              "type": "consistency_error",
+              "correction": "Add formal lexicon entries for tsɾìpa and tʃà with class, tone, and category information, and flag the future particle as a new grammatical element that extends the spec.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2280,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The future particle tʃà is a new grammatical element that extends a spec stating that tense is not marked and is inferred from context. The translation flags this, but it still changes the tense system.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid the future particle and rely on context as the spec requires, or explicitly mark tʃà as a spec extension in the lexicon and grammar notes so it is not treated as established.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss and translation rely on nɲúwa 'water', which the lexicon lists as an inferred, unverified, provisional entry. The inanimate classification it depends on is also unverified, so the sentence's grammatical basis is uncertain.",
+              "type": "lexical_error",
+              "correction": "Note in the output that nɲúwa is provisional, or use a verified lexical item if the source provides one.",
+              "priority": 3
+            },
+            {
+              "issue": "The ambiguity note says the clause is ambiguous 'between the two animate participants', but the form wà-...-là distinguishes subject from object only by position and role, and no overt NP is present. The translation's wording of 'he/she/they' for both referents is acceptable, but the explanation of ambiguity is imprecise about which roles are unresolved.",
+              "type": "glossing_error",
+              "correction": "Clarify that the ambiguity concerns which animate referent is giver versus recipient, since both are third-person animate and no overt noun phrase identifies them.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb tsɾìpa 'give' is introduced without any lexicon entry format matching the spec's lexicon columns, so it is not properly integrated into the lexicon as a verified entry.",
+              "type": "consistency_error",
+              "correction": "Add tsɾìpa and tʃà to the lexicon in the spec's standard format, marking them as new and provisional.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3182,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The ditransitive rule is presented as following from the existing spec, but the spec says nothing about ditransitive verbs or about a limit of one object suffix. The claim that 'the verbal template allows only one object suffix' is an invented constraint.",
+              "type": "grammatical_violation",
+              "correction": "Label the ditransitive indexation rule explicitly as a new, provisional proposal and remove the justification that it follows from existing rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The word nɲúwa 'water' is listed under new_words, but it already exists in the lexicon as a provisional entry with the same meaning and class.",
+              "type": "consistency_error",
+              "correction": "Remove nɲúwa from new_words and refer to the existing lexicon entry instead.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb tsɾìpa 'give' is added with a claimed valency (theme preverbal, recipient indexed) that is not supported by the spec. The entry is provisional, but the valency is stated as fact.",
+              "type": "lexical_error",
+              "correction": "Mark the valency as inferred and unverified, consistent with other provisional entries in the lexicon, or avoid asserting valency details not grounded in the spec.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that the inanimate theme is an unindexed preverbal object and that the recipient is the only indexable argument is a new grammatical extension. It is stated as consistent with existing rules when it actually adds a new ditransitive pattern.",
+              "type": "grammatical_violation",
+              "correction": "Present the ditransitive pattern as a new provisional rule and acknowledge that the spec does not define double-object constructions.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3050,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The proposed ditransitive rule reassigns the existing object suffix -là from 'object' to 'recipient'. The specification defines -là only as the 3rd-person animate object suffix and says nothing about double-object constructions. The gloss ('recipient agreement suffix') therefore alters the established grammatical function.",
+              "type": "grammatical_violation",
+              "correction": "Gloss -là consistently as 3ANIM.O (object suffix). If a ditransitive construction is needed, mark it as a tentative extension without redefining the existing suffix, and do not assign -là a recipient role in the core grammar.",
+              "priority": 1
+            },
+            {
+              "issue": "The translation invents a new verb 'tsɾìpa' ('give') and a new construction in one sentence, based on no source attestation. The sentence is presented as a translation, yet the meaning and argument structure are speculative.",
+              "type": "lexical_error",
+              "correction": "Mark the sentence as a provisional coinage. Either add 'tsɾìpa' to the lexicon in the standard format (with tone, valency and citation form) or avoid it by using an existing verb or periphrasis, such as pʃìta 'carry' with a postposition.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss field mixes glossed morphemes with a free English translation and a grammatical commentary inside a bracketed string. This does not follow a clean interlinear format, and the free translation is not given as a separate field.",
+              "type": "glossing_error",
+              "correction": "Separate the interlinear gloss from the free translation and the notes. Use a consistent morpheme-by-morpheme gloss line, with the free translation in its own field.",
+              "priority": 2
+            },
+            {
+              "issue": "'nɲúwa' is labelled 'existing lexicon entry' and treated as established, but the lexicon marks it as 'water (inferred)', inanimate assumed and unverified.",
+              "type": "glossing_error",
+              "correction": "Gloss nɲúwa as 'water (provisional, inferred)' and note that its meaning and class are unverified against the source.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence has no overt noun phrases for giver or recipient, so the translation cannot state the actual participants. The gloss's sentence-level statement ('An animate third-person participant gives water to another') is an interpretive paraphrase, not a translation of a determined clause.",
+              "type": "semantic_error",
+              "correction": "Present the meaning as a schematic or underspecified gloss, flagging that participant roles are unresolved, rather than as a definite English clause.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry for 'tsɾìpa' is not added to the lexicon format used in the specification, and it lacks the tone marking consistent with the lexicon's low-tone verbs.",
+              "type": "consistency_error",
+              "correction": "Give 'tsɾìpa' a tone specification consistent with the verb entries (for example, low tone) and a lexicon-style entry with category, tone, animacy and valency notes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2178,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The proposed 'new_grammar_rules' are not new. The first restates the existing rule that inanimate referents are never indexed, and the second restates that third-person reference is carried by agreement affixes alone. Labeling them as new grammar rules is inconsistent with the justifications, which say the grammar is not extended.",
+              "type": "consistency_error",
+              "correction": "Remove the rules from new_grammar_rules, or cite them as applications of existing rules. Leave new_grammar_rules empty, since no extension is made.",
+              "priority": 2
+            },
+            {
+              "issue": "The first proposed rule introduces the undefined term 'inanimate theme nouns', which the specification does not use. The spec states only that inanimate objects are never indexed.",
+              "type": "consistency_error",
+              "correction": "Restate the gloss in the spec's terms, e.g. 'inanimate objects are never indexed on the verb', without introducing 'theme'.",
+              "priority": 3
+            },
+            {
+              "issue": "The noun nɲúwa 'water' is provisional, with its meaning and inanimate class inferred and unverified in the lexicon. The translation uses it as established vocabulary without flagging this in the translation itself.",
+              "type": "lexical_error",
+              "correction": "Mark the lexical item as provisional in the output, or avoid it if a verified noun is available. The gloss already notes 'provisional, inferred', so the issue is presentation rather than a wrong choice.",
+              "priority": 3
+            },
+            {
+              "issue": "The free translation 'an animate third-person participant carries water' does not match the gloss of a bare verb with a 3ANIM.S prefix. It adds 'participant' and an indefinite 'an', which are not supported by the specification. The construction is a clause with an unexpressed animate subject and no overt pronoun or noun.",
+              "type": "semantic_error",
+              "correction": "Use a plainer free translation such as 'he/she carries water' or 'someone carries water', stating that the subject is third-person animate and reference is recovered from context.",
+              "priority": 3
+            },
+            {
+              "issue": "The rationale refers to 'the spec's statement that independent pronouns are limited to ú and kú', but the second rule states that 'no overt pronoun' is used. The spec does not forbid third-person overt pronouns in the sense the rule implies; it only says third-person reference is given by nouns or agreement affixes alone.",
+              "type": "grammatical_violation",
+              "correction": "Quote the spec accurately: third-person reference is expressed by nouns or by agreement affixes alone. Remove any claim that 'no grammatical gender' is a new rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1523,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss labels the subject prefix as '3ANIM.S', while the grammar and lexicon use the subject/agent notation '3ANIM.S/A' for this prefix.",
+              "type": "glossing_error",
+              "correction": "Change the gloss to '3ANIM.S/A' to match the grammar's convention for the subject prefix wà-.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for nɲúwa is a long inline annotation that mixes the lexical status note with the gloss, and the lexicon marks the meaning and class as provisional. The translation does not state how the uncertainty affects the reading.",
+              "type": "glossing_error",
+              "correction": "Gloss nɲúwa simply as 'water' and mark the provisional status in a separate note, so the gloss stays clean and the uncertainty is still visible.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 569,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The free translation 'someone carries water' uses present tense, but the grammar states that tense is unmarked and the form can be read as present, past, or future. The gloss acknowledges this in the note, but the free translation presents one reading as the only one.",
+              "type": "semantic_error",
+              "correction": "Render the free translation with the ambiguity preserved, e.g., 'someone carries / carried / will carry water', or note that the tense is unmarked.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss does not state the grammatical role of nɲúwa. Since the verb takes an animate subject prefix (wà-) and nɲúwa is inanimate, it must be the preverbal object, and the subject is an unexpressed animate referent. The gloss line lists the words but does not say this.",
+              "type": "glossing_error",
+              "correction": "Add to the gloss that nɲúwa is the preverbal object (O) and that the animate subject is unexpressed and recovered from context.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss treats 'water' as a settled meaning in the word-by-word line, although the lexicon marks nɲúwa's meaning and inanimate class as inferred and unverified. The caveat appears only in the long note.",
+              "type": "lexical_error",
+              "correction": "Flag the provisional status of 'water' directly in the gloss entry for nɲúwa, for example 'water (provisional)'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 568,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss and free translation rely on 'water' (nɲúwa), an entry the lexicon marks as provisional and inferred. The free translation presents 'water' without that caveat, and the gloss does not cite the lexicon's 'inferred' status.",
+              "type": "lexical_error",
+              "correction": "Carry the provisional status into the free translation, for example 'someone carries water (provisional reading)', and cite the lexicon entry as inferred rather than established.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss labels nɲúwa as 'O' and describes it as a 'preverbal object', but the grammar specification never uses an 'O' label and only describes the object as preverbal and unindexed. The abbreviation is not defined in the specification.",
+              "type": "glossing_error",
+              "correction": "Gloss the noun as 'water' with an explicit note that it is the preverbal object (for example, 'OBJ-preverbal'), or use the grammar's own terminology, and define any abbreviation used.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 578,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss labels the preverbal noun 'OBJ', a grammatical label the specification does not define. The spec describes it only as a preverbal object that is not indexed.",
+              "type": "glossing_error",
+              "correction": "Gloss it as a plain preverbal object (e.g., 'water' with a note that it is an unindexed preverbal object per SOV order) or define the label explicitly in the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss and translation treat nɲúwa as 'water' while the lexicon marks it as a provisional, inferred entry with an unverified inanimate class. The gloss notes this, but the free translation presents 'water' without marking it as tentative.",
+              "type": "lexical_error",
+              "correction": "Mark 'water' as tentative in the free translation itself, or state that the lexicon entry is inferred, so the reader does not treat it as established vocabulary.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 705,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss states that 'nɲúwa' is 'not established in the lexicon', but the lexicon does contain the entry \"nɲúwa\" 'water (inferred)'. The gloss contradicts the provided lexicon.",
+              "type": "glossing_error",
+              "correction": "Gloss nɲúwa as 'water (inferred; inanimate assumed, unverified)' in line with the lexicon entry, without claiming it is absent from the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_words' field lists 'nɲúwa' as a new word, but it already exists in the lexicon, so it is not new.",
+              "type": "consistency_error",
+              "correction": "Remove nɲúwa from new_words, since it is an existing lexical item, or report it only as an existing item used with its provisional status.",
+              "priority": 2
+            },
+            {
+              "issue": "The stress on nɲúwa falls on the second syllable. The phonology specifies that when no syllable is heavy, stress falls on the initial syllable, and this word has no nasal coda. The stress placement therefore violates the stated rule. The form originates in the lexicon, but the translation reproduces it without noting the conflict.",
+              "type": "phonological_violation",
+              "correction": "Flag the stress conflict in the gloss or lexicon entry, or revise the form so that stress falls on the initial syllable (e.g., nɲúwa with initial stress marking is inconsistent with the rule, so the lexical form should be checked).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 766,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+# Grammar
+
+## Morphology
+
+The language is strongly polysynthetic and incorporating (Typology 5), routinely condensing entire propositional arguments into a single complex verb complex. Noun roots are frequently incorporated directly into the verb stem.
+
+> **[pata] [ʃimu-tũ]**
+> pata  ʃimu-tũ
+> child meat-eat.PRS
+> "The child eats meat." (Lit: "Child meat-eats.")
+
+Extending the polysynthetic and incorporating typology, the language features an obligatory **body-part instrument incorporation** template for transitive action verbs. When an agent utilizes a body part (hands, mouth, eyes) to perform an action, the corresponding anatomical root must be prefixed directly to the verb stem, altering the valency and absorbing the instrumental role head-internally.
+
+> **[pata] [ʃimu] [mã-tũ-pa]**
+> pata  ʃimu  mã-tũ-pa
+> child meat  HAND-eat-PST
+> "The child ate the meat (with hands)." *(Root `tũ` prefixed with instrumental `mã-` and taking the past tense/aspect portmanteau suffix `-pa`)*
+
+If the action is performed using the canonical instrument associated with the verb's semantics, the incorporation is omitted, marking a direct patient relation instead.
+
+> **[pata] [ʃimu] [tũ-pa]**
+> pata  ʃimu  tũ-pa
+> child meat  eat-PST
+> "The child ate the meat (normally/with utensils)."
+
+Morphosyntactic alignment follows an active-stative (split-S) system (Alignment 3), where intransitive subjects take agentive marking if volitional, and patientive marking if stative or non-volitional. 
+
+> **[mãxu] [sekə-a]**
+> mãxu sekə-a
+> man  sleep-PAT.PRS
+> "The man sleeps." (involuntary state)
+
+> **[neɡi] [keŋas-ta]**
+> neɡi  keŋas-ta
+> woman work-AGT.PRS
+> "The woman works." (volitional action)
+
+Locus of marking is strictly head-marking (Marking 1). Possession, grammatical relations, and adpositional arguments are indexed entirely on the morphological head. 
+
+> **[wakə] [dalu-nu]**
+> wakə  dalu-nu
+> house dog-POSS.3SG
+> "his dog" (Lit: "house dog-its")
+
+Valency-changing derivations are predominantly valency-decreasing (Valency 4), heavily utilizing reflexive and passive morphological templates to suppress agent arguments.
+
+> **[kõtu] [ʃine-ze]**
+> kõtu  ʃine-ze
+> book  see-REFL.PRS
+> "The book is seen / can be seen."
+
+Tense and aspect are encoded through a balanced, suffixal system (Tense-Aspect 3) combining aspectual core values with relative temporal frames, subject to a moderate front-back vowel harmony constraint across word domains.
+
+The language employs a strict regressive front-back vowel harmony system across word domains, affecting nominal and verbal suffixes alike. Vowels are divided into two harmonic sets based on their oral cavity placement: **Front** ($i, e, æ$) and **Back** ($u, o$). Central vowels ($a, ə$) act as transparent or neutral triggers, universally conditioning the **Front** harmonic set for suffixes across all occurrences. Suffixes possess alternating forms to match the harmonic set conditioned by the final vowel of the root.
+
+> **[kõtu] [ʃine-ze]**
+> kõtu  ʃine-ze
+> book  see-REFL.PRS
+> "The book is seen." *(Front harmonic root `ʃine` with front-harmonizing suffix `-ze`)*
+
+> **[neɡi] [keŋas-ta]**
+> neɡi  keŋas-ta
+> woman work-AGT.PRS
+> "The woman works." *(Front harmonic root `keŋas` containing a central vowel, selecting the front-harmonizing suffix `-ta`)*
+
+> **[mãxu] [sekə-e]**
+> mãxu  sekə-e
+> man   sleep-PAT.PST
+> "The man slept." *(Central-ending root `sekə` conditioning the front past-tense alternant `-e`)*
+
+Phonotactic constraints (prohibiting complex codas and restricting codas to nasals or voiceless fricatives) apply across morpheme boundaries; suffix-initial stops undergo automatic lenition or nasal assimilation when attaching to consonant-final roots to preserve permissible syllable structures.
+
+## Syntax
+
+The basic word order is strictly Subject-Object-Verb (SOV), overriding default pragmatics to maintain rigid constituent sequencing.
+
+> **[pata] [kõtu] [tũ-pa]**
+> pata  kõtu  tũ-pa
+> child book  eat-PST
+> "The child ate the book."
+
+Noun phrase modifiers are strictly head-final (Modifier Order 4), following the internal ordering of Noun-Adjective-Numeral-Demonstrative, with genitives preceding the possessed noun.
+
+> **[lumã-nu] [dalu] [hĩtə] [pa]**
+> lumã-nu  dalu  hĩtə  pa
+> person-GEN dog   big   DEM
+> "that big dog of the person"
+
+Adpositional phrases predominantly employ postpositions (Adposition Placement 4), which attach directly to the dependent noun phrase while co-indexing with the head.
+
+> **[wakə] [xu]**
+> wakə  xu
+> house in
+> "in the house"
+
+Content questions (Wh-questions) utilize an unusual cleft-heavy strategy (Interrogative Strategy 5), where wh-elements are syntactically realized as nominalized predicate heads in copular clauses rather than fronted or in-situ arguments.
+
+> **[zowã] [tũ-ka]**
+> zowã  tũ-ka
+> what  eat-NOM.COP
+> "What is it that is eaten?" ("What did [someone] eat?")
+
+Clause combining exhibits moderate subordination (Clause Combining 3), utilizing converbal chains and standard complement clauses for embedding without recursive overburdening.

@@ -1,0 +1,10 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ʔaʃa neka lupa-ma",
+            "gloss": "bird red give-IMP.2SG",
+            "new_words": [],
+            "new_grammar_rules": [{"rule": "Imperative mood suffix", "justification": "Added an imperative suffix -ma harmonized with the open central vowel 'a' of the verb root 'lupa' according to the language's vowel harmony rules."}]
+        }
+    ]
+}

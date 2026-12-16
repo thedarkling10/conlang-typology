@@ -1,0 +1,372 @@
+{
+  "input_sentence": "Where is my book?",
+  "lexicon_available": true,
+  "sentence_index": 2,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 3,
+      "issues": [
+        {
+          "issue": "The sentence places the possessed noun 'tà' (book) before the possessor 'ú nà' (my). The grammar requires the possessor to precede the possessed noun (ʃmáŋ nà çwá 'the man's child'), and the new rule itself states possessor-first order. The sentence contradicts both.",
+          "type": "grammatical_violation",
+          "correction": "Reorder to possessor-first: 'ú nà tà ké' (my book where), or restructure the clause so the possessor phrase precedes 'tà'.",
+          "priority": 1
+        },
+        {
+          "issue": "The first new rule is self-contradictory. It states that 'possessed noun + [pronoun] nà is not used' and then that the pattern is '[pronoun] nà [noun]', while the justification says the linker is attested only with noun possessors. The spec does not restrict nà to noun possessors; it says only that nà follows the possessor.",
+          "type": "consistency_error",
+          "correction": "Rewrite the rule concisely: pronoun possessors take the genitive particle nà after the pronoun and before the possessed noun, as with noun possessors. Remove the claim that nà is attested only with nouns.",
+          "priority": 2
+        },
+        {
+          "issue": "The utterance has no predicate or clear clause structure. 'tà ú nà ké' is a noun phrase with a question word and no verb or locative/predicate marker. The spec says non-verbal predication has the predicate phrase after the subject and uses no copula, so the intended clause is ambiguous (e.g., 'Where is my book?' vs. 'my book, where?').",
+          "type": "semantic_error",
+          "correction": "Make the predicate structure explicit, for example by placing the subject before the predicate ('tà ú nà ké' should be restructured as subject-first, such as 'ú nà tà ké' with the question word as predicate), and state the intended English sentence in the gloss.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss 'book 1SG GEN where' reflects the ungrammatical head-first order and does not show the possessor-first structure the grammar requires, so it misrepresents the intended analysis.",
+          "type": "glossing_error",
+          "correction": "Gloss the corrected form as '1SG GEN book where' with a free translation such as 'Where is my book?' or the intended meaning.",
+          "priority": 2
+        },
+        {
+          "issue": "The coinage 'ké' for 'where' is an in-situ interrogative. The spec does not document any content question word, so the new rule is an acceptable extension, but the justification is weak because it cites only the yes/no particle lìn.",
+          "type": "lexical_error",
+          "correction": "Keep the coinage but note it as provisional, and justify it by the general clause-final question placement rather than by lìn alone.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new rule describes the interrogative as occupying the 'predicate position', but in the sentence the wh-word sits inside the postpositional phrase as the complement of ká. The rule's wording is inconsistent with the example, and 'after the subject noun phrase' is ambiguous about where the wh-word actually sits.",
+              "type": "consistency_error",
+              "correction": "Reword the rule to state that the interrogative word replaces the complement noun of the locative postpositional phrase (X ká), directly preceding ká, after the subject NP and with no copula.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'kʃàpi' (book) and 'xwé' (where) are given without tone specification, even though the spec states that every syllable carries a contrastive high or low tone and tone is lexically distinctive.",
+              "type": "lexical_error",
+              "correction": "Record the tone of each syllable for new words (e.g., kʃàpi with low tone, xwé with high tone), and confirm that the tones are consistent with the tone system.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'where.INT' introduces a grammatical label not used elsewhere in the glossing conventions of the specification, and the gloss does not mark the question-word function that the rule relies on.",
+              "type": "glossing_error",
+              "correction": "Use a gloss label consistent with the spec's conventions (e.g., 'where' or 'WH') and mark the interrogative status in the rule rather than the gloss.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1065,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The output gives no free English translation of the sentence, so the intended meaning (presumably 'Where is my book?') is only inferable from the gloss.",
+              "type": "semantic_error",
+              "correction": "Add an explicit English translation field such as 'Where is my book?' to make the intended meaning unambiguous.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss label 'WH' is used but not defined in the specification or in the new lexical entries as a grammatical category, so the gloss cannot be checked against a documented morpheme.",
+              "type": "glossing_error",
+              "correction": "Either gloss xwé as 'where' (lexical item) or document WH as a function word in the new rule so the gloss is traceable.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun kʃàpi 'book' and interrogative xwé 'where' are not recorded with a category that matches the lexicon format (e.g., animacy for the noun, which is needed for agreement), so the new noun's animacy is unspecified.",
+              "type": "consistency_error",
+              "correction": "Specify that kʃàpi is inanimate (and note its verb-agreement implications if relevant) to match the lexicon conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The new rule states that the interrogative 'follows the subject noun phrase' but does not clarify that the locative predicate remains postposed after the subject as the spec requires for non-verbal predication. The rule is correct in substance but the description is loosely worded.",
+              "type": "grammatical_violation",
+              "correction": "Rephrase the rule to state that the predicate (interrogative + ká) follows the subject NP, consistent with the existing non-verbal predication rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1221,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new word 'kʃàpi' has an unmarked second syllable ('pi'). Every syllable in the language carries one of two contrastive tones, and the lexicon marks tone on each syllable (e.g., 'ɬàpí', 'pʃìta'). The stated tone 'low-low' is therefore not reflected in the written form.",
+              "type": "phonological_violation",
+              "correction": "Write the word with explicit tones on both syllables, e.g., 'kʃàpì', so that it matches the stated low-low tone and the language's notation.",
+              "priority": 2
+            },
+            {
+              "issue": "The interlinear gloss 'ú nà kʃàpi xwé ká' does not gloss the full syntactic structure clearly. It shows 'ú nà kʃàpi' as one word-for-word unit, but the English translation 'Where is my book?' is not reflected in the gloss, and the copula-free predicate is not marked.",
+              "type": "glossing_error",
+              "correction": "Gloss the sentence as '1SG GEN book where LOC' with a free translation that makes clear the locative predicate is copula-free, e.g., 'my book at where?' or 'Where is my book?' with a note that no copula is present.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1357,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The possessive construction 'ú nà kʃàpì' uses a pronoun possessor, but the grammar only documents noun possessors ('ʃmáŋ nà çwá'). The pronoun case is a reasonable extension but is not explicitly licensed.",
+              "type": "grammatical_violation",
+              "correction": "Either note that pronominal possessors follow the same GEN pattern as the existing rule, or document this extension in new_grammar_rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun 'kʃàpì' ('book') is added without a lexicon entry in the specification, and its tone-marking rationale is overstated: the lexicon does not state that every syllable must carry a tone mark, though the examples do mark every syllable.",
+              "type": "lexical_error",
+              "correction": "Note that 'kʃàpì' is a newly coined item, confirm its low-low tone against the notation used in the grammar examples, and avoid claiming a general notation rule that the source does not state.",
+              "priority": 3
+            },
+            {
+              "issue": "The new wh-question rule is presented as established, but the specification does not document any interrogative word or wh-question strategy, so 'xwé' and the rule are unverified extensions.",
+              "type": "consistency_error",
+              "correction": "Mark 'xwé' and the wh-question strategy as provisional extensions consistent with the copula-free locative pattern rather than as established grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1429,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new word kʃàpì is glossed as having a low-low tone 'as given in the entry', but no such entry exists in the provided lexicon. The translation refers to a source that was not supplied.",
+              "type": "lexical_error",
+              "correction": "Remove the reference to an existing entry, or mark kʃàpì explicitly as a newly coined word whose tone pattern is chosen by the translator and not drawn from the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "The wh-question strategy (interrogative xwé replacing the complement of ká, with no copula and no question particle) is an invented grammar rule. The specification documents only yes/no questions (lìn) and does not cover content questions.",
+              "type": "grammatical_violation",
+              "correction": "Keep the rule explicitly flagged as provisional, and state in the gloss that the construction is unattested. Alternatively, avoid inventing a wh-word and report that the specification cannot express this question.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that pronominal possessors take the genitive nà is an extension beyond the documented data, which shows only noun possessors (ʃmáŋ nà çwá). The translation treats this as a grammatical rule, although the specification does not attest pronoun possessors.",
+              "type": "grammatical_violation",
+              "correction": "Mark the pronoun-possessor rule as unattested and provisional in the justification, rather than presenting it as following from the existing pattern.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word xwé is glossed as a provisional interrogative with high tone, but the specification has no interrogative words, so its meaning and class are not supported by the source.",
+              "type": "lexical_error",
+              "correction": "Flag xwé as an unattested, invented lexical item with the same status as the other provisional coinages, and note that its class is unverified.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1834,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "No translation was produced. The conlang_sentence field is empty, so the source sentence 'Where is my book?' is not rendered at all.",
+              "type": "semantic_error",
+              "correction": "Provide a best-effort rendering that uses attested material, such as the 1SG genitive construction ú nà + noun, and mark the unattested elements (the wh-word for 'where' and a lexical item for 'book') as explicit gaps or flagged placeholders, instead of leaving the output blank.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss does not mention that 'book' has no entry in the lexicon, so the lexical gap is missing from the explanation. Only the wh-question gap is noted.",
+              "type": "glossing_error",
+              "correction": "Add to the gloss that the lexicon contains no word for 'book' and that the pronoun possessor 'my' (ú nà) is itself unattested in the specification as a possessor form, so both the lexical and grammatical gaps are documented.",
+              "priority": 3
+            },
+            {
+              "issue": "The entry under new_grammar_rules does not state a grammar rule. It describes the translation's own inability to proceed, which is not a valid rule for the language.",
+              "type": "consistency_error",
+              "correction": "Move the explanation of the untranslatable content into the gloss field and leave new_grammar_rules empty, since no new grammar is being proposed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 990,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 2,
+          "issues": [
+            {
+              "issue": "The translation of 'Where is my book?' cannot be rendered: the language has no documented wh-word, no pronoun-possessor construction (the genitive nà is attested only with noun possessors), no copula, and 'book' has no lexical entry. The output is an unrendered placeholder sentence rather than a conlang sentence.",
+              "type": "semantic_error",
+              "correction": "Either report the sentence as untranslatable with the specification's gaps stated, or construct a translation using only attested means, e.g., a noun-based possessive with an existing noun, and avoid inventing placeholder brackets; if a new word for 'book' is coined it must follow phonotactics (e.g., a CV(N) or onset-cluster form with tone) and be added to the lexicon with a justified gloss.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence uses bracketed placeholders '[WH-where]' and '[book]' that are not valid conlang words and violate the language's phonotactics and lexical inventory; bracketed glosses are not part of the language.",
+              "type": "lexical_error",
+              "correction": "Remove the bracketed placeholders; provide only words that exist in the lexicon or explicitly propose new words that conform to the phonology (e.g., onset clusters with CV(N) structure and two tones).",
+              "priority": 1
+            },
+            {
+              "issue": "The pronoun ú is used as a possessor preceding nà, which the gloss itself admits is not documented; the grammar only allows nà with noun possessors in the attested examples, so this is an unsupported construction presented as a translation.",
+              "type": "grammatical_violation",
+              "correction": "Do not use the pronoun as a possessor without attestation; either use a different attested construction or flag the sentence as untranslatable.",
+              "priority": 2
+            },
+            {
+              "issue": "The output lists no new_words entry for the required new lexical item 'book', nor any new_grammar_rules, yet the gloss relies on undocumented items; the new_words array is empty despite claimed placeholders.",
+              "type": "consistency_error",
+              "correction": "Either provide a properly formed new word for 'book' with phonological justification in new_words, or state clearly that the sentence cannot be translated and leave the translation empty.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss states 'Literal gloss: WHERE 1SG GEN BOOK' and gives a free translation 'Where is my book?' even though the grammar gives no copula or interrogative structure; the free translation is presented as the meaning despite being unsupported.",
+              "type": "glossing_error",
+              "correction": "Present the literal gloss only, without a free translation that implies unattested structure, or mark the free translation as a non-rendered approximation separate from the conlang output.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 811,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The conlang_sentence field is empty. No translation of 'Where is my book?' is provided, so the source meaning is not conveyed at all.",
+              "type": "semantic_error",
+              "correction": "Provide a conlang rendering. Coin a noun for 'book' that follows the phonotactics (e.g., a CV(N) or cluster-onset form with a tone), and build the possessive and locative/question parts from attested pieces or clearly flagged extensions, such as ú nà [noun] for 'my [noun]' and a question strategy marked as a new grammar rule.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss states that 'no copula or question structure attested', which is inaccurate. The grammar documents the yes/no question particle lìn (clause-final, word order unchanged) and says non-verbal/locative predication uses no copula, as in 'ú kwá ká'.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim that no question structure or copula is attested. Restrict the gap to the absence of a content-question ('where') strategy and of a documented possessive construction with a pronoun possessor, and note that locative predication without a copula is available.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss field contains an explanatory note about gaps rather than a morpheme-by-morpheme gloss, and the 'gloss' is misused for justification.",
+              "type": "glossing_error",
+              "correction": "Put an interlinear gloss for any produced sentence in the gloss field, and move gap explanations to a separate notes field.",
+              "priority": 2
+            },
+            {
+              "issue": "new_words is empty even though the lexicon gap for 'book' is identified. Coining a new word is permitted and would have allowed a translation.",
+              "type": "lexical_error",
+              "correction": "Add a new noun entry for 'book' with a phonotactically valid form (e.g., with a dense onset, a tone, and stress on the heavy syllable if it has a nasal coda), and mark it as a coinage.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 523,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The word 'kwá' is glossed as 'be.located', but in the specification kwá is the tone-derived noun 'food'. The locative predicate in the grammar uses kwá only as a noun inside 'ú kwá ká' ('I am at the food'), and no verb or copula meaning 'be located' exists in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Remove the invented gloss 'be.located' for kwá. Either use an attested locative predication pattern (predicate noun followed by ká, e.g., '[noun] ká'), or coin a clearly marked new verb for 'be located' with a valid low-tone CV(N) shape and mark it as a coinage.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence 'tàm ú nà kwá ké' parses as 'book my food where', because 'ú nà kwá' is a possessive phrase meaning 'my food'. The intended meaning (e.g., 'Where is my book?') is not conveyed. The possessed noun is wrong, and the book is not clearly the possessor's item.",
+              "type": "semantic_error",
+              "correction": "Restructure the sentence so the possessed noun is 'tàm' (book) and the locative/question element is separate, e.g., 'ú nà tàm ké' ('my book where'), keeping the possessor before the possessed noun as the grammar requires, with a predicate if needed.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss line lists 'be.located' as a morpheme in the sentence, but no such morpheme appears in the conlang sentence. The gloss does not correspond to the segmented forms.",
+              "type": "glossing_error",
+              "correction": "Gloss each conlang morpheme directly: 'tàm' = book, 'ú' = 1SG, 'nà' = GEN, 'kwá' = food (or a clearly defined new word), 'ké' = where. Remove any gloss without a corresponding form.",
+              "priority": 2
+            },
+            {
+              "issue": "The new possessive rule extends nà to pronoun possessors (ú nà N). This is an undocumented extension, though it is flagged as a coinage. Its justification says the linker is attested only with noun possessors, which is accurate, but the translation then relies on it to build a meaningful phrase that does not match the intended meaning.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid the pronoun-possessor coinage by using a documented structure (e.g., a possessed noun with a noun possessor or a bare juxtaposition) or keep the rule but ensure the resulting phrase matches the intended meaning.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for 'tàm' says it is a CV syllable, but the form is CVN (tàm, ending in a nasal coda), which is a heavy syllable. The description is inaccurate, though the form is phonotactically legal.",
+              "type": "consistency_error",
+              "correction": "Correct the justification to state that 'tàm' is a heavy CVN monosyllable with a final nasal coda, which is permitted at word end, and that it carries stress.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1144,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The sentence places the possessed noun 'tà' (book) before the possessor 'ú nà' (my). The grammar requires the possessor to precede the possessed noun (ʃmáŋ nà çwá 'the man's child'), and the new rule itself states possessor-first order. The sentence contradicts both.",
+              "type": "grammatical_violation",
+              "correction": "Reorder to possessor-first: 'ú nà tà ké' (my book where), or restructure the clause so the possessor phrase precedes 'tà'.",
+              "priority": 1
+            },
+            {
+              "issue": "The first new rule is self-contradictory. It states that 'possessed noun + [pronoun] nà is not used' and then that the pattern is '[pronoun] nà [noun]', while the justification says the linker is attested only with noun possessors. The spec does not restrict nà to noun possessors; it says only that nà follows the possessor.",
+              "type": "consistency_error",
+              "correction": "Rewrite the rule concisely: pronoun possessors take the genitive particle nà after the pronoun and before the possessed noun, as with noun possessors. Remove the claim that nà is attested only with nouns.",
+              "priority": 2
+            },
+            {
+              "issue": "The utterance has no predicate or clear clause structure. 'tà ú nà ké' is a noun phrase with a question word and no verb or locative/predicate marker. The spec says non-verbal predication has the predicate phrase after the subject and uses no copula, so the intended clause is ambiguous (e.g., 'Where is my book?' vs. 'my book, where?').",
+              "type": "semantic_error",
+              "correction": "Make the predicate structure explicit, for example by placing the subject before the predicate ('tà ú nà ké' should be restructured as subject-first, such as 'ú nà tà ké' with the question word as predicate), and state the intended English sentence in the gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'book 1SG GEN where' reflects the ungrammatical head-first order and does not show the possessor-first structure the grammar requires, so it misrepresents the intended analysis.",
+              "type": "glossing_error",
+              "correction": "Gloss the corrected form as '1SG GEN book where' with a free translation such as 'Where is my book?' or the intended meaning.",
+              "priority": 2
+            },
+            {
+              "issue": "The coinage 'ké' for 'where' is an in-situ interrogative. The spec does not document any content question word, so the new rule is an acceptable extension, but the justification is weak because it cites only the yes/no particle lìn.",
+              "type": "lexical_error",
+              "correction": "Keep the coinage but note it as provisional, and justify it by the general clause-final question placement rather than by lìn alone.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1241,
+        "amended": false
+      }
+    ]
+  }
+}

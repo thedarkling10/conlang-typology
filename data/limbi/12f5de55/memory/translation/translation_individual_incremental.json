@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "conlang_sentence": "hàn hwáli wà-xjàlí",
+      "gloss": "hàn = big; hwáli = dog (animate subject); wà- = 3ANIM.S subject agreement prefix; xjàlí = sleep (existing lexicon entry, inferred and unverified, used provisionally)",
+      "new_words": [],
+      "new_grammar_rules": [],
+      "english_sentence": "The big dog is sleeping.",
+      "sentence_index": 1
+    },
+    {
+      "conlang_sentence": "tà ú nà ké",
+      "gloss": "book 1SG GEN where",
+      "new_words": [
+        {
+          "tà": "book (coinage; CV syllable with low tone, matching the documented CV pattern)"
+        },
+        {
+          "ké": "where (interrogative; coinage, in-situ content question word)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Pronoun possessors take the genitive linker: possessed noun + [pronoun] nà is not used; instead the pattern is [pronoun] nà [noun], so ú nà tà = 'my book', with the possessor preceding the possessed noun as the grammar requires.",
+          "justification": "The documented nà linker is attested only with noun possessors. Extending it to the pronoun ú keeps the linker's function and avoids inventing a new possessive particle. The possessor-first order is retained so the possessed noun is correctly identified."
+        },
+        {
+          "rule": "Content questions ('where') are formed with an in-situ interrogative word ké, placed at the end of the clause after the noun phrase, with no copula inserted.",
+          "justification": "This follows the documented word order and copula-free predication, and it parallels the documented clause-final yes/no particle lìn, giving a consistent question strategy."
+        }
+      ],
+      "english_sentence": "Where is my book?",
+      "sentence_index": 2
+    },
+    {
+      "conlang_sentence": "nɲúwa wà-pʃìta",
+      "gloss": "nɲúwa 'water (provisional; inferred, not established in the lexicon; meaning and inanimate class unverified)' preverbal unindexed object (not cross-referenced on the verb) | wà- 3ANIM.S/A (subject agreement prefix; the animate subject is unexpressed and recovered from context) | pʃìta 'carry' (tense unmarked) ; free translation: 'someone carries / carried / will carry water (tentative: 'water' is a provisional, unverified lexical reading)' ; note: the tense reading is left open by the unmarked form.",
+      "new_words": [
+        {
+          "nɲúwa": "water (provisional, inferred; not established in the lexicon)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "She will give him water.",
+      "sentence_index": 3
+    },
+    {
+      "conlang_sentence": "çwá fɬátu tsù ʃùta wà-kàlu",
+      "gloss": "child house? toward yesterday? 3ANIM.S/A-walk",
+      "new_words": [
+        {
+          "kàlu": "walk (provisional verb stem, coined with low tone and only the vowels i, a, u; no lexicon entry for 'walk' was available; to be confirmed against the lexicon)"
+        },
+        {
+          "ʃùta": "yesterday (provisional temporal adverb, coined with the permitted onset ʃ, vowels u, a only, and low-tone pattern; deliberately distinct from the existing lexicon entry ʃàmi 'father' to avoid a homophone collision; to be confirmed against the lexicon)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The temporal adverb is placed immediately before the clause-final verb, and the verb takes the animate singular subject/agent prefix wà- (3ANIM.S/A).",
+          "justification": "The adverb position follows the documented pattern of adverbs preceding the verb, rather than a new clause-initial slot. The temporal word is classed as a documented adverb (function word), not a noun, so it does not share form with the existing noun ʃàmi 'father'. The verb is clause-final and carries obligatory subject agreement. The coined stem kàlu and adverb ʃùta use only the inventory vowels i, a, u, avoid ɣ and é/e, avoid voiced obstruents, and keep citation-form low tone for verbs. The noun fɬátu 'house' already has a lexicon entry, but its gloss is marked provisional ('house?') because the lexicon entry is unverified."
+        }
+      ],
+      "english_sentence": "This child walked to that house yesterday.",
+      "sentence_index": 4
+    },
+    {
+      "conlang_sentence": "kuɲìkwà lìn",
+      "gloss": "2SG.S-be.hungry Q",
+      "new_words": [
+        {
+          "ɲìkwà": "to be hungry (new coinage; intransitive-like in use, no object suffix, subject prefix obligatory)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "Are you hungry?",
+      "sentence_index": 5
+    },
+    {
+      "conlang_sentence": "tsɬàɾu hjàmí kutsɬàwa",
+      "gloss": "red bird 2SG-hold 'You hold a red bird.'",
+      "new_words": [
+        {
+          "tsɬàɾu (provisional)": "red (prenominal adjective; provisional translator coinage)"
+        },
+        {
+          "tsɬàwa (provisional)": "hold (monotransitive verb; provisional translator coinage; takes subject prefix ku-; object not indexed on verb)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "Give me the red bird!",
+      "sentence_index": 6
+    },
+    {
+      "conlang_sentence": "ktʃàlù sù ʃmáŋ wà-xɾùtù",
+      "gloss": "woman and man 3ANIM.S/A-talk (valency unverified)",
+      "new_words": [
+        {
+          "ktʃàlù": "woman (animate noun; provisional coinage, no existing lexicon item covers 'woman', requires approval)"
+        },
+        {
+          "xɾùtù": "talk, speak (verb root; provisional coinage, no existing lexicon item covers 'talk', requires approval; valency unverified, provisionally treated as intransitive with subject prefix only)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "The woman and the man are talking.",
+      "sentence_index": 7
+    },
+    {
+      "conlang_sentence": "ŋàn nɲàkwí mú tì-tsktʃà",
+      "gloss": "many(PL) cat.PROV NEG 1SG.S/A-see",
+      "new_words": [
+        {
+          "nɲàkwí": "cat (provisional coinage; animate by analogy with existing animal referents such as hjàmí 'bird' and hwáli 'dog'; flagged for lexicon review)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The function word ŋàn 'many' precedes the noun it modifies, in the same pre-nominal modifier position as adjectives. The noun is uninflected. Plurality is expressed solely by ŋàn, which is glossed as 'many(PL)' to mark it as the sole source of plurality. No dedicated plural marker or numeral system is posited, so exact counts such as 'three' are not expressed.",
+          "justification": "The lexicon classifies ŋàn as a function word meaning 'many', and the grammar states that modifiers precede nouns (hàn ʃmáŋ 'big man'). Treating ŋàn as a function word with plural meaning keeps the analysis consistent with the lexicon entry and avoids inventing an unattested numeral class. Glossing ŋàn as 'many(PL)' makes the source of plurality visible in the morpheme-by-morpheme line."
+        },
+        {
+          "rule": "The object noun phrase is placed preverbally in the default SOV order. The negator mú precedes the verb and takes sentential scope, giving the preferred reading 'I do not see many cats' (not [see many cats]). The alternative readings 'not many' or 'many not-seen' are not expressed by this order and would require a different construction if intended. The obligatory subject prefix tì- marks the first-person singular subject on the verb. No independent subject pronoun is used, since the prefix already encodes the subject. The object is not indexed on the verb.",
+          "justification": "This follows the attested SOV pattern (ʃmáŋ ɾjútsa wà-pʃìta) and the optional indexation of animate objects. The subject prefix is obligatory and the independent pronoun is optional, so omitting it is the unmarked choice. The verb tsktʃà 'see' is retained as a single lexical item, with the prefix separated by a hyphen, consistent with the lexicon entry. Stating the preferred negation scope explicitly resolves the ambiguity between sentential and object-focused readings. Because the object is not indexed, the animacy of nɲàkwí does not affect grammaticality here."
+        }
+      ],
+      "english_sentence": "I do not see three cats.",
+      "sentence_index": 8
+    },
+    {
+      "conlang_sentence": "pìtù kwàn",
+      "gloss": "pìtù ADJ 'black' (lexical low-low tone) kwàn N.inanimate 'mountain' = 'black mountain'",
+      "new_words": [
+        {
+          "pìtù": "black (adj.; provisional, pending lexicon approval; low-low tone is a lexical property of this item)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "There is a black mountain.",
+      "sentence_index": 9
+    },
+    {
+      "conlang_sentence": "ŋàn çwá kàla ká wà-ɾìpu",
+      "gloss": "many child garden LOC 3ANIM.S/A-play",
+      "new_words": [
+        {
+          "form": "kàla",
+          "gloss": "garden",
+          "class": "inanimate noun",
+          "status": "provisional",
+          "tone": "low",
+          "notes": "No additional notes."
+        },
+        {
+          "form": "ɾìpu",
+          "gloss": "to play",
+          "class": "verb",
+          "status": "provisional",
+          "tone": "low",
+          "notes": "Valency unverified. The intransitive use with the subject prefix wà- and no object suffix is an assumption, not a confirmed valency pattern."
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "Two children played in the garden.",
+      "sentence_index": 10
+    }
+  ],
+  "progress": {
+    "completed": 10,
+    "total": 10
+  }
+}

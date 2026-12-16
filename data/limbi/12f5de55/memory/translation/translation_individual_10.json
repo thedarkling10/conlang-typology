@@ -1,0 +1,27 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ŋàn çwá kàla ká wà-ɾìpu",
+            "gloss": "many child garden LOC 3ANIM.S/A-play",
+            "new_words": [
+                {
+                    "form": "kàla",
+                    "gloss": "garden",
+                    "class": "inanimate noun",
+                    "status": "provisional",
+                    "tone": "low",
+                    "notes": "No additional notes."
+                },
+                {
+                    "form": "ɾìpu",
+                    "gloss": "to play",
+                    "class": "verb",
+                    "status": "provisional",
+                    "tone": "low",
+                    "notes": "Valency unverified. The intransitive use with the subject prefix wà- and no object suffix is an assumption, not a confirmed valency pattern."
+                }
+            ],
+            "new_grammar_rules": []
+        }
+    ]
+}

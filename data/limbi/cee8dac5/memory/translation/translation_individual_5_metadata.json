@@ -1,0 +1,24 @@
+{
+  "input_sentence": "Are you hungry?",
+  "lexicon_available": true,
+  "sentence_index": 5,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "justification": "The translation 'suto-ka' ('be.hot-NOM.COP') uses the correct lexical root 'suto' (hot) combined with the nominalized copular suffix '-ka' to form a cleft-heavy interrogative/predicative structure, perfectly matching the language specification's description of state predication and content questions."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "justification": "The translation 'suto-ka' ('be.hot-NOM.COP') uses the correct lexical root 'suto' (hot) combined with the nominalized copular suffix '-ka' to form a cleft-heavy interrogative/predicative structure, perfectly matching the language specification's description of state predication and content questions."
+        },
+        "content_length": 714,
+        "amended": false
+      }
+    ]
+  }
+}

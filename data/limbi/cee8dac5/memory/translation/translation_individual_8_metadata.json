@@ -1,0 +1,24 @@
+{
+  "input_sentence": "I do not see three cats.",
+  "lexicon_available": true,
+  "sentence_index": 8,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "comments": "The translation correctly follows all phonological, morphological, and syntactic rules of the conlang. Word order (SOV), noun phrase modification (Noun-Adj-Num), head-marking, and vowel harmony are properly observed. The invented negation marker fits the phonotactics and morphological patterns."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "comments": "The translation correctly follows all phonological, morphological, and syntactic rules of the conlang. Word order (SOV), noun phrase modification (Noun-Adj-Num), head-marking, and vowel harmony are properly observed. The invented negation marker fits the phonotactics and morphological patterns."
+        },
+        "content_length": 511,
+        "amended": false
+      }
+    ]
+  }
+}

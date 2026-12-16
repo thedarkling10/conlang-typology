@@ -1,0 +1,58 @@
+# Phonology
+
+## Consonants
+
+| | Bilabial | Alveolar | Post-alveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| **Plosive** | p b | t d | | k g | ʔ |
+| **Nasal** | m | n | | ŋ | |
+| **Fricative** | | s z | ʃ ʒ | x | h |
+| **Approximant** | | l | | j w | |
+
+## Vowels
+
+| | Front | Central | Back |
+|---|---|---|---|
+| **Close** | i ĩ | | u ũ |
+| **Mid** | e ẽ | ə | o õ |
+| **Open** | æ æ̃ | a ã | |
+
+## Phonotactics
+
+Syllables follow a simple structure permitting CV and CVC forms, allowing homorganic nasal-stop clusters (such as [mb] or [ŋg]) in medial positions where the nasal acts as a permitted coda. Codas are otherwise restricted to nasals or voiceless fricatives. Vowels feature a highly dispersed, complex inventory that systematically incorporates contrastive nasalization, and a moderate front-back vowel harmony system constrains suffixes within word domains. 
+
+## Suprasegmentals
+
+The language is entirely atonal, relying instead on a completely unstressed, mora-timed isometric rhythm where every mora receives equal temporal weight regardless of word length or syntactic structure. Word order strictly adheres to a Subject-Object-Verb (SOV) typology, and intonation is reserved exclusively for pragmatic sentence-level modalities rather than lexical or root-level pitch distinctions.
+
+## Word Shapes and Lexical Statistics
+
+The lexicon exhibits a balanced distribution of word lengths and syllable counts, heavily favoring disyllabic and trisyllabic structures, while monosyllabic words are common among high-frequency function items. Content words—spanning nouns, verbs, and adjectives—tend to be longer, frequently comprising two to three syllables with a mix of open and closed forms, often displaying internal vowel harmony constraints. Function items, such as postpositions and markers, are predominantly monosyllabic, typically consisting of simple CV or light CVC shapes. 
+
+Codas in word shapes are moderately restricted, appearing in some content roots but rare in function morphemes, and are strictly limited to nasals or voiceless fricatives in accordance with phonotactic rules. Nasalized vowels appear across many content and function items, though they are somewhat less common in word-initial syllables. Because the language is mora-timed and atonal, word shapes rely entirely on segmental composition and syllable weight distribution rather than lexical stress or pitch contours.
+
+- [pata] (content, common)
+- [ʃimu] (content, common)
+- [kɛŋas] (content, some)
+- [zowã] (content, few)
+- [ti] (function, common)
+- [bu] (function, some)
+- [mãxu] (content, common)
+- [nɛɡi] (content, common)
+- [ʔaʃa] (content, rare)
+- [lumã] (content, some)
+- [sekə] (content, few)
+- [pa] (function, common)
+- [tũ] (function, few)
+- [ɡoʃa] (content, common)
+- [ʃĩnɛ] (content, some)
+- [xu] (function, common)
+- [wakə] (content, common)
+- [dalu] (content, few)
+- [hĩtə] (content, rare)
+- [za] (function, common)
+- [kõtu] (content, common)
+- [jeba] (content, some)
+- [nu] (function, common)
+- [æmbə] (content, few)
+- [ʃi] (function, common)

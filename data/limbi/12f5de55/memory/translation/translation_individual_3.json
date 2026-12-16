@@ -1,0 +1,10 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "nɲúwa wà-pʃìta",
+            "gloss": "nɲúwa 'water (provisional; inferred, not established in the lexicon; meaning and inanimate class unverified)' preverbal unindexed object (not cross-referenced on the verb) | wà- 3ANIM.S/A (subject agreement prefix; the animate subject is unexpressed and recovered from context) | pʃìta 'carry' (tense unmarked) ; free translation: 'someone carries / carried / will carry water (tentative: 'water' is a provisional, unverified lexical reading)' ; note: the tense reading is left open by the unmarked form.",
+            "new_words": [{"nɲúwa": "water (provisional, inferred; not established in the lexicon)"}],
+            "new_grammar_rules": []
+        }
+    ]
+}

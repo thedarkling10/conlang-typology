@@ -1,0 +1,10 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "tota lumã-nu lupa-tu",
+            "gloss": "water person-POSS.3SG give-FUT",
+            "new_words": [],
+            "new_grammar_rules": [{"rule": "Future tense suffix `-tu` / `-to`", "justification": "The grammar mentions a balanced suffixal tense-aspect system subject to vowel harmony. Since the prompt requires future tense ('will give'), a future suffix harmonizing with front/back vowels is introduced, following the pattern of present `-ta` and past `-pa`."}]
+        }
+    ]
+}

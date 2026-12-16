@@ -1,0 +1,13 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "tsɬàɾu hjàmí kutsɬàwa",
+            "gloss": "red bird 2SG-hold 'You hold a red bird.'",
+            "new_words": [
+                {"tsɬàɾu (provisional)": "red (prenominal adjective; provisional translator coinage)"},
+                {"tsɬàwa (provisional)": "hold (monotransitive verb; provisional translator coinage; takes subject prefix ku-; object not indexed on verb)"}
+            ],
+            "new_grammar_rules": []
+        }
+    ]
+}

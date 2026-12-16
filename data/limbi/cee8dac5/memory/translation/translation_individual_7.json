@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "neɡi mãxu-ti zola-ta",
+            "gloss": "woman man-TOP speak-AGT.PRS",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Noun coordination is handled via juxtaposition with a topic or coordinating particle, or head-marking on the final noun of the coordinated phrase.",
+                    "justification": "The specification lacks an explicit 'and' conjunction particle for noun phrases, so listing them sequentially with the topic marker `-ti` or case marking on the head is a natural extension of head-marking and agglutinating tendencies."
+                }
+            ]
+        }
+    ]
+}

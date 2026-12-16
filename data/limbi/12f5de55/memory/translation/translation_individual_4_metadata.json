@@ -1,0 +1,414 @@
+{
+  "input_sentence": "This child walked to that house yesterday.",
+  "lexicon_available": true,
+  "sentence_index": 4,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 5,
+      "issues": [
+        {
+          "issue": "The verb 'walk' (kàlu) is invented rather than drawn from the lexicon, which has no entry for it. The translation presents a coined stem as the verb's meaning.",
+          "type": "lexical_error",
+          "correction": "Flag the sentence as untranslatable with the current lexicon, or mark 'walk' explicitly as a proposed addition. Do not present coined vocabulary as a translation of the source.",
+          "priority": 1
+        },
+        {
+          "issue": "The temporal adverb ʃùta 'yesterday' is invented. The lexicon's temporal adverbs (ʃù 'soon', ní 'already') do not include it, so the translation extends the vocabulary without authority.",
+          "type": "lexical_error",
+          "correction": "Use an existing temporal item or mark the sentence as requiring a lexicon extension. Do not coin 'yesterday' silently.",
+          "priority": 1
+        },
+        {
+          "issue": "The noun fɬátu 'house' is glossed with a question mark. Its lexicon entry is explicitly unverified, yet the translation's meaning rests on it.",
+          "type": "glossing_error",
+          "correction": "Keep the provisional status visible in the gloss and in the translation's confidence note, or substitute a verified noun for 'house' if one exists.",
+          "priority": 2
+        },
+        {
+          "issue": "The grammar rule added to justify the placement of the temporal adverb is presented as a new rule. The spec already states that adverbs precede the verb, so the added rule is redundant and overstates the novelty of the construction.",
+          "type": "consistency_error",
+          "correction": "Cite the existing adverb-before-verb rule instead of introducing a new grammar rule.",
+          "priority": 3
+        },
+        {
+          "issue": "The new words are described as 'coined' with phonological justifications, but no source text is available to check whether the coinages match the intended meaning. The output is therefore unverified as a translation.",
+          "type": "semantic_error",
+          "correction": "Acknowledge that the semantic content of 'walk' and 'yesterday' cannot be confirmed against the source and treat the translation as tentative.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The sentence relies on wí 'this' as an established demonstrative, but the lexicon explicitly marks it as unverified and says not to use it as an established fact.",
+              "type": "lexical_error",
+              "correction": "Either avoid wí in the sentence, or flag the demonstrative usage as provisional in the output and note that its meaning and position are inferred.",
+              "priority": 2
+            },
+            {
+              "issue": "The house noun fɬátu is inferred and its inanimate class is unverified, yet the translation presents it as a settled lexical item in the gloss ('house') without flagging this.",
+              "type": "lexical_error",
+              "correction": "Mark fɬátu as a provisional inferred noun in the output, consistent with its lexicon entry, or use an attested noun instead.",
+              "priority": 3
+            },
+            {
+              "issue": "The new demonstrative kàlu and new verb ɾàtsi are added without a corresponding lexicon entry format consistent with the source lexicon, and the new_words entry for kàlu is stored as a bare gloss list rather than with class and tone information.",
+              "type": "consistency_error",
+              "correction": "Provide full lexicon-style entries for new words, including word class, tone, and animacy (e.g., ɾàtsi as a low-tone verb taking subject prefix and optional object suffix).",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss labels tsù as 'ALL' while the lexicon describes it as an allative 'toward' postposition; the gloss and the translation 'to' are slightly inconsistent in meaning.",
+              "type": "glossing_error",
+              "correction": "Gloss tsù as 'ALL' with a consistent translation ('toward' or 'to'), matching the lexicon description.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1926,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The output provides no free English translation. Only the conlang sentence and its gloss are given, so the intended meaning cannot be checked directly against a target sentence.",
+              "type": "consistency_error",
+              "correction": "Add a 'translation' field with a natural English rendering, such as 'The child walked to the house yesterday.'",
+              "priority": 2
+            },
+            {
+              "issue": "The noun fɬátu 'house' is an unverified inference, yet it is used in the sentence and is not listed under new_words. Its provisional status is noted only in the justification, which weakens the traceability of the lexical choice.",
+              "type": "lexical_error",
+              "correction": "List fɬátu in new_words as provisional, or note in the gloss or justification that it is an inferred lexicon entry pending verification.",
+              "priority": 3
+            },
+            {
+              "issue": "The new time adverb pɬàna 'yesterday' and the intransitive verb ɾàtsi 'walk' are invented, and the grammar rules are presented on that basis. The justification for ɾàtsi's low tone and class is an inference from other intransitive verbs, which the lexicon does not document as a rule.",
+              "type": "lexical_error",
+              "correction": "Keep these items explicitly marked as provisional and avoid presenting the inferred tone and valency as established grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1897,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The noun fɬátu 'house' is listed under new_words, but the lexicon already contains fɬátu as a provisional inferred entry ('house (inferred)'). The translation presents it as newly coined rather than referencing the existing entry.",
+              "type": "consistency_error",
+              "correction": "Cite fɬátu as an existing provisional lexicon entry and remove it from new_words, or state that it is being reused from the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule introduces a past-time temporal adverb pɬàna 'yesterday' to convey past reference. The specification says time is inferred from context and tense is not marked, so this adds an unattested temporal category that goes beyond the documented system, although it is labeled provisional.",
+              "type": "grammatical_violation",
+              "correction": "Rely on context-inferred time, as the grammar states, or mark the temporal adverb as a speculative extension pending lexicon confirmation rather than as a grammar rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb ɾàtsi 'walk' is a new lexical item whose tone and valency are unverified. The gloss '3ANIM-walk' presents it with a subject prefix without confirming that it is intransitive and takes subject prefixes, although the translation labels this as provisional.",
+              "type": "lexical_error",
+              "correction": "Keep the provisional marking and note that the gloss depends on unverified valency and tone, or use an existing verb from the lexicon if one suitable for 'walk' is available.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1779,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new verb ɾàtsi 'walk' is labeled intransitive, but its valency is marked as pending confirmation in the translation's own entry. Its use with a bare subject prefix is therefore not established.",
+              "type": "lexical_error",
+              "correction": "Mark ɾàtsi as provisional in the gloss, or use an attested intransitive verb such as kùsa 'climb' or another verb with confirmed valency, and note that the verb's valency is unverified.",
+              "priority": 2
+            },
+            {
+              "issue": "The noun fɬátu 'house' is an inferred, provisional lexicon entry with unverified class, but the translation uses it as established vocabulary and excludes it from the new-words list without flagging its unverified status in the output.",
+              "type": "lexical_error",
+              "correction": "Flag fɬátu as a provisional inferred entry in the new_words or notes section, rather than silently treating it as established vocabulary.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'ALL' for the postposition tsù does not match the lexicon, which labels it 'toward (allative)' and does not define an ALL gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss tsù as 'toward' or 'ALL (toward)' to match the lexicon's description.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb gloss '3ANIM-walk' uses a hyphen and omits the subject/agent (S/A) convention used in the grammar's examples ('3ANIM.S/A-carry').",
+              "type": "glossing_error",
+              "correction": "Gloss the prefix as '3ANIM.S/A-walk' to follow the grammar's conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The temporal adverb pɬàna 'yesterday' is entirely new and unattested in the lexicon. Although flagged as provisional, the translation introduces two new lexical items (pɬàna and ɾàtsi) where the output relies on them without any attested basis.",
+              "type": "lexical_error",
+              "correction": "Retain the provisional flags, but note that the translation depends on two unattested words and should be verified against the lexicon before use.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1219,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb ɾàtsi 'walk' is not in the lexicon. The translation invents it and gives it a tone and valency that are unverified, instead of using an attested verb or marking the sentence as untranslatable.",
+              "type": "lexical_error",
+              "correction": "Use an existing lexicon verb of motion if one fits, such as kùsa 'climb' or ʃtɾáŋ 'run (inferred)', or explicitly mark 'walk' as an unattested coinage in the output. Keep the coinage's form consistent with the phonotactics and low-tone verb pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The temporal adverb pɬàna 'yesterday' is not in the lexicon. The translation invents it, although the lexicon has temporal adverbs such as ní 'already', kì 'still, yet', and ʃù 'soon' that show the adverb pattern.",
+              "type": "lexical_error",
+              "correction": "Either avoid the invented adverb by relying on context, or clearly flag it as a proposed coinage. The rendering should not present it as established vocabulary.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' justification refers to 'gloss changes' that align with the lexicon and grammar, but no earlier gloss is given, so the claimed changes cannot be checked. The entry also states that no new rule is introduced while describing changes.",
+              "type": "consistency_error",
+              "correction": "Remove the reference to gloss changes or state explicitly what was changed and why. Keep the statement that no new grammatical rule is introduced.",
+              "priority": 3
+            },
+            {
+              "issue": "fɬátu 'house' is retained from a provisional, inferred lexicon entry with an unverified noun class. The translation uses it as if it were a settled lexical item, even though the lexicon marks it as needing verification.",
+              "type": "lexical_error",
+              "correction": "Keep the provisional flag in the output, or use a verified lexical item if one exists for 'house'. Do not present the word as established.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1620,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The translation coins two new words, pɬàna 'yesterday' and ɾàtsi 'walk', that do not exist in the lexicon, even though the lexicon has no motion verb for 'walk'. Inventing vocabulary during translation is not appropriate. The lexicon does provide sá, kùsa, and xjàlí, but none of them suits 'walk' directly, and no adverb for 'yesterday' exists.",
+              "type": "lexical_error",
+              "correction": "Do not coin new vocabulary. Either report that the source cannot be fully translated with the attested lexicon, or use a justified existing item and flag the gap explicitly. Remove pɬàna and ɾàtsi from the sentence or mark the translation as incomplete rather than presenting coinages as usable output.",
+              "priority": 1
+            },
+            {
+              "issue": "The noun fɬátu 'house' is a provisional, inferred lexicon entry with unverified noun class, yet it is used as the core noun of the sentence.",
+              "type": "lexical_error",
+              "correction": "Mark the translation as dependent on an unverified entry, or substitute an attested noun. Do not treat inferred entries as established vocabulary.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the non-standard tag '[UNATTESTED]' appended to the verb, which is not part of the glossing conventions in the specification and mixes metadata into the morpheme gloss line.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb with a standard label (e.g., walk) and move the unattested status into a separate annotation outside the interlinear gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The source sentence is not provided, so the semantic fidelity of 'The child walks toward the house yesterday' cannot be verified against the original meaning; the translation rests on invented items, so meaning preservation is uncertain.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence and ensure that each element of its meaning maps to attested lexicon or explicitly flagged gaps.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1528,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The output sentence has no verb, so it is not a grammatical clause. The grammar makes subject agreement obligatory and places the verb clause-finally, and the sentence has neither.",
+              "type": "grammatical_violation",
+              "correction": "Either supply an attested verb with the correct agreement prefix and clause-final position, or clearly mark the output as a fragment rather than a translated sentence.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence omits the verb and the temporal adverb, so the core predicate and time reference of the source are lost.",
+              "type": "semantic_error",
+              "correction": "Translate the predicate with the closest attested verb, and express temporal reference with an attested form or a clear explanatory note. Do not silently drop content.",
+              "priority": 1
+            },
+            {
+              "issue": "The rationale says the agreement prefix wà- should be reapplied later, but the output lacks any subject prefix, leaving the required agreement unmarked.",
+              "type": "grammatical_violation",
+              "correction": "Include the appropriate subject prefix on the verb once a verb is supplied, consistent with the animacy of the subject.",
+              "priority": 2
+            },
+            {
+              "issue": "fɬátu is listed under new_words, but it already exists in the lexicon as an inferred, unverified entry ('house (inferred)'). Its gloss 'house' is presented as settled, while the lexicon marks it provisional.",
+              "type": "lexical_error",
+              "correction": "Do not list it as a new word. Use the existing lexicon entry and mark the gloss as provisional and unverified, as the lexicon requires.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules field states that no rule is introduced, yet it contains a justification referencing a rule against coining vocabulary, and the 'rule' text reads as commentary rather than a grammar rule. The structure is misused.",
+              "type": "consistency_error",
+              "correction": "Move the explanatory text out of the grammar-rule field and report the partial status and omitted items in a separate field or note.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for çwá 'child' and tsù 'toward' is correct, and fɬátu tsù follows the postposition-after-noun rule, but the sentence as a whole cannot be read as a complete clause.",
+              "type": "glossing_error",
+              "correction": "Gloss the full clause including the verb slot, the subject prefix, and clause-final verb position, once a verb is available.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1288,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The coined adverb 'ɣàmi' contains the segment ɣ, which is not in the phoneme inventory. The language has only x as its velar fricative and no voiced obstruents.",
+              "type": "phonological_violation",
+              "correction": "Replace ɣ with a permitted segment (e.g., an existing onset such as ʃ, ŋ, or x) and re-form the word within the inventory.",
+              "priority": 1
+            },
+            {
+              "issue": "The coined verb stem 'kélu' contains the vowel é (and the bare e). The language has only three vowels, i, a, and u.",
+              "type": "phonological_violation",
+              "correction": "Rebuild the stem using only /i/, /a/, /u/ (e.g., with a permitted vowel and tone), and reflect the change in the gloss and new_words entry.",
+              "priority": 1
+            },
+            {
+              "issue": "The new verb 'kélu' is given a non-low tone pattern, but the grammar specifies that verbs in citation form are low-toned, and every attested verb in the lexicon is low-toned.",
+              "type": "phonological_violation",
+              "correction": "Give the verb stem low tone on all syllables, consistent with the lexicon's verb class.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation places the temporal adverb clause-initially and invents a rule for this. The specification places adverbs (e.g., fú, hì, kì, ní, pà, xù, ʃù) before the verb, and gives no clause-initial adverb position, so the new rule is undocumented and conflicts with the attested pattern.",
+              "type": "grammatical_violation",
+              "correction": "Place the temporal adverb immediately before the verb, following the documented adverb position, or justify the new rule explicitly as a provisional addition that is not in the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb 'walk' and the adverb 'yesterday' are coined without any lexicon support, yet they are used as established vocabulary in the translation. The lexicon contains no 'walk' or 'yesterday'.",
+              "type": "lexical_error",
+              "correction": "Mark the coinages as provisional throughout, and ideally choose an existing lexicon item where a suitable one exists (e.g., verbs such as kùsa 'climb' are not semantically equivalent, so flag the gap clearly rather than inventing unverified forms).",
+              "priority": 2
+            },
+            {
+              "issue": "The house noun 'fɬátu' is used in the sentence without any caveat, although its lexicon entry is marked as inferred and unverified.",
+              "type": "lexical_error",
+              "correction": "Note in the output that 'fɬátu' is a provisional, inferred gloss, consistent with the lexicon's own flag.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss '3ANIM.S-walk' does not follow the specification's notation for the subject/agent prefix, which is 3ANIM.S/A.",
+              "type": "glossing_error",
+              "correction": "Gloss the prefix as 3ANIM.S/A-walk.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1310,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The coined word 'ʃàmi' meaning 'yesterday' is already an entry in the lexicon, where it means 'father' (animate noun). The translation creates a homophone collision without acknowledging it.",
+              "type": "lexical_error",
+              "correction": "Coin a new temporal adverb with a distinct form that does not match any existing lexicon entry, such as a different onset or vowel pattern, and update the gloss and new_words entry accordingly.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification states that no attested lexicon entry for 'yesterday' was available, but the lexicon does contain ʃàmi with a different meaning. The statement is inaccurate and the translator failed to check for collisions.",
+              "type": "consistency_error",
+              "correction": "Correct the note to acknowledge the existing entry ʃàmi 'father' and explain why the new word must differ from it, or replace the word.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule classifies ʃàmi as a temporal adverb placed before the verb, but the new_words entry gives it the same form as an existing noun. The word class assignment is therefore inconsistent with the lexicon and the grammar rules for adverbs, which are documented as function words.",
+              "type": "grammatical_violation",
+              "correction": "Assign the new temporal word a word class that is consistent with the grammar (e.g., a documented adverb class) and ensure it does not share form with any existing noun.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for fɬátu 'house' relies on an unverified lexicon entry, and the translation does not mark this uncertainty in the gloss itself, only in the justification.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss as provisional (e.g., 'house?') to match the lexicon's unverified status.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1462,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The verb 'walk' (kàlu) is invented rather than drawn from the lexicon, which has no entry for it. The translation presents a coined stem as the verb's meaning.",
+              "type": "lexical_error",
+              "correction": "Flag the sentence as untranslatable with the current lexicon, or mark 'walk' explicitly as a proposed addition. Do not present coined vocabulary as a translation of the source.",
+              "priority": 1
+            },
+            {
+              "issue": "The temporal adverb ʃùta 'yesterday' is invented. The lexicon's temporal adverbs (ʃù 'soon', ní 'already') do not include it, so the translation extends the vocabulary without authority.",
+              "type": "lexical_error",
+              "correction": "Use an existing temporal item or mark the sentence as requiring a lexicon extension. Do not coin 'yesterday' silently.",
+              "priority": 1
+            },
+            {
+              "issue": "The noun fɬátu 'house' is glossed with a question mark. Its lexicon entry is explicitly unverified, yet the translation's meaning rests on it.",
+              "type": "glossing_error",
+              "correction": "Keep the provisional status visible in the gloss and in the translation's confidence note, or substitute a verified noun for 'house' if one exists.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammar rule added to justify the placement of the temporal adverb is presented as a new rule. The spec already states that adverbs precede the verb, so the added rule is redundant and overstates the novelty of the construction.",
+              "type": "consistency_error",
+              "correction": "Cite the existing adverb-before-verb rule instead of introducing a new grammar rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words are described as 'coined' with phonological justifications, but no source text is available to check whether the coinages match the intended meaning. The output is therefore unverified as a translation.",
+              "type": "semantic_error",
+              "correction": "Acknowledge that the semantic content of 'walk' and 'yesterday' cannot be confirmed against the source and treat the translation as tentative.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1629,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ŋàn nɲàkwí mú tì-tsktʃà",
+            "gloss": "many(PL) cat.PROV NEG 1SG.S/A-see",
+            "new_words": [
+                {"nɲàkwí": "cat (provisional coinage; animate by analogy with existing animal referents such as hjàmí 'bird' and hwáli 'dog'; flagged for lexicon review)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The function word ŋàn 'many' precedes the noun it modifies, in the same pre-nominal modifier position as adjectives. The noun is uninflected. Plurality is expressed solely by ŋàn, which is glossed as 'many(PL)' to mark it as the sole source of plurality. No dedicated plural marker or numeral system is posited, so exact counts such as 'three' are not expressed.",
+                    "justification": "The lexicon classifies ŋàn as a function word meaning 'many', and the grammar states that modifiers precede nouns (hàn ʃmáŋ 'big man'). Treating ŋàn as a function word with plural meaning keeps the analysis consistent with the lexicon entry and avoids inventing an unattested numeral class. Glossing ŋàn as 'many(PL)' makes the source of plurality visible in the morpheme-by-morpheme line."
+                },
+                {
+                    "rule": "The object noun phrase is placed preverbally in the default SOV order. The negator mú precedes the verb and takes sentential scope, giving the preferred reading 'I do not see many cats' (not [see many cats]). The alternative readings 'not many' or 'many not-seen' are not expressed by this order and would require a different construction if intended. The obligatory subject prefix tì- marks the first-person singular subject on the verb. No independent subject pronoun is used, since the prefix already encodes the subject. The object is not indexed on the verb.",
+                    "justification": "This follows the attested SOV pattern (ʃmáŋ ɾjútsa wà-pʃìta) and the optional indexation of animate objects. The subject prefix is obligatory and the independent pronoun is optional, so omitting it is the unmarked choice. The verb tsktʃà 'see' is retained as a single lexical item, with the prefix separated by a hyphen, consistent with the lexicon entry. Stating the preferred negation scope explicitly resolves the ambiguity between sentential and object-focused readings. Because the object is not indexed, the animacy of nɲàkwí does not affect grammaticality here."
+                }
+            ]
+        }
+    ]
+}

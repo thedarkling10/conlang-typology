@@ -1,0 +1,90 @@
+{
+  "input_sentence": "Two children played in the garden.",
+  "lexicon_available": true,
+  "sentence_index": 10,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "justification": "The translation perfectly adheres to the specified phonology, morphosyntactic rules, and lexical entries. The noun 'gata' correctly follows the phonotactics, the plural suffix '-bu' and locative postposition/suffix rules are correctly applied, and the vowel harmony properly turns the locative suffix '-xu' into '-xe' due to the central vowel 'a' in 'gata'."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss and conlang sentence use plural marking via suffixation ('-bu'), but the grammar specifies 'bu' as a particle (free-standing or following the noun phrase), and the lexicon lists 'bu' as a particle. Also, vowel harmony is not applied to the suffix '-bu' (u is back, pata ends in a, which triggers front or depends on central; actually 'a' triggers front harmony, so '-bi' would be expected if it were a suffix).",
+              "type": "grammatical_violation",
+              "correction": "Use the particle 'bu' separately: 'pata bu' instead of suffixing it as '-bu', or apply vowel harmony if it's a suffix.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'gata' for 'garden' violates the phonotactics or lexicon since 'zitu' is already used with the locative 'pa' for playing in a garden or location, but more importantly, 'gata' is not in the lexicon (which is fine for new_words, but let's check phonotactics: gata is CV.CV, perfectly fine). However, the locative is 'ʃi' in the lexicon ('particle, locative marker'), whereas 'pa' is listed as 'particle, demonstrative' or past tense marker in glosses. Wait, the grammar says 'Adpositional phrases predominantly employ postpositions... house in -> wakə xu'. The lexicon lists 'ʃi' as locative marker and 'xu' as 'in'. The sentence uses 'zitu-pa' where '-pa' is glossed as PST, but the prompt's sentence has 'zitu-pa' glossed as play-PST. Wait, 'pa' is a demonstrative or past tense? Lexicon says 'pa' is not explicitly defined as past tense, but the tense rules use suffixes. Let's check past tense: 'tũ-pa' (eat-PST). So '-pa' is indeed a past tense suffix.",
+              "type": "glossing_error",
+              "correction": "Ensure locative uses the correct postposition (e.g., 'xu') rather than '-pa' (which is past tense).",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 497,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The word order uses SOV correctly for 'child garden in play', but the locative postposition usage and nominal plural marking violate the language's head-marking and postpositional phrase rules.",
+              "type": "grammatical_violation",
+              "correction": "Postpositions attach directly to the dependent noun phrase while co-indexing with the head, or the verb should incorporate the locative argument according to the polysynthetic nature.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'gata' for 'garden' violates phonotactics or lexicon conventions (zitu is already 'play', and existing vocabulary should be checked, though inventing 'gata' is fine, the phonology allows it - wait, 'gata' has CV-CV structure which is fine. However, 'zitu' is an intransitive verb, so 'zitu xu' treats it as a noun or nominalizes it without a nominalizer).",
+              "type": "grammatical_violation",
+              "correction": "Ensure verbs acting as nominals take appropriate nominalizing suffixes if used as arguments, or use a noun root.",
+              "priority": 2
+            },
+            {
+              "issue": "Tense suffix '-pa' is used, but vowel harmony must be applied (front/back harmony based on root 'zitu'). 'zitu' ends in 'u' (back), so back-harmonizing past tense should be used if applicable, though past tense suffix is typically '-pa' or harmonic variant.",
+              "type": "phonological_violation",
+              "correction": "Check vowel harmony for suffixes attached to 'zitu'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 621,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The locative postposition 'xu' is used, but the grammar specifies that postpositions index on the morphological head or attach directly to the noun phrase. The sentence uses 'zitu-pa' (play-PST) with 'gata-xu' (garden-LOC), but tense is a suffix. Wait, the gloss shows 'gata-xu' as a locative postposition/suffix. The lexicon lists 'xu' as a postposition ('in'), and vowel harmony applies. 'gata' ends in 'a' (central, triggers front harmony), so 'xu' would harmonize to 'xe' if it follows front harmony rules for suffixes. Let's check vowel harmony: central vowels condition the Front harmonic set. 'gata' ends in 'a', so suffix should be front harmonized. 'xu' has a back vowel 'u', but wait, does 'xu' harmonize? Postpositions are function words, but the rule says: 'suffixes possess alternating forms to match the harmonic set conditioned by the final vowel of the root... affecting nominal and verbal suffixes alike.' If 'xu' acts as a suffix (postposition attached as suffix), it should harmonize. Front set contains i, e, æ. So 'xu' should become 'xe'.",
+              "type": "phonological_violation",
+              "correction": "Change 'gata-xu' to 'gata-xe' to obey the regressive front-back vowel harmony system triggered by the central vowel 'a' of the root 'gata'.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 487,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "justification": "The translation perfectly adheres to the specified phonology, morphosyntactic rules, and lexical entries. The noun 'gata' correctly follows the phonotactics, the plural suffix '-bu' and locative postposition/suffix rules are correctly applied, and the vowel harmony properly turns the locative suffix '-xu' into '-xe' due to the central vowel 'a' in 'gata'."
+        },
+        "content_length": 543,
+        "amended": false
+      }
+    ]
+  }
+}

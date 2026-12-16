@@ -1,0 +1,10 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "tà ú nà ké",
+            "gloss": "book 1SG GEN where",
+            "new_words": [{"tà": "book (coinage; CV syllable with low tone, matching the documented CV pattern)"}, {"ké": "where (interrogative; coinage, in-situ content question word)"}],
+            "new_grammar_rules": [{"rule": "Pronoun possessors take the genitive linker: possessed noun + [pronoun] nà is not used; instead the pattern is [pronoun] nà [noun], so ú nà tà = 'my book', with the possessor preceding the possessed noun as the grammar requires.", "justification": "The documented nà linker is attested only with noun possessors. Extending it to the pronoun ú keeps the linker's function and avoids inventing a new possessive particle. The possessor-first order is retained so the possessed noun is correctly identified."}, {"rule": "Content questions ('where') are formed with an in-situ interrogative word ké, placed at the end of the clause after the noun phrase, with no copula inserted.", "justification": "This follows the documented word order and copula-free predication, and it parallels the documented clause-final yes/no particle lìn, giving a consistent question strategy."}]
+        }
+    ]
+}

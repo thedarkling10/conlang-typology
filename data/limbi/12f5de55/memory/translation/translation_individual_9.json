@@ -1,0 +1,12 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "pìtù kwàn",
+            "gloss": "pìtù ADJ 'black' (lexical low-low tone) kwàn N.inanimate 'mountain' = 'black mountain'",
+            "new_words": [
+                {"pìtù": "black (adj.; provisional, pending lexicon approval; low-low tone is a lexical property of this item)"}
+            ],
+            "new_grammar_rules": []
+        }
+    ]
+}

@@ -1,0 +1,106 @@
+{
+  "final_qa": {
+    "overall_score": 9,
+    "issues": [
+      {
+        "issue": "The sample transcriptions use acute and grave accents to mark tone, but stress is never marked. Stress placement therefore cannot be checked against the samples. Several samples have an accent on a non-initial syllable with no heavy syllable (e.g., /tsʃíkà/, /ɾjútsa/, /fɬátu/), which would contradict the initial-stress rule if the accents were read as stress.",
+        "type": "ambiguity",
+        "correction": "State explicitly that accents mark tone only, and either mark stress separately (e.g., with a diacritic or prefix) or give a stress-marked transcription for the sample words.",
+        "priority": 2
+      },
+      {
+        "issue": "The text says 'Most words are built on a CV or CVN template', but most of the sample content items contain consonant clusters or longer onsets, so the sample set does not clearly support this claim.",
+        "type": "ambiguity",
+        "correction": "Give approximate proportions or clarify that 'most' refers to function items or to running-speech token frequency.",
+        "priority": 3
+      },
+      {
+        "issue": "The criteria for classifying items as 'function' or 'content' are not given. Some items, such as /hàn/ or /lìn/, are described only by frequency and shape.",
+        "type": "ambiguity",
+        "correction": "Define function and content items by grammatical category (e.g., particles, pronouns, adpositions versus nouns, verbs, adjectives) and state which category each sample belongs to.",
+        "priority": 3
+      },
+      {
+        "issue": "The tone realization is not described. It is unclear whether high and low tones are level pitches, whether tone is realized on vowels only, and how tone interacts with nasal codas.",
+        "type": "ambiguity",
+        "correction": "Specify the phonetic realization of the two tones and how they are carried by syllables with nasal codas.",
+        "priority": 3
+      },
+      {
+        "issue": "The phonemic status of /ɾ/ and /l/ is ambiguous. They share one table cell, but it is unclear whether they are contrastive or allophonic.",
+        "type": "ambiguity",
+        "correction": "State whether /ɾ/ and /l/ are separate phonemes and give a minimal pair, or state their allophonic distribution.",
+        "priority": 3
+      },
+      {
+        "issue": "The sample /mpìn/ and similar words with initial clusters do not state whether the onset clusters are syllable-internal, or whether a consonant in a cluster could be a word-internal coda. Codas are only allowed word-finally, but this is not made explicit for cluster-initial words.",
+        "type": "ambiguity",
+        "correction": "Explicitly state that all consonants preceding the vowel of the first syllable form a single onset, and that no word-internal codas occur.",
+        "priority": 3
+      },
+      {
+        "issue": "The description does not address how stress is assigned when a word has more than one nasal-coda syllable. Because codas occur only word-finally, this cannot arise, but the text does not say so.",
+        "type": "ambiguity",
+        "correction": "Add a statement that at most one syllable per word can be heavy, since codas occur only word-finally.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 9,
+        "issues": [
+          {
+            "issue": "The sample transcriptions use acute and grave accents to mark tone, but stress is never marked. Stress placement therefore cannot be checked against the samples. Several samples have an accent on a non-initial syllable with no heavy syllable (e.g., /tsʃíkà/, /ɾjútsa/, /fɬátu/), which would contradict the initial-stress rule if the accents were read as stress.",
+            "type": "ambiguity",
+            "correction": "State explicitly that accents mark tone only, and either mark stress separately (e.g., with a diacritic or prefix) or give a stress-marked transcription for the sample words.",
+            "priority": 2
+          },
+          {
+            "issue": "The text says 'Most words are built on a CV or CVN template', but most of the sample content items contain consonant clusters or longer onsets, so the sample set does not clearly support this claim.",
+            "type": "ambiguity",
+            "correction": "Give approximate proportions or clarify that 'most' refers to function items or to running-speech token frequency.",
+            "priority": 3
+          },
+          {
+            "issue": "The criteria for classifying items as 'function' or 'content' are not given. Some items, such as /hàn/ or /lìn/, are described only by frequency and shape.",
+            "type": "ambiguity",
+            "correction": "Define function and content items by grammatical category (e.g., particles, pronouns, adpositions versus nouns, verbs, adjectives) and state which category each sample belongs to.",
+            "priority": 3
+          },
+          {
+            "issue": "The tone realization is not described. It is unclear whether high and low tones are level pitches, whether tone is realized on vowels only, and how tone interacts with nasal codas.",
+            "type": "ambiguity",
+            "correction": "Specify the phonetic realization of the two tones and how they are carried by syllables with nasal codas.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonemic status of /ɾ/ and /l/ is ambiguous. They share one table cell, but it is unclear whether they are contrastive or allophonic.",
+            "type": "ambiguity",
+            "correction": "State whether /ɾ/ and /l/ are separate phonemes and give a minimal pair, or state their allophonic distribution.",
+            "priority": 3
+          },
+          {
+            "issue": "The sample /mpìn/ and similar words with initial clusters do not state whether the onset clusters are syllable-internal, or whether a consonant in a cluster could be a word-internal coda. Codas are only allowed word-finally, but this is not made explicit for cluster-initial words.",
+            "type": "ambiguity",
+            "correction": "Explicitly state that all consonants preceding the vowel of the first syllable form a single onset, and that no word-internal codas occur.",
+            "priority": 3
+          },
+          {
+            "issue": "The description does not address how stress is assigned when a word has more than one nasal-coda syllable. Because codas occur only word-finally, this cannot arise, but the text does not say so.",
+            "type": "ambiguity",
+            "correction": "Add a statement that at most one syllable per word can be heavy, since codas occur only word-finally.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3021,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Alveolar | Postalveolar | Palatal | Velar | Glottal |\n|---|---|---|---|---|---|---|\n| **Stop** | p | t | | | k | |\n| **Affricate** | | ts | tʃ | | | |\n| **Nasal** | m | n | | ɲ | ŋ | |\n| **Fricative** | f | s | ʃ | ç | x | h |\n| **Lateral fricative** | | ɬ | | | | |\n| **Tap / Lateral approximant** | | ɾ, l | | | | |\n| **Approximant** | | | | j | w | |\n\n## Vowels\n\n| | Front | Central | Back |\n|---|---|---|---|\n| **High** | i | | u |\n| **Low** | | a | |\n\n## Phonotactics\n\nSyllables are typically open (CV), but onsets may contain clusters of any length, with no restriction on consonant combinations, so words can begin with long strings such as /tsktʃa/. Codas are limited to a nasal (/n/, /m/, /ŋ/) and occur only at the end of a word. Vowels may appear alone as syllable nuclei only in word-initial position. Because the three vowels are short and the coda is restricted, the language has very few possible syllable shapes beyond CV(N), and it relies on dense consonant onsets for lexical variety.\n\n## Suprasegmentals\n\nStress is mobile and falls on the heaviest syllable in the word. A syllable is heavy when it ends in a nasal coda, and light otherwise. When a word has no heavy syllable, stress falls on the initial syllable. Lexical tone has two contrastive levels, high and low, which distinguish otherwise identical syllables. Tone is assigned per syllable and is not affected by stress placement. Vowel harmony is absent, and all segments are produced with pulmonic egressive airflow, with no ejectives, implosives, or clicks. The language has no phonemic voicing contrast, so all obstruents are voiceless.\n\n## Word Shapes and Lexical Statistics\n\nMost words are built on a CV or CVN template, with some V-initial words and a substantial set of words with dense consonant onsets. Function items are mostly short, with monosyllabic CV, V, or CVN shapes, and they are very common in running speech. Many function items are very common, and a few are uncommon or rare. Content items are the main source of length and complexity: most are disyllabic or trisyllabic, many have consonant clusters in the onset, and some are heavy monosyllables ending in a nasal. Words of four or more syllables are uncommon, and words with the longest onset clusters are few but occur mostly in content vocabulary. Stress falls on the heaviest syllable (the one with a nasal coda) and otherwise on the initial syllable, and each syllable carries one of two contrastive tones. Word order is SOV, so content items typically precede the verb, which is usually a clause-final content item.\n\nSample function items: /ú/ (very common, V-initial), /ì/ (very common, V-initial), /ká/ (common), /nà/ (common), /sù/ (common), /wí/ (common), /mú/ (common), /hàn/ (uncommon), /ŋàn/ (uncommon), /lìn/ (rare)\n\nSample content items: /tsʃíkà/, /ɾjútsa/, /ɬàpí/, /ʃmáŋ/, /pɾàm/, /çwá/, /tsktʃà/, /hjàmí/, /ltsú/, /pʃìta/, /nɲúwa/, /xjàlí/, /fɬátu/, /mpìn/, /ʃtɾáŋ/, /kwà/, /çɾúmà/, /tʃàfútsa/, /sɬákì/, /wɾàpú/",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Alveolar | Postalveolar | Palatal | Velar | Glottal |\n|---|---|---|---|---|---|---|\n| **Stop** | p | t | | | k | |\n| **Affricate** | | ts | tʃ | | | |\n| **Nasal** | m | n | | ɲ | ŋ | |\n| **Fricative** | f | s | ʃ | ç | x | h |\n| **Lateral fricative** | | ɬ | | | | |\n| **Tap / Lateral approximant** | | ɾ, l | | | | |\n| **Approximant** | | | | j | w | |\n\n## Vowels\n\n| | Front | Central | Back |\n|---|---|---|---|\n| **High** | i | | u |\n| **Low** | | a | |\n\n## Phonotactics\n\nSyllables are typically open (CV), but onsets may contain clusters of any length, with no restriction on consonant combinations, so words can begin with long strings such as /tsktʃa/. Codas are limited to a nasal (/n/, /m/, /ŋ/) and occur only at the end of a word. Vowels may appear alone as syllable nuclei only in word-initial position. Because the three vowels are short and the coda is restricted, the language has very few possible syllable shapes beyond CV(N), and it relies on dense consonant onsets for lexical variety.\n\n## Suprasegmentals\n\nStress is mobile and falls on the heaviest syllable in the word. A syllable is heavy when it ends in a nasal coda, and light otherwise. When a word has no heavy syllable, stress falls on the initial syllable. Lexical tone has two contrastive levels, high and low, which distinguish otherwise identical syllables. Tone is assigned per syllable and is not affected by stress placement. Vowel harmony is absent, and all segments are produced with pulmonic egressive airflow, with no ejectives, implosives, or clicks. The language has no phonemic voicing contrast, so all obstruents are voiceless.\n\n## Word Shapes and Lexical Statistics\n\nMost words are built on a CV or CVN template, with some V-initial words and a substantial set of words with dense consonant onsets. Function items are mostly short, with monosyllabic CV, V, or CVN shapes, and they are very common in running speech. Many function items are very common, and a few are uncommon or rare. Content items are the main source of length and complexity: most are disyllabic or trisyllabic, many have consonant clusters in the onset, and some are heavy monosyllables ending in a nasal. Words of four or more syllables are uncommon, and words with the longest onset clusters are few but occur mostly in content vocabulary. Stress falls on the heaviest syllable (the one with a nasal coda) and otherwise on the initial syllable, and each syllable carries one of two contrastive tones. Word order is SOV, so content items typically precede the verb, which is usually a clause-final content item.\n\nSample function items: /ú/ (very common, V-initial), /ì/ (very common, V-initial), /ká/ (common), /nà/ (common), /sù/ (common), /wí/ (common), /mú/ (common), /hàn/ (uncommon), /ŋàn/ (uncommon), /lìn/ (rare)\n\nSample content items: /tsʃíkà/, /ɾjútsa/, /ɬàpí/, /ʃmáŋ/, /pɾàm/, /çwá/, /tsktʃà/, /hjàmí/, /ltsú/, /pʃìta/, /nɲúwa/, /xjàlí/, /fɬátu/, /mpìn/, /ʃtɾáŋ/, /kwà/, /çɾúmà/, /tʃàfútsa/, /sɬákì/, /wɾàpú/",
+  "content_changed": false
+}

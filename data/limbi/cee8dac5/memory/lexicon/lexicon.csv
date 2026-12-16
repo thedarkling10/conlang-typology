@@ -1,0 +1,106 @@
+word,translation,pos,notes
+PRS
+2,bada,noun,fish,,root,content word
+3,bale,adjective,tall,,root,content word
+4,bata,noun,tree,,root,common content word
+5,bati,noun,leaf,,root,content word
+6,bilo,adjective,black,,root,content word
+7,boku,verb,fall,patientive intransitive,root,content word
+8,bolu,noun,moon,,root,content word
+9,bu,particle,plural marker,,root,some function word
+10,budi,verb,laugh,agentive intransitive,root,content word
+11,dalu,noun,dog,,root,content word
+12,dalə,adjective,old,,root,content word
+13,di,particle,instrumental,,root,common function word
+14,dõbu,noun,river,,root,content word
+PST
+16,gabu,noun,path,,root,content word
+17,gala,adjective,small,,root,content word
+18,gela,verb,cry,agentive intransitive,root,content word
+19,gidu,noun,night,,"root, variant of zuhu",content word
+20,gobe,adjective,short,,root,content word
+21,gona,verb,sit,patientive intransitive,root,content word
+22,gopo,noun,mountain,,root,content word
+23,gudi,verb,swim,agentive intransitive,root,content word
+24,guto,noun,head,,root,content word
+25,hila,noun,star,,root,content word
+26,hine,verb,know,agentive transitive,root,content word
+27,hono,adjective,new,,root,content word
+28,hĩtə,adjective,big,,root,content word
+COP
+30,kaba,noun,dog,,"root, synonym of dalu",content word
+31,keba,verb,drink,agentive transitive,root,content word
+32,kela,noun,hand,,root,content word
+33,keŋas,verb,work,agentive intransitive,root,volitional action
+34,kila,adjective,sharp,,root,content word
+35,kuda,noun,fire,,root,content word
+36,kuli,verb,write,agentive transitive,root,content word
+37,kõtu,noun,book,,root,common content word
+38,kũta,noun,cloud,,root,content word
+39,lali,noun,flower,,root,content word
+40,lida,verb,walk,agentive intransitive,root,content word
+41,liki,adjective,white,,root,content word
+42,lobə,noun,earth,,root,content word
+43,lubi,verb,burn,agentive transitive,root,content word
+44,lumã,noun,person,,root,content word
+45,lupa,verb,give,agentive transitive,root,content word
+46,meta,verb,give,agentive transitive,root,content word
+47,milu,noun,tongue,,root,content word
+48,molo,adjective,cold,,root,content word
+49,muni,adjective,good,,root,content word
+50,muta,verb,say,agentive transitive,root,content word
+51,mã,prefix,hand,instrumental prefix,prefix,body-part instrument
+52,mãti,noun,wing,,root,content word
+53,mãxu,noun,man,,root,common content word
+54,naka,noun,blood,,root,content word
+55,neka,adjective,red,,root,content word
+56,neɡi,noun,woman,,root,common content word
+57,niba,verb,come,agentive intransitive,root,content word
+58,nida,verb,live,agentive intransitive,root,content word
+59,nili,adjective,green,,root,content word
+60,noku,verb,think,agentive intransitive,root,content word
+3SG
+62,nuto,noun,sun,,root,content word
+63,pata,noun,child,,root,common content word
+64,peta,verb,fly,agentive intransitive,root,content word
+65,pibo,verb,sing,agentive intransitive,root,content word
+66,pibu,noun,feather,,root,content word
+67,pinu,noun,eye,,root,content word
+68,poda,noun,wind,,root,content word
+69,pusa,verb,jump,agentive intransitive,root,content word
+70,sekə,verb,sleep,patientive intransitive,root,involuntary state
+71,siba,noun,foot,,root,content word
+72,sino,noun,stone,,root,content word
+73,siso,adjective,heavy,,root,content word
+74,sula,adjective,sweet,,root,content word
+75,suto,adjective,hot,,root,content word
+PRS
+77,taka,noun,bone,,root,content word
+78,tali,adjective,long,,root,content word
+79,ti,particle,topic marker,,root,common function word
+80,tide,verb,hear,agentive transitive,root,content word
+81,tike,adjective,fast,,root,content word
+82,tiko,noun,day,,root,content word
+83,tota,noun,water,,root,common content word
+84,tuba,verb,kill,agentive transitive,root,content word
+85,tũ,verb,eat,agentive transitive,root,function/content root
+86,wa,prefix,hand/action,,prefix,action prefix
+87,wakə,noun,house,,root,common content word
+88,xu,postposition,in,,root,common function word
+89,za,particle,demonstrative,,root,DEM
+90,zalu,noun,rain,,root,content word
+91,zati,adjective,bad,,root,content word
+PRS
+93,ziko,noun,bird,,root,content word
+94,zilu,noun,snake,,root,content word
+95,zimu,verb,run,agentive intransitive,root,content word
+96,zitu,verb,play,agentive intransitive,root,content word
+97,zola,verb,speak,agentive intransitive,root,content word
+98,zowã,pronoun,what,,root,interrogative pronoun
+99,zuhu,noun,night,,root,content word
+100,æmbə,noun,fruit,,root,few content word
+101,ʃi,particle,locative marker,,root,common function word
+102,ʃimu,noun,meat,,root,common content word
+103,ʃine,verb,see,agentive transitive,root,content word
+104,ʃĩne,noun,shadow,,root,some content word
+105,ʔaʃa,noun,bird,,root,rare content word

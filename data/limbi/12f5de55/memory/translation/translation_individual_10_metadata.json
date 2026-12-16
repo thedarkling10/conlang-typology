@@ -1,0 +1,318 @@
+{
+  "input_sentence": "Two children played in the garden.",
+  "lexicon_available": true,
+  "sentence_index": 10,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 8,
+      "issues": [
+        {
+          "issue": "The new verb ɾìpu 'to play' is used intransitively with no object suffix, but its valency is explicitly unverified in the new_words notes. The sentence is grammatically well-formed under the spec, but it rests on an unconfirmed assumption.",
+          "type": "lexical_error",
+          "correction": "Keep the intransitive usage but mark the verb's valency as provisional in the output, or confirm the verb's valency pattern against a source before treating the form as established.",
+          "priority": 3
+        },
+        {
+          "issue": "The new noun kàla 'garden' has the notes field 'No additional notes.' and provides no justification for its form or for its status as a new word, unlike other provisional entries in the lexicon.",
+          "type": "consistency_error",
+          "correction": "Add a brief note stating that kàla is a newly coined form, that it follows CV phonotactics with initial stress and low tone, and that its meaning is provisional.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new rule that intransitive verbs take only the subject prefix and no object suffix conflicts with the lexicon, which lists verbs as taking an optional object suffix, and with the grammar, which says object indexation is optional rather than excluded for some verbs.",
+              "type": "grammatical_violation",
+              "correction": "Remove or reword the rule so that it states that an unindexed object is simply absent, without claiming verbs are intrinsically intransitive or cannot take an object suffix.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the intransitive-verb rule cites 'ú kwá ká' and 'ɬàpí ká' as intransitive-style clauses. The first is a non-verbal (copula-less) predication and the second is a bare postpositional phrase, so neither supports the claim about verb morphology.",
+              "type": "grammatical_violation",
+              "correction": "Replace the justification with examples of actual verbal clauses lacking an object suffix, such as 'ʃmáŋ wà-tsktʃà' or 'ʃmáŋ ɬàpí ká wà-tsktʃà'.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words 'tɬú' (two), 'kʃàla' (garden), and 'ɾìpu' (play) are introduced without being added to the lexicon, and 'ɾìpu' is labelled 'intransitive verb' even though the lexicon treats all verbs as taking optional object suffixes.",
+              "type": "lexical_error",
+              "correction": "Add the new entries to the lexicon with their class, tone, and valency stated consistently with the existing verb entries, and mark them as provisional if they are coinages.",
+              "priority": 3
+            },
+            {
+              "issue": "The numeral rule states that numeral-modified animate subjects take wà-, but it does not address whether numerals bear any tone or phonological constraint. The numeral 'tɬú' is a new form with no documented shape or tone pattern, so its well-formedness rests on assumption.",
+              "type": "consistency_error",
+              "correction": "Note that 'tɬú' follows the CV(N) and cluster-onset patterns, and state its tone explicitly in the new-word entry.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1522,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The noun kʃàla 'garden' is a new word that is not in the lexicon. The translation flags it as 'to be added' but does not supply a noun class or tone justification beyond a low tone, so it is not yet an established lexical item.",
+              "type": "lexical_error",
+              "correction": "Add a provisional lexicon entry for kʃàla (noun, inanimate or animate class stated explicitly, low tone, with a note that it is a coinage) before using it, or substitute an existing inanimate noun with a locative phrase.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb ɾìpu 'play' is a new word absent from the lexicon. Its valency and class are asserted in the new_words entry but not established in the source lexicon, and the entry is not marked as provisional.",
+              "type": "lexical_error",
+              "correction": "Mark ɾìpu as a provisional coinage and add it to the lexicon with its class, tone, and valency, or reuse an attested verb.",
+              "priority": 2
+            },
+            {
+              "issue": "The proposed numeral rule is justified by analogy to hàn and ŋàn, but hàn is an adjective and ŋàn is a plurality marker, so the claim that numerals occupy 'the same position' does not establish a grammatical category for tɬú. The grammar does not document any numeral category.",
+              "type": "grammatical_violation",
+              "correction": "State the numeral as a new modifier class that precedes the noun, and note explicitly that it is a new grammatical rule introduced by this translation rather than an existing pattern.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1819,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The translation introduces a new numeral modifier class with its own agreement behavior. The specification documents no numeral category and expresses plurality only with the preposed function word ŋàn 'many'. The new rule therefore extends the grammar beyond its documented system.",
+              "type": "grammatical_violation",
+              "correction": "Render the meaning within the documented system, e.g. using ŋàn 'many' (with a semantic loss of the exact count), or explicitly flag the exact-number meaning as not expressible in the current grammar rather than inventing a numeral class.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon note for tɬú says it should not be treated as a modifier of the same class as hàn or ŋàn, yet the new grammar rule places it in the same preposed modifier position as hàn and ŋàn and calls it a modifier class.",
+              "type": "consistency_error",
+              "correction": "Make the lexicon note and the grammar rule agree: either treat the numeral as a preposed modifier like hàn and ŋàn, or give it a separate category throughout.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for the locative rule cites 'ʃmáŋ wà-tsktʃà' as an attested clause, but the specification does not contain that clause. Only 'ʃmáŋ ɬàpí ká wà-tsktʃà' and similar examples appear.",
+              "type": "consistency_error",
+              "correction": "Cite only attested examples from the specification, such as 'ʃmáŋ ɬàpí ká wà-tsktʃà' or 'ʃmáŋ wà-kwà', in the justification.",
+              "priority": 3
+            },
+            {
+              "issue": "The noun kʃàla 'garden' is a new coinage whose noun class is explicitly left unconfirmed. Its animacy therefore cannot be checked against the agreement rules, yet the gloss and sentence depend on it being inanimate.",
+              "type": "lexical_error",
+              "correction": "Confirm the animacy of kʃàla against the lexicon, or mark the word's class as provisional in the gloss and avoid relying on it for agreement.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb ɾìpu is described as 'intransitive-by-default', which conflicts with the specification's statement that no verb is intrinsically intransitive and that all verbs take an optional object suffix.",
+              "type": "consistency_error",
+              "correction": "Describe ɾìpu's valency consistently with the specification, e.g. as a verb with optional object suffixation and no object indexed in this clause.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2262,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The justification refers to 'the exact count of two' being lost, but the sentence uses ŋàn 'many' and makes no claim about the number two. The remark is confusing and does not match the translation.",
+              "type": "consistency_error",
+              "correction": "Remove the reference to the count of two. State that plurality is expressed by ŋàn 'many' and that the translation does not specify an exact number.",
+              "priority": 3
+            },
+            {
+              "issue": "The new-grammar-rule text repeats the verb-morphology point (no object suffix when no object is indexed) twice, once as a rule and once as justification, which makes the rule statement redundant.",
+              "type": "consistency_error",
+              "correction": "Condense the rule to the locative ordering and state the object-suffix point once, in the justification.",
+              "priority": 3
+            },
+            {
+              "issue": "The provisional coinage kʃàla is glossed as 'garden' with an inanimate class that is assumed rather than attested. The translation relies on this assumption to form the locative phrase, though the entry is flagged as provisional.",
+              "type": "lexical_error",
+              "correction": "Keep the provisional flag, and confirm the noun class against the lexicon before using kʃàla in further sentences.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1472,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new grammar rule restates existing grammar (locative postpositional phrases preceding the verb, SOV order, ŋàn as a preposed plural marker) rather than proposing a genuinely new rule. The 'new_grammar_rules' field is therefore misused.",
+              "type": "consistency_error",
+              "correction": "Remove the rule from 'new_grammar_rules' or replace it with a rule that is actually new, such as a statement about the coinages' valency or class. Cite existing grammar sections as support instead.",
+              "priority": 3
+            },
+            {
+              "issue": "The coinage 'kʃàla' (garden) is assigned to the inanimate class without lexicon confirmation. The translation acknowledges this, but the word is still presented as a usable entry.",
+              "type": "lexical_error",
+              "correction": "Flag 'kʃàla' as provisional in the lexicon entry, and do not treat its noun class as established until it is confirmed. Consider whether a known inanimate noun could be used instead.",
+              "priority": 3
+            },
+            {
+              "issue": "The coinage 'ɾìpu' (play) is described as having 'optional object suffixation', but the verb form is not checked against the verb-class rules. Its valency is asserted rather than verified, and the lexicon marks several inferred verbs as having unverified valency.",
+              "type": "lexical_error",
+              "correction": "Mark 'ɾìpu' as provisional with unverified valency, consistent with how other inferred verbs are handled in the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are formatted with the definition as a value in a single-key object, so the lexical data is not structured as a standard entry (form, gloss, class, tone, notes).",
+              "type": "consistency_error",
+              "correction": "Restructure each new word as an object with separate fields for form, gloss, part of speech, tone, animacy, and provisional status.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation does not provide a free English rendering of the sentence (e.g., 'Many children play in the garden'), so the semantic interpretation is left to the gloss.",
+              "type": "semantic_error",
+              "correction": "Add a free translation line to make the intended meaning explicit.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1256,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The free translation is embedded inside the gloss field rather than given as a separate field, which mixes morpheme-by-morpheme glossing with a free translation.",
+              "type": "glossing_error",
+              "correction": "Move the free translation into its own field (e.g., 'translation') and keep the gloss field strictly interlinear.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the plural 'ŋàn' is 'many' rather than a plurality marker label, and the gloss line does not indicate that it is a function word preceding the noun. This is acceptable but could be more explicit.",
+              "type": "glossing_error",
+              "correction": "Optionally gloss ŋàn as 'PL' or 'many (PL)' for clarity, consistent with the grammar's description of plurality.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words are provided as separate single-key objects with the word and its description combined in one string, which is an inconsistent structure for documenting new lexicon entries.",
+              "type": "consistency_error",
+              "correction": "Use a uniform structure for new_words, such as {'form': 'kʃàla', 'gloss': 'garden', 'class': 'inanimate', 'status': 'provisional'}.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 576,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new verb ɾìpu is labelled 'intransitive', but its valency is not established in the source. The lexicon's verbs take optional object suffixes, and the translation does not show any evidence for intransitivity.",
+              "type": "lexical_error",
+              "correction": "Label ɾìpu as a low-tone verb with valency unverified (or as taking an optional object suffix, like other low-tone verbs), consistent with how the lexicon treats unverified verbs.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun kʃàla begins with the cluster kʃ-, which resembles the causative fusion pattern (ʃ- fused to a consonant-initial root). Although onset clusters are phonotactically permitted, the form could be mistaken for a causative or derived form, and no source is given for it.",
+              "type": "consistency_error",
+              "correction": "Either keep the cluster but note it is a root-initial cluster unrelated to the causative, or choose a root whose onset does not mimic the causative pattern. Verify that the word is not intended as a derived form.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'many(PL)' implies a plural marker on the noun, but the grammar states that nouns do not inflect for number and that ŋàn is a free function word meaning 'many'.",
+              "type": "glossing_error",
+              "correction": "Gloss ŋàn as 'many' (or 'many, PL-marker word preceding the noun') without the suffix-style '(PL)' notation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 471,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_words entries use the word itself as a JSON key with the definition as value, which is an unusual structure that makes the lexical data harder to parse consistently.",
+              "type": "consistency_error",
+              "correction": "Use a uniform structure for each entry, such as {\"form\": \"kàla\", \"gloss\": \"garden\", \"class\": \"inanimate noun\", \"status\": \"provisional\"}.",
+              "priority": 3
+            },
+            {
+              "issue": "The entry for ɾìpu states that it 'may take an optional object suffix', which is an unsupported claim about valency. The valency of this verb is unverified, and the note reads as an established fact.",
+              "type": "lexical_error",
+              "correction": "Mark the valency as unverified, consistent with other provisional verbs in the lexicon, rather than asserting that an optional object suffix is permitted.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 444,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_words field uses a non-standard structure: each entry is a single-key object mapping the word to its gloss, rather than a consistent word/gloss/category schema. This makes the lexical entries harder to parse reliably.",
+              "type": "consistency_error",
+              "correction": "Restructure each new word as an object with explicit fields, e.g., {\"form\": \"kàla\", \"gloss\": \"garden\", \"class\": \"inanimate noun\", \"status\": \"provisional\", \"tone\": \"low\"}.",
+              "priority": 3
+            },
+            {
+              "issue": "The entry for ɾìpu marks valency as unverified, yet the translation uses it with the subject prefix wà- and no object suffix. The translation implicitly treats it as intransitive without flagging this assumption.",
+              "type": "lexical_error",
+              "correction": "Note in the gloss or annotation that the intransitive use of ɾìpu is an assumption, since valency is unverified in the source.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 406,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new verb ɾìpu 'to play' is used intransitively with no object suffix, but its valency is explicitly unverified in the new_words notes. The sentence is grammatically well-formed under the spec, but it rests on an unconfirmed assumption.",
+              "type": "lexical_error",
+              "correction": "Keep the intransitive usage but mark the verb's valency as provisional in the output, or confirm the verb's valency pattern against a source before treating the form as established.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun kàla 'garden' has the notes field 'No additional notes.' and provides no justification for its form or for its status as a new word, unlike other provisional entries in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Add a brief note stating that kàla is a newly coined form, that it follows CV phonotactics with initial stress and low tone, and that its meaning is provisional.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 938,
+        "amended": false
+      }
+    ]
+  }
+}

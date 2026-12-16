@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "suto-ka",
+            "gloss": "be.hot-NOM.COP",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "State/property predication for physical feelings",
+                    "justification": "The language lacks a direct word for 'hungry', but uses the adjective 'suto' (hot/warm, or by extension feeling internal state, though we can use suto 'hot' or create a state verb. Alternatively, using the cleft-heavy interrogative strategy with an adjective/stative root as a nominalized predicate head, parallel to the wh-question/cleft structure)."
+                }
+            ]
+        }
+    ]
+}

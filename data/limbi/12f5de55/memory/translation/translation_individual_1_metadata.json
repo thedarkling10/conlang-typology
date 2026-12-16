@@ -1,0 +1,318 @@
+{
+  "input_sentence": "The big dog is sleeping.",
+  "lexicon_available": true,
+  "sentence_index": 1,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The verb xjàlí is an inferred, unverified lexicon entry whose valency is not attested in the source, yet the translation uses it without flagging the uncertainty in the output sentence itself. The gloss mentions it only as 'used provisionally'.",
+          "type": "lexical_error",
+          "correction": "Flag the verb as provisional in the translation output, or replace it with a verified intransitive verb from the lexicon (for example, a verb with attested subject-prefix usage). Do not present 'sleep' as an established meaning.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss states that xjàlí is an 'existing lexicon entry', but the lexicon marks it as 'sleep (inferred)' with valency unverified. The gloss therefore overstates the reliability of the word.",
+          "type": "glossing_error",
+          "correction": "Revise the gloss to state that xjàlí is an inferred, unverified verb meaning 'sleep', and that its meaning and valency are provisional.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss renders the verb as 'sleep' without tense information, although the grammar leaves tense unmarked and the translation could be read as 'sleeps', 'slept', or 'will sleep'.",
+          "type": "glossing_error",
+          "correction": "Note in the gloss that tense is unmarked and context determines the reading (e.g., 'sleep / sleeps / slept').",
+          "priority": 3
+        },
+        {
+          "issue": "The original source sentence is not provided, so faithfulness of the semantic content ('big dog sleeps') cannot be verified against the source meaning.",
+          "type": "semantic_error",
+          "correction": "Provide the source sentence so that the semantic mapping can be checked. If the source is an unspecified English sentence, note any definiteness or number assumptions.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The verb xjàlí 'sleep' is a provisional inference with unverified valency, yet the translation applies the animate subject prefix wà- to it as if its agreement behavior were established.",
+              "type": "lexical_error",
+              "correction": "Flag the verb as provisional in the gloss or notes, or use an attested intransitive verb with established valency if one is available, so the agreement pattern is not presented as verified.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule states that definiteness is unmarked as an established language rule, but the grammar is silent on articles. The rule is an inference from gaps in the specification rather than something the source documents.",
+              "type": "consistency_error",
+              "correction": "Mark the rule as a provisional working assumption, not an established feature of the grammar, consistent with how the lexicon treats the unverified definite marker ì.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 825,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb xjàlí 'sleep' is a lexicon entry whose valency and agreement behavior are explicitly unverified, yet the sentence relies on it taking the subject prefix wà-. The gloss flags this, but the translation still presents the form as grammatical.",
+              "type": "lexical_error",
+              "correction": "Either avoid the unverified verb, or keep the flag prominent and note that the agreement form wà- is an unattested extension of the spec's verb paradigm. Use an attested intransitive-capable verb if one is available.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on definiteness is not needed for this sentence and rests on speculation. The spec documents no article system, and the lexicon's treatment of ì as 'the' is itself unverified. Presenting a 'provisional working assumption' as a new grammar rule adds unsupported content to the grammar.",
+              "type": "consistency_error",
+              "correction": "Remove the new_grammar_rules entry, or move it to a note stating that the sentence's definiteness is undetermined because the grammar is silent on articles. Do not add it as a rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the definiteness rule claims the language 'apparently' leaves tense and reference to context. This is loosely based on the spec's tense statement, but the inference about reference is not documented and extends beyond what the spec says.",
+              "type": "semantic_error",
+              "correction": "Remove the unsupported claim about reference, or limit the justification to what the spec states about tense being inferred from context.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses '3ANIM.S' for an intransitive subject. This is acceptable, but the sentence gives no English free translation, so the intended meaning ('the big dog sleeps' vs. other readings) cannot be checked against the source.",
+              "type": "glossing_error",
+              "correction": "Add a free English translation (e.g., 'The big dog sleeps.' or 'A big dog is sleeping.') so the intended reading and tense/definiteness choice are explicit.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1050,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb xjàlí is marked as valency-unverified, and the subject prefix wà- is not attested on it in the source. The translation nonetheless attaches wà- and presents it as the verb's form.",
+              "type": "lexical_error",
+              "correction": "Either leave the verb unprefixed and flag it as an unverified form, or note in the gloss that the prefix is inferred from the general obligatory subject-agreement rule rather than from attested usage.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss field mixes morpheme glosses with lengthy commentary and a free translation, which makes the interlinear gloss hard to parse and mixes metalinguistic notes into the gloss.",
+              "type": "glossing_error",
+              "correction": "Provide a clean interlinear gloss (hàn = big; hwáli = dog; wà-xjàlí = 3ANIM.S-sleep) and move the validity caveats and free translation into separate fields.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 527,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The verb lacks the obligatory subject prefix. Subject agreement is obligatory except in subject-gapped relative clauses, and this sentence is a main clause. The subject 'dog' (hwáli) is animate, so the verb should carry wà-.",
+              "type": "grammatical_violation",
+              "correction": "Add the 3ANIM subject prefix: 'hàn hwáli wà-xjàlí'.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss states that subject agreement is 'not attested on this verb', which contradicts the grammar's rule that subject agreement is obligatory and applies to all verbs. The gloss rationalizes the error instead of flagging it.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as 'wà-xjàlí = 3ANIM.S/A-sleep' and remove the claim that agreement is unattested.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb xjàlí 'sleep' is an inferred, provisional entry whose valency is unverified. The translation uses it as established without noting that the meaning is provisional.",
+              "type": "lexical_error",
+              "correction": "Flag 'xjàlí' in the gloss as provisional (inferred meaning), or use a verified verb with a documented meaning.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 284,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new_words field lists 'xjàlí' as a new word, but it already exists in the lexicon as a provisional verb entry ('sleep (inferred)').",
+              "type": "consistency_error",
+              "correction": "Remove 'xjàlí' from new_words, or note that it is an existing provisional lexicon entry being reused. Only genuinely new items should be listed as new.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb 'xjàlí' is written with a high-toned second syllable (acute on 'í'). The lexicon describes it as a low-tone verb, and the spec says tone-based noun formation depends on low-toned verbs. The tone pattern used here is not clearly justified.",
+              "type": "phonological_violation",
+              "correction": "Verify the tone of the verb against the lexicon entry. If the verb is low-toned, write it consistently with the lexicon form; if the high tone on the second syllable is intentional, note it as a discrepancy with the entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The meaning 'sleep' for 'xjàlí' and the valency of the verb are unverified. The translation and gloss rely on a provisional lexicon entry without flagging that the agreement pattern is inferred.",
+              "type": "lexical_error",
+              "correction": "Keep the provisional flag in the gloss and note in the output that the verb's meaning and valency are unverified, so the translation is not presented as established.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 391,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb 'sleep' is written as 'xjàlì' (low-low tone), but the lexicon entry is 'xjàlí' (low-high tone). The translation uses a non-existent word form.",
+              "type": "lexical_error",
+              "correction": "Use the lexicon form 'xjàlí' (low first syllable, high final syllable), giving 'hàn hwáli wà-xjàlí'.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss describes 'xjàlì' as a low-toned verb, which does not match the lexicon's tone pattern for 'xjàlí'. The gloss therefore documents a form that is not in the lexicon.",
+              "type": "glossing_error",
+              "correction": "Correct the gloss to match the lexicon form 'xjàlí' and state its tone pattern accurately (low-high).",
+              "priority": 2
+            },
+            {
+              "issue": "The verb 'xjàlí' is marked in the lexicon as having unverified valency, yet the translation attaches the subject prefix wà- without noting that this agreement is unattested for this verb.",
+              "type": "consistency_error",
+              "correction": "Keep the provisional status visible in the gloss (e.g., note that valency is unverified) or state the subject-agreement basis explicitly.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 376,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb xjàlí is glossed as 'sleep' and presented as an established lexicon entry, but the lexicon marks its meaning as inferred and its valency as unverified. The gloss notes this, yet the translation still relies on an unattested subject-agreement pattern.",
+              "type": "lexical_error",
+              "correction": "Flag the sentence as provisional in the output, or note that the verb's meaning and agreement behaviour are unconfirmed. Use a verb whose meaning and valency are attested if a confirmed translation is required.",
+              "priority": 2
+            },
+            {
+              "issue": "The tone pattern of xjàlí (low-high) does not match the lexicon's stated tone class for verbs ('Low tone') or the grammar's convention that verb citation forms are low-toned (kwà, pʃìta). The gloss says 'low-high tone' without reconciling this with the lexicon entry.",
+              "type": "consistency_error",
+              "correction": "Note the discrepancy in the gloss, or confirm whether the citation form is xjàlì (all low) or whether the high-toned final syllable is correct for this verb. Do not present the low-high form as matching the 'Low tone' verb class without comment.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for wà- states agreement is 'provisional: agreement with this verb unattested', while the grammar makes subject agreement obligatory. The gloss is therefore inconsistent with the grammar's rule, even though the prefix itself is grammatically required.",
+              "type": "glossing_error",
+              "correction": "Gloss wà- as the obligatory 3ANIM.S/A subject prefix, as the grammar requires. Keep any uncertainty about the verb's valency in a separate note, not in the prefix gloss.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 431,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb xjàlí is marked in the lexicon as low-toned, but the translation's form has a low-high tone pattern. The gloss acknowledges this departure but still uses the form without resolving it.",
+              "type": "lexical_error",
+              "correction": "Verify the citation tone of 'sleep' against the source lexicon. If the lexicon form is low-toned, correct the sentence to the attested form. If the low-high form is correct, record it as a separate lexical entry or flag the lexicon entry for revision.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss describes xjàlí as an 'existing lexicon entry', but the lexicon marks 'sleep' as inferred, provisional, and with unverified valency. The gloss does not reflect this uncertainty accurately.",
+              "type": "glossing_error",
+              "correction": "Gloss xjàlí as 'sleep (provisional, inferred meaning; valency unverified)' to match the lexicon's status.",
+              "priority": 2
+            },
+            {
+              "issue": "The subject prefix wà- is applied to xjàlí even though the lexicon states that its valency is unverified and that subject prefix and object suffix usage is not attested in the source.",
+              "type": "grammatical_violation",
+              "correction": "Either note that the agreement use is an assumption based on the general verb class, or avoid the unverified verb and use an attested intransitive verb with a known valency.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 483,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb 'tàm' (sleep) is newly coined even though the lexicon already has 'xjàlí' (sleep, inferred). This creates a near-synonym for an existing entry instead of using the available word.",
+              "type": "lexical_error",
+              "correction": "Use the existing lexicon entry 'xjàlí' (sleep), flagged as provisional/unverified in the gloss, or explicitly justify why it cannot be used. Do not coin a new synonym when an entry already covers the meaning.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' entry does not describe a new rule. It restates the existing subject-agreement rule for wà- with animate intransitive subjects, which is already in the specification. The justification also incorrectly suggests that valency and tone class are what license the prefix.",
+              "type": "consistency_error",
+              "correction": "Remove the entry or replace it with an accurate note. Subject agreement with wà- applies to any animate subject, and the verb's tone class does not license the prefix.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for 'tàm' asserts it is an intransitive verb with a known valency, but no valency or subject-prefix behavior for the new form is attested in the source. The gloss presents an unverified coinage as established.",
+              "type": "glossing_error",
+              "correction": "Mark 'tàm' in the gloss as a newly coined, unattested form, or use the existing 'xjàlí' with its provisional status noted.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 723,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb xjàlí is an inferred, unverified lexicon entry whose valency is not attested in the source, yet the translation uses it without flagging the uncertainty in the output sentence itself. The gloss mentions it only as 'used provisionally'.",
+              "type": "lexical_error",
+              "correction": "Flag the verb as provisional in the translation output, or replace it with a verified intransitive verb from the lexicon (for example, a verb with attested subject-prefix usage). Do not present 'sleep' as an established meaning.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss states that xjàlí is an 'existing lexicon entry', but the lexicon marks it as 'sleep (inferred)' with valency unverified. The gloss therefore overstates the reliability of the word.",
+              "type": "glossing_error",
+              "correction": "Revise the gloss to state that xjàlí is an inferred, unverified verb meaning 'sleep', and that its meaning and valency are provisional.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss renders the verb as 'sleep' without tense information, although the grammar leaves tense unmarked and the translation could be read as 'sleeps', 'slept', or 'will sleep'.",
+              "type": "glossing_error",
+              "correction": "Note in the gloss that tense is unmarked and context determines the reading (e.g., 'sleep / sleeps / slept').",
+              "priority": 3
+            },
+            {
+              "issue": "The original source sentence is not provided, so faithfulness of the semantic content ('big dog sleeps') cannot be verified against the source meaning.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence so that the semantic mapping can be checked. If the source is an unspecified English sentence, note any definiteness or number assumptions.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 357,
+        "amended": false
+      }
+    ]
+  }
+}
