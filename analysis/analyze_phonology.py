@@ -9,12 +9,67 @@ import json
 import pandas as pd
 import matplotlib.pyplot as plt
 import unicodedata
+from argparse import ArgumentParser, ArgumentDefaultsHelpFormatter
 
-dir_proj = os.path.join("conlangcrafter", "output", "languages")
-path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+def get_args():
+    parser = ArgumentParser(description = 'Analyzing the phonology of languages constructed byLLMs',
+                            formatter_class = ArgumentDefaultsHelpFormatter)
+    #ours all sau conlangcrafter :)
+    parser.add_argument('--eda-data', default = 'conlangcrafter', help = 'Selects which data to analyze (None = the data from the ConlangCrafter paper)')
+    return parser.parse_args()
+
+args = get_args()
+
+list_of_langs = []
+if args.eda_data == 'all':
+    dir_proj = os.path.join("data", "limbi") #presupunand ca aici vor fi salvate
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__),'..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    dir_proj = os.path.join("src","conlangcrafter", "output", "languages")
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    eda = pd.read_csv(os.path.join(os.path.dirname(__file__),"..", "figures", "csv", "all_eda_overview.csv"), dtype = {"id": str})
+
+    plots_save_path1 = os.path.join(os.path.dirname(__file__),"..","figures","plots","all_consonants_per_model.png")
+    plots_save_path2 = os.path.join(os.path.dirname(__file__),"..","figures","plots","all_cv_ratio_per_model.png")
+    plots_save_path3 = os.path.join(os.path.dirname(__file__),"..","figures","plots","all_1A_generated_vs_wals.png")
+    plots_save_path4 = os.path.join(os.path.dirname(__file__),"..","figures","plots","all_2A_generated_vs_wals.png")
+    csv_save_path = os.path.join(os.path.dirname(__file__),"..", "figures","csv", "all_phonology_inventory.csv")
+
+elif args.eda_data == 'ours':
+    dir_proj = os.path.join("data", "limbi")
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    eda = pd.read_csv(os.path.join(os.path.dirname(__file__),"..", "figures", "csv", "our_eda_overview.csv"), dtype = {"id": str})
+
+    plots_save_path1 = os.path.join(os.path.dirname(__file__),"..","figures","plots","our_consonants_per_model.png")
+    plots_save_path2 = os.path.join(os.path.dirname(__file__),"..","figures","plots","our_cv_ratio_per_model.png")
+    plots_save_path3 = os.path.join(os.path.dirname(__file__),"..","figures","plots","our_1A_generated_vs_wals.png")
+    plots_save_path4 = os.path.join(os.path.dirname(__file__),"..","figures","plots","our_2A_generated_vs_wals.png")
+    csv_save_path = os.path.join(os.path.dirname(__file__),"..", "figures","csv", "our_phonology_inventory.csv")
+
+else:
+    dir_proj = os.path.join("src","conlangcrafter", "output", "languages")
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    eda = pd.read_csv(os.path.join(os.path.dirname(__file__),"..", "figures", "csv", "cc_eda_overview.csv"), dtype = {"id": str})
+
+    plots_save_path1 = os.path.join(os.path.dirname(__file__),"..","figures","plots","cc_consonants_per_model.png")
+    plots_save_path2 = os.path.join(os.path.dirname(__file__),"..","figures","plots","cc_cv_ratio_per_model.png")
+    plots_save_path3 = os.path.join(os.path.dirname(__file__),"..","figures","plots","cc_1A_generated_vs_wals.png")
+    plots_save_path4 = os.path.join(os.path.dirname(__file__),"..","figures","plots","cc_2A_generated_vs_wals.png")
+    csv_save_path = os.path.join(os.path.dirname(__file__),"..", "figures","csv", "cc_phonology_inventory.csv")
+
 results = []
 
-eda = pd.read_csv(os.path.join(os.path.dirname(__file__), "results", "csv", "eda_overview.csv"), dtype = {"id": str})
 usable_ids = []
 for i in range(len(eda)):
     if eda["usable"][i] == True:
@@ -72,9 +127,9 @@ def vowel_category(n):
     else:
         return "Large"
 
-for lang in os.listdir(path):
-    lang_dir = os.path.join(path, lang)
+for lang_dir in list_of_langs:
     if os.path.isdir(lang_dir):
+        lang = os.path.basename(lang_dir)
         if lang not in usable_ids:
             continue
 
@@ -110,7 +165,7 @@ for lang in os.listdir(path):
         })
 
 df = pd.DataFrame(results)
-df.to_csv(os.path.join(os.path.dirname(__file__), "results", "csv", "phonology_inventory.csv"), index = False)
+df.to_csv(csv_save_path, index = False)
 
 print('\nnumber of usable langs\n')
 print(len(df))
@@ -131,14 +186,14 @@ df.boxplot(column = "Consonant Inventories", by = "model")
 plt.title("Number of consonants per model")
 plt.suptitle("")
 plt.ylabel("number of consonants")
-plt.savefig(os.path.join(os.path.dirname(__file__), "results", "plots","consonants_per_model.png"))
+plt.savefig(plots_save_path1)
 plt.show()
 
 df.boxplot(column = "CV ratio", by = "model")
 plt.title("Consonant/vowel ratio per model")
 plt.suptitle("")
 plt.ylabel("C/V ratio")
-plt.savefig(os.path.join(os.path.dirname(__file__), "results", "plots","cv_ratio_per_model.png"))
+plt.savefig(plots_save_path2)
 plt.show()
 
 #update cu nr noi ale alexandrei, daca s au mai modificat
@@ -177,12 +232,12 @@ compare_1A.plot(kind = "bar")
 plt.title("Consonant inventories WALS 1A: generated vs natural languages")
 plt.ylabel("% of languages")
 plt.xticks(rotation = 0)
-plt.savefig(os.path.join(os.path.dirname(__file__), "results", "plots", "1A_generated_vs_wals.png"))
+plt.savefig(plots_save_path3)
 plt.show()
 
 compare_2A.plot(kind = "bar")
 plt.title("Vowel quality inventories WALS 2A: generated vs natural languages")
 plt.ylabel("% of languages")
 plt.xticks(rotation = 0)
-plt.savefig(os.path.join(os.path.dirname(__file__), "results", "plots", "2A_generated_vs_wals.png"))
+plt.savefig(plots_save_path4)
 plt.show()

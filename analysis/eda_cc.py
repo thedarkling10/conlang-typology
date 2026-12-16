@@ -3,15 +3,60 @@ import json
 import csv
 import pandas as pd
 import matplotlib.pyplot as plt
+from argparse import ArgumentParser, ArgumentDefaultsHelpFormatter
 
-dir_proj = os.path.join("conlangcrafter", "output", "languages")
-path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+def get_args():
+    parser = ArgumentParser(description = 'Exploratory data analysis on languages constructed by LLMs',
+                            formatter_class = ArgumentDefaultsHelpFormatter)
+    #ours all sau conlangcrafter :)
+    parser.add_argument('--eda-data', default = 'conlangcrafter', help = 'Selects which data to analyze (None = the data from the ConlangCrafter paper)')
+    return parser.parse_args()
+
+args = get_args()
+
+list_of_langs = []
+if args.eda_data == 'all':
+    dir_proj = os.path.join("data", "limbi") #presupunand ca aici vor fi salvate
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__),'..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    dir_proj = os.path.join("src","conlangcrafter", "output", "languages")
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    plots_save_path1 = os.path.join(os.path.dirname(__file__),"..","figures","plots","all_usable_per_model.png")
+    plots_save_path2 = os.path.join(os.path.dirname(__file__),"..","figures","plots","all_lexicon_size_per_model.png")
+    csv_save_path = os.path.join(os.path.dirname(__file__),"..", "figures","csv", "all_eda_overview.csv")
+
+elif args.eda_data == 'ours':
+    dir_proj = os.path.join("data", "limbi")
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    plots_save_path1 = os.path.join(os.path.dirname(__file__),"..","figures","plots","our_usable_per_model.png")
+    plots_save_path2 = os.path.join(os.path.dirname(__file__),"..","figures","plots","our_lexicon_size_per_model.png")
+    csv_save_path = os.path.join(os.path.dirname(__file__),"..", "figures","csv", "our_eda_overview.csv")
+
+else:
+    dir_proj = os.path.join("src","conlangcrafter", "output", "languages")
+    path = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', dir_proj))
+    for name in os.listdir(path):
+        list_of_langs.append(os.path.join(path, name))
+
+    plots_save_path1 = os.path.join(os.path.dirname(__file__),"..","figures","plots","cc_usable_per_model.png")
+    plots_save_path2 = os.path.join(os.path.dirname(__file__),"..","figures","plots","cc_lexicon_size_per_model.png")
+    csv_save_path = os.path.join(os.path.dirname(__file__),"..", "figures","csv", "cc_eda_overview.csv")
+
+
 num_of_lang = 0
 model_list = []
 
-for lang in os.listdir(path):
-    lang_dir = os.path.join(path, lang)
+for lang_dir in list_of_langs:
     if os.path.isdir(lang_dir):
+        lang = os.path.basename(lang_dir)
         num_of_lang+=1
 
         with open(os.path.join(lang_dir, "memory", "phonology", "phonology.txt"), encoding = "utf-8") as f:
@@ -119,14 +164,14 @@ df.groupby("model")["usable"].sum().plot(kind = "bar")
 plt.title("Usable languages per model")
 plt.ylabel("number of languages")
 plt.xticks(rotation = 0)
-plt.savefig(os.path.join(os.path.dirname(__file__),"results","plots", "usable_per_model.png"))
+plt.savefig(plots_save_path1)
 plt.show()
 
 valid_lex.boxplot(column = "lexicon_size", by = "model")
 plt.title("Lexicon size per model")
 plt.suptitle("")
 plt.ylabel("number of words")
-plt.savefig(os.path.join(os.path.dirname(__file__),"results","plots","lexicon_size_per_model.png"))
+plt.savefig(plots_save_path2)
 plt.show()
 
-df.to_csv(os.path.join(os.path.dirname(__file__),"results","csv", "eda_overview.csv"), index = False)
+df.to_csv(csv_save_path, index = False)
