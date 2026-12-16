@@ -1,0 +1,33 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ʃulaf in tirsi ʃukun xal druʃa ta",
+            "gloss": "Surface: ʃulaf in tirsi ʃukun xal druʃa ta\nSegmented: ʃulaf in tirsi ʃukun xal druʃa ta\nGloss: yesterday(ext.) AGT child(ext.) house(ext.) to(ext.) walk(ext.) 3Ø PST",
+            "new_words": [
+                {"tirsi": "child (ext., noun, shape CVC.CV, syllabified tir.si)"},
+                {"ʃukun": "house (ext., noun, shape CVCVC)"},
+                {"druʃa": "walk (ext., verb, volitional motion, shape CCVCV, monomorphemic root; zero-marked 3rd-person agreement)"},
+                {"ʃulaf": "yesterday (ext., time adverbial, shape CVCVC)"},
+                {"xal": "to (ext., allative particle, post-nominal, shape CVC; gloss label provisional)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The allative 'to' is expressed by the free particle /xal/ (ext.), placed after the full nominal it marks and glossed to(ext.). The gloss label is a provisional proposal and is not part of the fixed abbreviation list.",
+                    "justification": "The attested locative suffix /-Vs/ marks 'in/at' and cannot express directional 'to', so a new directional particle is required. Post-nominal placement matches the attested adpositional particle pattern (e.g., /ɡa/). A descriptive English label avoids altering the fixed abbreviation list."
+                },
+                {
+                    "rule": "Clitics and particles are separated by spaces in the morphemic line and glossed as separate words. Hyphens are reserved for suffixes. The agent clitic /in/ is written and glossed as a separate word (AGT), with no '=' segmentation.",
+                    "justification": "The grammar's glossing convention specifies spaces for clitics and particles and hyphens only for suffixes. The verb /druʃa/ is treated as a monomorphemic root, so no suffix boundary is marked."
+                },
+                {
+                    "rule": "The time adverbial /ʃulaf/ (ext.) appears clause-initially, before the agent phrase. The verb remains phrase-final, with particles after the verb complex.",
+                    "justification": "Clause-initial placement avoids relying on an unattested clause-internal adverbial slot. The adverbial class is flagged as an extension."
+                },
+                {
+                    "rule": "The allative phrase 'ʃukun xal' follows the agent phrase and precedes the verb, as a provisional adjunct position for directional phrases in object-less clauses. This placement is flagged as an extension (ext.) and is not a direct continuation of the attested locative pattern.",
+                    "justification": "The specification does not cover directional adjunct placement when no object is present. Placing the adjunct between the agent phrase and the verb is the position closest to the attested pattern, and it keeps the verb phrase-final. The choice is explicitly provisional and marked in the gloss."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "in kwapil ɡaːrun-us pelu ta",
+            "gloss": "in kwa.pil ɡaːrun-us pe.lu-Ø ta\nAGT child(ext.) garden-LOC play(ext.)-3SG.AGT PST",
+            "new_words": [
+                {"kwapil": "child (noun, extended; stem kwapil-; locative kwapil-is by front vowel harmony with final /i/)"},
+                {"pelu": "to play (volitional verb, extended; stem pelu-; zero-marked third-person agent index; compatible with the imperative particle ʁu in the form 'pelu ʁu' (play!))"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The agent marker /in/ is a proclitic attached to the following noun phrase, here the bare noun 'kwapil'. The locative suffix /-us/ attaches to 'ɡaːrun' and takes the back-vowel form because the root's final vowel is /u/. The clause order is AGT NP, LOC NP, verb, then the past particle 'ta'. The verb 'pelu' carries the zero-marked third-person agent index, shown as -Ø in the morphemic line, and takes no number marking.",
+                    "justification": "The locative suffix alternates with the root's final vowel: ɡaːrun ends in /u/, so it takes /-us/, while kwapil ends in /i/, so its locative is kwapil-is. The long /aː/ in the non-final syllable does not affect the choice. The clause order and past particle are taken from the specification's own examples, and the sentence uses only bare noun phrases, so no rule for modified noun phrases is needed. The explicit -Ø notation makes the zero-marked agent index visible in the morphemic breakdown, matching the new-words entry."
+                },
+                {
+                    "rule": "'kwapil' (child) and 'pelu' (to play) are proposed lexical extensions, marked '(ext.)' in the gloss and recorded with their parts of speech, stems and locative forms. 'pelu' replaces the earlier form 'klamu' to avoid near-homophony with the attested noun 'klaːmu' (lake), which differs only in vowel length. 'pelu' is classed as volitional because it is compatible with the imperative particle /ʁu/ in 'pelu ʁu' (play!) and with purposive adverbs, as the specification's volitional marking allows.",
+                    "justification": "Distinct roots prevent confusion with attested vocabulary. Both items fit the (C1)(C2)V(C3) syllable template: 'kwapil' is kwa.pil with the obstruent-plus-approximant onset kw and coda l, and 'pelu' is pe.lu with simple CV syllables. The '(ext.)' marker separates proposed items from the specification's lexicon. The volitional classification rests on compatibility with the imperative particle ʁu and purposive adverbs. The specification's unmarked imperative (the bare verb) is left unchanged, so this classification does not restrict bare imperatives."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "na faxiʃuf tis",
+            "gloss": "na faxiʃ-uf tis\nSTAT be.hungry-2SG.EXP(ext.) Q(ext.)\n'Are you hungry?'",
+            "new_words": [
+                {"faxiʃ": "be hungry (stative predicate; replaces 'fexiʃ', which contains /e/, a vowel outside the phoneme inventory; 'fexiʃ' is removed from the lexicon)"},
+                {"-uf": "second-person experiencer suffix on stative predicates (ext.; reuses the phonological shape of the 2SG suffix /-Vf/ with the vowel /u/)"},
+                {"tis": "polar question particle (ext.)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "(ext.) Experiencer marking on stative predicates: a second-person experiencer is marked by the suffix /-uf/ attached to the stative predicate. This extends the first-person experiencer agreement on stative predicates to second person. The suffix is distinct from the agent-index suffix /-Vf/ and does not mark agents. A polar question on a stative predicate is formed by /na/ on the predicate followed by the sentence-final particle /tis/ (ext.).",
+                    "justification": "The specification allows /na/ on stative subjects and licenses agreement on stative predicates for first-person experiencers only, while the 2SG suffix is an agent index. The second-person reading therefore requires an explicit, flagged extension rather than an unexpressed addressee. Marking the experiencer overtly makes the gloss match the 'you' reading. The suffix /-uf/ keeps all vowels within /i, u, a, aː/ and uses the attested coda /f/. The predicate 'faxiʃ' keeps all vowels within the inventory, and 'fexiʃ' is removed to keep the lexicon consistent."
+                }
+            ]
+        }
+    ]
+}

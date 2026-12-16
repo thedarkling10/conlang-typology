@@ -1,0 +1,322 @@
+{
+  "sentences": [
+    {
+      "conlang_sentence": "na ɡaltu sulim",
+      "gloss": "na ɡaltu sulim\nSTAT dog sleep-STAT\nFree translation: The dog is asleep.",
+      "new_words": [
+        {
+          "ɡaltu": "dog (noun, newly proposed; full lexicon record needed: POS noun, final vowel -u, back harmony, locative form to be specified)"
+        },
+        {
+          "sulim": "sleep (stative root, newly proposed; full lexicon record needed: POS stative, final vowel -im, non-volitional, fails imperative and 'deliberately' tests)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Stative subject marking, attested form only: the proclitic /na/ (STAT) attaches at the left edge of a bare-noun subject in a clause with a stative predicate. The clause takes no copula and no TAM marker, so tense and aspect are left to context. This sentence uses no modified noun phrase, so /na/ scopes only over the attested bare-noun pattern.",
+          "justification": "The language has no copula, and verbs carry no tense or aspect inflection. The only attested TAM markers are /ta/ (past) and /mu/ (irrealis), so an unmarked clause is unspecified for tense. Restricting /na/ to a bare-noun subject keeps the sentence within the attested pattern and avoids the unverified scope extension."
+        },
+        {
+          "rule": "Interpretation of the attested -Vr nominalization: stative verbs modify nouns only through -Vr nominalization. Stative verbs such as hulir may still be used directly as predicates. This is an interpretation of the existing rule, not a new constraint. The modifier 'big' is omitted here because no attested structure places a -Vr modifier under /na/.",
+          "justification": "This keeps the modifier restriction as a consequence of the attested -Vr mechanism and avoids adding a rule that conflicts with direct stative predication in the existing lexicon."
+        }
+      ],
+      "english_sentence": "The big dog is sleeping.",
+      "sentence_index": 1
+    },
+    {
+      "conlang_sentence": "na ni bruna satu fi",
+      "gloss": "Segmentation: na | ni | bruna | satu | fi\nGloss: STAT | 1SG (free form, ext.) | book (noun, ext.) | be.located.at (stative verb, ext.) | WHERE (interrogative)\nFree translation: 'Where is my book?'",
+      "new_words": [
+        {
+          "ni": "1SG free possessor form (ext.); precedes the possessum in possessor-possessum juxtaposition; no possessive morphology"
+        },
+        {
+          "bruna": "book (noun, ext.); proposed disyllabic CCV.CV form with onset cluster /br/ and final /a/"
+        },
+        {
+          "satu": "be located at (stative verb, ext.); proposed disyllabic CVCV form; takes stative subject marker /na/ and no agreement"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Possession is expressed by juxtaposition in possessor-possessum order. The first-person possessor is the free form /ni/ (ext.), which precedes the possessed noun. Nouns take no possessive or agreement morphology.",
+          "justification": "This follows the spec's juxtaposition strategy and its rule that nouns never take agreement suffixes. /ni/ is flagged as an extension because the spec defines no free pronoun system. Keeping /ni/ free and unbound preserves the noun/verb morphological boundary."
+        },
+        {
+          "rule": "Locative content questions take the stative verb /satu/ 'be located at' (ext.) with the located entity as subject, marked by the stative proclitic /na/. The content-question word /fi/ 'where' is placed clause-finally, as its lexicon entry specifies. It is distinct from the polar question particle /tis/ and is not glossed as Q.",
+          "justification": "The language has no copula, so location requires an overt stative verb. Placing /fi/ clause-finally follows its lexicon entry, and keeping it separate from /tis/ avoids conflating content questions with polar questions."
+        },
+        {
+          "rule": "Location predicates such as /satu/ are an explicit extension (ext.) of the stative class. Their subject is a non-volitional entity marked with /na/, and they take no agreement. The original stative class definition (states, sensations, properties) is otherwise unchanged.",
+          "justification": "Location is a state the located entity does not control, so it meets the volitionality criterion for the stative class. Marking it as an extension keeps the spec's original definition intact."
+        }
+      ],
+      "english_sentence": "Where is my book?",
+      "sentence_index": 2
+    },
+    {
+      "conlang_sentence": "insam xun ɡa xalufa palin mu",
+      "gloss": "Surface: insam xun ɡa xalufa palin mu\nMorphemic: in sam xun ɡa xalufa palin mu\nGloss: AGT he/she (ext. noun) he/she (ext. noun) to (particle) water (ext. noun) give (ext. volitional verb) IRR\nTranslation: He/she will give water to him/her.",
+      "new_words": [
+        {
+          "sam": "he/she (ext. noun, 3rd person, gender-neutral, used referentially as agent; POS: noun; no locative, no agreement)"
+        },
+        {
+          "xun": "he/she (ext. noun, 3rd person, gender-neutral, used referentially as recipient; POS: noun; no locative, no agreement)"
+        },
+        {
+          "xalufa": "water (ext. noun; xa.LU.fa, penultimate stress on the second syllable /lu/; POS: noun)"
+        },
+        {
+          "palin": "give (ext. volitional verb; PA.lin, penultimate stress on first syllable; POS: verb; alignment class: volitional)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The third-person forms /sam/ and /xun/ are extension nouns used referentially as pronoun-like nouns. They are gender-neutral, take no locative marking, and take no agreement. They are glossed 'he/she (ext. noun)'.",
+          "justification": "The specification keeps word classes rigidly separate and assigns nouns locative and alignment-clitic behaviour. Stating that these referential nouns take no locative and no agreement makes their behaviour explicit and documents the functional overlap as an extension."
+        },
+        {
+          "rule": "The recipient is marked by the existing particle /ɡa/, postposed to the recipient noun, with no new recipient particle introduced. Word order is AGT – AGENT – RECIPIENT – ɡa – OBJECT – VERB – PARTICLES.",
+          "justification": "Reusing the existing /ɡa/ avoids a new function item with a non-conforming fricative onset and keeps the lexicon consistent. Postposition after the recipient preserves SOV order."
+        },
+        {
+          "rule": "Proposed extension, ditransitive frame: this construction is not licensed by the original alignment rules and carries (ext.) status as a whole. The clause contains one agent, one recipient, and one object. The recipient phrase precedes the object and is marked by postposed /ɡa/. Within this extension, the recipient takes no alignment marker and the verb is zero-marked for person with no recipient agreement; these properties are stated here as extension conventions, not derived from the subject alignment rule.",
+          "justification": "The specification defines alignment only for subjects of active and stative predicates. Marking the whole frame as an extension makes clear that the recipient and verb behaviour is a new convention rather than a consequence of existing rules."
+        },
+        {
+          "rule": "The volitional agent proclitic /in/ is an existing lexicon entry (agent marker) and attaches phonologically to its host. In the surface form it is written attached to the following noun (insam). In the morphemic line it is separated by a space and glossed 'AGT' without a hyphen or equals sign, following the spacing convention for clitics and particles. The verb /palin/ is classed as volitional in the lexicon and so may take /in/.",
+          "justification": "Writing the proclitic attached to its host matches the specification's description of /in/ as a proclitic. Glossing it with a space and without '=' follows the stated glossing convention and avoids duplicating the existing lexical entry for /in/."
+        }
+      ],
+      "english_sentence": "She will give him water.",
+      "sentence_index": 3
+    },
+    {
+      "conlang_sentence": "ʃulaf in tirsi ʃukun xal druʃa ta",
+      "gloss": "Surface: ʃulaf in tirsi ʃukun xal druʃa ta\nSegmented: ʃulaf in tirsi ʃukun xal druʃa ta\nGloss: yesterday(ext.) AGT child(ext.) house(ext.) to(ext.) walk(ext.) 3Ø PST",
+      "new_words": [
+        {
+          "tirsi": "child (ext., noun, shape CVC.CV, syllabified tir.si)"
+        },
+        {
+          "ʃukun": "house (ext., noun, shape CVCVC)"
+        },
+        {
+          "druʃa": "walk (ext., verb, volitional motion, shape CCVCV, monomorphemic root; zero-marked 3rd-person agreement)"
+        },
+        {
+          "ʃulaf": "yesterday (ext., time adverbial, shape CVCVC)"
+        },
+        {
+          "xal": "to (ext., allative particle, post-nominal, shape CVC; gloss label provisional)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The allative 'to' is expressed by the free particle /xal/ (ext.), placed after the full nominal it marks and glossed to(ext.). The gloss label is a provisional proposal and is not part of the fixed abbreviation list.",
+          "justification": "The attested locative suffix /-Vs/ marks 'in/at' and cannot express directional 'to', so a new directional particle is required. Post-nominal placement matches the attested adpositional particle pattern (e.g., /ɡa/). A descriptive English label avoids altering the fixed abbreviation list."
+        },
+        {
+          "rule": "Clitics and particles are separated by spaces in the morphemic line and glossed as separate words. Hyphens are reserved for suffixes. The agent clitic /in/ is written and glossed as a separate word (AGT), with no '=' segmentation.",
+          "justification": "The grammar's glossing convention specifies spaces for clitics and particles and hyphens only for suffixes. The verb /druʃa/ is treated as a monomorphemic root, so no suffix boundary is marked."
+        },
+        {
+          "rule": "The time adverbial /ʃulaf/ (ext.) appears clause-initially, before the agent phrase. The verb remains phrase-final, with particles after the verb complex.",
+          "justification": "Clause-initial placement avoids relying on an unattested clause-internal adverbial slot. The adverbial class is flagged as an extension."
+        },
+        {
+          "rule": "The allative phrase 'ʃukun xal' follows the agent phrase and precedes the verb, as a provisional adjunct position for directional phrases in object-less clauses. This placement is flagged as an extension (ext.) and is not a direct continuation of the attested locative pattern.",
+          "justification": "The specification does not cover directional adjunct placement when no object is present. Placing the adjunct between the agent phrase and the verb is the position closest to the attested pattern, and it keeps the verb phrase-final. The choice is explicitly provisional and marked in the gloss."
+        }
+      ],
+      "english_sentence": "This child walked to that house yesterday.",
+      "sentence_index": 4
+    },
+    {
+      "conlang_sentence": "na faxiʃuf tis",
+      "gloss": "na faxiʃ-uf tis\nSTAT be.hungry-2SG.EXP(ext.) Q(ext.)\n'Are you hungry?'",
+      "new_words": [
+        {
+          "faxiʃ": "be hungry (stative predicate; replaces 'fexiʃ', which contains /e/, a vowel outside the phoneme inventory; 'fexiʃ' is removed from the lexicon)"
+        },
+        {
+          "-uf": "second-person experiencer suffix on stative predicates (ext.; reuses the phonological shape of the 2SG suffix /-Vf/ with the vowel /u/)"
+        },
+        {
+          "tis": "polar question particle (ext.)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "(ext.) Experiencer marking on stative predicates: a second-person experiencer is marked by the suffix /-uf/ attached to the stative predicate. This extends the first-person experiencer agreement on stative predicates to second person. The suffix is distinct from the agent-index suffix /-Vf/ and does not mark agents. A polar question on a stative predicate is formed by /na/ on the predicate followed by the sentence-final particle /tis/ (ext.).",
+          "justification": "The specification allows /na/ on stative subjects and licenses agreement on stative predicates for first-person experiencers only, while the 2SG suffix is an agent index. The second-person reading therefore requires an explicit, flagged extension rather than an unexpressed addressee. Marking the experiencer overtly makes the gloss match the 'you' reading. The suffix /-uf/ keeps all vowels within /i, u, a, aː/ and uses the attested coda /f/. The predicate 'faxiʃ' keeps all vowels within the inventory, and 'fexiʃ' is removed to keep the lexicon consistent."
+        }
+      ],
+      "english_sentence": "Are you hungry?",
+      "sentence_index": 5
+    },
+    {
+      "conlang_sentence": "ʁamirbwisi ma ʃu ʒumar ʁu",
+      "gloss": "ʁamir-bwisi (red-bird (ext.)) ma (1SG.FREE (ext.)) ʃu (RCP (ext.)) ʒumar (give (ext.)) ʁu (IMP (ext.))\nred-bird (ext.) 1SG.FREE (ext.) RCP (ext.) give (ext.) IMP (ext.)\nFree translation: 'Give me a red bird!'",
+      "new_words": [
+        {
+          "ʁamirbwisi": "red bird (compound noun, ext.); lexicalized compound of the stative root ʁamir 'be red' and the noun bwisi 'bird', treated as a single noun so that no nominalized verb precedes a noun"
+        },
+        {
+          "ma": "1SG free pronoun (ext.); proposed free pronoun, unmarked for case, used only when the first person is a non-agent that verbal suffixes cannot index"
+        },
+        {
+          "ʃu": "recipient particle, RCP (ext.); proposed free postnominal particle marking the recipient phrase in ditransitive clauses; not a case clitic and does not interact with /in/ or /na/"
+        },
+        {
+          "ʒumar": "give, ditransitive verb root (ext.); agent omitted in the imperative"
+        },
+        {
+          "ʁu": "imperative particle, IMP (ext.); proposed postverbal marker, not attested in the spec"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Modifiers of this type are expressed by compounding the modifier root with the head noun, so the stative root ʁamir combines with bwisi to form the single noun ʁamirbwisi 'red bird'. No nominalized verb precedes a noun in this construction, so the relative-clause criterion is not triggered.",
+          "justification": "This avoids the conflict between the modifier analysis and the spec's relative-clause criterion by keeping the construction as a lexical noun. The compound is flagged as an extension because the spec does not define compounding."
+        },
+        {
+          "rule": "The free first-person singular pronoun /ma/ (ext.) belongs to a proposed free-pronoun class. It is unmarked for case and is used only when the first person is a non-agent, such as a recipient, that agent-only verbal indexing cannot cover.",
+          "justification": "Verbal indexing is restricted to agents, so a first-person recipient needs a free form. The class is flagged as new because the spec does not define free pronouns."
+        },
+        {
+          "rule": "The free postnominal particle /ʃu/ (RCP, ext.) marks the recipient phrase in ditransitive clauses. It is not a case clitic and is separate from the /in/ and /na/ alignment clitics. The recipient is otherwise unmarked.",
+          "justification": "The spec has no recipient marker. Stating its relation to /in/ and /na/ keeps the particle within the attested framework and limits its scope to ditransitive recipients."
+        },
+        {
+          "rule": "In ditransitive clauses, the theme and recipient phrases both precede the verb, consistent with the spec's object-before-verb order.",
+          "justification": "Placing both objects before the verb keeps the clause within the attested SOV pattern."
+        },
+        {
+          "rule": "Imperatives take the bare verb followed by /ʁu/ (IMP, ext.), with the agent omitted and no agreement suffix. The ditransitive imperative frame is a proposed extension, since the spec labels /ʁu/ as an extension and defines no ditransitive class. The volitional marking /in/ is not used here, and no claim is made that it is required in imperatives.",
+          "justification": "Flagging the frame as proposed keeps the documentation consistent with the spec's labelling and avoids asserting an unattested volitional requirement."
+        }
+      ],
+      "english_sentence": "Give me the red bird!",
+      "sentence_index": 6
+    },
+    {
+      "conlang_sentence": "in ʒulu xuli, in trilin xuli",
+      "gloss": "in ʒulu xuli, in trilin xuli\nin= ʒulu xuli, in= trilin xuli\nAGT woman talk (ext.), AGT man talk (ext.)",
+      "new_words": [
+        {
+          "ʒulu": "woman (noun, proposed, unverified; penultimate stress; pending lexicon entry)"
+        },
+        {
+          "trilin": "man (noun, proposed, unverified; penultimate stress; pending lexicon entry)"
+        },
+        {
+          "xuli": "talk (verb root, provisional volitional class, unverified; unrecorded coinage; class to be confirmed by imperative and 'deliberately' tests before lexicon entry is finalized)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The two subjects are rendered as two juxtaposed clauses, each with its own agent clitic /in/, separated by a comma. No coordinating conjunction is used.",
+          "justification": "The specification has no coordinating conjunction, and /lu/ 'or' and /ɡa/ 'with' do not express 'and'. Juxtaposition avoids the unverified coordination extension. The sentence therefore states two separate actions of talking rather than one joint action, which is a deliberate trade-off until a coordination strategy is confirmed."
+        },
+        {
+          "rule": "(ext., provisional, unverified) 'xuli' 'talk' is provisionally classed as volitional, so its subject takes the agent clitic /in/. If the imperative and 'deliberately' tests fail, the clitic and class must be revised.",
+          "justification": "/in/ is attested as an agent marker for single agent dependents. Applying it to 'xuli' depends on the verb's unverified volitional class, so this is flagged as an extension."
+        },
+        {
+          "rule": "(ext., inferred) Definiteness is unmarked, so English noun phrases are rendered as bare nouns with no article. Tense is not marked, so the bare verb root carries no TAM particle.",
+          "justification": "The specification gives no article and no present-tense marker, but gives /ta/ (past) and /mu/ (irrealis) as free particles. Treating the unmarked form as default is an inference from that pattern, not an attested rule."
+        }
+      ],
+      "english_sentence": "The woman and the man are talking.",
+      "sentence_index": 7
+    },
+    {
+      "conlang_sentence": "na talu xumaf sumil ʃiral mis",
+      "gloss": "na talu xumaf sumil ʃiral mis\nSTAT (ext.) person (ext.) three (ext.) cat (ext.) see (ext.) NEG (ext.)",
+      "new_words": [
+        {
+          "na": "STAT particle (documented; used here with a perception predicate, ext.)"
+        },
+        {
+          "talu": "person (ext.; noun, stem with final vowel u, back harmony class; proposed, not in documented lexicon; provisional)"
+        },
+        {
+          "xumaf": "three (ext.; unratified numeral; uninflected prenominal modifier; provisional, pending numeral class ratification)"
+        },
+        {
+          "sumil": "cat (ext.; noun, stem with final vowel il, front harmony class; proposed, not in documented lexicon; provisional)"
+        },
+        {
+          "ʃiral": "see (ext.; stative-class verb used as a bare stem for non-volitional perception; provisional, pending ratification of the perception extension)"
+        },
+        {
+          "mis": "negation (ext.; post-verbal particle; provisional, pending ratification)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The whole sentence is provisional. Every extension item, including the STAT particle na in its perception use, the noun talu, the numeral xumaf, the noun sumil, the verb ʃiral, and the particle mis, is glossed with (ext.) and is not valid under the current specification until the flagged items are ratified.",
+          "justification": "The specification requires every extension item to carry (ext.) in the gloss line, and the gloss now flags each one, including na, which was previously unflagged."
+        },
+        {
+          "rule": "The perception verb ʃiral is treated as a stative-class predicate, extended to cover non-volitional perception. The experiencer is marked by the STAT particle na and the stimulus noun phrase follows. Noun phrases carry no case or agreement and are marked only by position. The construction is flagged as an extension because the documented stative definition covers states, sensations, and properties only.",
+          "justification": "The classification is stated as an explicit extension of the documented stative class rather than presented as a core rule. Non-volitionality is supported by the fact that ʃiral is not licensed in imperatives or with 'deliberately'."
+        },
+        {
+          "rule": "Numerals are a proposed (ext.) class of uninflected prenominal modifiers that directly precede the noun they quantify. Here xumaf modifies sumil, giving the stimulus phrase xumaf sumil ('three cats'). The experiencer talu is not modified by the numeral. Nouns are assumed to carry no number marking. Both the numeral class and the no-number-marking assumption are pending ratification and are tied together: the no-number-marking assumption is needed only because the numeral proposal is used to express plurality.",
+          "justification": "Placing the numeral immediately before its head noun satisfies the proposed prenominal rule. Stating the dependency explicitly lets the specification accept or reject the numeral class and the number-marking assumption as one unit."
+        },
+        {
+          "rule": "Negation is expressed by the post-verbal particle mis, which follows the verb and precedes any TAM particles. Present tense is unmarked.",
+          "justification": "This follows the fixed particle order V – (NEG) – (TAM) – (Q/REP/IMP). The (ext.) flag marks mis as an extension item rather than a documented core particle."
+        }
+      ],
+      "english_sentence": "I do not see three cats.",
+      "sentence_index": 8
+    },
+    {
+      "conlang_sentence": "na=xaldif kaɣil",
+      "gloss": "na=xaldif kaɣil\nSTAT=xaldif kaɣil\nSTAT=mountain be.dark\n'The mountain is dark.'",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "(Existing rule, applied) The stative subject marker na is a proclitic on the subject noun, and the stative root is the clause-final predicate. Stative roots are predicated directly with no copula or existential predicate.",
+          "justification": "The existential predicate miril and the existential use of na are removed. They introduced a new predicate class and a new function for na that conflicted with the specification and created parsing ambiguity. The stative construction uses only attested elements, so no new class, lexicon entry, or abbreviation is needed. The translation becomes a predicative stative clause, which keeps the original content about the dark mountain."
+        }
+      ],
+      "english_sentence": "There is a black mountain.",
+      "sentence_index": 9
+    },
+    {
+      "conlang_sentence": "in kwapil ɡaːrun-us pelu ta",
+      "gloss": "in kwa.pil ɡaːrun-us pe.lu-Ø ta\nAGT child(ext.) garden-LOC play(ext.)-3SG.AGT PST",
+      "new_words": [
+        {
+          "kwapil": "child (noun, extended; stem kwapil-; locative kwapil-is by front vowel harmony with final /i/)"
+        },
+        {
+          "pelu": "to play (volitional verb, extended; stem pelu-; zero-marked third-person agent index; compatible with the imperative particle ʁu in the form 'pelu ʁu' (play!))"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The agent marker /in/ is a proclitic attached to the following noun phrase, here the bare noun 'kwapil'. The locative suffix /-us/ attaches to 'ɡaːrun' and takes the back-vowel form because the root's final vowel is /u/. The clause order is AGT NP, LOC NP, verb, then the past particle 'ta'. The verb 'pelu' carries the zero-marked third-person agent index, shown as -Ø in the morphemic line, and takes no number marking.",
+          "justification": "The locative suffix alternates with the root's final vowel: ɡaːrun ends in /u/, so it takes /-us/, while kwapil ends in /i/, so its locative is kwapil-is. The long /aː/ in the non-final syllable does not affect the choice. The clause order and past particle are taken from the specification's own examples, and the sentence uses only bare noun phrases, so no rule for modified noun phrases is needed. The explicit -Ø notation makes the zero-marked agent index visible in the morphemic breakdown, matching the new-words entry."
+        },
+        {
+          "rule": "'kwapil' (child) and 'pelu' (to play) are proposed lexical extensions, marked '(ext.)' in the gloss and recorded with their parts of speech, stems and locative forms. 'pelu' replaces the earlier form 'klamu' to avoid near-homophony with the attested noun 'klaːmu' (lake), which differs only in vowel length. 'pelu' is classed as volitional because it is compatible with the imperative particle /ʁu/ in 'pelu ʁu' (play!) and with purposive adverbs, as the specification's volitional marking allows.",
+          "justification": "Distinct roots prevent confusion with attested vocabulary. Both items fit the (C1)(C2)V(C3) syllable template: 'kwapil' is kwa.pil with the obstruent-plus-approximant onset kw and coda l, and 'pelu' is pe.lu with simple CV syllables. The '(ext.)' marker separates proposed items from the specification's lexicon. The volitional classification rests on compatibility with the imperative particle ʁu and purposive adverbs. The specification's unmarked imperative (the bare verb) is left unchanged, so this classification does not restrict bare imperatives."
+        }
+      ],
+      "english_sentence": "Two children played in the garden.",
+      "sentence_index": 10
+    }
+  ],
+  "progress": {
+    "completed": 10,
+    "total": 10
+  }
+}

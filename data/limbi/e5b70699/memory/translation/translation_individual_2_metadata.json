@@ -1,0 +1,450 @@
+{
+  "input_sentence": "Where is my book?",
+  "lexicon_available": true,
+  "sentence_index": 2,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The first-person free pronoun /ni/ is an invented extension. The spec defines no free pronoun system, and first-person reference is handled by the agreement suffix /-Vm/ or pro-drop. Introducing a new pronoun class goes beyond what the spec licenses, even though it is marked (ext.).",
+          "type": "grammatical_violation",
+          "correction": "Either express 'my' without a new pronoun (e.g., by reformulating with an existing construction), or justify /ni/ more explicitly as an extension that fits the rule that word classes are rigidly separated. Its classification as a possessor-like noun-class item should also be stated.",
+          "priority": 2
+        },
+        {
+          "issue": "The question word /fi/ is placed clause-finally, but the spec's particle template (V – NEG – TAM – Q/REP/IMP) does not list a wh-word slot. The rule therefore relies on an unstated placement rule and is not integrated with the existing particle order.",
+          "type": "grammatical_violation",
+          "correction": "State explicitly how /fi/ fits the clause order, for example as a post-verbal particle outside the fixed template, and note that it is not part of the Q/REP/IMP slot.",
+          "priority": 2
+        },
+        {
+          "issue": "The stative marker /na/ is written as a separate word before the possessor-possessum phrase, so the scope of the marker over 'ni bruna' is not clearly defined. The spec describes /na/ as a proclitic, and the gloss does not show whether it attaches to the whole noun phrase or only to the first word.",
+          "type": "glossing_error",
+          "correction": "Clarify in the gloss and rules that /na/ marks the whole subject noun phrase 'ni bruna', consistent with the spec's treatment of clitic alignment markers.",
+          "priority": 3
+        },
+        {
+          "issue": "The new location-predicate extension /satu/ is introduced even though the spec already provides a locative suffix /-Vs/ and the language has no copula. The translation does not justify why a new stative verb is preferable to a locative-based construction, and the stative class is extended to a non-property meaning.",
+          "type": "semantic_error",
+          "correction": "Justify the choice of a new stative verb over existing locative morphology, or reconsider the construction so it uses the existing locative system.",
+          "priority": 3
+        },
+        {
+          "issue": "The stress of the new words is not indicated, and 'satu' and 'bruna' are not checked against the stress rule (stress on the penult, so BRU.na and SA.tu). The new_words entries also do not show their syllabification explicitly.",
+          "type": "phonological_violation",
+          "correction": "Mark the penultimate stress for 'bruna' (BRU.na) and 'satu' (sa.TU), and give syllabification in the new_words entries.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line has five items (STAT, 1SG, POSS, book, where) for four conlang words (na, nim, bruna, fi). POSS has no corresponding form, since possession is marked only by juxtaposition.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'STAT 1SG book where' and mark possession by juxtaposition in the notes, or align the gloss so each word receives exactly one gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The new free pronoun /nim/ is a proposed extension, but it is not marked '(ext.)' in the gloss line, and the new_words entry does not flag it as an extension. The specification requires this for every example using an extension item.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss as '1SG (ext.)' and flag /nim/ as an extension item in the new_words entry and lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule allows a predicate-less locative question in which the stative marker /na/ attaches to the located NP. The specification does not license predicate-less clauses, and the justification cites stative predicates allowing bare structures even though this clause has no predicate at all. Extending /na/ to a nominal subject with no stative predicate goes beyond the given rules.",
+              "type": "grammatical_violation",
+              "correction": "Either introduce an explicit locative predicate (e.g., an overt stative or locative verb, with /na/ marking the stative subject as the spec requires), or justify the zero-predicate construction within the spec and mark it clearly as an extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The content word /bruna/ ('book') is used but is not entered in the lexicon. It is listed only under new_words, so the lexicon is incomplete.",
+              "type": "lexical_error",
+              "correction": "Add a lexicon entry for /bruna/ (noun, book, final /a/, locative /bruna-as/, onset cluster /br/, marked as a translation proposed).",
+              "priority": 3
+            },
+            {
+              "issue": "The lexicon entry for /fi/ says it occurs in content questions, but the translation's new rule states that the interrogative is required to end the clause as a predicate-less constituent. The rule for /fi/ and its clause-final placement is only loosely connected to the existing particle ordering.",
+              "type": "consistency_error",
+              "correction": "Specify how /fi/ fits the particle-final order (V – NEG – TAM – Q/REP/IMP) and whether it is a question particle or a wh-word in the lexicon, and keep the entry consistent with the new rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1638,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The glossing omits the required morphemic segmentation line. The convention requires three lines (surface form, morphemic segmentation, gloss), but only a single gloss line is given.",
+              "type": "glossing_error",
+              "correction": "Add a segmentation line, e.g., 'na nim bruna sa fi' / 'na nim bruna sa fi' with clitics and particles spaced, followed by the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The possessive juxtaposition 'nim bruna' is glossed without POSS, even though POSS is a defined gloss abbreviation for possession by juxtaposition. The justification explicitly declines to use it.",
+              "type": "glossing_error",
+              "correction": "Gloss the phrase as '1SG POSS book' so that the possessive relation is explicit, consistent with the glossing conventions.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses non-standard notation '1SG(ext.)' and 'be.located(ext.)' rather than the defined conventions, and 'bruna' (a new extension-status noun) is not marked '(ext.)' in the gloss line as the convention requires for every example using an extension item.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss consistently: '1SG (ext.)', 'book (ext.)', 'be.located (ext.)', and state the status of 'fi' (lexicon item, translation proposed) as appropriate.",
+              "priority": 2
+            },
+            {
+              "issue": "The new wh-question rule asserts a 'particle-final order of the clause' and that 'fi' sits at the end of the clause. The specification places particles after the verb in the order V–(NEG)–(TAM)–(Q/REP/IMP) and does not define any clause-final wh-position. The justification thus overstates what the grammar supports.",
+              "type": "grammatical_violation",
+              "correction": "Restate the rule as an extension that places the wh-word after the predicate, flag it explicitly as a proposed extension, and drop the claim that it follows from the existing particle-final order.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'sa' is introduced as a stative locative predicate without a word class in the lexicon. Its status as a stative verb (which should take /na/ and cannot take agreement) is asserted but not recorded in the lexicon or word-class table.",
+              "type": "lexical_error",
+              "correction": "Add 'sa' to the lexicon as a stative verb (be located at), with notes on its extension status and stative subject marking, and ensure the word class is consistent with the rigid class separation rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The free pronoun 'nim' and the noun 'bruna' are new items not present in the lexicon or pronoun paradigm of the specification. The pronoun system is not defined, so 'nim' as a 1SG free pronoun is an unsupported addition even though it is flagged as an extension.",
+              "type": "lexical_error",
+              "correction": "Add 'nim' and 'bruna' to the lexicon with full entries (word class, shape, final-vowel/harmony notes, extension flag) and state how the free pronoun system relates to the existing agreement-only pronominal system.",
+              "priority": 3
+            },
+            {
+              "issue": "The source sentence for the translation is not provided, so the semantic accuracy of 'na nim bruna sa fi' (presumably 'Where is my book?') cannot be verified against an intended meaning.",
+              "type": "semantic_error",
+              "correction": "Provide the source text and confirm that the translation conveys its meaning; if the intended meaning is 'Where is my book?', the translation is plausible but should be stated explicitly.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1816,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line does not mark extension items with \"(ext.)\" as the specification requires. It uses \".EXT\" suffixes instead (1SG.EXT, book.EXT, be.located.EXT, where.EXT), and the example as a whole carries no \"(ext.)\" tag.",
+              "type": "glossing_error",
+              "correction": "Mark every extension item with \"(ext.)\" in the gloss line, e.g. \"STAT | 1SG (ext.) POSS book (ext.) | be.located (ext.) | where (ext.)\", and apply the same convention to the new_words entries.",
+              "priority": 2
+            },
+            {
+              "issue": "The word /fi/ is presented as a new extension item, but the lexicon already lists it as an existing peripheral function item (\"where (interrogative)\", occurring clause-finally in content questions). The translation's classification is inconsistent with the lexicon.",
+              "type": "consistency_error",
+              "correction": "Either cite the existing lexicon entry for /fi/ and drop it from new_words, or mark it as an existing item and state that its clause-final use is the attested pattern rather than a new extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words /nim/, /bruna/, and /sa/ are not added to the lexicon, and no \"(ext.)\" status is recorded there. The lexicon entries for these items are therefore missing.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for nim (1SG free pronoun, ext.), bruna (book, noun, ext.), and sa (be located at, stative verb, ext.), with their (ext.) status and final-vowel harmony notes where relevant.",
+              "priority": 3
+            },
+            {
+              "issue": "The monosyllabic content verb /sa/ conflicts with the stated word-shape tendencies. Monosyllabic content words are uncommon, and the justification given (\"takes stative subject marker and no agreement\") does not explain why a CV stative verb is used rather than a disyllabic form.",
+              "type": "lexical_error",
+              "correction": "Either justify the monosyllabic shape explicitly as an extension choice or propose a disyllabic stative form consistent with the typical content-word shape.",
+              "priority": 3
+            },
+            {
+              "issue": "The clause-final placement of the wh-word /fi/ after the stative verb departs from the specified SOV/particle architecture. The translation acknowledges this as a proposed extension, but the rule creates a new clause-final wh-position with no supporting pattern in the existing grammar.",
+              "type": "grammatical_violation",
+              "correction": "Mark the wh-word placement explicitly as an unresolved extension in the lexicon and grammar summary, or align it with the existing particle order (V – NEG – TAM – Q) if a question particle is intended.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2145,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The item /fi/ 'where' is glossed without the '(ext.)' marker, even though the lexicon lists it as a proposed translation not given in the source. The gloss line therefore breaks the rule that every example using an extension item carries '(ext.)'.",
+              "type": "glossing_error",
+              "correction": "Mark 'where' as 'where (ext.)' in the gloss line, consistent with the other proposed items.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the question rule calls /fi/ an 'existing peripheral interrogative item' and says its placement is 'not a new extension'. The lexicon and specification do not attest /fi/ in the original material; the lexicon entry says the translation is proposed. This is an internal contradiction.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that /fi/ is existing and attested. Describe it as a proposed extension item, and mark the question rule as an extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word /bruna/ is described as having a 'CCV shape', but it is disyllabic CCVCV (bru.na). The description is inaccurate.",
+              "type": "glossing_error",
+              "correction": "Describe /bruna/ as a disyllabic CCV.CV noun with onset cluster /br/ and final /a/.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words /nim/, /bruna/, and /satu/ and the new item /fi/ are not added to the lexicon, though the lexicon is the reference for item status and harmony behaviour. /bruna/ and /satu/ also lack locative/harmony information that the lexicon normally records for nouns and verbs.",
+              "type": "consistency_error",
+              "correction": "Add entries for /nim/, /bruna/, /satu/, and /fi/ to the lexicon, with class, gloss, '(ext.)' status, and harmony or locative forms where applicable (e.g., /bruna/ → /bruna-as/ or /bruna-us/ depending on final vowel, which is /a/ so /bruna-as/).",
+              "priority": 3
+            },
+            {
+              "issue": "The rule restricting /nim/ to possessor position is an unmotivated addition. The specification's pronominal system is agreement-based, and a free pronoun in a single possessor slot is not justified against it, though it is labelled as an extension.",
+              "type": "grammatical_violation",
+              "correction": "Either justify /nim/ as a free pronoun extension with its distribution explained relative to the agreement system, or express the possessor as a noun phrase in line with the specified juxtaposition pattern.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2144,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new free pronoun /nim/ is justified as needed because 'no agreement host is available', but the spec's possession rule is simple juxtaposition with no possessum agreement. The stated justification for a restricted free-pronoun slot is therefore an invented mechanism that does not follow from the existing system.",
+              "type": "grammatical_violation",
+              "correction": "Either justify /nim/ as a plain extension of the possessor slot without the 'no agreement host' reasoning, or use a different strategy (e.g., a possessor-noun construction consistent with the existing juxtaposition rule) and revise the justification accordingly.",
+              "priority": 2
+            },
+            {
+              "issue": "The interrogative /fi/ is placed after the verb, but the spec's particle order (V – NEG – TAM – Q/REP/IMP) does not list a locative question word. The new rule says /fi/ is 'clause-final' without stating how it relates to the fixed particle slots, leaving the placement underspecified.",
+              "type": "grammatical_violation",
+              "correction": "State explicitly where /fi/ falls in the particle order (e.g., in the Q slot alongside /tis/) or explain that it is a content-question word outside the particle sequence.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words nim, bruna, satu, and fi are not added to the lexicon, so the proposal is not internally tied to the existing lexicon records. Only fi is listed, and that entry is a 'particle' lacking the (ext.) marking for the new question use, while the other three are missing entirely.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for nim (1SG pronoun, ext.), bruna (book, noun, ext.), and satu (be located at, stative verb, ext.), and update fi to note its use in locative content questions with (ext.) status.",
+              "priority": 3
+            },
+            {
+              "issue": "The 'be located at' predicate is classed as stative and takes /na/, but the spec's stative class is described as states, sensations, and properties the subject does not control. Location is only loosely covered by this, and the translation does not justify why location falls in the stative class.",
+              "type": "semantic_error",
+              "correction": "Add a brief justification that location predicates are treated as states (non-volitional) in this language, or reconsider the classification against the volitionality test given in the grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2425,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The interrogative 'fi' already exists in the lexicon with the same meaning and function, but the output presents it as a newly proposed word.",
+              "type": "consistency_error",
+              "correction": "Cite the existing lexicon entry for 'fi' instead of re-proposing it as new, or note that the entry is being reused unchanged.",
+              "priority": 3
+            },
+            {
+              "issue": "The lexicon lists 'fi' as a peripheral item with 'Translation proposed', but the output glosses it as '(Q, ext.)'. The extension marking is inconsistent with the lexicon's treatment of the item and with the Q-slot particle system, where Q is otherwise a polar question marker (/tis/).",
+              "type": "glossing_error",
+              "correction": "Gloss 'fi' as a wh-interrogative in the Q slot without '(ext.)' if it is treated as an existing item, or state explicitly that it is a new extension and update the lexicon accordingly.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that the Q slot follows the verb and precedes Q/REP/IMP is applied to a wh-word, while the spec defines the Q slot for polar questions. The output does not explain how the polar 'tis' and the wh-word 'fi' coexist in the same slot.",
+              "type": "grammatical_violation",
+              "correction": "Clarify that the Q slot is shared by polar and content question markers, or specify that content questions use a distinct slot.",
+              "priority": 2
+            },
+            {
+              "issue": "The stative class is defined in the spec as states, sensations, and properties. Location predicates are added to it by a new rule, which extends the class without a clear basis in the spec.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the extension of the stative class to location predicates within the spec's volitionality test, or classify 'satu' with a separate status and mark it as an extension.",
+              "priority": 3
+            },
+            {
+              "issue": "The free pronoun 'nim' is introduced as a possessor, but the spec has no free pronoun paradigm and describes possession only by juxtaposition of nouns. The output does not show how 'nim' would relate to the 1SG agreement suffix in other constructions.",
+              "type": "consistency_error",
+              "correction": "Add a note on the relation between the free pronoun 'nim' and the 1SG suffix /-Vm/, or limit its use to possessor position as an explicit extension.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2873,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line omits the required '(ext.)' marker for the extension items 'nim' and 'bruna', although the specification requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss line as 'Gloss: STAT | 1SG.POSS (ext.) book (ext.) | be.located.at (stative, ext.) | where (Q)', or equivalent, so that every extension item is flagged in the gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss '1SG.POSS' combines a person label with POSS, but POSS in the specification is the juxtaposition possession marker and is not a person-number suffix. The free pronoun 'nim' is also a new free form, so the gloss implies a fused possessive category that the grammar does not define.",
+              "type": "glossing_error",
+              "correction": "Gloss 'nim' as '1SG' (free pronoun, ext.) and gloss the juxtaposition as 'POSS' separately, e.g. '1SG (ext.) POSS book (ext.)'.",
+              "priority": 3
+            },
+            {
+              "issue": "The proposed free first-person pronoun 'nim' introduces a new pronoun class. The specification defines no free pronouns and states that word classes are rigidly separated by morphology, so the new form is only partly justified by the rule given.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid the free pronoun and express the possessor through a noun or a bound form, or state explicitly that the free pronoun is a new class and check its consistency with the rigid word-class separation.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule places both content wh-words and the polar marker /tis/ in the Q slot and declares them mutually exclusive. The specification places /tis/ and the other particles in the Q/REP/IMP slot but says nothing about wh-words occupying that slot, so the exclusivity constraint is an invented rule presented as if it resolved an existing conflict.",
+              "type": "consistency_error",
+              "correction": "Mark the mutual-exclusivity rule and the placement of wh-words in the Q slot explicitly as a new extension, rather than as a resolution of a conflict in the existing grammar.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words 'bruna' and 'satu' are listed as extensions in the translation output, but the lexicon entries for the other proposed nouns and verbs are labeled 'Translation proposed; not given in source' rather than '(ext.)'. The labelling of extension status is therefore inconsistent across the output and the lexicon.",
+              "type": "consistency_error",
+              "correction": "Use one consistent convention for proposed items, marking them as '(ext.)' in both the new-word list and the lexicon, or explain the difference between proposed lexical items and grammatical extensions.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3168,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The possessed noun 'brunam' takes the 1SG agreement suffix /-Vm/. The spec says nouns never take agreement, verbs alone carry agreement suffixes, and possession is marked only by juxtaposition with no possessive morphology.",
+              "type": "grammatical_violation",
+              "correction": "Express 'my book' by juxtaposition with a free first-person possessor (e.g., a possessor noun or pronoun in the POSS order, 'possessor possessum'), or use an existing construction. Remove the -Vm suffix from the noun 'bruna'.",
+              "priority": 1
+            },
+            {
+              "issue": "The new rule that attaches the verbal agreement suffix /-Vm/ to nouns to mark possession contradicts the spec's rigid word-class separation and its statement that the possessive is juxtaposition-based. The justification (avoiding a new free pronoun class) does not address the noun/verb morphological boundary, which the rule breaks.",
+              "type": "grammatical_violation",
+              "correction": "Delete the rule. Possession by the first person must follow the spec's juxtaposition strategy, or the translation must introduce a clearly labeled extension that does not borrow a verbal agreement suffix.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss labels the suffix on 'brunam' as '1SG (bound, /-Vm/)', which presents a verbal agreement suffix as a possessive on a noun. This misrepresents the morphology and contradicts the lexicon entry for -Vm as '1SG agreement (agent)'.",
+              "type": "glossing_error",
+              "correction": "Remove the 1SG gloss on the noun, and gloss the possessive relation as POSS with a separate possessor word, consistent with the spec's possession convention.",
+              "priority": 1
+            },
+            {
+              "issue": "The interrogative 'fi' is glossed as 'Q' in the gloss line, while the lexicon defines it as 'where (interrogative)'. 'Q' is the spec's abbreviation for the polar question particle /tis/, so the gloss is inconsistent.",
+              "type": "glossing_error",
+              "correction": "Gloss 'fi' as WHERE (interrogative) in the gloss line, not as Q.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule states that 'fi' occupies 'the Q position of the existing particle order', but the spec's particle order lists only Q/REP/IMP with polar /tis/ as the Q particle. The placement of the content-question word 'fi' is not defined by the existing particle order as claimed.",
+              "type": "grammatical_violation",
+              "correction": "Describe the placement of 'fi' as clause-final according to the lexicon note, and state explicitly that it is a content-question word distinct from the polar Q particle /tis/ in the spec's order.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2395,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line omits the required '(ext.)' tag for the extension items 'bruna' and 'ni', even though the spec requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss for 'bruna' as 'book (noun, ext.)' and for 'ni' as '1SG (ext.)' or '1SG.POSS (ext.)' so that all extension items are tagged consistently.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses '1SG.POSS', which is not in the spec's abbreviation list. The spec glosses possession as 'POSS' by juxtaposition, with no person-specific possessive morphology.",
+              "type": "glossing_error",
+              "correction": "Gloss the possessor as '1SG' (free form) and the juxtaposition as 'POSS', e.g., 'my' = '1SG POSS', or add the new abbreviation to the list with explicit extension status.",
+              "priority": 3
+            },
+            {
+              "issue": "The free first-person pronoun /ni/ is introduced as a new possessor form. The spec describes possession only by juxtaposition with no possessive clitic and gives no free pronoun system. The rule is presented without an '(ext.)' marker, so it is not flagged as an extension.",
+              "type": "grammatical_violation",
+              "correction": "Label the /ni/ possessor and its rule explicitly as a proposed extension, justify it against the spec's possession strategy, or express possession with an existing item.",
+              "priority": 2
+            },
+            {
+              "issue": "New lexical items 'satu' and 'ni' (and the extension 'bruna') are not added to the lexicon, even though the lexicon documents other proposed items with translation notes and status.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'bruna', 'satu', and 'ni' to the lexicon with pos, notes, and extension status, consistent with the existing format.",
+              "priority": 3
+            },
+            {
+              "issue": "No free English translation of the sentence is given, so the intended meaning ('Where is my book?') is only implicit in the glosses and rules.",
+              "type": "semantic_error",
+              "correction": "Provide an explicit free translation, e.g., 'Where is my book?', in the output.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2481,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The first-person free pronoun /ni/ is an invented extension. The spec defines no free pronoun system, and first-person reference is handled by the agreement suffix /-Vm/ or pro-drop. Introducing a new pronoun class goes beyond what the spec licenses, even though it is marked (ext.).",
+              "type": "grammatical_violation",
+              "correction": "Either express 'my' without a new pronoun (e.g., by reformulating with an existing construction), or justify /ni/ more explicitly as an extension that fits the rule that word classes are rigidly separated. Its classification as a possessor-like noun-class item should also be stated.",
+              "priority": 2
+            },
+            {
+              "issue": "The question word /fi/ is placed clause-finally, but the spec's particle template (V – NEG – TAM – Q/REP/IMP) does not list a wh-word slot. The rule therefore relies on an unstated placement rule and is not integrated with the existing particle order.",
+              "type": "grammatical_violation",
+              "correction": "State explicitly how /fi/ fits the clause order, for example as a post-verbal particle outside the fixed template, and note that it is not part of the Q/REP/IMP slot.",
+              "priority": 2
+            },
+            {
+              "issue": "The stative marker /na/ is written as a separate word before the possessor-possessum phrase, so the scope of the marker over 'ni bruna' is not clearly defined. The spec describes /na/ as a proclitic, and the gloss does not show whether it attaches to the whole noun phrase or only to the first word.",
+              "type": "glossing_error",
+              "correction": "Clarify in the gloss and rules that /na/ marks the whole subject noun phrase 'ni bruna', consistent with the spec's treatment of clitic alignment markers.",
+              "priority": 3
+            },
+            {
+              "issue": "The new location-predicate extension /satu/ is introduced even though the spec already provides a locative suffix /-Vs/ and the language has no copula. The translation does not justify why a new stative verb is preferable to a locative-based construction, and the stative class is extended to a non-property meaning.",
+              "type": "semantic_error",
+              "correction": "Justify the choice of a new stative verb over existing locative morphology, or reconsider the construction so it uses the existing locative system.",
+              "priority": 3
+            },
+            {
+              "issue": "The stress of the new words is not indicated, and 'satu' and 'bruna' are not checked against the stress rule (stress on the penult, so BRU.na and SA.tu). The new_words entries also do not show their syllabification explicitly.",
+              "type": "phonological_violation",
+              "correction": "Mark the penultimate stress for 'bruna' (BRU.na) and 'satu' (sa.TU), and give syllabification in the new_words entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2634,
+        "amended": false
+      }
+    ]
+  }
+}

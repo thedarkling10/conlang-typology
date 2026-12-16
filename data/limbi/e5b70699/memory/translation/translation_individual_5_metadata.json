@@ -1,0 +1,426 @@
+{
+  "input_sentence": "Are you hungry?",
+  "lexicon_available": true,
+  "sentence_index": 5,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 4,
+      "issues": [
+        {
+          "issue": "The experiencer suffix /-uf/ violates vowel harmony. The root 'faxiʃ' has final vowel /i/ (in the syllable /xiʃ/), so the harmonizing suffix must take /i/ (-if), not /u/.",
+          "type": "phonological_violation",
+          "correction": "Use the harmonic form 'na faxiʃ-if tis' (or otherwise apply /i/-harmony), and revise the rule and justification so that the suffix vowel agrees with the root's final vowel.",
+          "priority": 1
+        },
+        {
+          "issue": "The specification states that agreement on stative predicates occurs only for first-person experiencers and that the suffix 'does not occur on other stative predicates.' The new second-person experiencer suffix directly contradicts this. The rule is flagged as an extension, but it conflicts with an explicit constraint rather than extending an unspecified area.",
+          "type": "grammatical_violation",
+          "correction": "Express the second-person experiencer without a new stative agreement suffix (e.g., leave the addressee unmarked, as in pro-drop, with 'na faxiʃ tis'), or else explicitly justify the extension against the stated restriction and mark it as a conflict with the spec.",
+          "priority": 2
+        },
+        {
+          "issue": "The proposed polar-question rule places the subject proclitic /na/ on the predicate with no overt subject. The grammar defines /na/ as a proclitic marking the stative subject, not a predicate-level question marker, so the stated rule is inconsistent with the alignment system.",
+          "type": "grammatical_violation",
+          "correction": "Revise the rule so that /na/ marks the stative subject as defined, and explain the dropped addressee through pro-drop, or otherwise restate the polar question construction consistently with the alignment rules.",
+          "priority": 2
+        },
+        {
+          "issue": "The replacement stative 'faxiʃ' is introduced and 'fexiʃ' is removed from the lexicon, but the new entry is not added to the lexicon with its syllabification and stress pattern (fa.XIʃ) or its locative/harmony information.",
+          "type": "consistency_error",
+          "correction": "Add 'faxiʃ' to the lexicon as a stative verb with syllabification /fa.xiʃ/, penultimate stress, and final vowel /i/, and record the removal of 'fexiʃ' consistently.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line omits the required '(ext.)' marker. The question particle /tis/ is an extension item, and the grammar requires '(ext.)' in the gloss line for any example using one.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'STAT 2SG be.hungry Q (ext.)'. Also mark the new pronoun as an extension item in the gloss or new-word entry.",
+              "priority": 2
+            },
+            {
+              "issue": "The new free pronoun /xif/ is not added to the lexicon, and it is not marked as an extension item. The new_words entry is also structured oddly, as a key-value pair inside a list.",
+              "type": "lexical_error",
+              "correction": "Add a lexicon entry for /xif/ with pos 'pronoun' or 'particle', a note that it is a proposed extension (ext.), and a distributional restriction. Use a consistent new_words format.",
+              "priority": 2
+            },
+            {
+              "issue": "The specification defines no free pronoun paradigm and no pronoun word class. The translation introduces a new class without integrating it into the grammar, and it conflicts with the stated principle that word classes are rigidly separated by morphology.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the pronoun as a new function-item class within the existing system, or express the 2SG stative experiencer without an overt pronoun (for example, through context), and document the choice in the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification says /xif/ 'follows the pattern of core function items', but the lexicon classes it as a new, unlisted item and the specification treats core items as very frequent. It also states the pronoun is 'used only in this position', an ad hoc restriction with no basis in the spec.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that /xif/ is a core function item, or classify it as peripheral. Drop the unsupported 'used only in this position' restriction, or state it as a documented rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The spec says /na/ is a proclitic that attaches to nouns, and the justification places it before a pronoun without addressing whether pronouns can host alignment clitics.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state that the alignment proclitic /na/ can attach to pronouns, or reframe the construction, so that the clitic's host restriction is addressed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1073,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new_words entry for /xif/ is malformed. The description ('2SG free pronoun...') is used as the key and the translation ('you (2SG)') as the value, which inverts the expected word/translation/pos structure and does not match the lexicon schema.",
+              "type": "consistency_error",
+              "correction": "Restructure the entry as word, translation, POS, and notes fields, e.g. {\"word\": \"xif\", \"translation\": \"you (2SG)\", \"pos\": \"pronoun (ext.)\", \"notes\": \"Free 2SG pronoun; experiencer of stative predicates.\"}, and add the same kind of entry to the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry for /tis/ has the same inverted key/value structure as /xif/.",
+              "type": "consistency_error",
+              "correction": "Restructure as a lexicon-style entry with word, translation, POS, and notes fields, and add it to the lexicon as an extension item.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation introduces a pronoun word class, but the specification states that word classes are rigidly separated by morphology and lists no pronoun class. The gloss 2SG.PRON and the POS 'pronoun' are therefore unlicensed by the existing grammar.",
+              "type": "grammatical_violation",
+              "correction": "Either treat /xif/ as a function-item particle (consistent with the spec's function-item groups) and gloss it accordingly, or explicitly justify the new pronoun class as an extension and state its morphological separation from nouns and verbs.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule that /na/ 'may attach to this pronoun as its host' is an invented host restriction. The specification defines /na/ only as a proclitic and gives no host restrictions, so the rule is ad hoc and its justification ('resolves the host restriction') rests on a restriction that the spec does not state.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim of a host restriction. State that /na/ is a proclitic that attaches to the following word, consistent with the existing description of /na/ and /in/ as proclitics.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification states that the 2SG suffix /-Vf/ is unlicensed on stative predicates, but the rule also depends on the extension status of /-Vf/. The rule is presented as settled grammar without noting that the 2SG experiencer construction is new and not sanctioned by the spec's first-person-only experiencer exception.",
+              "type": "grammatical_violation",
+              "correction": "Note explicitly that a 2SG experiencer construction is an extension beyond the spec's first-person experiencer exception, and mark the new rule as (ext.) accordingly.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical item /xif/ has no frequency class, and the new items are not added to the lexicon, which leaves the lexicon inconsistent with the sentence.",
+              "type": "lexical_error",
+              "correction": "Assign /xif/ a frequency and item class (peripheral or core function item, or extension pronoun) and add it to the lexicon and the function-item list.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1150,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The stative predicate 'fexiʃ' contains the vowel /e/, which is not in the language's vowel inventory (only /i, u, a, aː/).",
+              "type": "phonological_violation",
+              "correction": "Replace the vowel with an inventory vowel, for example 'fixiʃ' or 'faxiʃ', and update the lexicon entry and all examples to match.",
+              "priority": 1
+            },
+            {
+              "issue": "The lexicon entry for 'fexiʃ' states that its final syllable has vowel /i/, but the word as written has /e/. The entry and the form are inconsistent.",
+              "type": "consistency_error",
+              "correction": "Correct the lexicon note so it matches the revised form of the word.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss omits the required morphemic segmentation line. The spec requires three lines (surface, segmentation, gloss), but only a surface form and a gloss line are given.",
+              "type": "glossing_error",
+              "correction": "Add a segmentation line, e.g., 'na xif fexiʃ tis' / 'na xif fexiʃ tis' with the gloss line below it, and ensure the (ext.) markers appear on the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The new second-person free form 'xif' is introduced in new_words but has no entry in the lexicon, so the lexicon is incomplete for a newly coined function item.",
+              "type": "consistency_error",
+              "correction": "Add a lexicon entry for 'xif' (pos, gloss, extension status, and the note that it is the 2SG experiencer form of stative predicates).",
+              "priority": 3
+            },
+            {
+              "issue": "The particle 'tis' is listed under new_words, but it already exists in the lexicon and spec with the same meaning. Presenting it as new is inconsistent.",
+              "type": "consistency_error",
+              "correction": "Remove 'tis' from new_words or note that it is an existing extension item being reused.",
+              "priority": 3
+            },
+            {
+              "issue": "The 2SG experiencer extension with a free pronoun goes beyond the spec's first-person-only exception. It is flagged as (ext.), which is acceptable, but the justification relies on a new pronominal element the spec does not define.",
+              "type": "grammatical_violation",
+              "correction": "Keep the (ext.) flag and state explicitly in the lexicon that 'xif' is a proposed pronoun extension not covered by the original paradigm.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1211,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The stative predicate used in the translation, 'faxiʃ', does not match the lexicon entry 'fexiʃ' (be hungry). The translation silently changes the root without updating the lexicon.",
+              "type": "consistency_error",
+              "correction": "Use the lexicon form consistently. Since /e/ is not in the vowel inventory, correct the lexicon entry 'fexiʃ' to 'faxiʃ' (or the chosen vowel-consistent form) and cite that form in the gloss and new_words.",
+              "priority": 1
+            },
+            {
+              "issue": "The lexicon entry 'fexiʃ' contains the vowel /e/, which is not in the phonological inventory (/i, u, a, aː/).",
+              "type": "phonological_violation",
+              "correction": "Replace /e/ in the lexicon entry with an inventory vowel, and make the lexicon match the translation's stative predicate.",
+              "priority": 2
+            },
+            {
+              "issue": "The new second-person experiencer free form 'xif' is not added to the lexicon. It appears only in new_words and grammar notes, so the lexicon is incomplete and inconsistent with the translation.",
+              "type": "consistency_error",
+              "correction": "Add 'xif' to the lexicon as an ext. function item (2SG free experiencer form), with its harmonization-independent status and its use after the stative proclitic /na/.",
+              "priority": 2
+            },
+            {
+              "issue": "The 2SG experiencer construction with a free pronoun is an invented extension beyond the spec. The spec licenses only a first-person experiencer suffix, and the translation's justification that /xif/ is 'not a new word class' is weak given that pronouns are not otherwise described.",
+              "type": "grammatical_violation",
+              "correction": "Flag this clearly as a proposed extension in the lexicon and grammar notes, and state that the spec does not license second-person experiencers. Alternatively, use the spec-licensed construction or note the gap explicitly.",
+              "priority": 3
+            },
+            {
+              "issue": "The output gives no free English translation of the sentence, so the intended meaning ('Are you hungry?') is not stated and cannot be checked directly.",
+              "type": "semantic_error",
+              "correction": "Add an English translation line, such as 'Are you hungry?', to the sentence entry.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1409,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The stative predicate was changed from /fexiʃ/ to /faxiʃ/, but the lexicon still lists 'fexiʃ' with the non-inventory vowel /e/. The lexicon was not updated to match the corrected form.",
+              "type": "consistency_error",
+              "correction": "Replace the lexicon entry 'fexiʃ' with 'faxiʃ' (stative, 'be hungry', subject takes /na/) and remove the /e/-containing form.",
+              "priority": 2
+            },
+            {
+              "issue": "The new second-person free form /xif/ is not entered in the lexicon, although it is a new word used in the translation.",
+              "type": "consistency_error",
+              "correction": "Add a lexicon entry for 'xif' (2SG free experiencer form, ext.) with its part of speech and notes.",
+              "priority": 2
+            },
+            {
+              "issue": "The spec licenses only a first-person experiencer exception on stative predicates. The translation extends the experiencer construction to second person by introducing a new free pronoun /xif/ that functions as a pronoun class member, which goes beyond the existing morphology and conflicts with the spec's rigid word-class separation and restricted function-item inventory.",
+              "type": "grammatical_violation",
+              "correction": "Either mark the extension more explicitly as a new pronoun class with a lexicon entry and extension status, or avoid the unlicensed construction and use an existing mechanism for a second-person experiencer, flagging any new system as a proposed extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line uses '=' to join the clitic /na/ to /xif/, but the grammar's glossing convention says clitics and particles are separated by spaces, not hyphens or equal signs.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'na xif faxiʃ tis' with spaces for the clitic and particle, consistent with the stated convention.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line tags the extension particle 'tis' as Q(ext.), but the convention requires the (ext.) marker on every example using an extension item; the gloss for 'xif' is written as '2SG.FREE(ext.)' while the 'na' proclitic is not glossed with the '(ext.)' tag and the stative construction itself is labeled as an extension only in the rule text.",
+              "type": "glossing_error",
+              "correction": "Ensure every extension item (xif, tis) carries '(ext.)' consistently in the gloss line and that the construction's extension status is stated in the gloss, not only in the rule text.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1450,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The predicate 'be hungry' was changed from the lexicon form 'fexiʃ' to 'faxiʃ' to remove /e/, but the lexicon entry for 'fexiʃ' was left unchanged. The translation claims the lexicon was updated, which the provided lexicon does not reflect.",
+              "type": "consistency_error",
+              "correction": "Update the lexicon entry to 'faxiʃ' (or record the change explicitly as a revision) so the lexicon and the translation agree. Note that 'fexiʃ' is a non-inventory form and should not remain as an entry.",
+              "priority": 2
+            },
+            {
+              "issue": "An existing lexicon item was altered silently in the translation. Changing a source-given word form to fit the phonology should be flagged as a lexical revision, not presented as a new word.",
+              "type": "lexical_error",
+              "correction": "Flag 'fexiʃ' → 'faxiʃ' as an explicit lexical revision with a note on the original form, and add the revised entry to the lexicon with the same part of speech and translation.",
+              "priority": 2
+            },
+            {
+              "issue": "The new free pronoun 'xif' for second-person experiencers is a function item that fills a gap the spec does not provide for. It is labelled as a pronoun-like function item, which conflicts with the spec's claim that function items form a small set and do not include pronouns. The spec only licenses a first-person experiencer exception.",
+              "type": "grammatical_violation",
+              "correction": "Keep the extension clearly marked (ext.) and add a lexicon entry for 'xif' (currently absent from the provided lexicon). Also state that it is a new pronoun-like item outside the spec's stated function-item categories.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'xif' and the proposed 2SG experiencer construction are not entered in the lexicon, although the translation relies on them.",
+              "type": "consistency_error",
+              "correction": "Add 'xif' (2SG experiencer free form, ext.) to the lexicon with its part of speech, distribution (only after /na/), and translation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1693,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The translation introduces a new free pronoun /xif/ for the second-person experiencer. The spec has no pronoun system and no free pronoun category. Its justification that /xif/ 'fits existing morphology' is weak, since it is a new word class member outside the spec's function-item categories.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid a new pronoun by using an existing mechanism, or formally define /xif/ as a pronoun class with its paradigm, its placement rules, and its relation to the spec's word-class separation, and state explicitly that it is an unlicensed extension requiring approval.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation silently alters an existing lexicon entry. The source lexicon lists 'fexiʃ', and the translation changes it to 'faxiʃ' to remove /e/. Although /e/ is outside the phoneme inventory, the source form is a given input, so changing it is a lexical revision rather than a translation choice.",
+              "type": "lexical_error",
+              "correction": "Flag the source entry 'fexiʃ' as a phonological error in the lexicon and note the proposed revision separately, rather than presenting 'faxiʃ' as the established word. Or use a corrected form consistently in the lexicon with a documented change log.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation's justification and new_words notes are internally inconsistent with the spec's extension policy. The spec says extensions must fit existing morphology, yet the translation adds a new pronoun and a second-person experiencer construction that the spec explicitly limits to first-person experiencers.",
+              "type": "consistency_error",
+              "correction": "Reconcile the rule with the spec's explicit restriction that the experiencer agreement exception applies only to first-person experiencers, and either remove the second-person experiencer construction or mark it as a separate, clearly flagged extension of the stative system.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry for 'xif' is lengthy and includes lexicon-maintenance instructions in the gloss field rather than a clean definition. The gloss line also tags 'Q(ext.)' for tis, while the spec lists 'tis' as the polar question marker, so the gloss is acceptable but the annotation of 'xif' as 'pronoun-like' is not a standard gloss category.",
+              "type": "glossing_error",
+              "correction": "Use a concise gloss such as '2SG.EXP (ext.)' and keep lexicon-maintenance notes out of the gloss and new_words fields.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1930,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The gloss line for 'tis' omits the required '(ext.)' marker. The grammar requires every example using an extension item to carry '(ext.)' in the gloss line, and 'tis' is listed as an extension item.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss as 'STAT be.hungry Q (ext.)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule that a second-person experiencer is unexpressed and recovered from the addressee has no basis in the specification. The spec's pro-drop applies to agent-indexed verbs through the agreement suffix, and the stative construction carries no second-person agreement, so the sentence has no licensed mechanism for identifying its subject.",
+              "type": "grammatical_violation",
+              "correction": "Either express the experiencer with a licensed device (for example an overt noun phrase), or flag the rule as a proposed extension marked '(ext.)' and state explicitly which mechanism identifies the addressee.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification misreads the spec. It claims /na/ experiencer constructions are licensed only for first-person experiencers, but the spec applies /na/ to all stative subjects and reserves the suffix exception for first-person experiencers only.",
+              "type": "grammatical_violation",
+              "correction": "Restate the justification accurately: /na/ marks stative subjects generally, and only the 1SG suffix is a first-person-specific exception.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon was not updated as the translation claims. It still lists 'fexiʃ', which contains /e/, a vowel outside the inventory, and 'faxiʃ' has no entry.",
+              "type": "consistency_error",
+              "correction": "Add a lexicon entry for 'faxiʃ' and either remove or annotate the invalid 'fexiʃ' entry with the change log.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation's rule that the agreement suffix /-Vf/ is not used on stative predicates is a new restriction not drawn from the spec, which licenses the 2SG suffix only as an agent index, not as a stative-experiencer marker.",
+              "type": "grammatical_violation",
+              "correction": "Remove the unsupported statement or present it as an inference from the spec's restriction on stative agreement.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1265,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The sentence relies on a second-person experiencer reading of a stative predicate, which the specification does not license. The spec allows agreement on stative predicates only for first-person experiencers, and the 2SG suffix /-Vf/ is an agent index only.",
+              "type": "grammatical_violation",
+              "correction": "Either mark the second-person experiencer as an explicit (ext.) construction with a justified mechanism (e.g., a 2SG suffix on stative predicates, flagged as an extension in the paradigm table), or rephrase the question using an overt construction that the spec already supports.",
+              "priority": 1
+            },
+            {
+              "issue": "The proposed rule states that the addressee is identified as experiencer 'by the question's conversational role' and that the experiencer is left unexpressed. The spec provides no such mechanism, and the rule itself admits it is not licensed, yet the translation depends on it.",
+              "type": "grammatical_violation",
+              "correction": "Do not rely on an unlicensed pro-drop mechanism for stative experiencers. Specify an explicit extension with a clear marker for second-person experiencers and mark every example using it with (ext.) in the gloss and paradigm table.",
+              "priority": 1
+            },
+            {
+              "issue": "The translation introduces 'faxiʃ' as a new predicate and states that a lexicon entry was added, but the lexicon is not updated in the output. The existing 'fexiʃ' entry remains, and the superseded status is only noted in the translation output.",
+              "type": "consistency_error",
+              "correction": "Update the lexicon by adding a 'faxiʃ' entry (stative, 'be hungry') and marking the 'fexiʃ' entry as superseded or removed, so the lexicon and translation agree.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line does not indicate the second-person experiencer, so the gloss is incomplete for the intended meaning ('Are you hungry?'). The 'you' reading exists only in the translation, not in the morphological breakdown.",
+              "type": "glossing_error",
+              "correction": "Add an explicit gloss for the experiencer, or revise the translation so the gloss matches an licensed construction, and show the morpheme that encodes second person.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1602,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The experiencer suffix /-uf/ violates vowel harmony. The root 'faxiʃ' has final vowel /i/ (in the syllable /xiʃ/), so the harmonizing suffix must take /i/ (-if), not /u/.",
+              "type": "phonological_violation",
+              "correction": "Use the harmonic form 'na faxiʃ-if tis' (or otherwise apply /i/-harmony), and revise the rule and justification so that the suffix vowel agrees with the root's final vowel.",
+              "priority": 1
+            },
+            {
+              "issue": "The specification states that agreement on stative predicates occurs only for first-person experiencers and that the suffix 'does not occur on other stative predicates.' The new second-person experiencer suffix directly contradicts this. The rule is flagged as an extension, but it conflicts with an explicit constraint rather than extending an unspecified area.",
+              "type": "grammatical_violation",
+              "correction": "Express the second-person experiencer without a new stative agreement suffix (e.g., leave the addressee unmarked, as in pro-drop, with 'na faxiʃ tis'), or else explicitly justify the extension against the stated restriction and mark it as a conflict with the spec.",
+              "priority": 2
+            },
+            {
+              "issue": "The proposed polar-question rule places the subject proclitic /na/ on the predicate with no overt subject. The grammar defines /na/ as a proclitic marking the stative subject, not a predicate-level question marker, so the stated rule is inconsistent with the alignment system.",
+              "type": "grammatical_violation",
+              "correction": "Revise the rule so that /na/ marks the stative subject as defined, and explain the dropped addressee through pro-drop, or otherwise restate the polar question construction consistently with the alignment rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The replacement stative 'faxiʃ' is introduced and 'fexiʃ' is removed from the lexicon, but the new entry is not added to the lexicon with its syllabification and stress pattern (fa.XIʃ) or its locative/harmony information.",
+              "type": "consistency_error",
+              "correction": "Add 'faxiʃ' to the lexicon as a stative verb with syllabification /fa.xiʃ/, penultimate stress, and final vowel /i/, and record the removal of 'fexiʃ' consistently.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1796,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "na ni bruna satu fi",
+            "gloss": "Segmentation: na | ni | bruna | satu | fi\nGloss: STAT | 1SG (free form, ext.) | book (noun, ext.) | be.located.at (stative verb, ext.) | WHERE (interrogative)\nFree translation: 'Where is my book?'",
+            "new_words": [
+                {"ni": "1SG free possessor form (ext.); precedes the possessum in possessor-possessum juxtaposition; no possessive morphology"},
+                {"bruna": "book (noun, ext.); proposed disyllabic CCV.CV form with onset cluster /br/ and final /a/"},
+                {"satu": "be located at (stative verb, ext.); proposed disyllabic CVCV form; takes stative subject marker /na/ and no agreement"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Possession is expressed by juxtaposition in possessor-possessum order. The first-person possessor is the free form /ni/ (ext.), which precedes the possessed noun. Nouns take no possessive or agreement morphology.",
+                    "justification": "This follows the spec's juxtaposition strategy and its rule that nouns never take agreement suffixes. /ni/ is flagged as an extension because the spec defines no free pronoun system. Keeping /ni/ free and unbound preserves the noun/verb morphological boundary."
+                },
+                {
+                    "rule": "Locative content questions take the stative verb /satu/ 'be located at' (ext.) with the located entity as subject, marked by the stative proclitic /na/. The content-question word /fi/ 'where' is placed clause-finally, as its lexicon entry specifies. It is distinct from the polar question particle /tis/ and is not glossed as Q.",
+                    "justification": "The language has no copula, so location requires an overt stative verb. Placing /fi/ clause-finally follows its lexicon entry, and keeping it separate from /tis/ avoids conflating content questions with polar questions."
+                },
+                {
+                    "rule": "Location predicates such as /satu/ are an explicit extension (ext.) of the stative class. Their subject is a non-volitional entity marked with /na/, and they take no agreement. The original stative class definition (states, sensations, properties) is otherwise unchanged.",
+                    "justification": "Location is a state the located entity does not control, so it meets the volitionality criterion for the stative class. Marking it as an extension keeps the spec's original definition intact."
+                }
+            ]
+        }
+    ]
+}

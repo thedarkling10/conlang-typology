@@ -1,0 +1,438 @@
+{
+  "input_sentence": "I do not see three cats.",
+  "lexicon_available": true,
+  "sentence_index": 8,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The particle na is a documented core item (STAT marker), but it is listed under new_words and flagged as an extension, which is inconsistent with the lexicon and the spec's definition of extension items.",
+          "type": "consistency_error",
+          "correction": "Keep na in the gloss as a documented core particle. Mark only the perception-predicate use as an extension in the grammar rules, and remove na from new_words.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule that nouns carry no number marking is not stated in the specification. It is an invented assumption that the translation ties to the numeral proposal, so the numeral class and the number-marking claim are presented as one unit even though they are independent.",
+          "type": "grammatical_violation",
+          "correction": "Separate the numeral proposal from the no-number-marking assumption, or justify the assumption from the specification. Do not treat the numeral proposal as dependent on a number-marking claim the spec never makes.",
+          "priority": 2
+        },
+        {
+          "issue": "The stative class is extended to take a stimulus object (xumaf sumil) and to license perception. The spec defines stative predicates as taking only a non-controlled subject (na) and does not allow objects of stative verbs. The extension is flagged, but it changes the valency profile of the stative class.",
+          "type": "grammatical_violation",
+          "correction": "Either present ʃiral as an explicit transitive/perception extension with its own argument rules, or rephrase the sentence using a documented construction. The justification via imperative and 'deliberately' tests does not establish the object frame.",
+          "priority": 2
+        },
+        {
+          "issue": "The justification for non-volitionality uses the imperative test, but the spec's volitionality test is applied to whether a predicate can be used with imperatives or 'deliberately'. The rule text states the test inconsistently with the spec's wording.",
+          "type": "grammatical_violation",
+          "correction": "Restate the non-volitionality test using both the imperative and the 'deliberately' criteria as the spec defines them.",
+          "priority": 3
+        },
+        {
+          "issue": "The translation of the source meaning cannot be checked against an intended sentence, and the gloss ('person three cat see NEG') gives a plausible but unverified reading ('The person does not see three cats'). The semantic correspondence is asserted without a source sentence.",
+          "type": "semantic_error",
+          "correction": "Provide the source sentence or state that the free translation is provisional and unverified.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The overt NP 'xumaf sumil' (three cats) is placed before /na/ and the verb, so it reads as the stative subject. The 1SG suffix, however, indexes an experiencer who is 'I' and is pro-dropped. The sentence therefore gives two subjects, or assigns the subject role to the cats when the experiencer should be the subject. The stated rule that the na-subject is the experiencer is not satisfied.",
+              "type": "grammatical_violation",
+              "correction": "Either treat 'xumaf sumil' as a direct object (unmarked, immediately preceding the verb) with the pro-dropped first-person experiencer carried by /na/ and the suffix, or explicitly restate the rule so that the overt NP is the stimulus and the 1SG suffix is the experiencer. The gloss should reflect whichever analysis is chosen.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the abbreviation 'EXP', which is not in the grammar's list of glossing abbreviations.",
+              "type": "glossing_error",
+              "correction": "Use the defined abbreviation 1SG (or add 'EXP' to the abbreviation list with a definition) and mark the suffix as the experiencer agreement in the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for the experiencer rule cites 'the existing na hulirim construction' as established precedent, but the grammar marks hulirim as an extension item (ext.) and treats the construction as an extension.",
+              "type": "consistency_error",
+              "correction": "Describe the 'na hulirim' construction as an extension (ext.) rather than an existing one, or cite the grammar's own example of the first-person experiencer construction.",
+              "priority": 3
+            },
+            {
+              "issue": "The new classification of 'see' as a stative verb extends the grammar's category of sensation predicates to perception verbs. The extension is reasonable, but the grammar does not yet license it, and the proposal is not flagged as a new rule beyond the (ext.) label.",
+              "type": "semantic_error",
+              "correction": "Flag the extension of the stative class to perception verbs more explicitly, and note that it is a proposed extension rather than an existing grammar rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2038,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The experiencer marker /na/ is attached as a proclitic to the verb complex ('na ʃiralam'). The specification defines /na/ and /in/ as clitic alignment markers that attach to nouns, and nouns and verbs are rigidly separated by morphology. With a pro-dropped subject, the translation should show how /na/ is licensed without a host noun, or use the 'na hulirim' pattern from the spec.",
+              "type": "grammatical_violation",
+              "correction": "Either attach /na/ to an overt experiencer noun (for example, a pronoun-like noun phrase) placed before the object, or justify and document an explicit extension allowing /na/ to cliticize to the verb in the first-person experiencer construction, and mark that as (ext.).",
+              "priority": 1
+            },
+            {
+              "issue": "Word order departs from the SOV pattern given in the specification. The subject-class marker appears between the object NP and the verb ('xumaf sumil na ʃiralam'). In the spec, the subject marker precedes the object, as in 'in pluma kati taːlis' and 'na pluma hulir'.",
+              "type": "grammatical_violation",
+              "correction": "Reorder so the subject-class marked phrase precedes the object, for example 'na [experiencer] xumaf sumil ʃiralam mis', or otherwise justify the non-standard placement as an explicit extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the abbreviation 'SBJ', which is not in the grammar's list of abbreviations. The marker is /na/, which the grammar glosses as STAT (stative/experiencer subject).",
+              "type": "glossing_error",
+              "correction": "Replace 'SBJ' with 'STAT' (or 'EXP' if a new abbreviation is introduced and documented) and ensure the gloss line matches the abbreviation list.",
+              "priority": 2
+            },
+            {
+              "issue": "No free English translation is provided, and the gloss does not state clearly what is negated or how the pieces combine. The intended meaning ('I do not see three cats' versus 'three cats are not seen by me') is left ambiguous.",
+              "type": "semantic_error",
+              "correction": "Add an explicit free translation such as 'I do not see three cats' and confirm that NEG scopes over the verb of perception.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexical items ('xumaf', 'sumil', 'ʃiral') and the newly proposed numeral class are not added to the lexicon, although the grammar requires extension items to be documented. The numeral class also conflicts with the claim that word classes are rigidly separated, since no numeral category exists in the specification.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'xumaf', 'sumil', and 'ʃiral' to the lexicon with pos and (ext.) status, and explicitly define numerals as a new class with its own morphological distinctness.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2499,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss uses the abbreviation STAT.EXP, which is not defined in the grammar's abbreviation list. The list defines only STAT (stative subject).",
+              "type": "glossing_error",
+              "correction": "Use STAT (or define STAT.EXP as an extension abbreviation) and tag the gloss line with (ext.) because the experiencer use of /na/ with perception verbs is an extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line for 'na talu' lacks the required '(ext.)' tag, even though the example relies on the extended experiencer use of /na/ with a perception predicate. The specification requires '(ext.)' on any example using an extension item or extension construction.",
+              "type": "glossing_error",
+              "correction": "Mark the experiencer construction with '(ext.)' in the gloss line, for example 'STAT.EXP (ext.)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'talu' is glossed as 'person' in the gloss line but as 'person, experiencer (noun, ext.)' in new_words, which makes the lexical entry inconsistent. The experiencer role belongs to the syntactic construction, not to the noun's lexical meaning.",
+              "type": "consistency_error",
+              "correction": "Gloss 'talu' as 'person (noun, ext.)' in both places and describe the experiencer role only in the grammar rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words 'talu', 'xumaf', 'sumil', and 'ʃiral' are listed as new_words but are not given entries in the lexicon format (word, translation, pos, notes), and the stress and locative behavior of 'sumil' and 'talu' is not recorded.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for all four new words with POS, extension status, final vowel (for harmony), and stress information.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification states that /na/ is a verb-hosted clitic that is removed when attached to an overt noun. The specification never describes a verb-hosted /na/ clitic; the only verb-attached experiencer marking is the 1SG suffix /-Vm/ in the first-person experiencer construction.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim about a verb-hosted /na/ clitic and justify the bare stem only by the rule that stative predicates normally carry no agreement, except in the first-person experiencer construction.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules describe 'see' as an extension of the stative class and make the experiencer the subject, but the translation does not show whether the perception verb is subject to the rule that stative predicates cannot take object agreement. The argument that the rule 'avoids the double-subject problem' is asserted without grounding in the specification.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state that the object is an unmarked overt NP, consistent with the spec's rule that objects carry no case or agreement, and drop the unsupported double-subject justification.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2740,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line for the negation particle /mis/ reads 'NEG' without '(ext.)', even though the lexicon and grammar mark /mis/ as an extension item. The specification requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Change the gloss to 'NEG (ext.)' in the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The new numeral class is introduced as a closed class of prenominal modifiers with no morphology. The specification states that word classes are rigidly separated by morphology, so a morphology-less numeral class sits uneasily with that rule, and the translation does not address the conflict.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the numeral class against the rigid-class principle (for example, by stating that numerals are a separate closed class with no inflection and no word-class crossover), or express the quantity in a way consistent with existing particles.",
+              "priority": 3
+            },
+            {
+              "issue": "Four new lexical items (talu 'person', xumaf 'three', sumil 'cat', ʃiral 'see') are introduced. The lexicon entry format requires new items to be flagged as proposed translations, and none of them is entered in the lexicon. The translation output also does not mark them as proposed in the same way as the lexicon's 'Translation proposed; not given in source' convention.",
+              "type": "lexical_error",
+              "correction": "Add entries for talu, xumaf, sumil and ʃiral to the lexicon, marked 'Translation proposed; not given in source' and 'Extension item (ext.)' where applicable.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description says the clitic /na/ 'attaches to an overt noun'. The specification describes /na/ as a proclitic marking the subject. The wording is ambiguous about whether it forms a phrase-level clitic or attaches to the noun, and the gloss 'STAT (ext.)' is not separated in the three-line format.",
+              "type": "glossing_error",
+              "correction": "Restate the rule as a proclitic on the subject NP, and align the three-line gloss so that /na/ is segmented as a separate clitic word.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2647,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The proclitic 'na' is written as a separate orthographic word and glossed with a leading '=' (=STAT), mixing clitic notation with the separate-word convention. The glossing conventions specify spaces for clitics, so the '=' notation is inconsistent with the grammar's own format.",
+              "type": "glossing_error",
+              "correction": "Gloss 'na' consistently as a clitic according to the specified convention (e.g., 'na talu' with STAT (ext.) on its own line segment), and drop the '=' prefix or document the clitic notation in the gloss conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule text says na 'attaches to the subject noun phrase as a whole' but also says it is written as a separate word. The specification describes na as a proclitic on nouns, so the orthographic treatment and the morphological description are not clearly reconciled.",
+              "type": "grammatical_violation",
+              "correction": "State the orthographic and morphological status of the proclitic consistently with the specification's treatment of /in/ and /na/ as proclitic alignment markers.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation introduces a new numeral class of uninflected prenominal modifiers. Although marked as an extension, this adds a word class not present in the specification, and the justification that 'the rigid-class principle is kept' is circular because the class is defined by lack of morphology rather than by the morphological criteria the specification uses.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the numeral class as a broader grammatical extension with explicit justification against the rigid-class rule, or express 'three' through an existing mechanism; at minimum document how numerals fit the specified word-class morphology.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the experiencer rule claims it uses 'the documented first-person experiencer case', but the example sentence has no agreement suffix and a third-person (zero-marked) experiencer. The justification misrepresents the rule it is supposed to support.",
+              "type": "consistency_error",
+              "correction": "Correct the justification to state that the example uses no agreement suffix, since the experiencer is third person and the first-person experiencer construction does not apply.",
+              "priority": 3
+            },
+            {
+              "issue": "No English source or intended meaning is given, so the translation cannot be verified for semantic preservation. The gloss implies 'Three cats are not seen by a person' or similar, but the intended meaning is unstated.",
+              "type": "semantic_error",
+              "correction": "Provide the intended English sentence and confirm that the subject, object, and negation scope match it.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb 'see' is classed as a stative extension with a non-volitional experiencer subject, but the specification's volitionality test (usable with imperative or 'deliberately') is not applied or justified for 'see', which could arguably be volitional (e.g., 'look at').",
+              "type": "grammatical_violation",
+              "correction": "Apply the volitionality test to 'ʃiral' and justify its stative classification, or reclassify it as a volitional verb taking /in/ if it can be done deliberately.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3453,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss omits the required morphemic segmentation line. The specification requires three-line glossing (surface form, morphemic segmentation, gloss), but the output gives only the surface form and a gloss line.",
+              "type": "glossing_error",
+              "correction": "Add a segmentation line aligned with the surface form, e.g., 'na talu xu-maf sumil ʃi-ral mis' with clitics and particles space-separated per convention, and a matching gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The proclitic na is glossed 'STAT (ext.)', but na is a documented core function item. Only its use with perception predicates is an extension, so the (ext.) label is applied to the wrong item.",
+              "type": "glossing_error",
+              "correction": "Gloss na as 'STAT' with the extension flag applied to its use with perception predicates (e.g., 'STAT (ext. use)'), or document that the extension is the construction rather than the particle.",
+              "priority": 3
+            },
+            {
+              "issue": "The numeral class is introduced as an uninflected prenominal modifier class. This adds a word class beyond the specification, which states that word classes are rigidly separated by morphology and does not provide a numeral class. The translation flags it as an extension, but it still relies on an unratified class to render 'three'.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the numeral as an unratified extension in the lexicon with a justification that it fits the existing modifier slot, or render the count with an existing modifier mechanism if one is available.",
+              "priority": 2
+            },
+            {
+              "issue": "New content words 'talu', 'xumaf', 'sumil', 'ʃiral' are not added to the lexicon, and the lexicon's existing conventions are not followed for them (no locative forms, harmony class, or stress/syllabification notes). 'ʃiral' is a new stative verb with no entry, so its volitionality and harmony class are unrecorded.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for each new word with POS, final vowel and harmony class, stress, and extension status, consistent with the other entries.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field labels 'talu' and 'sumil' as '(ext.)' although they are ordinary content nouns. The specification reserves (ext.) for items that are extensions of the documented inventory, so the labeling is inconsistent with the scheme.",
+              "type": "glossing_error",
+              "correction": "Mark only items that add to the documented inventory (e.g., the numeral class, mis, ʃiral's perception use) with (ext.), and label new content nouns as proposed translations per the lexicon convention.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3097,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line omits the required '(ext.)' flag on the extension items. 'xumaf' (unratified numeral class) is glossed as plain 'three', and 'mis' is glossed as plain 'NEG', though the specification requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Revise the gloss line to: 'STAT (ext. use) person three (ext.) cat see NEG (ext.)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The numeral class is an invented word category that conflicts with the specification's statement that word classes are rigidly separated by morphology and that the documented inventory does not include numerals. The translation builds the core of the sentence on this unratified class.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the entire sentence as dependent on an unratified extension, or rephrase the quantity without a new numeral class (for example, using an existing item or a description the inventory supports). Make the dependency explicit in the output.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexical items 'talu', 'xumaf', 'sumil', 'ʃiral', and 'mis' are not marked as proposed or extension items in the new_words field, although 'xumaf' and 'mis' are extensions and the others are unlisted proposals. The lexicon's convention is to mark unlisted translations as 'Translation proposed; not given in source'.",
+              "type": "consistency_error",
+              "correction": "Mark 'talu', 'sumil', and 'ʃiral' as proposed new items, and mark 'xumaf' and 'mis' with the (ext.) status in the new_words entries, consistent with the lexicon conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule for 'ʃiral' states that its experiencer takes /na/ while also describing it as a stative-class verb used as a bare stem. This is consistent with the stative /na/ rule, but the translation does not show that the sentence is a negated stative clause rather than a volitional one, and it gives no support for the claim that the subject is 'the experiencer' in the negated form.",
+              "type": "grammatical_violation",
+              "correction": "Add a brief note that the perception predicate uses the stative construction, and that negation applies to the stative predicate with mis following it, to clarify the analysis.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry for 'mis' gives 'not' as its translation while the gloss uses 'NEG', and the entry does not cite the specification's documented gloss label. This is a minor inconsistency in the glossing conventions.",
+              "type": "glossing_error",
+              "correction": "Use 'negation (NEG)' as the translation in the new_words entry so that it matches the gloss abbreviation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2841,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The numeral follows the noun in the surface form ('na talu xumaf'), which contradicts the translation's own rule that numerals are uninflected prenominal modifiers preceding the head noun (e.g., 'three cats' is 'xumaf sumil').",
+              "type": "grammatical_violation",
+              "correction": "Reorder the experiencer phrase to 'na xumaf talu' and update the segmentation and gloss to 'STAT three (ext.) person ...'.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss order 'person three' does not match the stated rule, so the gloss and the grammar rule are internally inconsistent.",
+              "type": "glossing_error",
+              "correction": "Gloss the phrase in the corrected prenominal order: 'STAT three (ext.) person cat see NEG (ext.)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexemes 'talu', 'sumil', and 'ʃiral' are not in the lexicon and are not flagged as extensions in the gloss line, even though the specification requires extension items to be marked '(ext.)' in the gloss.",
+              "type": "consistency_error",
+              "correction": "Mark the new content words as proposed extensions in the gloss line, for example 'person (ext.)', 'cat (ext.)', and 'see (ext.)', consistent with the specification's extension convention.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'Segmentation' line merely repeats the surface form and the gloss is embedded in the same field, so the three-line format (surface, segmentation, gloss) is not properly separated.",
+              "type": "glossing_error",
+              "correction": "Present the surface form, a separate segmentation line, and a separate gloss line as three distinct fields.",
+              "priority": 3
+            },
+            {
+              "issue": "The claim that nouns carry no number marking, and the rule that numerals are a new word class, are presented as established by the sentence, although the specification does not state that nouns lack number marking. The sentence depends on this unratified class.",
+              "type": "consistency_error",
+              "correction": "Clarify in the rule that the numeral class and absence of number marking are assumptions pending specification ratification, and note that the sentence is not valid under the current specification.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3388,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The new noun talu 'person' is marked (ext.) in new_words but its gloss-line entry, 'person', lacks the required (ext.) flag, even though the specification requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Change the gloss line to 'STAT person (ext.) three (ext.) cat (ext.) see (ext.) NEG (ext.)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence depends on an unratified numeral class and an assumed absence of noun number marking. The translation itself states the sentence is not valid under the current specification, so the output is not a usable translation under the given grammar.",
+              "type": "grammatical_violation",
+              "correction": "Either express the quantity using only documented constructions, or submit the numeral class for ratification before presenting the sentence as valid. Otherwise, mark the output as provisional throughout.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb ʃiral 'see' is assigned to the stative class with an experiencer subject marked by na. The specification defines stative predicates as states, sensations, and properties, and gives no basis for perception verbs. The classification is an ad hoc extension that is only justified by a non-volitionality test, not by the documented class definitions.",
+              "type": "lexical_error",
+              "correction": "Either classify 'see' as a documented sensation predicate with explicit justification within the stative class, or derive the perception construction from existing rules and flag the whole construction as an extension.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss and rule text state that nouns carry no number marking as an assumption. The specification is silent on noun number, so this assumption creates an unresolved dependency on the sentence's meaning ('three cats') rather than a grammatically documented form.",
+              "type": "consistency_error",
+              "correction": "Tie the no-number-marking assumption to the numeral proposal explicitly in the glossing and mark both as pending ratification in the lexicon entries as well.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3147,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The particle na is a documented core item (STAT marker), but it is listed under new_words and flagged as an extension, which is inconsistent with the lexicon and the spec's definition of extension items.",
+              "type": "consistency_error",
+              "correction": "Keep na in the gloss as a documented core particle. Mark only the perception-predicate use as an extension in the grammar rules, and remove na from new_words.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that nouns carry no number marking is not stated in the specification. It is an invented assumption that the translation ties to the numeral proposal, so the numeral class and the number-marking claim are presented as one unit even though they are independent.",
+              "type": "grammatical_violation",
+              "correction": "Separate the numeral proposal from the no-number-marking assumption, or justify the assumption from the specification. Do not treat the numeral proposal as dependent on a number-marking claim the spec never makes.",
+              "priority": 2
+            },
+            {
+              "issue": "The stative class is extended to take a stimulus object (xumaf sumil) and to license perception. The spec defines stative predicates as taking only a non-controlled subject (na) and does not allow objects of stative verbs. The extension is flagged, but it changes the valency profile of the stative class.",
+              "type": "grammatical_violation",
+              "correction": "Either present ʃiral as an explicit transitive/perception extension with its own argument rules, or rephrase the sentence using a documented construction. The justification via imperative and 'deliberately' tests does not establish the object frame.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for non-volitionality uses the imperative test, but the spec's volitionality test is applied to whether a predicate can be used with imperatives or 'deliberately'. The rule text states the test inconsistently with the spec's wording.",
+              "type": "grammatical_violation",
+              "correction": "Restate the non-volitionality test using both the imperative and the 'deliberately' criteria as the spec defines them.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation of the source meaning cannot be checked against an intended sentence, and the gloss ('person three cat see NEG') gives a plausible but unverified reading ('The person does not see three cats'). The semantic correspondence is asserted without a source sentence.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence or state that the free translation is provisional and unverified.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3718,
+        "amended": false
+      }
+    ]
+  }
+}

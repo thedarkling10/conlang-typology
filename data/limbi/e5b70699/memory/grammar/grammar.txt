@@ -1,0 +1,371 @@
+# Grammar
+
+## Morphology
+
+Words are moderately synthetic, but affixes are fused into portmanteau forms, so most suffixes cannot be cleanly segmented. Nouns carry locative marking and take the clitic alignment markers /in/ and /na/ (see Syntax). Verbs carry fused agreement. Word classes are rigidly separated by morphology.
+
+**Glossing conventions.** Glosses use three lines: the surface form, the morphemic segmentation (hyphens for suffixes, spaces for clitics and particles), and the gloss. Hyphen segmentation in this grammar is an analytical convenience. Fused forms, such as the agreement suffixes, are segmented for exposition only and do not imply clean morphemic boundaries. Abbreviations: AGT (agent), STAT (stative subject), PST (past), IRR (irrealis), LOC (locative), NMLZ (nominalizer), CVB (converb), NEG (negation), Q (question), REP (reportative), IMP (imperative), 1SG/1PL/2SG/2PL (agreement persons), 3 (zero-marked third person), POSS (possession by juxtaposition). Items marked "(ext.)" are proposed extensions that fit the existing phonotactics and morphology. They are not in the original summary. Extension status is marked in the gloss line as well as in the paradigm table, and every example that uses an extension item carries "(ext.)" in its gloss line.
+
+### Phonological structure
+
+**Syllable template.** Syllables take the form (C₁)(C₂)V(C₃). The onset is optional. A singleton onset is C₁. A two-consonant onset is C₁C₂, where C₁C₂ is an obstruent followed by a liquid or approximant (/tr/, /kl/, /pw/, /fj/, /bw/), and only if C₁ is not a uvular. Because the onset is optional, vowel-initial syllables are permitted, and vowel-initial suffixes create them. C₃ is optional and, when present, is one of /m n ŋ l r f s ʃ x χ h/. Medial clusters are split by maximal onset:
+
+```
+xaldif        xal.dif          "(?) [rare content item]"
+tulsaki       tul.sa.ki
+sumxan        sum.xan
+kwaɣil        kwa.ɣil
+```
+
+/kwa.ɣil/ shows a permitted onset cluster, since /kw/ is an obstruent followed by an approximant.
+
+**Stress.** Stress falls on the penultimate syllable of every polysyllabic word. Stress is not contrastive. Stressed syllables are capitalized below:
+
+```
+pluma         PLU.ma           "feather"
+taːlisim      taː.LI.sim       "I carry (it)"
+tulsaki       tul.SA.ki        "(rare content word)"
+taːlis        TAː.lis          "carries"
+kaːsiʃ        KAː.siʃ          "(uncommon content item)"
+ɡaːrun        GAː.run          "garden"
+```
+
+**Vowel length.** /aː/ is the only long vowel. It never appears in a word-final syllable. It may appear in any earlier syllable, stressed or unstressed.
+
+**Word-final restrictions.** Word-final consonants may be only /m n ŋ l r f s ʃ x χ h/. Word-final /d/ and /ɡ/ do not occur. This affects suffix choice: the 1SG suffix is /-Vm/, not */-Vd/, and nominal roots ending in a stop must add a vowel or take a different shape.
+
+**Cross-boundary sequences.** Across a syllable boundary, the only vowel-glide sequence that arises is /uw/, which is allowed. /uj/ does not occur, and /u/ + /j/ is disallowed:
+
+```
+puwil         pu.wil           "(rare content item)"
+```
+
+### Nominal-verbal class boundary
+
+Nouns take locative suffixes and the clitic alignment markers /in/ and /na/, but never agreement. Verbs take agreement suffixes, but never nominal clitics or locative marking. Word classes are rigidly separated by morphology.
+
+### Fused verbal agreement suffixes
+
+The verb takes a single harmonizing suffix that indexes the agent of an active predicate. Each suffix simultaneously encodes person, number, and agreement, and cannot be split into separate morphemes. Third person is zero-marked. Harmony follows the root's final vowel (see Vowel harmony below). The only exception to agent-indexing is the first-person experiencer construction with stative predicates, described under "First-person experiencers (ext.)."
+
+| Person/number | Suffix | Status |
+|---|---|---|
+| 1SG | /-Vm/ | Given |
+| 1PL | /-Vŋ/ | Given |
+| 2SG | /-Vf/ | (ext.) |
+| 2PL | /-Vʃ/ | (ext.) |
+| 3SG and 3PL | zero | Given (3SG and 3PL, both zero); number is not marked on the verb |
+
+The extension suffixes /-Vf/ and /-Vʃ/ end in permitted codas (/f/ and /ʃ/ are voiceless fricatives).
+
+```
+kati taːlis-im
+stone carry-1SG.AGT
+"I carry the stone."
+```
+
+```
+kati taːlis-iŋ
+stone carry-1PL.AGT
+"We carry the stone."
+```
+
+```
+kati taːlis-if (ext.)
+stone carry-2SG.AGT (ext.)
+"You carry the stone."
+```
+
+The surface forms are *taː.li.sim*, *taː.li.siŋ*, and *taː.li.sif*. Each suffix attaches to the root, and the agreement vowel is the harmonic vowel (here /i/). Because the suffix forms a new syllable, stress shifts. For the 1SG form, the penult is *li*: *taː.LI.sim*.
+
+With a-final and u-final roots, the same suffix takes a different vowel:
+
+```
+hiɣal-am
+rise-1SG.AGT
+"I rise."
+```
+
+Here *hiɣal* ends in *-al*, so the final vowel is /a/, and the suffix is /-am/. The surface form is *hi.ɣa.lam*.
+
+```
+sumxan-am
+(sumxan)-1SG.AGT
+"I (am) sumxan." (hypothetical verb reading)
+```
+
+*Sumxan* is a rare content item, and its verbal use is hypothetical. The example is illustrative only, included to show /a/-harmony, and does not attest a verbal use of *sumxan*. Its surface form is *sum.xa.nam*.
+
+### Vowel harmony
+
+**The harmonic vowel.** Suffix vowels agree in backness and rounding with the nucleus of the root's final syllable. Long vowels and uvular consonants are ignored. Because /aː/ cannot be word-final, the final vowel is always /i/, /a/, or /u/.
+
+| Final vowel | Suffix vowel | Features |
+|---|---|---|
+| /i/ | /i/ | front, unrounded |
+| /a/ | /a/ | back, unrounded |
+| /u/ | /u/ | back, rounded |
+
+Harmony depends only on the root's final syllable, not on any earlier syllable, including long-vowel or uvular syllables. For example, *taːlis* has /aː/ in its first syllable, but harmony uses the final syllable (*lis*, with /i/):
+
+```
+taːlis-im
+carry-1SG.AGT
+"I carry (it)."
+```
+
+The suffix is /im/, not /am/, because the final vowel is /i/.
+
+**Locative /-Vs/.** The locative suffix harmonizes with the root's final vowel:
+
+```
+kati-is
+stone-LOC
+"in the stone"
+```
+
+```
+pluma-as
+feather-LOC
+"at the feather"
+```
+
+```
+ɡaːrun-us
+garden-LOC
+"in the garden"
+```
+
+Here *ɡaːrun* is *ɡaː.run*, and its final vowel /u/ selects the rounded back alternant /us/.
+
+```
+druqi-is
+(druqi)-LOC
+"at the druqi"
+```
+
+```
+priqa-as
+(priqa)-LOC
+"at the priqa"
+```
+
+The uvular in *druqi* and *priqa* does not block harmony.
+
+### Verbal nominalization with /-Vr/
+
+Verbs take the harmonizing nominalizer /-Vr/ to form nouns from verbs and relative-clause heads. The suffix is /-ir/ after /i/, /-ar/ after /a/, and /-ur/ after /u/.
+
+```
+pluma taːlis-ir
+feather carry-NMLZ
+"carried thing (feather)"
+```
+
+Here the object *pluma* precedes the nominalized verb, and the nominalized clause is phrase-final. The noun denotes the patient of the carrying. The agent is not expressed. Nominalized clauses are interpreted as relative clauses or bare nominalizations according to the rule given under "Modifiers and relative clauses."
+
+Stative verbs are also nominalized to modify nouns (see Syntax).
+
+### Verbs have no tense, aspect, or mood morphology
+
+Verbs have no tense, aspect, or mood inflection. These categories are expressed by free particles placed after the verb (see Syntax).
+
+## Syntax
+
+The dominant word order is SOV. Nouns are marked by clitic particles and suffixes, which places most of the grammatical information on dependents. Verbs carry only the agreement suffix for the agent. The language uses active-stative alignment, with the agent (volitional subject) marked by the proclitic /in/ and the stative or experiencer subject marked by the proclitic /na/. Neither /in/ nor /na/ is a nominative marker. The language has no nominative case, and /in* and /na/ are alignment (subject-class) markers, not case markers.
+
+### Alignment marking
+
+**The agent marker /in/.** The agent of an active (volitional) verb takes the proclitic /in/. The agent is treated as a dependent, and the verb's agreement suffix may cross-reference it.
+
+```
+in pluma kati taːlis
+AGT feather stone carry
+"The feather carries the stone."
+```
+
+Active intransitive verbs also take /in/ when the subject acts volitionally:
+
+```
+in pluma hiɣal
+AGT feather rise
+"The feather rose (deliberately)."
+```
+
+**Volitionality.** Whether a subject takes /in/ or /na/ depends on the semantic class of the predicate, not on its valency. The classes are as follows.
+
+- *Volitional (takes /in/):* predicates denoting deliberate actions that an agent can initiate or withhold, including transitive action verbs (*taːlis* "carry") and intransitive motion or posture verbs that can be done on purpose (*hiɣal* "rise"). A test: the predicate can be used in an imperative or with a purposive adverb such as "deliberately."
+- *Stative (takes /na/):* predicates denoting states, sensations, and properties that the subject does not control, including temperature and sensation verbs (*hulir* "be cold"), and property predicates.
+
+Intransitive *hiɣal* "rise" is therefore classed as a volitional (agentive) predicate in its default use, despite having no object. Its classification is lexical and class-based: it is volitional by default, and it takes /in/ in its default use.
+
+**The stative marker /na/.** Subjects of stative predicates take /na/ instead of /in/. Stative predicates describe states, sensations, and properties rather than actions.
+
+```
+na pluma hulir
+STAT feather be.cold
+"The feather is cold."
+```
+
+Because agreement suffixes index agents, stative predicates normally carry no agreement. The exception is the first-person experiencer construction below.
+
+**The undergoer (object).** The object is unmarked and immediately precedes the verb. Objects carry no case and no agreement.
+
+```
+kati taːlis
+stone carry
+"(someone) carries a/the stone"
+```
+
+### Possession
+
+Possession is marked by juxtaposition (POSS), with the possessor preceding the possessum. There is no possessive clitic.
+
+```
+pluma kati
+feather stone
+feather POSS stone
+"the feather's stone"
+```
+
+### Modifiers and relative clauses
+
+Modifiers precede the head noun. Because word classes are rigidly separated, stative verbs cannot modify nouns directly. Instead, a stative verb is nominalized with /-Vr/, and the result modifies the noun:
+
+```
+hulirir pluma
+be.cold-NMLZ feather
+"cold feather"
+```
+
+Here *hulirir* is *hu.li.rir*, formed from the stative *hulir* "be cold" plus /-ir/ (final /i/ → /i/). The stative root has become a noun meaning "the cold (one)," which then modifies *pluma*.
+
+**Agent-gap relative clauses.** Relative clauses are built by nominalizing the verb, and the resulting clause precedes the head. In an agent-gap relative clause, the gapped agent is the head noun. The agent marker /in/ is omitted from the relative clause, and the nominalizer alone signals the gap:
+
+```
+kati taːlisir pluma
+stone carry-NMLZ feather
+"the feather that carries the stone"
+```
+
+Here *kati* is the object of the nominalized verb, and *pluma* is the head, understood as the agent of *taːlis*. Compare the bare nominalization *pluma taːlisir*, "carried thing (feather)," in which the nominalized verb has the object *pluma* and no gap.
+
+**Rule for distinguishing the two.** A nominalized verb that is followed by a noun is a relative clause, and the following noun is its head. A nominalized verb that ends the phrase, with no following noun, is a bare nominalization, and the noun it denotes is the patient of the verb. In *kati taːlisir pluma*, the nominalized clause is followed by *pluma*, so it is a relative clause. In *pluma taːlisir*, the nominalized clause is phrase-final, so it is a bare nominalization. Where an object is present, the position of the nominalized clause relative to a following noun is therefore the sole criterion.
+
+### Tense, aspect, mood, and polarity particles
+
+Particles follow the verb in a fixed order: **V – (NEG) – (TAM) – (Q/REP/IMP)**
+
+**Tense and mood.**
+- /ta/: past (completed)
+- /mu/: irrealis (future or hypothetical)
+
+```
+in pluma kati taːlis ta
+AGT feather stone carry PST
+"The feather carried the stone."
+```
+
+```
+in pluma kati taːlis mu
+AGT feather stone carry IRR
+"The feather will carry the stone."
+```
+
+**Negation (ext.).** The function item /mis/ marks negation. It follows the verb and precedes the tense particle.
+
+```
+in pluma kati taːlis mis
+AGT feather stone carry NEG (ext.)
+"The feather does not carry the stone."
+```
+
+```
+in pluma kati taːlis mis ta
+AGT feather stone carry NEG PST (ext.)
+"The feather did not carry the stone."
+```
+
+**Polar questions (ext.).** The function item /tis/ marks a polar question and is placed sentence-finally.
+
+```
+in pluma kati taːlis tis
+AGT feather stone carry Q (ext.)
+"Does the feather carry the stone?"
+```
+
+**Reportative (ext.).** The function item /xan/ marks hearsay evidence.
+
+```
+in pluma kati taːlis xan
+AGT feather stone carry REP (ext.)
+"(It is reported that) the feather carries the stone."
+```
+
+**Imperative (ext.).** The function item /ʁu/ marks a command. The second-person agreement suffix is optional in imperatives. The bare form is the unmarked default, and the suffixed form is used optionally, for emphasis or in formal address. Neither form is obligatory.
+
+```
+kati taːlis ʁu
+stone carry IMP (ext.)
+"Carry the stone!"
+```
+
+```
+kati taːlis-if ʁu (ext.)
+stone carry-2SG.AGT IMP (ext.)
+"Carry the stone! (emphatic)"
+```
+
+### Basic order and locatives
+
+The dominant clause order is SOV. The agent (with /in/) precedes the object, which precedes the verb, which precedes the particles. Locative phrases come before the object:
+
+```
+in pluma ɡaːrun-us kati taːlis ta
+AGT feather garden-LOC stone carry PST
+"The feather carried the stone in the garden."
+```
+
+### Pro-drop and agreement
+
+Because the verb agrees with the agent, an overt agent is optional when the agreement suffix is present:
+
+```
+kati taːlisim
+stone carry-1SG.AGT
+"I carry the stone."
+```
+
+The agent is dropped, and the verb's suffix carries the information. Object agreement does not exist, so objects must always be overt when they are not recoverable from context.
+
+### First-person experiencers (ext.)
+
+To express a first-person experiencer with a stative predicate, the 1SG suffix may be added to the stative verb, and the subject is still marked with /na/. This is an explicit exception to the agent-indexing function of the agreement paradigm. In this construction, the suffix indexes the experiencer of a stative predicate, and it is licensed only on stative predicates with a first-person experiencer. It does not occur on other stative predicates.
+
+```
+na hulirim (ext.)
+STAT be.cold-1SG (ext.)
+"I am cold."
+```
+
+Surface form: *na hu.li.rim*. The suffix /-im/ harmonizes with the final vowel /i/ of *hulir*. This is the only place where agreement appears on a stative predicate.
+
+### Clause linkage through converbs
+
+Subordinate clauses are linked by converbal forms. The converb suffix /-Vl/ harmonizes with the root's final vowel and marks a dependent clause that precedes the main clause. The converb clause has no tense of its own; the main clause's particle governs the whole sentence.
+
+```
+kati taːlis-il, in pluma hiɣal ta
+stone carry-CVB AGT feather rise PST
+"Carrying the stone, the feather rose."
+```
+
+The particle *ta* follows the verb, in line with the rule that particles come after the verb.
+
+```
+hiɣal-al
+rise-CVB
+"having risen"
+```
+
+Surface form: *hi.ɣa.lal*. The converb suffix is /-al/ because the final vowel of *hiɣal* is /a/.

@@ -1,0 +1,248 @@
+{
+  "final_qa": {
+    "overall_score": 9,
+    "issues": [
+      {
+        "issue": "The constraint on /uj/ and /uw/ is asymmetric and unmotivated. /uj/ across a syllable boundary is forbidden, while /uw/ is allowed (as in /puwil/), and the description gives no reason for the difference.",
+        "type": "ambiguity",
+        "correction": "State the rationale for the asymmetry, or state explicitly which /V+glide/ sequences across syllable boundaries are permitted (e.g., whether /ij/, /iw/, /aj/, /aw/ are allowed).",
+        "priority": 3
+      },
+      {
+        "issue": "The peripheral function items are described as 'less frequent,' but /tamu/ is labelled 'common' and /ʃi/ and /tis/ are also labelled 'common.' Frequency labels for the peripheral set are therefore not consistent with its description.",
+        "type": "ambiguity",
+        "correction": "Clarify that the peripheral set spans a range of frequencies, or revise the frequency labels or the description so they agree.",
+        "priority": 3
+      },
+      {
+        "issue": "The rule that /d/ and /ɡ/ never occur word-finally is redundant with the general statement that voiced stops do not occur in codas. It is not an error, but it is unclear whether it adds a separate constraint.",
+        "type": "ambiguity",
+        "correction": "Remove the redundant statement or note that it follows from the coda restriction.",
+        "priority": 3
+      },
+      {
+        "issue": "The inventory of permitted onset clusters is described as obstruent plus liquid or approximant, but the status of nasal plus liquid or approximant sequences and of onsets with /h/ in clusters is only partly specified. Whether /s/ plus stop clusters are allowed is also not addressed.",
+        "type": "ambiguity",
+        "correction": "Explicitly list which obstruent classes may begin clusters and whether sC clusters are permitted, to remove any doubt about the onset inventory.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The function-item description says monosyllabic items are 'typically CV or VC', but several listed function items are CVC (/tis/, /xan/, /mis/), and /kwa/ is CCV.",
+            "type": "inconsistency",
+            "correction": "Revise the description to say function items are typically CV, VC, or CVC (and occasionally have a simple onset cluster such as /kwa/).",
+            "priority": 3
+          },
+          {
+            "issue": "/ʃanin/ is listed as a trisyllabic function item with 'uncommon' frequency, but the text says trisyllabic function items are 'very rare'.",
+            "type": "inconsistency",
+            "correction": "Either relabel /ʃanin/ as 'rare' or 'very rare', or change the text to allow trisyllabic function items to be uncommon.",
+            "priority": 2
+          },
+          {
+            "issue": "The content-item description says content items have 'many uvular and fricative onsets', but in the list only /qaʃin/ has a uvular onset, and only about five content items have fricative onsets.",
+            "type": "inconsistency",
+            "correction": "Change 'many uvular and fricative onsets' to something that matches the data, or add more content items with uvular and fricative onsets.",
+            "priority": 3
+          },
+          {
+            "issue": "Vowel harmony is described only for /i/- and /u/-initial roots. The behaviour of roots containing /a/ or /aː/ (which are neither front nor rounded) is not specified, and no suffixed forms are given to illustrate the system.",
+            "type": "ambiguity",
+            "correction": "State explicitly which suffix vowels appear with /a/-containing roots, and provide example suffixed forms.",
+            "priority": 2
+          },
+          {
+            "issue": "The stress rule places stress on the penultimate syllable of every word, but it does not say what happens to monosyllabic words, which have no penultimate syllable.",
+            "type": "ambiguity",
+            "correction": "Specify the stress pattern for monosyllabic words (for example, whether they are unstressed, always stressed, or exempt).",
+            "priority": 3
+          },
+          {
+            "issue": "Syllabification of medial consonant clusters is not specified. For example, /xaldif/ could be /xal.dif/ (d as onset) or /xald.if/ (d as a coda), and the latter would conflict with the rule that voiced stops occur only in onsets.",
+            "type": "ambiguity",
+            "correction": "Add a syllabification rule for medial clusters (for example, maximal onsets) and confirm that the example words conform to it.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics do not say whether the voiced fricatives /v, z, ʒ, ɣ, ʁ/ may appear in codas. The codas are said to allow 'voiceless fricatives' only, but the rule is not stated explicitly for voiced ones.",
+            "type": "ambiguity",
+            "correction": "State explicitly whether voiced fricatives are excluded from codas, as the coda rule seems to imply.",
+            "priority": 3
+          },
+          {
+            "issue": "The consonant chart places /j/ in the post-alveolar column and /w/ in the bilabial column, although neither is a standard place of articulation for these sounds. The chart has no palatal or labial-velar column to show this.",
+            "type": "ambiguity",
+            "correction": "Add palatal and labial-velar columns, or note that /j/ and /w/ are treated as post-alveolar and bilabial in this description.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3291,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 5,
+        "issues": [
+          {
+            "issue": "The content item /bwesi/ contains the vowel /e/, but the vowel inventory has only /i, u, a, aː/. There is no front mid vowel in the language.",
+            "type": "error",
+            "correction": "Replace /e/ in /bwesi/ with an attested vowel (e.g., /bwisi/ or /bwasi/), or add /e/ to the vowel inventory and revise the harmony description accordingly.",
+            "priority": 1
+          },
+          {
+            "issue": "The locative suffix /-Vk/ ends in the voiceless stop /k/, but codas are restricted to nasals, liquids, and voiceless fricatives. Voiceless stops are not listed as permitted codas, so /kati-ik/, /pluma-ak/, and /sanmu-uk/ violate the phonotactics.",
+            "type": "inconsistency",
+            "correction": "Change the locative suffix to a permitted coda (e.g., /-Vn/, /-Vs/, or /-Vx/), or explicitly allow voiceless stops in codas and update the coda restrictions and examples.",
+            "priority": 1
+          },
+          {
+            "issue": "The harmony rule refers to roots whose final vowel is /aː/, but /aː/ 'never appears in a word-final syllable.' A root ending in /aː/ is therefore impossible, so the /aː/ harmony case is vacuous or contradictory.",
+            "type": "inconsistency",
+            "correction": "Remove /aː/ from the harmony rule, or state that the vowel of a root-final syllable may be /aː/ only when followed by a consonant, and clarify how harmony is determined for such roots.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics do not state whether voiceless stops (/p, t, k, q/) and /χ/ or /h/ may occur in codas. The coda list names only nasals, liquids, and voiceless fricatives, leaving this implicit.",
+            "type": "ambiguity",
+            "correction": "Explicitly state which voiceless obstruents (stops, /χ/, /h/) are permitted or prohibited in codas.",
+            "priority": 3
+          },
+          {
+            "issue": "The vowel chart lists /aː/ in the same cell as /a/ without marking it as a separate long vowel, and it does not specify whether length is shown on other vowels in the chart.",
+            "type": "ambiguity",
+            "correction": "Add a note or separate row/cell indicating that /aː/ is the long counterpart of /a/ and is the only contrastive long vowel.",
+            "priority": 3
+          },
+          {
+            "issue": "The example sentence /in pluma taːlis kati/ is not glossed, so the grammatical roles of /in/ and the noun phrases cannot be determined, although SOV order is stated.",
+            "type": "ambiguity",
+            "correction": "Provide a gloss or translation for the example sentence and identify the function of /in/.",
+            "priority": 3
+          },
+          {
+            "issue": "The description says many content items have 'medial fricatives' and cites /sumxan/ and /hiɣal/ as examples of fricative onsets, but the fricatives in these words are not onsets (/x/ in /sumxan/ is onset of the second syllable, while /ɣ/ in /hiɣal/ is an onset of the second syllable). The examples are mixed in category.",
+            "type": "ambiguity",
+            "correction": "Separate the examples into onset-initial and medial-fricative categories so each example matches its described category.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4502,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The vowel harmony rule refers to the root's 'final vowel', but this is never defined for roots ending in a consonant. Under the natural reading (the last vowel nucleus), the root /taːlis/ ends in /aː/, which contradicts the claim that the root's final vowel cannot be /aː/.",
+            "type": "inconsistency",
+            "correction": "Define 'final vowel' explicitly as the last vowel of the root's final syllable or nucleus, and state how harmony applies to roots with a long /aː/ in a non-final syllable (e.g., /taːlis/), or restate the claim so that /aː/ is excluded only as the vowel of a word-final syllable.",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics state that voiced stops are excluded from codas and that /d/ and /ɡ/ are never word-final, but the second statement is redundant with the first and does not say whether voiced stops occur word-finally in any other context or whether the rule is independent of the general coda restriction.",
+            "type": "ambiguity",
+            "correction": "Remove the redundant /d/ and /ɡ/ sentence or state explicitly that it is a consequence of the general coda restriction.",
+            "priority": 3
+          },
+          {
+            "issue": "The uvular transparency rule for vowel harmony is stated but no example is given, and the locative examples do not involve uvulars, so the claimed behaviour cannot be verified against the data.",
+            "type": "ambiguity",
+            "correction": "Add an example of a uvular-containing root with a suffix (e.g., a root like /druqi/ or /priqa/ plus the locative) showing the harmonic vowels agreeing across the uvular.",
+            "priority": 3
+          },
+          {
+            "issue": "The lexical description says function items include disyllabic and trisyllabic forms and that trisyllabic ones are rare, but no trisyllabic function item is listed, and the listed disyllabic items are not all clearly marked as such.",
+            "type": "ambiguity",
+            "correction": "Either list an example trisyllabic function item or note that none are listed in the sample; optionally indicate syllable counts for the listed function items.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5041,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The function-item description says function items 'form a small, highly frequent set,' but two of the listed disyllabic function items (/ʃanin/ 'rare') and /mis/ ('rare') are described as rare, which sits uneasily with the claim that function items are very common in running speech.",
+            "type": "ambiguity",
+            "correction": "Clarify that 'highly frequent' applies to the core function items (e.g., ta, in, mu, na) and that rarer function items are a peripheral subset, or relabel the frequency categories.",
+            "priority": 3
+          },
+          {
+            "issue": "/h/ is listed as a permitted coda, but no word in the sample lexicon ends in /h/, and the description does not state whether /h/ can occur in onset clusters or medially in codas, leaving its distribution unclear.",
+            "type": "ambiguity",
+            "correction": "Add an example of /h/ in coda position or note that /h/ is a permitted but unattested coda, and state explicitly that /h/ is excluded from onset clusters.",
+            "priority": 3
+          },
+          {
+            "issue": "The description says 'Long /aː/ ... always in a non-final syllable,' but it does not state whether vowel length is affected by stress (the stressed penultimate syllable) or whether /aː/ may occur in an unstressed penultimate position in trisyllabic words, creating potential ambiguity about how length interacts with penultimate stress.",
+            "type": "ambiguity",
+            "correction": "Specify whether /aː/ is permitted in any non-final syllable regardless of stress, or only in stressed (penultimate) syllables, and give an example of trisyllabic word with /aː/ in the antepenult if allowed.",
+            "priority": 3
+          },
+          {
+            "issue": "The description of the labial-velar column places /w/ in the approximant row, but the consonant table does not indicate whether labial-velar /w/ is distinct from the labialized approximant or how /w/ patterns relative to /u/ in the phonotactics (e.g., the /u/ + /j/ restriction is stated but no parallel restriction on /u/ + /w/ is given, though /puwil/ contains this sequence).",
+            "type": "ambiguity",
+            "correction": "State explicitly whether the sequence /uw/ is permitted within a syllable (as in /puwil/, which is syllabified pu.wil) and clarify the status of /w/ as a labial-velar approximant.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5881,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 9,
+        "issues": [
+          {
+            "issue": "The constraint on /uj/ and /uw/ is asymmetric and unmotivated. /uj/ across a syllable boundary is forbidden, while /uw/ is allowed (as in /puwil/), and the description gives no reason for the difference.",
+            "type": "ambiguity",
+            "correction": "State the rationale for the asymmetry, or state explicitly which /V+glide/ sequences across syllable boundaries are permitted (e.g., whether /ij/, /iw/, /aj/, /aw/ are allowed).",
+            "priority": 3
+          },
+          {
+            "issue": "The peripheral function items are described as 'less frequent,' but /tamu/ is labelled 'common' and /ʃi/ and /tis/ are also labelled 'common.' Frequency labels for the peripheral set are therefore not consistent with its description.",
+            "type": "ambiguity",
+            "correction": "Clarify that the peripheral set spans a range of frequencies, or revise the frequency labels or the description so they agree.",
+            "priority": 3
+          },
+          {
+            "issue": "The rule that /d/ and /ɡ/ never occur word-finally is redundant with the general statement that voiced stops do not occur in codas. It is not an error, but it is unclear whether it adds a separate constraint.",
+            "type": "ambiguity",
+            "correction": "Remove the redundant statement or note that it follows from the coda restriction.",
+            "priority": 3
+          },
+          {
+            "issue": "The inventory of permitted onset clusters is described as obstruent plus liquid or approximant, but the status of nasal plus liquid or approximant sequences and of onsets with /h/ in clusters is only partly specified. Whether /s/ plus stop clusters are allowed is also not addressed.",
+            "type": "ambiguity",
+            "correction": "Explicitly list which obstruent classes may begin clusters and whether sC clusters are permitted, to remove any doubt about the onset inventory.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 6929,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n| Manner \\ Place | Bilabial | Labiodental | Alveolar | Post-alveolar | Velar | Uvular | Glottal |\n|---|---|---|---|---|---|---|---|\n| Stop | p, b | | t, d | | k, ɡ | q, ɢ | |\n| Nasal | m | | n | | ŋ | | |\n| Fricative | | f, v | s, z | ʃ, ʒ | x, ɣ | χ, ʁ | h |\n| Approximant | w | | | j | | | |\n| Lateral approximant | | | l | | | | |\n| Trill | | | r | | | | |\n\n## Vowels\n\n| Height \\ Backness | Front | Back |\n|---|---|---|\n| Close | i | u |\n| Open | | a, aː |\n\n## Phonotactics\n\nSyllables are maximally CCVC, with onset clusters limited to an obstruent followed by a liquid or approximant (for example, /tr/, /kl/, /pw/), and codas limited to a single consonant. Voiced stops occur only in onsets, while codas allow nasals, liquids, and voiceless fricatives, so /d/ and /ɡ/ are never word-final. Uvulars /q ɢ χ ʁ/ may not appear in onset clusters, and the vowel /u/ cannot directly precede /j/ within a syllable.\n\n## Suprasegmentals\n\nStress falls on the penultimate syllable of every word, and there is no contrastive stress. Vowel length is contrastive only for /a/, so /aː/ is the sole long vowel and it never appears in a word-final syllable. Vowel harmony operates on suffixes: their vowels agree with the root in both backness and rounding, so a root with /u/ selects rounded back suffix vowels and a root with /i/ selects unrounded front ones. Uvular consonants are transparent to this harmony, so the harmonic vowels on either side of a uvular still agree with each other.\n\n## Word Shapes and Lexical Statistics\n\nMost content words are disyllabic or trisyllabic, and many have open syllables with simple onsets. Monosyllabic content words are uncommon, and words of four or more syllables are rare, mostly limited to longer compounds. Onset clusters (obstruent plus liquid or approximant) appear in many content words but are rare in function words. Closed syllables are more common among content words than among function words. Long /aː/ occurs in some content words, always in a non-final syllable, and is uncommon overall.\n\nFunction items are mostly monosyllabic, typically CV or VC, and are very common in running speech. Disyllabic function items are few, and trisyllabic ones are very rare. Many function items end in a nasal, liquid, or voiceless fricative, and few have a uvular onset. Because the long vowel cannot occur in a word-final syllable, monosyllabic function items never contain /aː/.\n\nContent items are numerous and varied in shape, with many uvular and fricative onsets. Function items form a small, highly frequent set with restricted shapes. Clauses follow SOV order, as in /in pluma taːlis kati/.\n\n**Content items**\n- /kati/, common\n- /pluma/, common\n- /trisa/, uncommon\n- /qaʃin/, uncommon\n- /ɡaːrun/, common\n- /kwaɣil/, uncommon\n- /sanmu/, uncommon\n- /bwesi/, uncommon\n- /hulir/, common\n- /fjaki/, uncommon\n- /xaldif/, rare\n- /priqa/, uncommon\n- /taːlis/, common\n- /kaːsiʃ/, uncommon\n- /tulsaki/, uncommon\n- /druqi/, rare\n- /klinaʃ/, uncommon\n- /hiɣal/, uncommon\n- /puwil/, rare\n- /sumxan/, rare\n\n**Function items**\n- /ta/, very common\n- /in/, very common\n- /mu/, very common\n- /na/, very common\n- /ʃi/, common\n- /tis/, common\n- /xan/, uncommon\n- /kwa/, uncommon\n- /ʁu/, uncommon\n- /mis/, rare\n- /tamu/, common\n- /ʃanin/, uncommon",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n| Manner \\ Place | Bilabial | Labiodental | Alveolar | Post-alveolar | Palatal | Velar | Uvular | Glottal | Labial-velar |\n|---|---|---|---|---|---|---|---|---|---|\n| Stop | p, b | | t, d | | | k, ɡ | q, ɢ | | |\n| Nasal | m | | n | | | ŋ | | | |\n| Fricative | | f, v | s, z | ʃ, ʒ | | x, ɣ | χ, ʁ | h | |\n| Approximant | | | | | j | | | | w |\n| Lateral approximant | | | l | | | | | | |\n| Trill | | | r | | | | | | |\n\nThe labial-velar approximant /w/ is a single segment. The language has no separate labialized consonants.\n\n## Vowels\n\n| Height \\ Backness | Front | Back |\n|---|---|---|\n| Close | i | u |\n| Open | | a, aː |\n\nNote: /aː/ is the long counterpart of /a/ and is the only contrastive long vowel. All other vowels are short. Vowels are monophthongs; there are no diphthongs, so /uw/ and /uj/ cannot form a single syllable nucleus.\n\n## Phonotactics\n\nSyllables are maximally CCVC, with onset clusters limited to an obstruent followed by a liquid or approximant (for example, /tr/, /kl/, /pw/). The fricative /h/ is excluded from onset clusters.\n\nPermitted codas are nasals (/m, n, ŋ/), liquids (/l, r/), and voiceless fricatives (/f, s, ʃ, x, χ, h/). Codas are limited to a single consonant. Voiced stops, voiced fricatives (/v, z, ʒ, ɣ, ʁ/), voiceless stops (/p, t, k, q/), and approximants (/j, w/) do not occur in codas. Consequently, /d/ and /ɡ/ never occur word-finally. The coda /h/ is permitted by the rules above but is unattested in the sample lexicon.\n\nUvulars /q ɢ χ ʁ/ may not appear in onset clusters.\n\nBecause /j/ and /w/ occur only as onsets, the sequences /uj/ and /uw/ arise only across a syllable boundary. The vowel /u/ cannot directly precede /j/ across a syllable boundary (i.e., /uj/ with /j/ as the following onset is not permitted). The sequence /uw/ is permitted across a syllable boundary, as in /puwil/, which is syllabified pu.wil.\n\nMedial consonant clusters are syllabified by the maximal onset principle: as many consonants as possible are assigned to the following onset, subject to the onset restrictions above; remaining consonants form the coda of the preceding syllable. For example, /xaldif/ is syllabified /xal.dif/, /tulsaki/ as /tul.sa.ki/, /sumxan/ as /sum.xan/, and /kwaɣil/ as /kwa.ɣil/.\n\n## Suprasegmentals\n\nStress falls on the penultimate syllable of every polysyllabic word, and there is no contrastive stress. Monosyllabic words are stressed on their only syllable.\n\nVowel length is contrastive only for /a/, so /aː/ is the sole long vowel and it never appears in a word-final syllable. /aː/ may occur in any non-final syllable, whether stressed or unstressed. In trisyllabic words, /aː/ may therefore occur in the antepenultimate (unstressed) syllable. Vowel length does not otherwise depend on stress.\n\nVowel harmony operates on suffixes. The \"final vowel\" of a root is the nucleus of the root's final syllable, regardless of whether earlier syllables contain long vowels or uvulars (e.g., /taːlis/ has final vowel /i/). Suffix vowels agree with this final vowel in backness and rounding. A root whose final vowel is /i/ selects unrounded front suffix vowels (/i/), a root whose final vowel is /u/ selects rounded back suffix vowels (/u/), and a root whose final vowel is /a/ selects unrounded back suffix vowels (/a/). Because /aː/ never occurs in a word-final syllable, a root's final vowel can never be /aː/. Because the language has no front rounded vowels, these three alternants exhaust the harmonic possibilities.\n\nUvular consonants do not block or alter harmony; the harmonic vowel is determined solely by the root's final syllable nucleus.\n\nExamples with a locative suffix /-Vs/ (V = harmonic vowel):\n- /kati/ + locative → /kati-is/ (final /i/ → /i/)\n- /pluma/ + locative → /pluma-as/ (final /a/ → /a/)\n- /sanmu/ + locative → /sanmu-us/ (final /u/ → /u/)\n- /druqi/ + locative → /druqi-is/ (uvular in root; final /i/ → /i/)\n- /priqa/ + locative → /priqa-as/ (uvular in root; final /a/ → /a/)\n\n## Word Shapes and Lexical Statistics\n\nMost content words are disyllabic or trisyllabic, and many have open syllables with simple onsets. Monosyllabic content words are uncommon, and words of four or more syllables are rare, mostly limited to longer compounds. Onset clusters (obstruent plus liquid or approximant) appear in many content words but are rare in function words. Closed syllables are more common among content words than among function words. Long /aː/ occurs in some content words, always in a non-final syllable, and is uncommon overall.\n\nFunction items fall into two groups. The core function items are monosyllabic, typically CV, VC, or CVC, and are very common in running speech (e.g., /ta/, /in/, /mu/, /na/). A peripheral set of function items is less frequent and includes monosyllabic items of lower frequency (e.g., /ʃi/, /tis/, /xan/, /kwa/, /ʁu/, /mis/) and a small number of disyllabic items (/tamu/, /ʃanin/). Trisyllabic function items are rare (none are attested in the sample lexicon below). Occasionally a monosyllabic function item has a simple onset cluster (for example, /kwa/). Many function items end in a nasal, liquid, or voiceless fricative, and few have a uvular onset. Because the long vowel cannot occur in a word-final syllable, monosyllabic function items never contain /aː/.\n\nContent items are numerous and varied in shape. Many have uvular or fricative onsets, either word-initially (for example, /qaʃin/, /hiɣal/, /sumxan/) or in a non-initial syllable (for example, /priqa/ and /druqi/ with uvular onsets, and /kaːsiʃ/ and /tulsaki/ with fricative onsets). Function items form a small set with restricted shapes.\n\nClauses follow SOV order. For example, /in pluma kati taːlis/ means \"The feather carries the stone,\" where /in/ is a nominative (subject) marker, /pluma/ is \"feather,\" /kati/ is \"stone,\" and /taːlis/ is \"carries.\"\n\n**Content items**\n- /kati/, common (disyllabic)\n- /pluma/, common (disyllabic)\n- /trisa/, uncommon (disyllabic)\n- /qaʃin/, uncommon (disyllabic)\n- /ɡaːrun/, common (disyllabic)\n- /kwaɣil/, uncommon (disyllabic)\n- /sanmu/, uncommon (disyllabic)\n- /bwisi/, uncommon (disyllabic)\n- /hulir/, common (disyllabic)\n- /fjaki/, uncommon (disyllabic)\n- /xaldif/, rare (disyllabic)\n- /priqa/, uncommon (disyllabic)\n- /taːlis/, common (disyllabic)\n- /kaːsiʃ/, uncommon (disyllabic)\n- /tulsaki/, uncommon (trisyllabic)\n- /druqi/, rare (disyllabic)\n- /klinaʃ/, uncommon (disyllabic)\n- /hiɣal/, uncommon (disyllabic)\n- /puwil/, rare (disyllabic)\n- /sumxan/, rare (disyllabic)\n\n**Function items**\n- /ta/, very common (monosyllabic)\n- /in/, very common (monosyllabic)\n- /mu/, very common (monosyllabic)\n- /na/, very common (monosyllabic)\n- /ʃi/, common (monosyllabic)\n- /tis/, common (monosyllabic)\n- /xan/, uncommon (monosyllabic)\n- /kwa/, uncommon (monosyllabic)\n- /ʁu/, uncommon (monosyllabic)\n- /mis/, rare (monosyllabic)\n- /tamu/, common (disyllabic)\n- /ʃanin/, rare (disyllabic)",
+  "content_changed": true
+}

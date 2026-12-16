@@ -1,0 +1,32 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "insam xun ɡa xalufa palin mu",
+            "gloss": "Surface: insam xun ɡa xalufa palin mu\nMorphemic: in sam xun ɡa xalufa palin mu\nGloss: AGT he/she (ext. noun) he/she (ext. noun) to (particle) water (ext. noun) give (ext. volitional verb) IRR\nTranslation: He/she will give water to him/her.",
+            "new_words": [
+                {"sam": "he/she (ext. noun, 3rd person, gender-neutral, used referentially as agent; POS: noun; no locative, no agreement)"},
+                {"xun": "he/she (ext. noun, 3rd person, gender-neutral, used referentially as recipient; POS: noun; no locative, no agreement)"},
+                {"xalufa": "water (ext. noun; xa.LU.fa, penultimate stress on the second syllable /lu/; POS: noun)"},
+                {"palin": "give (ext. volitional verb; PA.lin, penultimate stress on first syllable; POS: verb; alignment class: volitional)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The third-person forms /sam/ and /xun/ are extension nouns used referentially as pronoun-like nouns. They are gender-neutral, take no locative marking, and take no agreement. They are glossed 'he/she (ext. noun)'.",
+                    "justification": "The specification keeps word classes rigidly separate and assigns nouns locative and alignment-clitic behaviour. Stating that these referential nouns take no locative and no agreement makes their behaviour explicit and documents the functional overlap as an extension."
+                },
+                {
+                    "rule": "The recipient is marked by the existing particle /ɡa/, postposed to the recipient noun, with no new recipient particle introduced. Word order is AGT – AGENT – RECIPIENT – ɡa – OBJECT – VERB – PARTICLES.",
+                    "justification": "Reusing the existing /ɡa/ avoids a new function item with a non-conforming fricative onset and keeps the lexicon consistent. Postposition after the recipient preserves SOV order."
+                },
+                {
+                    "rule": "Proposed extension, ditransitive frame: this construction is not licensed by the original alignment rules and carries (ext.) status as a whole. The clause contains one agent, one recipient, and one object. The recipient phrase precedes the object and is marked by postposed /ɡa/. Within this extension, the recipient takes no alignment marker and the verb is zero-marked for person with no recipient agreement; these properties are stated here as extension conventions, not derived from the subject alignment rule.",
+                    "justification": "The specification defines alignment only for subjects of active and stative predicates. Marking the whole frame as an extension makes clear that the recipient and verb behaviour is a new convention rather than a consequence of existing rules."
+                },
+                {
+                    "rule": "The volitional agent proclitic /in/ is an existing lexicon entry (agent marker) and attaches phonologically to its host. In the surface form it is written attached to the following noun (insam). In the morphemic line it is separated by a space and glossed 'AGT' without a hyphen or equals sign, following the spacing convention for clitics and particles. The verb /palin/ is classed as volitional in the lexicon and so may take /in/.",
+                    "justification": "Writing the proclitic attached to its host matches the specification's description of /in/ as a proclitic. Glossing it with a space and without '=' follows the stated glossing convention and avoids duplicating the existing lexical entry for /in/."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,420 @@
+{
+  "input_sentence": "She will give him water.",
+  "lexicon_available": true,
+  "sentence_index": 3,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The gloss for /ɡa/ is 'to (particle)', but the lexicon defines /ɡa/ as 'with (comitative)'. The translation reassigns /ɡa/ to a recipient function without recording this extension in the lexicon.",
+          "type": "lexical_error",
+          "correction": "Either add a lexicon entry or sense note for /ɡa/ as a recipient marker, marked (ext.), or choose a different existing construction. Keep the gloss consistent with the documented meaning, or state the extension explicitly in the lexicon.",
+          "priority": 1
+        },
+        {
+          "issue": "The new words /sam/, /xun/, /xalufa/, and /palin/ are not added to the lexicon, even though the translation treats them as new items.",
+          "type": "consistency_error",
+          "correction": "Add entries for all four words to the lexicon with their POS, translation, stress, and (ext.) status, matching the format used for other proposed items.",
+          "priority": 2
+        },
+        {
+          "issue": "The referential third-person forms /sam/ and /xun/ are added as nouns that function as pronouns, even though the specification has no pronoun class. The only justification is that they are an extension, and the extension marking is incomplete. The gloss says 'ext. noun' but the word-level (ext.) marker required by the specification is absent.",
+          "type": "glossing_error",
+          "correction": "Mark the pronoun-like forms with (ext.) in the gloss line and lexicon, and make clear in the lexicon that they are extension items rather than noun-class members.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss for both /sam/ and /xun/ is identical ('he/she (ext. noun)'), so the agent and recipient cannot be distinguished in the gloss. The translation 'He/she ... to him/her' is also ambiguous about which referent is which.",
+          "type": "glossing_error",
+          "correction": "Gloss the agent and recipient distinctly, for example as 3-AGT and 3-REC, or add person/role markers, so that the role of each form is explicit.",
+          "priority": 3
+        },
+        {
+          "issue": "The recipient construction is declared an extension with conventions that are not derived from the alignment rules. The spec requires that examples using extension items carry (ext.) in the gloss line, but the gloss line of this example does not carry (ext.) for the ditransitive frame or for /ɡa/ used as a recipient marker.",
+          "type": "glossing_error",
+          "correction": "Add (ext.) to the gloss line for the ditransitive construction and for the recipient /ɡa/, as the specification requires for all examples using extension items.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "New items (sam, xun, ɣa, palin, xaluf) appear in the gloss line without the required '(ext.)' marking, although the grammar requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Mark each extension item in the gloss line, e.g., 'AGT 3SG.F(ext.) him(ext.) DAT(ext.) water(ext.) give(ext.) IRR', or mark the sentence as using extension items.",
+              "priority": 2
+            },
+            {
+              "issue": "The third-person gloss '3SG.F' introduces a grammatical gender distinction that the specification does not contain. The abbreviation is also not in the list of permitted glosses, and the gender contrast is not justified in the new rules.",
+              "type": "consistency_error",
+              "correction": "Remove the gender distinction or justify it as an extension. Gloss the pronouns as 3SG (or as extension items with a defined paradigm) and add any new abbreviations, such as DAT, to the glossing conventions.",
+              "priority": 2
+            },
+            {
+              "issue": "The dative marker /ɣa/ is described as a clitic that parallels /ɡa/, but /ɡa/ is listed in the lexicon as a free particle ('particle', 'Peripheral monosyllabic function item'), and the grammar describes /in/ and /na/ as the clitic alignment markers. The word-class status of /ɣa/ is therefore inconsistent with the existing system.",
+              "type": "grammatical_violation",
+              "correction": "Classify /ɣa/ consistently with /ɡa/ (as a particle, or explicitly as a new clitic class with a justification), and update the lexicon and the rule text to match.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb 'palin' ('give') and the nouns 'xaluf' and the pronouns 'sam' and 'xun' are introduced without lexicon entries or stated word-class justification, and the pronouns are not shown to be in an established paradigm.",
+              "type": "lexical_error",
+              "correction": "Add entries for palin, xaluf, sam, xun, and ɣa to the lexicon with POS, final vowel (for harmony), and extension status, and state the volitionality class of 'palin' explicitly.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation lacks syllabification and stress information for the new polysyllabic words (palin as pa.LIN, xaluf as xa.LUF), which the specification requires for new words.",
+              "type": "phonological_violation",
+              "correction": "Provide syllabification and penultimate stress for 'palin' and 'xaluf' (e.g., pa.LIN, xa.LUF) in the new words list, and confirm the coda /f/ and /n/ are the permitted codas.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1651,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The new grammar rule states that third-person pronouns have no gender distinction, but the lexical entries assign gendered translations: 'sam' = 'she' and 'xun' = 'him'. This directly contradicts the rule's justification for removing the gender contrast.",
+              "type": "consistency_error",
+              "correction": "Gloss both pronouns with a gender-neutral third-person translation (e.g., 'he/she' or 'they-SG' or simply '3SG'), or revise the rule and remove the gender-neutral claim if gendered pronouns are intended.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss uses the label 'DAT' for the recipient particle /ɣa/, while the new rule explicitly says the language has no dative case and that /ɣa/ is a comitative-class particle. The label is grammatically inconsistent with the stated analysis.",
+              "type": "glossing_error",
+              "correction": "Replace 'DAT(ext.)' with a non-case label such as 'REC(ext.)' or 'to/for(ext.)' so the gloss does not imply a dative case.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule on pronouns asserts they 'take the agent proclitic /in/ when they are volitional agents', but the justification says pronouns are treated as nouns. The rule is applied here, but the newly invented pronouns are also presented as a full class without any paradigm or source support, and the gloss does not indicate the AGT proclitic as part of the pronoun form beyond the bare 'AGT' label.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether the proclitic /in/ is a separate clitic in the gloss segmentation line (in sam) so the morphemic line matches the surface form, and note that pronouns are new extension items.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words 'sam', 'xun', and 'ɣa' are not marked consistently as extension items in the gloss and lexicon treatment: the pronoun entries are labelled '(ext.)' while the particle entry for ɣa is described as 'same class as /ɡa/' without a lexicon entry, and the glossing line marks '3SG(ext.)' for pronouns that the spec does not define.",
+              "type": "lexical_error",
+              "correction": "Add proper lexicon entries for 'sam', 'xun', and 'ɣa' with POS and notes, and confirm consistent '(ext.)' marking across the gloss line and the new-words list.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2055,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line has six units for seven surface words. 'in' and 'sam' are merged as 'AGT=3SG', and 'xun' is glossed separately as '3SG'. The alignment between surface and gloss is therefore not one-to-one.",
+              "type": "glossing_error",
+              "correction": "Provide a three-line gloss (surface, morphemic segmentation, gloss) with one gloss unit per morpheme: in | sam | xun | ɣa | xaluf | palin | mu, glossed AGT | 3SG | 3SG | REC | water | give | IRR, with the (ext.) markers applied as required.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses '=' to join 'AGT' and '3SG', which is clitic-joining notation. The glossing conventions specify spaces for clitics and particles, and the rule text states that /in/ is written as a separate morpheme. The gloss contradicts both.",
+              "type": "glossing_error",
+              "correction": "Separate AGT from 3SG with a space in the morphemic and gloss lines, consistent with the stated convention that /in/ is its own gloss unit.",
+              "priority": 2
+            },
+            {
+              "issue": "The morphemic (segmentation) line required by the glossing conventions is missing. Only the surface form and a gloss line are provided.",
+              "type": "glossing_error",
+              "correction": "Add the morphemic segmentation line between the surface and gloss lines.",
+              "priority": 2
+            },
+            {
+              "issue": "The agentive proclitic /in/ is labelled as an extension ('ext. clitic') and listed under new_words. It is an existing core function item in the lexicon ('in', agent marker, very common), so it is neither new nor an extension.",
+              "type": "consistency_error",
+              "correction": "Remove 'in' from new_words and gloss it as AGT without (ext.), since it is part of the existing lexicon and grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line marks 'AGT=3SG(ext.)' and '3SG(ext.)' as extensions, but the third-person zero-marking is a given paradigm entry. Only the pronouns themselves are extension items, so the '(ext.)' tag is applied inconsistently.",
+              "type": "glossing_error",
+              "correction": "Mark (ext.) only on the new lexical items sam, xun, ɣa, palin, and xaluf, and on the extension particle ɣa, not on the given agreement and alignment elements.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that the pronouns 'take the agentive proclitic /in/' is stated without grounding in the sample. The sample shows 'in' before 'sam', which is consistent, but the pronoun 'xun' as recipient also receives a 3SG gloss without any corresponding marking rule, so its gloss basis is not justified.",
+              "type": "consistency_error",
+              "correction": "State explicitly that recipient pronouns take no alignment marker and are glossed with a bare 3SG, and cite the rule that governs this.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2388,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The agent marker /in/ is described as a clitic proclitic in the specification, but the translation's rule says it is 'written as a separate word.' This conflicts with its clitic status and with the spec's glossing convention that clitics are joined in the morphemic line.",
+              "type": "grammatical_violation",
+              "correction": "Write /in/ as a proclitic attached to the following pronoun (e.g., 'insam'), or justify the orthographic separation as a convention without claiming it is a free word.",
+              "priority": 2
+            },
+            {
+              "issue": "The new particle /ɣa/ and the new words /sam/, /xun/, /palin/, and /xaluf/ are not added to the lexicon, even though the specification says extension items must be marked and tracked.",
+              "type": "consistency_error",
+              "correction": "Add entries for /sam/, /xun/, /ɣa/, /palin/, and /xaluf/ to the lexicon with their (ext.) status, class, and notes.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line marks the new items with (ext.) but the morphemic line does not segment or distinguish the proclitic /in/ from the separate word, so the surface and morphemic lines are not clearly aligned for the agent marker.",
+              "type": "glossing_error",
+              "correction": "Gloss the agent marker consistently with its clitic status, e.g., 'AGT=3SG(ext.)' or 'in-sam', in both the morphemic and gloss lines.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that the recipient pronoun takes no marker is justified only by 'the one-to-one gloss units,' but the spec allows nouns and pronouns to take /in/ or /na/ only by alignment class, so the reasoning is weak. The claim that /xun/ is a bare recipient is not contradicted by the spec, but the justification is not grounded in the rules.",
+              "type": "grammatical_violation",
+              "correction": "Justify the absence of a marker on the recipient by the rule that only the agent (volitional subject) takes an alignment proclitic, citing the spec's active-stative alignment.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2379,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The morphemic line writes the proclitic as 'in=sam', but the specification's glossing convention uses spaces for clitics and particles, with hyphens only for suffixes. The '=' notation is not part of the stated convention.",
+              "type": "glossing_error",
+              "correction": "Segment the morphemic line as 'in sam xun ɣa xaluf palin mu' to follow the spec's clitic convention, or justify the '=' notation explicitly in the spec.",
+              "priority": 2
+            },
+            {
+              "issue": "The surface form joins the proclitic to its host ('insam'), but the specification writes agent clitics separated from their hosts (e.g., 'in pluma'). Joining them also places the stress of a polysyllabic word on the clitic syllable ('IN.sam'), which conflicts with the rule that the proclitic is not a stressed word of its own.",
+              "type": "consistency_error",
+              "correction": "Write the surface form as 'in sam' with the clitic separated, consistent with the spec's examples, and do not treat 'insam' as a single prosodic word.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses abbreviations '3SG(ext.)' for the pronouns, but the spec's abbreviation list gives '3' for zero-marked third person and does not define 3SG as a gloss for pronouns. The 'ext.' tag is also applied to the pronouns while the spec's rule for extension marking applies to items introduced as extensions, which is consistent, but the 3SG label is not sanctioned.",
+              "type": "glossing_error",
+              "correction": "Gloss the pronouns with a label defined in the abbreviation list, or add 3SG to the abbreviation list with a note, and keep the 3 zero-marking convention for the verb.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word 'palin' ('give') and the pronouns are added to the lexicon only in the new_words list, with no lexicon entries or verb-class assignment. The verb is not classed as volitional or stative, though the spec requires every verb to be classed for alignment.",
+              "type": "lexical_error",
+              "correction": "Assign 'palin' an explicit volitional class (takes /in/ as agent) and add a lexicon entry, consistent with other verbs in the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words list enters the agent clitic as the key 'in=' rather than the lexical item 'in', which is already listed as a particle in the lexicon. This creates a duplicate or conflicting entry for an existing item.",
+              "type": "consistency_error",
+              "correction": "Remove the 'in=' entry and reference the existing lexicon entry for 'in' (agent marker, proclitic), noting only the new host-attachment behavior if needed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2999,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The extension item /ɣa/ is glossed 'REC' without the required '(ext.)' tag in the gloss line, although the spec requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Gloss the recipient particle as 'REC (ext.)' in the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The new third-person pronouns /sam/ and /xun/ are extension items but are glossed '3' with no '(ext.)' tag, so the gloss line does not flag them as proposed extensions.",
+              "type": "glossing_error",
+              "correction": "Mark the pronoun glosses as extensions, e.g., '3 (ext.)', or otherwise indicate their extension status in the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss '3' is borrowed from the verbal zero-marking convention and applied to nominal pronouns. The rule itself says pronouns are nominal items, so the label is inconsistent with the stated gloss system.",
+              "type": "glossing_error",
+              "correction": "Use a pronoun gloss such as 'he/she' or 'PRON3' for the pronouns, and reserve '3' for the zero-marked verbal agreement category.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words (/sam/, /xun/, /ɣa/, /palin/, /xaluf/) are described in new_words but are not added to the lexicon, even though the spec requires new items to be recorded. The pronouns are also not classed as a POS in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for all five new items with POS, translation, and '(ext.)' status, including the pronoun class.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule claims /sam/ and /xun/ are 'nominal' with no agreement, but the translation does not give an English gloss line or a full free translation, so the intended meaning ('he/she gives water to him/her; will') is only inferable from the gloss.",
+              "type": "semantic_error",
+              "correction": "Provide an explicit free translation in the output, such as 'He/she will give water to him/her,' to show the meaning being preserved.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3107,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new pronoun class (/sam/, /xun/) is introduced with POS 'pronoun', but the specification defines only nouns, verbs, and particles, and states that word classes are rigidly separated. The rules do not say how pronouns inflect, take /in/ or /na/, or take locative marking, so the new class is under-specified.",
+              "type": "consistency_error",
+              "correction": "Add a lexicon entry defining the pronoun class, its permitted clitics and case-like marking (or their absence), and its relation to the noun class, and mark the class as an extension in the paradigm or lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss labels PRON3 and REC are not in the specification's abbreviation list, which defines 3 only as zero-marked verbal third person. The rule text also says PRON3 avoids the verbal label, but the label is still a new, undocumented abbreviation.",
+              "type": "glossing_error",
+              "correction": "Add PRON3 and REC to the abbreviation list with definitions, or use the spec's existing conventions for pronouns and recipient marking.",
+              "priority": 3
+            },
+            {
+              "issue": "The new rule says the recipient /xun/ receives no alignment marker under active-stative alignment, but the specification defines alignment only for subjects of active and stative predicates. Recipient (indirect object) behavior in ditransitive clauses is not specified, so this rule goes beyond the spec without documenting the ditransitive frame.",
+              "type": "grammatical_violation",
+              "correction": "Document the ditransitive frame (recipient marking, word order, and the role of the verb's agreement) as an explicit extension, rather than deriving it from the active-stative subject rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3627,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new_grammar_rules state that all new items (/sam/, /xun/, /ɣa/, /palin/, /xaluf/) are recorded in the lexicon with POS, translation, and (ext.) status, but no lexicon entries are provided in the output.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for sam, xun, ɣa, palin, and xaluf in the same format as the existing lexicon (word, translation, POS, notes, with (ext.) marked), or remove the claim.",
+              "priority": 2
+            },
+            {
+              "issue": "The third-person forms /sam/ and /xun/ are classed as nouns, but the specification assigns nouns the locative and alignment-clitic behaviour and says word classes are rigidly separated. Using nouns as gender-neutral pronouns creates an unexamined functional overlap that the justification does not address.",
+              "type": "grammatical_violation",
+              "correction": "Either document how these noun-class pronominal uses behave (e.g., they take no locative and no agreement) or justify that they are ordinary nouns used referentially, and note that this is an extension.",
+              "priority": 3
+            },
+            {
+              "issue": "The ditransitive frame is a new syntactic construction that the specification does not license. The rule that the recipient 'receives no alignment marker' and that the verb is 'zero-marked for person and takes no recipient agreement' is asserted rather than derived from the existing alignment system.",
+              "type": "grammatical_violation",
+              "correction": "Mark the ditransitive frame as a proposed extension within the grammar notes and state explicitly that it is not covered by the original alignment rules, so the (ext.) status applies to the construction as well as to the lexical items.",
+              "priority": 3
+            },
+            {
+              "issue": "The clitic /in/ is written as a separate word, while the specification describes it as a proclitic that attaches to its host. The gloss does not distinguish clitic status from a free particle.",
+              "type": "glossing_error",
+              "correction": "Gloss the proclitic with a clitic-boundary notation or note the separate-writing convention, so that the clitic status is clear.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3363,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new noun 'xaluf' is stressed on the first syllable (XA.luf). The specification requires penultimate stress on polysyllabic words, which would place stress on 'lu' in xa.LUf.",
+              "type": "phonological_violation",
+              "correction": "Change the stress annotation to xa.LUF (penultimate stress on the second syllable), or revise the syllabification and stress note accordingly.",
+              "priority": 2
+            },
+            {
+              "issue": "The morphemic line writes the proclitic as 'in=' with an equals sign. The glossing conventions specify spaces for clitics and particles, with hyphens only for suffixes. The gloss line's 'AGT=' is also inconsistent with the stated convention.",
+              "type": "glossing_error",
+              "correction": "Use spaces in the morphemic line (e.g., 'in sam xun ɣa xaluf palin mu') and gloss the proclitic as 'AGT' without '=', or follow the convention consistently throughout.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words list adds 'in=' as a new lexical item, but /in/ is already an existing core function item (agent marker) in the specification and lexicon. This duplicates an existing entry and creates a lexical inconsistency.",
+              "type": "consistency_error",
+              "correction": "Remove 'in=' from the new_words list and reference the existing lexicon entry for /in/.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule asserts that /in/ is 'written as a separate word for orthographic reasons' and that its clitic status is shown only by gloss. The specification treats /in/ as a proclitic on its host, so this justification is an unsupported departure from the stated morphology.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the orthographic separation within the specification's own description of /in/ as a proclitic, or write it attached to the following noun in the surface form (e.g., 'insam xun...') with clitic boundaries shown in the morphemic line.",
+              "priority": 3
+            },
+            {
+              "issue": "The new particle /ɣa/ has a fricative onset and a shape that is not among the restricted function-item shapes described in the specification (monosyllabic CV/VC/CVC with common onsets, rarely uvular). Its status as a 'free particle in the same class as /ɡa/' is asserted rather than shown to fit the function-item inventory.",
+              "type": "lexical_error",
+              "correction": "Mark /ɣa/ explicitly as a peripheral function item and note its consistency with the function-item shape constraints, or revise the form to fit the existing function-item inventory.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3932,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss for /ɡa/ is 'to (particle)', but the lexicon defines /ɡa/ as 'with (comitative)'. The translation reassigns /ɡa/ to a recipient function without recording this extension in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Either add a lexicon entry or sense note for /ɡa/ as a recipient marker, marked (ext.), or choose a different existing construction. Keep the gloss consistent with the documented meaning, or state the extension explicitly in the lexicon.",
+              "priority": 1
+            },
+            {
+              "issue": "The new words /sam/, /xun/, /xalufa/, and /palin/ are not added to the lexicon, even though the translation treats them as new items.",
+              "type": "consistency_error",
+              "correction": "Add entries for all four words to the lexicon with their POS, translation, stress, and (ext.) status, matching the format used for other proposed items.",
+              "priority": 2
+            },
+            {
+              "issue": "The referential third-person forms /sam/ and /xun/ are added as nouns that function as pronouns, even though the specification has no pronoun class. The only justification is that they are an extension, and the extension marking is incomplete. The gloss says 'ext. noun' but the word-level (ext.) marker required by the specification is absent.",
+              "type": "glossing_error",
+              "correction": "Mark the pronoun-like forms with (ext.) in the gloss line and lexicon, and make clear in the lexicon that they are extension items rather than noun-class members.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for both /sam/ and /xun/ is identical ('he/she (ext. noun)'), so the agent and recipient cannot be distinguished in the gloss. The translation 'He/she ... to him/her' is also ambiguous about which referent is which.",
+              "type": "glossing_error",
+              "correction": "Gloss the agent and recipient distinctly, for example as 3-AGT and 3-REC, or add person/role markers, so that the role of each form is explicit.",
+              "priority": 3
+            },
+            {
+              "issue": "The recipient construction is declared an extension with conventions that are not derived from the alignment rules. The spec requires that examples using extension items carry (ext.) in the gloss line, but the gloss line of this example does not carry (ext.) for the ditransitive frame or for /ɡa/ used as a recipient marker.",
+              "type": "glossing_error",
+              "correction": "Add (ext.) to the gloss line for the ditransitive construction and for the recipient /ɡa/, as the specification requires for all examples using extension items.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3750,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ʁamirbwisi ma ʃu ʒumar ʁu",
+            "gloss": "ʁamir-bwisi (red-bird (ext.)) ma (1SG.FREE (ext.)) ʃu (RCP (ext.)) ʒumar (give (ext.)) ʁu (IMP (ext.))\nred-bird (ext.) 1SG.FREE (ext.) RCP (ext.) give (ext.) IMP (ext.)\nFree translation: 'Give me a red bird!'",
+            "new_words": [
+                {"ʁamirbwisi": "red bird (compound noun, ext.); lexicalized compound of the stative root ʁamir 'be red' and the noun bwisi 'bird', treated as a single noun so that no nominalized verb precedes a noun"},
+                {"ma": "1SG free pronoun (ext.); proposed free pronoun, unmarked for case, used only when the first person is a non-agent that verbal suffixes cannot index"},
+                {"ʃu": "recipient particle, RCP (ext.); proposed free postnominal particle marking the recipient phrase in ditransitive clauses; not a case clitic and does not interact with /in/ or /na/"},
+                {"ʒumar": "give, ditransitive verb root (ext.); agent omitted in the imperative"},
+                {"ʁu": "imperative particle, IMP (ext.); proposed postverbal marker, not attested in the spec"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Modifiers of this type are expressed by compounding the modifier root with the head noun, so the stative root ʁamir combines with bwisi to form the single noun ʁamirbwisi 'red bird'. No nominalized verb precedes a noun in this construction, so the relative-clause criterion is not triggered.",
+                    "justification": "This avoids the conflict between the modifier analysis and the spec's relative-clause criterion by keeping the construction as a lexical noun. The compound is flagged as an extension because the spec does not define compounding."
+                },
+                {
+                    "rule": "The free first-person singular pronoun /ma/ (ext.) belongs to a proposed free-pronoun class. It is unmarked for case and is used only when the first person is a non-agent, such as a recipient, that agent-only verbal indexing cannot cover.",
+                    "justification": "Verbal indexing is restricted to agents, so a first-person recipient needs a free form. The class is flagged as new because the spec does not define free pronouns."
+                },
+                {
+                    "rule": "The free postnominal particle /ʃu/ (RCP, ext.) marks the recipient phrase in ditransitive clauses. It is not a case clitic and is separate from the /in/ and /na/ alignment clitics. The recipient is otherwise unmarked.",
+                    "justification": "The spec has no recipient marker. Stating its relation to /in/ and /na/ keeps the particle within the attested framework and limits its scope to ditransitive recipients."
+                },
+                {
+                    "rule": "In ditransitive clauses, the theme and recipient phrases both precede the verb, consistent with the spec's object-before-verb order.",
+                    "justification": "Placing both objects before the verb keeps the clause within the attested SOV pattern."
+                },
+                {
+                    "rule": "Imperatives take the bare verb followed by /ʁu/ (IMP, ext.), with the agent omitted and no agreement suffix. The ditransitive imperative frame is a proposed extension, since the spec labels /ʁu/ as an extension and defines no ditransitive class. The volitional marking /in/ is not used here, and no claim is made that it is required in imperatives.",
+                    "justification": "Flagging the frame as proposed keeps the documentation consistent with the spec's labelling and avoids asserting an unattested volitional requirement."
+                }
+            ]
+        }
+    ]
+}

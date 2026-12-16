@@ -1,0 +1,398 @@
+{
+  "input_sentence": "There is a black mountain.",
+  "lexicon_available": true,
+  "sentence_index": 9,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The clitic /na/ is joined to the noun with '=' in the surface form and gloss. The grammar's glossing conventions require spaces for clitics and particles, so the surface form should be 'na xaldif kaɣil'.",
+          "type": "glossing_error",
+          "correction": "Write the surface form as 'na xaldif kaɣil' and use spaces for the clitic in all gloss lines.",
+          "priority": 2
+        },
+        {
+          "issue": "The three-line gloss is malformed. The first line repeats the surface form with '=' attached, the segmentation line is 'STAT=xaldif kaɣil' (mixing clitic and root segmentation), and the gloss line is 'STAT=mountain be.dark'. The segmentation and gloss lines should align morpheme by morpheme, with the second line showing segmentation and the third showing glosses.",
+          "type": "glossing_error",
+          "correction": "Use: surface 'na xaldif kaɣil'; segmentation 'na xaldif kaɣil'; gloss 'STAT mountain be.dark' with the translation 'The mountain is dark.'",
+          "priority": 2
+        },
+        {
+          "issue": "The 'new_grammar_rules' entry is not a new rule. It describes an existing rule as applied and then discusses removing an existential predicate 'miril' and existential use of 'na'. Neither appears in the specification or in this translation, so the entry is inconsistent with the source material.",
+          "type": "consistency_error",
+          "correction": "Remove the entry or replace it with an accurate note. If no new rule is needed, return an empty new_grammar_rules list.",
+          "priority": 2
+        },
+        {
+          "issue": "The translation does not produce any new words or grammar, yet the entries for 'xaldif' and 'kaɣil' are marked 'Translation proposed; not given in source' in the lexicon. The output does not indicate that these items were drawn from the lexicon, which weakens traceability.",
+          "type": "consistency_error",
+          "correction": "Note that 'xaldif' (mountain) and 'kaɣil' (be dark) are existing lexicon items and cite their lexicon entries.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The existential rule asserts that the language 'already classes existence-like states as stative.' No attested example supports this. It is an unsupported claim used to justify the new rule.",
+              "type": "consistency_error",
+              "correction": "Either present a justification grounded in attested data, or state that the existential construction is a new proposal without precedent in the lexicon or examples.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'exist.STAT' tags miril as STAT, but the grammar limits STAT to the subject-marking clitic /na/ and does not describe STAT as a verbal category. Stative predicates carry no agreement, so the verb-level tag is ambiguous.",
+              "type": "glossing_error",
+              "correction": "Gloss miril as 'exist' and mark the clause-level stative subject only on na, e.g., 'STAT black-NMLZ mountain exist'.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for dusaf is given as 'black', while the new_words entry says 'be black (stative verb)'. The gloss does not reflect the stative predicate meaning used in the lexicon.",
+              "type": "glossing_error",
+              "correction": "Align the gloss with the lexical entry, e.g., 'black' as a stative root in the nominalized form, or 'be.black-NMLZ'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words dusaf and miril are not given entries in the lexicon format used in the source (word, translation, pos, notes). They lack the frequency and status annotations required for proposed items.",
+              "type": "lexical_error",
+              "correction": "Add lexicon entries for dusaf and miril with pos, notes, frequency class, and a 'Translation proposed' or extension status tag.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation does not include an English free translation. The rule that existential clauses place the indefinite NP before miril is stated, but the meaning ('There is a black mountain') is not given for the sentence.",
+              "type": "semantic_error",
+              "correction": "Provide an English translation such as 'There is a black mountain' to confirm the intended existential reading.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1597,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new rule states that a nominalized verb followed by a noun is a relative clause, yet 'dusafar xaldif' (nominalized stative followed by its head noun) is analyzed as a modifier phrase. The translation does not reconcile this with the stated relative-clause criterion, and its justification relies on 'hulirir pluma', which the specification itself treats as a modifier.",
+              "type": "consistency_error",
+              "correction": "Explicitly state that nominalized stative roots are a distinct modifier construction that is exempt from the relative-clause criterion, or cite the spec's own rule and show why the stative case differs from agent-gap relatives.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon entry for 'dusaf' is classed as 'stative root/verb', which blurs the rigid word-class separation the specification requires. A form that is both a root and a verb cannot be cleanly assigned to one class.",
+              "type": "lexical_error",
+              "correction": "Assign 'dusaf' a single class (stative verb) and note that the nominal use arises only through the /-Vr/ nominalizer.",
+              "priority": 3
+            },
+            {
+              "issue": "The existential construction introduces 'miril' as a stative verb with the subject marked by na. This extends the stative-predicate class to existence, which the specification does not sanction, though the rule is flagged as a proposal.",
+              "type": "grammatical_violation",
+              "correction": "Keep the proposal flagged as '(ext.)' in the gloss line, as the specification requires for extension items, and note that the stative classification of 'miril' is a new assumption.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1812,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The rule claims the nominalized modifier 'dusafar xaldif' is exempt from the relative-clause criterion. The specification states that a nominalized verb followed by a noun is a relative clause, and the translation's own phrase has exactly that configuration. The exemption is invented and contradicts the stated criterion.",
+              "type": "grammatical_violation",
+              "correction": "Either restate the criterion so that stative-derived /-Vr/ nominals preceding a head noun are explicitly classed as modifiers (citing hulirir pluma as the precedent), or rephrase the sentence so the modifier/relative-clause status is unambiguous under the specification's rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The new stative verb 'dusaf' is used in the gloss without an '(ext.)' marker, even though it is a proposed new lexical entry. The specification requires extension status to be marked in the gloss line for every example that uses an extension item.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss so that dusaf (black-NMLZ) carries '(ext.)', consistent with the treatment of miril in 'exist(ext.)'.",
+              "priority": 3
+            },
+            {
+              "issue": "The existential construction is a new syntactic pattern with no attested precedent. The translation presents it as a rule, but the rule rests on an unverified assumption that a stative predicate can take a subject-initial indefinite NP with na and no copula.",
+              "type": "semantic_error",
+              "correction": "Flag the existential construction explicitly as a proposed extension in the rule text and avoid presenting it as established grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2230,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The sentence contains two predicates (dusaf and miril) with no clause linkage, so the structure is muddled. It is unclear whether 'xaldif dusaf' is one subject NP or a subject plus predicate.",
+              "type": "grammatical_violation",
+              "correction": "Restructure the sentence so there is one predicate, or mark the clause linkage explicitly. For example, use a single existential predicate with a modifying construction that follows the established modifier rules, or give a clearly bounded subject NP before miril.",
+              "priority": 1
+            },
+            {
+              "issue": "The proposed rule that a stative verb may follow its head noun directly as a predicate has no precedent in the specification. Stative predicates in the grammar are clause-final (e.g., 'na pluma hulir'), but dusaf is placed medially, breaking the verb-final pattern.",
+              "type": "grammatical_violation",
+              "correction": "Either drop this rule or restrict it so that the stative predicate is clause-final, consistent with the attested examples and the SOV/verb-final pattern.",
+              "priority": 1
+            },
+            {
+              "issue": "The 'noun + stative root' sequence xaldif dusaf conflicts with the specification's rigid word-class separation and modifier rules. Stative verbs cannot modify nouns directly, and the adjacency makes the phrase look like a modifier construction, which creates ambiguity.",
+              "type": "grammatical_violation",
+              "correction": "Avoid placing a bare stative root directly after its noun. Use a clause-level predication form, or nominalize the stative verb only where the modifier rules allow, with the appropriate ordering.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss omits the required three-line format. There is no morphemic segmentation line, and the spec requires surface, segmentation, and gloss lines.",
+              "type": "glossing_error",
+              "correction": "Add a segmentation line, for example: 'na xal-dif du-saf mi-ril' with the appropriate hyphen or space segmentation, and align it with the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The '(ext.)' marker is attached inside the gloss words (black(ext.), exist(ext.)) rather than consistently applied in the gloss line, and the new items are not given in a segmented form that matches the lexicon's conventions.",
+              "type": "glossing_error",
+              "correction": "Format extension items consistently in the gloss line, for example 'BLACK(ext.)' and 'EXIST(ext.)', and mark the (ext.) status for each extension morpheme in the same way throughout.",
+              "priority": 3
+            },
+            {
+              "issue": "The existential rule states that the indefinite subject NP precedes miril, but the subject NP in the example is not delimited. The NP boundary with the stative predicate dusaf is unclear, so the rule cannot be applied unambiguously.",
+              "type": "consistency_error",
+              "correction": "Clarify the NP boundary and make the existential rule and the stative-predicate rule consistent with each other, so that each sentence has exactly one predicate.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation's meaning is not clearly preserved. 'There is a black mountain' is expressed through a structure that could be read as 'the black mountain exists' or as a two-predicate clause, so the existential-plus-attribute meaning is not reliably conveyed.",
+              "type": "semantic_error",
+              "correction": "Produce a single-predicate existential or stative clause that clearly expresses 'there is a black mountain' under the grammar's rules, and keep the proposed extension items flagged with (ext.).",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1908,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The modifier 'black' is built as a noun-stative compound (xaldif+dusaf), which bypasses the established rule that stative roots modify nouns only after nominalization with /-Vr/ (cf. hulirir pluma 'cold feather'). The compounding strategy also conflicts with the rigid word-class separation stated in the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Express 'black' as a nominalized stative modifier preceding the head, e.g., dusafar xaldif (black-one mountain), using a stative root that fits the -Vr pattern, or use the existing stative verb kaɣil 'be dark' nominalized as kaɣilir xaldif. Remove the compounding rule or mark it as a clear contradiction if retained."
+            },
+            {
+              "issue": "The translation introduces a new stative root 'dusaf' for 'black' even though the lexicon already contains 'kaɣil' 'be dark', which could serve the same role without new lexical or morphological rules.",
+              "type": "lexical_error",
+              "correction": "Use the existing stative verb kaɣil (dark) with -Vr nominalization, or justify why 'black' must be a separate lexical item and mark it as a distinct proposal."
+            },
+            {
+              "issue": "The new compounding rule is justified only by the statement that compounding is not attested, yet it is applied as the sole means of expressing an attributive modifier, creating an unsupported extension of the grammar.",
+              "type": "consistency_error",
+              "correction": "Restrict the proposed extension to a documented strategy already present in the grammar (nominalized modifiers) rather than introducing an unattested compounding process."
+            },
+            {
+              "issue": "The gloss line for the compound places (ext.) only on the stem components and not on the compound noun itself, while the rule and lexicon entry describe the compound as an extension item.",
+              "type": "glossing_error",
+              "correction": "Mark the compound noun xaldifdusaf as (ext.) in the gloss line, e.g., mountain+BLACK(ext.) with the noun-level extension flag."
+            }
+          ]
+        },
+        "content_length": 1845,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The justification for the attributive rule says stative roots are kept out of clause-level predication, but the proposed existential rule makes the stative root miril the clause predicate. The two rules contradict each other.",
+              "type": "consistency_error",
+              "correction": "Either reconcile the two justifications by explicitly allowing stative predication for existence, or revise the existential predicate so it is not a stative root (e.g., a nominal or a different extension item), and update the justification to match.",
+              "priority": 2
+            },
+            {
+              "issue": "The existential clause uses the stative marker na on an indefinite subject NP. The specification defines na only for stative/experiencer subjects, and the existence predicate is not clearly a state of the subject. The extension is provisional and lacks a grounded basis in the existing grammar.",
+              "type": "grammatical_violation",
+              "correction": "Justify explicitly that existence is classed as a stative property under the volitionality rules, or mark the na-subject choice as a tentative extension with a note on how it fits the active-stative split.",
+              "priority": 2
+            },
+            {
+              "issue": "The new entry miril is listed as a 'stative verb (ext.)' but the lexicon note and paradigm do not state that miril is an ext. item in the lexicon. The new word is only documented in new_words, so the lexicon is incomplete.",
+              "type": "consistency_error",
+              "correction": "Add miril to the lexicon with its POS, stative classification, final-vowel harmony information, and an '(ext.)' marker, consistent with other extension items.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line repeats the surface form before the morphemic breakdown, and the morpheme 'kaɣil+ir' is glossed as 'dark+NMZ' without noting the -Vr harmony (/ir/ after /i/). The gloss is otherwise accurate.",
+              "type": "glossing_error",
+              "correction": "Optionally note the harmonic alternant in the rule or gloss (kaɣil-ir, NMZ after /i/) for consistency with the grammar's glossing conventions.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1585,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The rule states that -Vr has the allomorph -ir 'after /i/ and /l/ in harmony'. The grammar specifies only harmonic selection by the root's final vowel (-ir after /i/, -ar after /a/, -ur after /u/). No consonant-conditioned allomorphy is attested, so the /l/ condition is invented and inconsistent with the spec.",
+              "type": "grammatical_violation",
+              "correction": "Remove the '/l/' condition. State that -ir is selected because the root's final vowel is /i/ (kaɣil ends in /i/ in its final syllable), following the harmony rule for -Vr.",
+              "priority": 2
+            },
+            {
+              "issue": "The existential predicate 'miril' is introduced only in the new_words field with a non-standard annotation ('lexicon entry: stative, ext.'). It is not given a proper lexicon row in the format used by the specification (word, translation, pos, notes).",
+              "type": "consistency_error",
+              "correction": "Add a lexicon entry for 'miril' with pos 'stative verb', translation 'exist, be present', and notes marking it as an extension item with final /i/ harmony for any suffixes.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses the abbreviation 'NMZ' for the nominalizer, but the grammar's abbreviation list defines 'NMLZ'.",
+              "type": "glossing_error",
+              "correction": "Replace 'NMZ' with 'NMLZ' in the gloss line.",
+              "priority": 3
+            },
+            {
+              "issue": "The proclitic na is attached to the first word of the subject NP (kaɣilir), so the stative marker appears to govern the modifier rather than the head noun. The clause-level scope of the STAT marking is ambiguous and the proposed rule does not address this.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the rule that na attaches to the whole subject NP at its left edge, and include an example showing that scope, or note that the scope of na in existential clauses is not yet attested.",
+              "priority": 3
+            },
+            {
+              "issue": "The existential rule is justified by classing existence as a stative property. The grammar defines stative predicates as states, sensations, and properties of a subject, and does not mention existence. The extension is flagged as tentative, but the justification overstates its fit with the existing classification.",
+              "type": "grammatical_violation",
+              "correction": "Acknowledge in the justification that existence is an extension beyond the attested stative classes, rather than presenting it as falling under the existing rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1944,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss omits the morphemic segmentation line required by the three-line convention (surface, morphemic segmentation, gloss). The gloss field gives only the surface form and a gloss line, so 'kaɣilir' is not segmented as kaɣil-ir in a morpheme line.",
+              "type": "glossing_error",
+              "correction": "Add a morphemic line such as 'na kaɣil-ir xaldif miril' between the surface form and the gloss line, keeping 'STAT dark-NMLZ mountain exist(ext.)' as the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The proposed rule attaches the proclitic na to the left edge of the whole subject NP, so its scope covers more than the first word. The specification places nominal clitics on the noun and gives no attested case of a clitic scoping over a full modified NP. This extends the grammar in a way that conflicts with the stated clitic behaviour, even though it is flagged as tentative.",
+              "type": "grammatical_violation",
+              "correction": "Either attach na to the head noun (xaldif) consistent with the attested clitic pattern, or mark the existential rule as requiring a further extension and avoid relying on the unattested scope in the example.",
+              "priority": 2
+            },
+            {
+              "issue": "Existence is classed as a stative predicate, but the specification restricts stative predicates to states, sensations, and properties of the subject. Existence is not a property the subject bears, so the classification and the use of na as the subject marker are a semantic-class stretch, although the rule acknowledges this.",
+              "type": "consistency_error",
+              "correction": "Justify the classification more firmly within the volitionality rules, or introduce a distinct class for existential predicates with its own marking rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word miril (ext.) is defined in new_words but is not added to the LEXICON table, so the lexicon is inconsistent with the extension item status claimed in the translation.",
+              "type": "lexical_error",
+              "correction": "Add a miril entry to the lexicon as a stative verb 'exist' marked as an extension item, with final /i/ harmony noted.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2182,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The proposed existential use of the proclitic na conflicts with the specification, which defines na solely as the stative/experiencer subject marker. Reusing it on a head noun in an existential clause changes its function without updating the lexicon entry for na.",
+              "type": "grammatical_violation",
+              "correction": "Either mark the existential na as a new (ext.) function and update the lexicon entry for na to list both uses, or use a distinct existential particle that fits the phonotactics. Justify why the existential clause does not coincide with the stative subject construction.",
+              "priority": 2
+            },
+            {
+              "issue": "Ambiguity is not resolved. In 'kaɣilir na xaldif miril', the na-marked noun could be parsed as a stative subject of a stative predicate, since miril is clause-final and the grammar allows na to mark a stative subject. The claim that the marking is 'unambiguous' does not hold given the existing na function.",
+              "type": "consistency_error",
+              "correction": "Explain how the existential reading is distinguished from the stative-subject reading, for example by restricting existential na to clauses whose final predicate is miril, and state this restriction explicitly in the rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss introduces the abbreviation EXST, which is not in the specification's list of glossing abbreviations and does not match the na label STAT used in the lexicon.",
+              "type": "glossing_error",
+              "correction": "Use an abbreviation from the existing list or add EXST to the abbreviation list, and align it with the label used for na in the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The new predicate miril is listed in new_words but has no lexicon entry. The lexicon is the source of truth for words, so the entry is missing.",
+              "type": "consistency_error",
+              "correction": "Add a lexicon entry for miril with its POS (existential predicate, (ext.)), its translation, and its harmony behavior, marked as an extension item.",
+              "priority": 3
+            },
+            {
+              "issue": "The new existential predicate class is introduced as a separate class, yet miril takes harmonizing suffixes in the same way as verbs. The rule that word classes are rigidly separated by morphology is not addressed. The class membership is therefore underspecified.",
+              "type": "grammatical_violation",
+              "correction": "State explicitly which morphological paradigm miril belongs to (verbal suffixes without agreement, or a distinct paradigm) and confirm that this does not violate the rigid class separation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2290,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The clitic /na/ is joined to the noun with '=' in the surface form and gloss. The grammar's glossing conventions require spaces for clitics and particles, so the surface form should be 'na xaldif kaɣil'.",
+              "type": "glossing_error",
+              "correction": "Write the surface form as 'na xaldif kaɣil' and use spaces for the clitic in all gloss lines.",
+              "priority": 2
+            },
+            {
+              "issue": "The three-line gloss is malformed. The first line repeats the surface form with '=' attached, the segmentation line is 'STAT=xaldif kaɣil' (mixing clitic and root segmentation), and the gloss line is 'STAT=mountain be.dark'. The segmentation and gloss lines should align morpheme by morpheme, with the second line showing segmentation and the third showing glosses.",
+              "type": "glossing_error",
+              "correction": "Use: surface 'na xaldif kaɣil'; segmentation 'na xaldif kaɣil'; gloss 'STAT mountain be.dark' with the translation 'The mountain is dark.'",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' entry is not a new rule. It describes an existing rule as applied and then discusses removing an existential predicate 'miril' and existential use of 'na'. Neither appears in the specification or in this translation, so the entry is inconsistent with the source material.",
+              "type": "consistency_error",
+              "correction": "Remove the entry or replace it with an accurate note. If no new rule is needed, return an empty new_grammar_rules list.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation does not produce any new words or grammar, yet the entries for 'xaldif' and 'kaɣil' are marked 'Translation proposed; not given in source' in the lexicon. The output does not indicate that these items were drawn from the lexicon, which weakens traceability.",
+              "type": "consistency_error",
+              "correction": "Note that 'xaldif' (mountain) and 'kaɣil' (be dark) are existing lexicon items and cite their lexicon entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1046,
+        "amended": false
+      }
+    ]
+  }
+}

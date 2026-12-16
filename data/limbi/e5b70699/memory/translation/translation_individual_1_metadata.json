@@ -1,0 +1,378 @@
+{
+  "input_sentence": "The big dog is sleeping.",
+  "lexicon_available": true,
+  "sentence_index": 1,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The gloss line tags the predicate 'sulim' as 'sleep-STAT', implying a stative suffix. The spec defines no such suffix. STAT is the proclitic /na/ on the subject, and stative predicates carry no agreement or stative morphology.",
+          "type": "glossing_error",
+          "correction": "Gloss 'sulim' as a bare stative root, e.g. 'sleep (stative)', with no hyphenated STAT suffix. Keep STAT only on /na/.",
+          "priority": 2
+        },
+        {
+          "issue": "The new stative root 'sulim' ends in the shape -im, which is identical to the 1SG agreement suffix /-Vm/. The spec says the 1SG suffix on a stative predicate is licensed only in the first-person experiencer construction. The lexicon entry's description 'final vowel -im' also misstates the final vowel, which is /i/.",
+          "type": "grammatical_violation",
+          "correction": "Either choose a root shape that does not mimic a suffix, or state explicitly that the root is bare and that the final vowel is /i/. Correct the lexicon note to 'final vowel /i/'. Do not segment -im in the gloss.",
+          "priority": 2
+        },
+        {
+          "issue": "The new grammar rule on /na/ restricts its scope to bare-noun subjects and says it is an 'attested form only' pattern. The spec does not impose this restriction. It describes /na/ as a general stative/experiencer subject proclitic, so the rule introduces an unattested constraint and misdescribes the rule's basis.",
+          "type": "grammatical_violation",
+          "correction": "Restate the rule as the spec gives it: /na/ is the proclitic marking stative or experiencer subjects. Drop the claim that the restriction is attested, or simply note it as a sentence-level simplification.",
+          "priority": 3
+        },
+        {
+          "issue": "The lexicon entry for 'ɡaltu' leaves the locative 'to be specified', though the harmony rule determines it directly from the final /u/ (ɡaltu-us). The entry is therefore incomplete.",
+          "type": "lexical_error",
+          "correction": "Specify the locative as /ɡaltu-us/ in the lexicon entry, consistent with the harmony rules.",
+          "priority": 3
+        },
+        {
+          "issue": "The 'new_grammar_rules' second entry describes a rule about -Vr modification as an 'interpretation' and then mentions the omitted modifier 'big'. This is commentary, not a rule applied in the sentence, and it adds no grammatical content to the translation.",
+          "type": "consistency_error",
+          "correction": "Remove the non-applicable rule or reduce it to a note. The translation does not use a modifier, so the rule is irrelevant to this sentence.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss omits the required three-line format (surface form, morphemic segmentation, gloss). The segmentation 'bamaf-ar' is never shown, so the hyphenated 'big-NMLZ' does not map onto a visible morpheme boundary in the surface form.",
+              "type": "glossing_error",
+              "correction": "Provide three lines: surface 'na bamafar ɡaltu sulim', segmentation 'na bamaf-ar ɡaltu sulim', gloss 'STAT big-NMLZ dog sleep'.",
+              "priority": 2
+            },
+            {
+              "issue": "The new roots 'ɡaltu', 'bamaf', and 'sulim' are not in the lexicon, and they are not marked as proposed or extension items as the grammar's convention requires. The lexicon is not updated to include them.",
+              "type": "lexical_error",
+              "correction": "Add entries for 'ɡaltu', 'bamaf', and 'sulim' to the lexicon with pos, final-vowel harmony notes, and a 'Translation proposed; not given in source' or '(ext.)' marker, and mark them in the gloss line accordingly.",
+              "priority": 2
+            },
+            {
+              "issue": "The claim that an unmarked clause is read as a present state, and that the English progressive is rendered by the bare stative predicate, is an inference not stated in the spec. The spec gives only /ta/ and /mu/ as TAM markers and says verbs carry no tense or aspect, so the rule overreaches by fixing a present reading as the default.",
+              "type": "grammatical_violation",
+              "correction": "Mark the present-state reading as a proposed extension (ext.) and state explicitly that the grammar's unmarked default is not tense-specified, or defer the temporal reading to context.",
+              "priority": 3
+            },
+            {
+              "issue": "The new stative verb 'sulim' ('sleep') is classified as stative with no justification against the spec's volitionality test. Sleep is not clearly uncontrolled, and the spec says classification is lexical, so the choice should be explicitly flagged.",
+              "type": "lexical_error",
+              "correction": "Note in the lexicon entry that 'sulim' is classed as stative by lexical decision, or choose a volitional-compatible rendering, and flag the classification as a proposal.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1592,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line for the only example that uses extension items (bamaf, ɡaltu, sulim) lacks the required '(ext.)' marker, although the spec requires it on every such example.",
+              "type": "glossing_error",
+              "correction": "Add '(ext.)' to the gloss line, e.g., 'STAT big-NMLZ (ext.) dog (ext.) sleep (ext.)', or otherwise mark the extension items as the spec requires.",
+              "priority": 2
+            },
+            {
+              "issue": "The stative root is glossed as 'big' in the morpheme line, but its lexical entry is 'be big (stative)'. The gloss is inconsistent with the stative-root convention used elsewhere (e.g., 'be.cold').",
+              "type": "glossing_error",
+              "correction": "Gloss the root as 'be.big' (e.g., 'bamaf-ar' as 'be.big-NMLZ') to match the lexicon and other examples.",
+              "priority": 3
+            },
+            {
+              "issue": "The classification of 'sulim' ('sleep') as stative is justified only 'by lexical decision' and is flagged for review. Sleep is not clearly a state the subject does not control under the spec's volitionality test, so the stative/volitional assignment is uncertain.",
+              "type": "lexical_error",
+              "correction": "Either justify 'sleep' as a non-volitional state against the spec's volitionality test or choose a different, clearly stative translation for the predicate, and remove the uncertainty flag.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that a stative predicate with a stative subject takes /na/ is applied to a noun phrase whose first element is a nominalized modifier. The translation does not explain how the proclitic /na/ attaches to the phrase rather than to the modifier, which leaves the constituent structure of the subject unclear.",
+              "type": "grammatical_violation",
+              "correction": "State explicitly that the /na/ proclitic attaches to the whole subject NP, and show the phrase bracketing, e.g., [na [bamafar ɡaltu]] sulim.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1935,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The proposed rule attaches the stative proclitic /na/ to the whole subject NP, placing it before a modifier. The specification describes /na/ as a noun-class clitic on the noun, and every attested example places it before the head noun. The rule is internally coherent but is an unmotivated departure from the attested pattern.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the NP-initial attachment against the attested examples, or restate the rule so that /na/ attaches to the head noun (here /ɡaltu/), keeping the modifier inside the NP.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words bamaf, ɡaltu, and sulim are proposed, but no matching lexicon entries are added. The lexicon lists 'sleep' and 'big' nowhere, so the translation is not reflected in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Add entries for bamaf (stative 'be big'), sulim (stative 'be asleep'), and ɡaltu (noun 'dog') to the lexicon with their final vowels and locative forms, and mark them as proposed extensions.",
+              "priority": 3
+            },
+            {
+              "issue": "The source meaning is not stated, so the choice to render the sentence as stative 'be asleep' (rather than a volitional 'sleep') is an interpretive decision that is not justified against the source text.",
+              "type": "semantic_error",
+              "correction": "State the intended English source sentence and confirm that treating sleeping as a non-volitional state matches it. If the source is an action of sleeping, the predicate should be reconsidered.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2172,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The lexicon entry for ɡaltu gives the locative as ɡaltuli. Vowel harmony requires the locative to agree with the root's final vowel /u/, so the form should be ɡaltu-us.",
+              "type": "phonological_violation",
+              "correction": "Change the locative to ɡaltu-us (rounded back alternant) in the new_words entry and the lexicon note.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss line contains extension items (ɡaltu, bamaf, sulim) and the new stative and modifier rules, but none carries the required '(ext.)' marker. The specification requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Add '(ext.)' to the gloss line for the extension items, e.g., 'dog (ext.)', 'be.big-NMLZ (ext.)', 'be.asleep (ext.)', and mark the STAT construction as (ext.).",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the /na/ rule describes the attested 'na pluma hulir' as a noun-class clitic on the head noun. The specification describes /na/ as an alignment (subject-class) proclitic marking stative subjects, not a noun-class clitic, and explicitly says it is not a case marker.",
+              "type": "grammatical_violation",
+              "correction": "Rewrite the justification to describe /na/ as the stative subject proclitic that precedes the subject NP, consistent with the alignment system in the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that /na/ attaches to the head noun, not to the modifier, is an invented placement rule. The specification gives no evidence for the proclitic attaching inside the subject NP, and it places /na/ before the whole subject NP in all attested examples. The proposed rule therefore conflicts with the stated proclitic behavior.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the head-noun attachment with a relevant attested example, or place /na/ before the whole subject NP ('na bamafar ɡaltu sulim') to match the attested pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry for sulim glosses it as 'be.asleep' and marks it stative, but the note states sleep is non-volitional without citing a lexicon basis. This is acceptable as an extension but is not justified by the specification's stated class tests.",
+              "type": "lexical_error",
+              "correction": "Note that the stative classification follows the specification's rule that non-volitional states take /na/, and check that sulim does not pass the volitional test (imperative or 'deliberately').",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2207,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss uses the abbreviation STAT.SUBJ, which is not in the grammar's abbreviation list. The specification defines STAT for the stative subject.",
+              "type": "glossing_error",
+              "correction": "Use the defined abbreviation STAT in the gloss line, or add STAT.SUBJ to the abbreviation list with a note.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules entry for /na/ extends the proclitic to precede the entire subject NP. The specification only says /na/ marks stative or experiencer subjects. The rule is labeled (ext.), but the gloss line for /na/ does not carry (ext.), even though the extended rule is used in the example.",
+              "type": "glossing_error",
+              "correction": "Mark the /na/ proclitic as an extension in the gloss line, or state that the whole-NP scope is an extension inferred from the attested pattern.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation has no clause-internal segmentation showing the predicate-argument structure. The gloss does not indicate that 'bamafar ɡaltu' is the subject NP and 'sulim' is the predicate, so the bracketing is left implicit.",
+              "type": "glossing_error",
+              "correction": "Add a bracketed or labeled structure, or a clarifying note, showing that the subject NP is 'bamafar ɡaltu' and the predicate is 'sulim'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2238,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The proclitic /na/ is labelled 'STAT(ext.)' in the gloss, but /na/ is a core function item defined in the source grammar, not a proposed extension.",
+              "type": "glossing_error",
+              "correction": "Gloss /na/ as STAT without the (ext.) tag and cite it as an attested marker. Keep (ext.) only on items and rules that are actually proposed.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule for the stative subject proclitic is tagged as an extension ('Stative subject proclitic (ext.)'), even though the source grammar already defines /na/ as the stative subject marker. The rule also asserts that /na/ scopes over the whole NP, which the source does not state.",
+              "type": "grammatical_violation",
+              "correction": "Remove the extension tag from the /na/ rule and state that the NP-scope behaviour is an analytical inference from the attested /na/ + subject pattern, or cite a source example. Do not present an attested marker as a new rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line tags the nominalizer as 'NMLZ(ext.)', but /-Vr/ is an attested nominalizer in the source grammar. Only the stative root 'bamaf' is new.",
+              "type": "glossing_error",
+              "correction": "Gloss the nominalizer as NMLZ without (ext.), and tag only the new stative root bamaf as (ext.).",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss gives no morphemic segmentation line and no separate lexical gloss line in the three-line format the source requires. It also adds a bracketed SUBJ/PRED analysis that the source does not define.",
+              "type": "glossing_error",
+              "correction": "Present the three-line gloss (surface form, morphemic segmentation with hyphens and spaces, gloss) and follow the source's abbreviation list. Put any SUBJ/PRED bracketing in the explanatory rule, not the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The proposed new word 'ɡaltu' and its locative are consistent with the rules, but the translation never gives an English-facing free translation or indicates the sentence's intended meaning ('The big dog is asleep'), leaving the semantic rendering implicit.",
+              "type": "semantic_error",
+              "correction": "Add an explicit free translation, such as 'The big dog is asleep', so the meaning can be checked against the gloss.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2506,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss line omits the required '(ext.)' marker even though every new word (bamaf, ɡaltu, sulim) is a proposed extension. The specification requires '(ext.)' in the gloss line for any example that uses an extension item.",
+              "type": "glossing_error",
+              "correction": "Mark each extension item in the gloss line, e.g., 'na bamaf-ar (ext.) ɡaltu (ext.) sulim (ext.)' with the corresponding gloss tags, or otherwise add '(ext.)' to each extension item in the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that /na/ attaches to the whole subject NP, including a nominalized modifier, is an analytical extension. The attested pattern shows /na/ before a bare noun (e.g., 'na pluma hulir') and does not show a modifier-NP under /na/. The translation presents this as established without marking it as a proposed extension.",
+              "type": "grammatical_violation",
+              "correction": "Mark the NP-scope rule for /na/ as a proposed extension, or justify it more explicitly as an extension of the attested pattern. Also note that the rule is not attested in the specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation adds a new modifier-nominalization strategy for stative roots that depends on applying -Vr to a stative root that is not in the lexicon. The specification's examples show -Vr on stative verbs (hulirir), so this is consistent, but the new root 'bamaf' is not labeled as a stative root in the lexicon-level gloss with its proposed status consistently noted.",
+              "type": "consistency_error",
+              "correction": "Add 'bamaf' and 'sulim' (and 'ɡaltu') to the proposed lexicon entries with the same format as the existing proposed items, and make sure the gloss uses consistent '(ext.)' marking throughout.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2131,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The juxtaposition 'bamafar ɡaltu' is ambiguous with the attested possessive construction, in which the possessor precedes the possessum by juxtaposition (POSS). Without a marker, it can be read as 'the big one's dog' rather than 'the big dog'.",
+              "type": "semantic_error",
+              "correction": "Acknowledge the ambiguity in the rules, or disambiguate the modifier-head relation (for example, by a stated convention or a context requirement). Alternatively, gloss the construction so the modifier-head reading is explicit.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that /na/ takes scope over a modified subject NP is an extension beyond the attested bare-noun examples. The new rule is flagged as proposed, but the example's grammatical well-formedness depends entirely on this unattested extension.",
+              "type": "grammatical_violation",
+              "correction": "Keep the extension flagged, and note in the justification that the example depends on it. Alternatively, reduce the reliance on unattested scope by using a bare-noun subject pattern if one can be constructed consistently.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical items (ɡaltu, bamaf, sulim) are not added to the lexicon, even though the translation relies on them. The entries exist only in the new_words field.",
+              "type": "consistency_error",
+              "correction": "Add entries for ɡaltu, bamaf, and sulim to the lexicon with their proposed class, gloss, locative/agreement behavior where relevant, and the '(ext.)' marker, to keep the proposal consistent with the existing lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2245,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The stative marker /na/ is applied to a modified noun phrase (modifier plus head). The specification only attests /na/ on bare-noun subjects, so this placement is an unattested extension.",
+              "type": "grammatical_violation",
+              "correction": "Keep the extension flagged as proposed, or revise the sentence to use a bare-noun subject that is attested, or add a lexicon-level justification showing that /na/ scopes over the whole NP.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entries cite lexicon entries ('lexicon entry: noun, root ɡaltu, ext.', 'stative, root bamaf, ext.', 'stative, root sulim, ext.') that do not exist in the supplied lexicon. They are presented as if they were lexicon records.",
+              "type": "consistency_error",
+              "correction": "Present bamaf, sulim and ɡaltu as newly proposed entries and provide full lexicon-style records (translation, POS, final vowel, harmony, locative form), rather than referencing non-existent lexicon entries.",
+              "priority": 3
+            },
+            {
+              "issue": "The proposed rule that only the -Vr form marks an adjectival modifier conflicts with the existing lexicon, where stative verbs such as hulir are used directly as predicates. It also adds a constraint not stated in the specification, which only says stative verbs must be nominalized to modify nouns.",
+              "type": "grammatical_violation",
+              "correction": "Restate the rule as a consequence of the attested rule that stative verbs modify nouns only through -Vr nominalization, and note that this is an interpretation rather than a new constraint.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for 'sulim' is 'be.asleep (ext.)' while the lexicon-style note labels it as a stative root. The spec gives no example of a stative root taking a 'be.' gloss without a full paradigm, so the gloss is a reasonable choice but not supported by the specification's own glossing examples.",
+              "type": "glossing_error",
+              "correction": "Gloss the predicate as 'sleep-STAT' or similar, and note the stative status in the gloss line rather than inventing the verb 'be asleep' as a translation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2486,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line tags the predicate 'sulim' as 'sleep-STAT', implying a stative suffix. The spec defines no such suffix. STAT is the proclitic /na/ on the subject, and stative predicates carry no agreement or stative morphology.",
+              "type": "glossing_error",
+              "correction": "Gloss 'sulim' as a bare stative root, e.g. 'sleep (stative)', with no hyphenated STAT suffix. Keep STAT only on /na/.",
+              "priority": 2
+            },
+            {
+              "issue": "The new stative root 'sulim' ends in the shape -im, which is identical to the 1SG agreement suffix /-Vm/. The spec says the 1SG suffix on a stative predicate is licensed only in the first-person experiencer construction. The lexicon entry's description 'final vowel -im' also misstates the final vowel, which is /i/.",
+              "type": "grammatical_violation",
+              "correction": "Either choose a root shape that does not mimic a suffix, or state explicitly that the root is bare and that the final vowel is /i/. Correct the lexicon note to 'final vowel /i/'. Do not segment -im in the gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on /na/ restricts its scope to bare-noun subjects and says it is an 'attested form only' pattern. The spec does not impose this restriction. It describes /na/ as a general stative/experiencer subject proclitic, so the rule introduces an unattested constraint and misdescribes the rule's basis.",
+              "type": "grammatical_violation",
+              "correction": "Restate the rule as the spec gives it: /na/ is the proclitic marking stative or experiencer subjects. Drop the claim that the restriction is attested, or simply note it as a sentence-level simplification.",
+              "priority": 3
+            },
+            {
+              "issue": "The lexicon entry for 'ɡaltu' leaves the locative 'to be specified', though the harmony rule determines it directly from the final /u/ (ɡaltu-us). The entry is therefore incomplete.",
+              "type": "lexical_error",
+              "correction": "Specify the locative as /ɡaltu-us/ in the lexicon entry, consistent with the harmony rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The 'new_grammar_rules' second entry describes a rule about -Vr modification as an 'interpretation' and then mentions the omitted modifier 'big'. This is commentary, not a rule applied in the sentence, and it adds no grammatical content to the translation.",
+              "type": "consistency_error",
+              "correction": "Remove the non-applicable rule or reduce it to a note. The translation does not use a modifier, so the rule is irrelevant to this sentence.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2035,
+        "amended": false
+      }
+    ]
+  }
+}
