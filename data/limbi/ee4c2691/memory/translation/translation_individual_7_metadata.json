@@ -1,0 +1,318 @@
+{
+  "input_sentence": "The woman and the man are talking.",
+  "lexicon_available": true,
+  "sentence_index": 7,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "Phonological violation in 'net' (neologism). The root /nat/ would shift to [net] because /n/ is coronal, but 'net' itself ends in /t/ which is coronal. While acceptable as a realization, the rule specifies roots are underlyingly /a/. The derivation is acceptable, but the word creation process is slightly inconsistent with existing lexical habits.",
+          "type": "phonological_violation",
+          "correction": "The derivation is acceptable, but consider if 'ne' or 'nat' was intended as the root; regardless, 'net' is phonotactically valid.",
+          "priority": 3
+        },
+        {
+          "issue": "Grammatical violation regarding Noun Phrase and Particle usage. The grammar specification states: 'As a head-marking language with no nominal case system, the syntactic relationship between nouns is determined by the verb's agreement markers and position.' There is no specific rule provided for a 'conjunction particle' like 'li' in the context of subject coordination. The grammar implies noun phrases are usually juxtaposed or handled via verb agreement.",
+          "type": "grammatical_violation",
+          "correction": "Given the SOV structure and lack of established coordination particle syntax, this construction is suspect. If 'li' is a 'rare' function word, it should likely be defined with its grammatical function (e.g., 'noun connector') more explicitly in the grammar section, which it is not.",
+          "priority": 2
+        },
+        {
+          "issue": "Lexical error: 'net' (woman) and 't'ep' (man) are invented words not present in the provided lexicon. While neologisms are allowed, they bypass the provided lexicon for basic terms.",
+          "type": "lexical_error",
+          "correction": "Use existing roots if possible or clearly state that these roots are added to the lexicon. For example, 'dav' (animal) exists; perhaps 'human' roots should be derived or coined more systematically.",
+          "priority": 2
+        },
+        {
+          "issue": "Syntactic structure: The sentence 'ba net li t'ep kok-si' places the verb at the end, which aligns with SOV, but the subject position contains a complex noun phrase 'net li t'ep'. The grammar does not explicitly support the use of 'li' as a coordinator for a compound subject.",
+          "type": "grammatical_violation",
+          "correction": "If 'li' is used as a coordinator, the sentence structure is understandable, but unsupported by the provided documentation.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "Phonological shift not applied to particle 'ba'.",
+              "type": "phonological_violation",
+              "correction": "The particle 'ba' must undergo an allophonic shift to 'bo' because the initial consonant /b/ is a peripheral consonant.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 838,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Incorrect application of the allophonic vowel shift for the determiner 'ba'.",
+              "type": "phonological_violation",
+              "correction": "The nouns 'nax' (starting with 'n', a coronal) and 't'ap' (starting with 't'', a coronal) trigger the shift to [e]. Therefore, the articles should be 'be nax' and 'be t'ap', not 'bo'. 'bo' is only used for peripheral consonants.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule justification in the 'new_grammar_rules' attempts to redefine/apply the vowel shift in a way that ignores the established consonant categorization in the specification.",
+              "type": "consistency_error",
+              "correction": "Ensure that new rules are consistent with the phonological table provided. The allophonic shift is a universal rule for the language.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1102,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Phonological rule violation regarding the determiner 'ba'.",
+              "type": "phonological_violation",
+              "correction": "The determiner 'ba' must always be realized as 'bo' because the initial consonant /b/ is a peripheral consonant. The vowel /a/ is determined by the consonant *preceding* it in the same syllable, not by the following noun. The translation's invented agreement rule contradicts the core phonology specification.",
+              "priority": 1
+            },
+            {
+              "issue": "Invalid grammar rule justification.",
+              "type": "grammatical_violation",
+              "correction": "Remove the rule 'Phonological Allophony of Determiners'. The language does not have nominal agreement based on the noun's initial consonant; the determiner's vowel is fixed by its own initial consonant.",
+              "priority": 2
+            },
+            {
+              "issue": "Lexical item 'kak' (to speak) was used as 'kok' but was not defined in the new_words list.",
+              "type": "consistency_error",
+              "correction": "Ensure that if a verb root is modified by allophonic shift (kak -> kok), the lemma is clearly identified or included in the lexical summary.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1176,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Failure to apply allophonic vowel shift to the noun 'nax'.",
+              "type": "phonological_violation",
+              "correction": "Since 'nax' is preceded by a coronal consonant /n/, the /a/ must shift to [e]. The surface form should be 'nex'.",
+              "priority": 1
+            },
+            {
+              "issue": "Failure to apply allophonic vowel shift to the noun 't'ap'.",
+              "type": "phonological_violation",
+              "correction": "Since 't'ap' is preceded by a coronal consonant /t'/, the /a/ must shift to [e]. The surface form should be 't'ep'.",
+              "priority": 1
+            },
+            {
+              "issue": "Failure to apply allophonic vowel shift to the verb 'kak'.",
+              "type": "phonological_violation",
+              "correction": "Since 'kak' is preceded by a peripheral consonant /k/, the /a/ must shift to [o]. The surface form should be 'kok-si'.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 832,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The root 'nex' is not phonologically derived from a standard root, nor is it listed in the provided lexicon. While inventing words is allowed, the prompt implies using the lexicon.",
+              "type": "lexical_error",
+              "correction": "Use available nouns from the lexicon (e.g., 't'ut' for water, 'dapt'' for hit, etc.) or ensure new roots strictly follow phonotactic rules if invented.",
+              "priority": 2
+            },
+            {
+              "issue": "The phonological rule application is inconsistent. The gloss indicates 'man-VOWEL.SHIFT' as 't'ep', but 't'' is a coronal consonant, which should shift /a/ to [e]. This matches 't'ep', but the lexicon entry for 't'ut' (water) exists. If 't'ep' is meant to be a new word for 'man', it is valid, but the glossing methodology is confusing.",
+              "type": "phonological_violation",
+              "correction": "Ensure that if roots are invented, they follow the C-a-C structure before shift or explicitly state the underlying root.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DET.PERIPHERAL' is not supported by the provided grammar. The grammar lists 'ba' as a particle 'the/specific' and discusses deictics 'ka'/'ke'/'ko', but does not define a 'peripheral determiner' category.",
+              "type": "grammatical_violation",
+              "correction": "Use standard deictics or particles defined in the provided grammar/lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'speak-VOWEL.SHIFT-OBS' is inaccurate for the word 'kok'. The verb 'to speak' is 'kak' in the lexicon. If the root is 'kak', and it is followed by the suffix '-si' (direct observation), the 'a' should shift to [o] because 'k' is a peripheral consonant. The result should be 'kok-si'. The gloss should reflect the root 'kak' shifting to 'kok', not 'speak-VOWEL.SHIFT'.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'speak-OBS' where the vowel shift is implied by the orthography, or gloss as 'kak-si' -> 'kok-si' showing the shift.",
+              "priority": 3
+            },
+            {
+              "issue": "The 'new_grammar_rules' section suggests 'li' is a coordinating particle, but 'li' is already defined in the lexicon as a function word (conjunction 'and'). Creating a new grammar rule for a defined lexical item is redundant.",
+              "type": "consistency_error",
+              "correction": "Reference the existing lexical definition of 'li' rather than defining it as a new rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1201,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Lexical root derivation: 'nat' and 't'ap' are not in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Use existing lexicon words or justify new roots following established phonotactics. 'Woman' and 'man' are not provided in the lexicon. If inventing, ensure they don't contradict existing roots. 'nat' is not a valid root (needs to fit syllable structure and lexicon constraints).",
+              "priority": 1
+            },
+            {
+              "issue": "Phonological rule application: 'kok' (to speak) should shift to 'kok' (peripheral start), not 'kok-si' implies 'k' is the root consonant. Wait, 'k' is peripheral, so 'a' becomes 'o'. 'kok' is correct. However, the root provided for 'speak' in the prompt is 'kak'. 'kak' becomes 'kok' after peripheral 'k'. This part is correct.",
+              "type": "phonological_violation",
+              "correction": "The derivation 'kak' -> 'kok' is correct, but the glossing text claims 'kak' is the root, while the translation output 'kok'. The rule application is correct, but the derivation justification mentions 'kak' was shifted to 'kok', which is good.",
+              "priority": 3
+            },
+            {
+              "issue": "Incorrect gloss usage: The gloss 'DET woman-VOWEL.SHIFT' is not standard; it suggests metadata rather than morphological analysis.",
+              "type": "glossing_error",
+              "correction": "Gloss should clearly break down root and morphology. E.g., 'DET woman-ABS CONJ DET man-ABS speak-OBS'. The VOWEL.SHIFT should not be part of the gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "Syntax inconsistency: The language is strictly SOV. The sentence 'ba net li ba t'ep kok-si' (The woman [and] the man speaks) is S-S-V. The conjunction 'li' (and) is used like an English 'and', but the language is strictly head-marking SOV. 'Woman and man' should likely be a compound or a noun phrase construction.",
+              "type": "grammatical_violation",
+              "correction": "The syntax requires 'Subject Object Verb'. A compound subject 'woman-man' would likely be handled differently (e.g., compounding or coordination marker).",
+              "priority": 2
+            },
+            {
+              "issue": "Root 't'ep': The vowel shift rule says coronal consonants (/t'/) shift /a/ to [e]. The root 't'ap' becoming 't'ep' is correct. However, 'net' from 'nat' is also correct.",
+              "type": "phonological_violation",
+              "correction": "The derivation of 'net' and 't'ep' is phonologically valid according to the rules, but the prompt claims they are new words not in the provided lexicon. This is acceptable for expansion but creates a potential inconsistency if the lexicon isn't updated.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 943,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The user incorrectly claims that 'Roots follow a C-a-C template.'",
+              "type": "consistency_error",
+              "correction": "The language allows complex syllable structures (up to CCVC) and vowel phonemes /i/ and /u/ in roots. The assertion of a strict C-a-C template is contradicted by the provided lexicon (e.g., 't'ut', 'dask', 'plak', 'k'in').",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1297,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Failure to apply allophonic vowel shift rules to noun roots.",
+              "type": "phonological_violation",
+              "correction": "The root 'nat' begins with a coronal consonant (/n/), which triggers an /a/ to [e] shift. The underlying root should be represented as /net/, or if 'nat' is the underlying form, it must be rendered as 'net' in the sentence. Similarly, 't'ap' starts with a coronal ejective (/t'/), which also triggers an /a/ to [e] shift, resulting in 't'ep'.",
+              "priority": 1
+            },
+            {
+              "issue": "Incorrect underlying vowel in verbal root.",
+              "type": "phonological_violation",
+              "correction": "The specification states: 'Verbal roots are underlyingly stored with the vowel /a/'. The root for 'speak' is given as 'kok' (which reflects the surface form after the /a/ -> [o] shift caused by the peripheral /k/). The underlying root should be 'kak'.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'new_words' incorrectly identifies 'nat' and 't'ap' as roots that do not adhere to the language's established phonological constraints on vowel realization.",
+              "type": "glossing_error",
+              "correction": "Update root transcriptions to reflect the phonemic /a/ (e.g., 'nat' -> 'net', 't'ap' -> 't'ep') or adjust the glossing to distinguish between underlying and surface forms.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1246,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The word 'kak' violates the phonological rules described in the note within the same object. The note correctly identifies that the root /kak/ should be realized as 'kok' due to the peripheral consonant /k/, but the sentence uses the unshifted form 'kak'.",
+              "type": "consistency_error",
+              "correction": "Change 'kak-si' to 'kok-si' to maintain phonological consistency with the provided rule.",
+              "priority": 1
+            },
+            {
+              "issue": "The translation introduces a noun coordination suffix '-o' which is not supported by the grammar specification. The grammar already provides a function word 'li' for conjunction.",
+              "type": "grammatical_violation",
+              "correction": "Use the particle 'li' instead of the suffix '-o' to connect the noun phrase.",
+              "priority": 2
+            },
+            {
+              "issue": "The words 'net' and 't'ep' for 'woman' and 'man' are neologisms not present in the provided lexicon. While this is sometimes necessary, they should be clearly marked as new lexical entries rather than implied as standard vocabulary.",
+              "type": "lexical_error",
+              "correction": "Check if these concepts can be derived from existing lexical roots or provide justification for why new roots are necessary.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1665,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Phonological violation in 'net' (neologism). The root /nat/ would shift to [net] because /n/ is coronal, but 'net' itself ends in /t/ which is coronal. While acceptable as a realization, the rule specifies roots are underlyingly /a/. The derivation is acceptable, but the word creation process is slightly inconsistent with existing lexical habits.",
+              "type": "phonological_violation",
+              "correction": "The derivation is acceptable, but consider if 'ne' or 'nat' was intended as the root; regardless, 'net' is phonotactically valid.",
+              "priority": 3
+            },
+            {
+              "issue": "Grammatical violation regarding Noun Phrase and Particle usage. The grammar specification states: 'As a head-marking language with no nominal case system, the syntactic relationship between nouns is determined by the verb's agreement markers and position.' There is no specific rule provided for a 'conjunction particle' like 'li' in the context of subject coordination. The grammar implies noun phrases are usually juxtaposed or handled via verb agreement.",
+              "type": "grammatical_violation",
+              "correction": "Given the SOV structure and lack of established coordination particle syntax, this construction is suspect. If 'li' is a 'rare' function word, it should likely be defined with its grammatical function (e.g., 'noun connector') more explicitly in the grammar section, which it is not.",
+              "priority": 2
+            },
+            {
+              "issue": "Lexical error: 'net' (woman) and 't'ep' (man) are invented words not present in the provided lexicon. While neologisms are allowed, they bypass the provided lexicon for basic terms.",
+              "type": "lexical_error",
+              "correction": "Use existing roots if possible or clearly state that these roots are added to the lexicon. For example, 'dav' (animal) exists; perhaps 'human' roots should be derived or coined more systematically.",
+              "priority": 2
+            },
+            {
+              "issue": "Syntactic structure: The sentence 'ba net li t'ep kok-si' places the verb at the end, which aligns with SOV, but the subject position contains a complex noun phrase 'net li t'ep'. The grammar does not explicitly support the use of 'li' as a coordinator for a compound subject.",
+              "type": "grammatical_violation",
+              "correction": "If 'li' is used as a coordinator, the sentence structure is understandable, but unsupported by the provided documentation.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1710,
+        "amended": false
+      }
+    ]
+  }
+}

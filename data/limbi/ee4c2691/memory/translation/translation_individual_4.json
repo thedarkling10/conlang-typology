@@ -1,0 +1,46 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "zux pok ko sest-la-si tek-ni-si",
+            "gloss": "yesterday child that house-LOC-be_at walk-3SG.AGT-EVID",
+            "new_words": [
+                {
+                    "pok": "child (root 'pak'; peripheral 'p' and 'k' trigger 'a' to 'o' shift)"
+                },
+                {
+                    "ko": "that (demonstrative pronoun; peripheral 'k' causes 'a' to 'o' shift)"
+                },
+                {
+                    "sest": "house (root 'sast'; coronal 's' and 't' trigger 'a' to 'e' shift)"
+                },
+                {
+                    "sest-la-si": "to be at the house (verb-serialized construction: 'sest' (house) + '-la' (locative verbalizer) + '-si' (evidential))"
+                },
+                {
+                    "tek-ni-si": "walked (root 'tak'; coronal 't' and 'k' trigger 'a' to 'e' shift; '-ni' agentive agreement suffix; '-si' evidential)"
+                },
+                {
+                    "zux": "yesterday (adverb of time)"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Peripheral/Coronal Vowel Harmony",
+                    "justification": "Peripheral phonemes (/m/, /p/, /k/) trigger /a/ -> [o]. Coronal phonemes (/t/, /s/, /n/, /l/) trigger /a/ -> [e]. If ambiguous, root vowel is retained."
+                },
+                {
+                    "rule": "Split-S Alignment (Agentive Agreement)",
+                    "justification": "Required for intransitive verbs of motion/volition. Suffix '-ni' added to the verb to indicate the subject is the agent of the walk."
+                },
+                {
+                    "rule": "Locative Verbalizer '-la'",
+                    "justification": "Morphological strategy to convert static nouns into locative predicates, necessitated by the lack of case marking."
+                },
+                {
+                    "rule": "SOV Word Order",
+                    "justification": "Strict SOV alignment requires temporal adverbs ('zux') to precede the subject or object in the sentence clause."
+                }
+            ]
+        }
+    ]
+}

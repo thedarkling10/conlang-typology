@@ -1,0 +1,26 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "tux ni-in gyk-si",
+            "gloss": "book 1SG-POSS exist.at-INTERR-DIR",
+            "new_words": [
+                {
+                    "tux": "book (noun)"
+                },
+                {
+                    "gyk": "to be located/to exist (interrogative form of new verb 'gok')"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Possessive suffixation for pronouns",
+                    "justification": "The provided possessive rule only defined behavior for consonant-final roots. Since the 1st-person pronoun 'ni' is vowel-final, it is phonologically linked to the coronal suffix '-in' because its root 'n' is coronal, providing consistency with the morphological exception handling."
+                },
+                {
+                    "rule": "Existence Verb formation",
+                    "justification": "The language lacked an existential verb ('to be'). 'Gok' (CVC root) was derived to fulfill the need for location and existence predicates, allowing the application of the specified Interrogative Structure."
+                }
+            ]
+        }
+    ]
+}

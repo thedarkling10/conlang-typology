@@ -1,0 +1,25 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "bo zam nax fak-si",
+            "gloss": "SPEC-the big cat sleep-DIR.OBS",
+            "new_words": [
+                {
+                    "zam": "big"
+                },
+                {
+                    "nax": "cat"
+                },
+                {
+                    "fak": "sleep"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Peripheral and Coronal Vowel Shift",
+                    "justification": "Underlying vowel /a/ undergoes allophonic shift. If preceded by a peripheral consonant /b, f, m, p/, /a/ becomes [o]. If preceded by a coronal consonant /n, z, s/, /a/ becomes [e]. 'ba' (SPEC) -> [bo] /b_/, 'zam' (big) -> [zem] /z_/, 'nax' (cat) -> [nex] /n_/, 'fak' (sleep) -> [fok] /f_/. The underlying forms are 'ba', 'zam', 'nax', and 'fak'."
+                }
+            ]
+        }
+    ]
+}

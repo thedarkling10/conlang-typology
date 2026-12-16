@@ -1,0 +1,19 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "gap-si",
+            "gloss": "give-DIR.OBS",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Pro-drop Sentence Structure",
+                    "justification": "The language lacks a 3rd person pronoun, and subjects are commonly omitted (pro-drop) in the absence of explicit nouns."
+                },
+                {
+                    "rule": "Peripheral Consonant Allophony",
+                    "justification": "The root 'gap' (to give) is realized phonetically as [gop] due to the vowel shift rule where /a/ becomes [o] after peripheral consonants (g, p, etc.). The orthographic representation 'gap' maintains the underlying phonemic form."
+                }
+            ]
+        }
+    ]
+}

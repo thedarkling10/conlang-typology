@@ -1,0 +1,92 @@
+# Grammar
+
+## Phonology and Phonotactics
+The language operates on a stable three-vowel system consisting of /i/, /u/, and /a/.
+
+**Allophonic Vowel Shift:**
+The vowel /a/ undergoes an allophonic shift based on the preceding consonant's place of articulation:
+1.  **Coronal consonants** (/t, d, n, s, z, l, t'/): /a/ is realized as [e].
+2.  **Peripheral consonants** (/p, b, m, f, v, k, g, ŋ, x, p', k'/): /a/ is realized as [o].
+3.  **Glottal consonants** (/ʔ, h/): /a/ remains [a].
+
+All particles and markers are subject to this shift unless otherwise specified. The vowels /i/ and /u/ remain stable in all contexts.
+
+**Note on Non-Phonemic Vowels:** The language utilizes a central, breathy vowel [ə] (represented in orthography as 'y'). This vowel is non-phonemic and is restricted exclusively to interrogative constructions; it functions as a morphophonological marker and is exempt from the standard vowel stability rules.
+
+## Lexical Items
+*   **1st Person Pronoun:** `[ni]`
+*   **2nd Person Pronoun:** `[tu]`
+*   **Deictic (This):** `[ka]` (Surface form [ke] via allophonic shift)
+*   **Deictic (That):** `[ka]` (Surface form [ko] via allophonic shift)
+*   **Reflexive/Relative Marker:** `[ma]` (Surface form [mo] post-peripheral, [me] post-coronal; remains [ma] when isolated)
+*   **Direct Observation Suffix:** `-si` (bound verbal suffix)
+*   **Hearsay Suffix:** `-nu` (bound verbal suffix)
+*   **Verb Root (to hit):** `[t'a]` (Surface form [t'e])
+
+## Morphology
+
+The language is mildly agglutinating, combining roots with fusional mood suffixes. It relies heavily on verbal morphology to indicate argument structure, consistent with its head-marking typology. Nouns are relatively static compared to the highly inflectional verbs.
+
+**Note on Verbal Roots:** Verbal roots are underlyingly stored with the vowel /a/ (e.g., /dap'/). Whenever a suffix is attached, the root undergoes the standard allophonic vowel shift based on its initial consonant. Thus, /dap'/ becomes [dep'-si] when the suffix is added, as 'd' is a coronal consonant.
+
+**Split-S Alignment:**
+The language employs a volitional Split-S system. Intransitive subjects are marked as either Agents (volitional) or Patients (non-volitional/stative). Agents trigger specific agreement morphology on the verb stem, whereas Patients utilize a neutral form.
+
+*   **Example (Agentive):** `[ko plak] [xok-ni]`
+    /ka plak/ /xok-ni/ -> [ko plak] [xok-ni]
+    (The object `[ko plak]`) (The actor `[xok-ni]` - *is moving purposefully*)
+*   **Example (Patientive/Stative):** `[ko plak] [xok]`
+    /ka plak/ /xok/ -> [ko plak] [xok]
+    (The object `[ko plak]`) (is currently in a state of `[xok]`)
+
+**Person Marking and Mood:**
+Person agreement is exclusively on the verb. The primary suffixes on the verb indicate evidentiality. The suffix `-si` indicates direct observation, while `-nu` indicates hearsay.
+
+**Nominal Morphology and Pluralization:**
+Plurality is marked through "Echo-Reduplication" where the initial consonant cluster (or single consonant) of the noun is repeated as a syllable, followed by the vowel /a/. The echo syllable’s vowel /a/ then follows the standard allophonic shift rules based on the root's initial consonant.
+
+*   **Example (Singular):** `[plak]` (/plak/ -> [plok])
+*   **Example (Plural):** `[pla-plak]` (/pla-plak/ -> [plo-plok])
+
+**Pronouns and Deictic Systems:**
+Personal pronouns are organized by a "Proximity-Agency" axis. Pronouns are used for emphasis or when the referent is non-human; if the subject is a human agent, the pronoun is typically dropped.
+
+**Possession:**
+Possession is indicated by a suffix on the possessor. If the possessor ends in a peripheral consonant, the suffix is `-um`; if it ends in a coronal consonant, the suffix is `-in`. These suffixes are treated as morphological exceptions that override standard syllable-final cluster constraints.
+
+*   **Example:** `[k'in-in] [plak]`
+    /k'in-in/ /plak/ (Rare-thing's object)
+
+**Complex Argument Linking (Reflexivity):**
+When an agent acts upon itself, the language utilizes the particle `[ma]` as a reflexive pronoun. It triggers a phonological reduction where the verb root loses its final coda consonant.
+
+*   **Example:** `[plak] [mo] [t'e]`
+    /plak/ /ma/ /t'a/ -> [plok] [mo] [t'e] (The thing hits itself.)
+
+**Non-Volitional Infix:**
+To mark an action as accidental, speakers insert the infix `-x-` into the verb root, placed immediately between the root-initial consonant and the root vowel (C-x-V). The root vowel then shifts based on the original root-initial consonant.
+
+*   **Example:** `[tak]` (to strike, coronal start) -> `[t-x-ek]` (to accidentally strike)
+*   **Example:** `[kak]` (to strike, peripheral start) -> `[k-x-ok]` (to accidentally strike)
+
+## Syntax
+
+The language follows a strict SOV (Subject-Object-Verb) order. As a head-marking language with no nominal case system, the syntactic relationship between nouns is determined by the verb's agreement markers and position.
+
+**Noun Phrase Modification:**
+Modifiers, including adjectives and relative clauses, must strictly precede the head noun.
+
+**Relative Clauses:**
+Relative clauses are pre-nominal, linked by the particle `[ma]` (which shifts according to the preceding noun's final consonant).
+
+**Negation Prosody:**
+There is no grammatical negative particle. Negation is achieved by doubling the duration of the initial vowel of the verb root.
+
+*   **Declarative:** `[plak] [dep'-si]` (It hits.)
+*   **Negative:** `[plak] [de:p'-si]` (It does not hit.)
+
+**Interrogative Structure:**
+Questions are formed by replacing the root vowel of the verb with the sustained, breathy central vowel [ə] (represented as 'y').
+
+*   **Declarative:** `[plak] [dep'-si]` (It hits.)
+*   **Interrogative:** `[plak] [dyp'-si]` (Does it hit?)

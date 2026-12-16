@@ -1,0 +1,48 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "t'u ne-nek got bo xop-si",
+            "gloss": "two PL-child garden.LOC at play.SHIFT-DIR.OBS",
+            "new_words": [
+                {
+                    "t'u": "two (numeral)"
+                },
+                {
+                    "nak": "child (base root)"
+                },
+                {
+                    "ne-nek": "children (plural of 'nak' via echo-reduplication + coronal shift 'a'->'e'; 'n' is coronal)"
+                },
+                {
+                    "gat": "garden (base root)"
+                },
+                {
+                    "got": "garden (inflected form: 'gat' + locative-trigger; 'g' is a peripheral consonant, triggering 'a'->'o' shift)"
+                },
+                {
+                    "bo": "at/in (locative particle; repurposed from 'the/specific' to serve as a postpositional marker; root 'ba' shifts to 'bo' due to peripheral 'b')"
+                },
+                {
+                    "xap": "to play (base root)"
+                },
+                {
+                    "xop-si": "play (inflected form: root 'xap' + observational direct suffix; 'x' is peripheral, triggering 'a'->'o' shift)"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Standard Vowel Shift",
+                    "justification": "Roots undergo allophonic vowel shifts when suffixed, reduplicated, or assigned a case role: Peripheral consonants (b, g, k, x) trigger /a/ -> [o]; Coronal consonants (n, t, d, s) trigger /a/ -> [e]."
+                },
+                {
+                    "rule": "Postpositional Locatives",
+                    "justification": "To avoid nominal case systems, locative meaning is achieved by applying a vowel shift to the noun and following it with the particle 'bo'. The shift on the noun indicates its role as a locative subject."
+                },
+                {
+                    "rule": "Mandatory Plural Echo-Reduplication",
+                    "justification": "Plurality is marked by repeating the initial CV structure of the root, following the phonological shift rules, even when a numeral is present."
+                }
+            ]
+        }
+    ]
+}

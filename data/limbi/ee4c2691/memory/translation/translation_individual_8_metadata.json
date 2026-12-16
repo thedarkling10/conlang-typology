@@ -1,0 +1,318 @@
+{
+  "input_sentence": "I do not see three cats.",
+  "lexicon_available": true,
+  "sentence_index": 8,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "Phonological violation: In the word 'moka', the vowel /a/ following the peripheral consonant /k/ should undergo the allophonic shift to /o/, resulting in 'moko'.",
+          "type": "phonological_violation",
+          "correction": "Change 'moka' to 'moko'.",
+          "priority": 1
+        },
+        {
+          "issue": "Lexical inconsistency: The language specification already includes 't'ut' for 'water'. Creating a new word 'moka' is unnecessary and complicates the lexicon.",
+          "type": "lexical_error",
+          "correction": "Use the existing lexicon entry 't'ut' instead of introducing 'moka'.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The root 'zak' undergoes an allophonic shift. As 'z' is a coronal consonant, the vowel '/a/' must shift to '[e]'. The translation uses 'zak' instead of 'zek'.",
+              "type": "phonological_violation",
+              "correction": "The verb should be written as 'zek-si' (or 'ze:k-si' for negation).",
+              "priority": 1
+            },
+            {
+              "issue": "Negation is not represented in the sentence. The grammar mandates vowel lengthening on the stressed root syllable to mark negation. The translation only provides a standard declarative form.",
+              "type": "grammatical_violation",
+              "correction": "Lengthen the vowel of the verb root to indicate negation, e.g., 'zeek-si'.",
+              "priority": 1
+            },
+            {
+              "issue": "The number of reduplications (four) contradicts the gloss (three cats).",
+              "type": "semantic_error",
+              "correction": "Use three instances of the root if the meaning is 'three'.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation introduces an 'iterative' reduplication rule that contradicts the language's established 'Echo-Reduplication' rule for plurality without establishing it as an exception.",
+              "type": "grammatical_violation",
+              "correction": "Stick to the established Echo-Reduplication morphological system.",
+              "priority": 2
+            },
+            {
+              "issue": "The provided lexicon lists 'naf' as a negation particle, but the grammar specification states: 'There is no grammatical negative particle.' This is a contradiction in the provided data, but the translation should prioritize the grammar specification.",
+              "type": "consistency_error",
+              "correction": "Do not use 'naf'; rely on the prescribed vowel lengthening method.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1295,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The user created an ad-hoc rule for pluralizing specific cardinal numbers ('three times' for three) which contradicts the established pluralization rule (Echo-Reduplication).",
+              "type": "grammatical_violation",
+              "correction": "Use the standard pluralization rule: echo-reduplication of the root (e.g., 'p'is-p'is' for plural fish) and express the specific quantity 'three' as a separate quantifier or numeral if the grammar permits, or stick to the established system.",
+              "priority": 1
+            },
+            {
+              "issue": "The 'Coronal Consonant-Vowel Shift' rule is incorrectly applied. The root is 'zak'. 'z' is a coronal consonant, so /a/ should shift to [e], resulting in 'zek'. However, the vowel shift happens to the root, not just the negated form. More importantly, the negation rule (lengthening the stressed vowel) results in 'ze:k'. The resulting word 'zeek' implies a /ee/ diphthong or long vowel, but the language specification says negation is 'doubling the duration of the initial vowel', not changing /a/ to /e/ and doubling. The negation rule is: '[plak] [de:p'-si]'. The shift rules apply to the /a/ vowel itself. If /a/ becomes /e/ due to the coronal 'z', the negated form should be 'ze:k', not 'zeek' (which implies a distinct vowel quality).",
+              "type": "phonological_violation",
+              "correction": "Apply the Negation rule strictly: 'zak' becomes 'ze:k' (assuming coronal shift applies to the root). If the rule is strictly 'lengthening', and the vowel is /a/, it should be 'za:k'. But the prompt specifies 'zak' -> 'zek' (negated to 'zeek'). If the coronal shift applies to the root, the base is 'zek'. Lengthening 'e' to 'ee' is an interpretation, but the specification says 'lengthening the initial vowel'. It should be 'ze:k'.",
+              "priority": 2
+            },
+            {
+              "issue": "Lexical error: 'p'is' is translated as 'fish' in the provided lexicon, but glossed as 'cat' in the translation sentence.",
+              "type": "lexical_error",
+              "correction": "Correct the gloss to 'fish' to match the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The negation rule specified in the 'new_grammar_rules' deviates from the provided language specification. The specification says: 'Negation is achieved by doubling the duration of the initial vowel of the verb root.' (Example: 'dep'-si' -> 'de:p'-si'). The user's rule for 'lengthening the stressed vowel' by changing 'a' to 'ee' is an arbitrary modification not supported by the core rules.",
+              "type": "grammatical_violation",
+              "correction": "Use the specified negation rule: 'zak' -> 'za:k-si' or 'ze:k-si' (if coronal shift is applied).",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1260,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "Incorrect pluralization method used for 'p'is-p'is'.",
+              "type": "grammatical_violation",
+              "correction": "The language uses Echo-Reduplication: The initial consonant cluster is repeated as a syllable, followed by /a/. 'p'is' should be 'p'a-p'is'.",
+              "priority": 1
+            },
+            {
+              "issue": "Incorrect application of the Coronal Consonant-Vowel Shift rule for the verb root.",
+              "type": "phonological_violation",
+              "correction": "The verb root is 'zak'. 'z' is a coronal consonant, so 'a' shifts to 'e', resulting in 'zek'. However, the negation rule says to double the *initial vowel* of the verb root. The initial vowel is the first vowel of the root. 'zak' has 'a' as its vowel. Doubling this vowel while applying the shift results in 'ze:k-si'. While the result 'ze:k-si' is phonologically correct under the rules, the provided 'new_grammar_rules' rule 1 is redundant/misstated as an 'allophonic shift' rather than just describing the established allophony.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' section incorrectly attempts to redefine existing phonological/negation rules.",
+              "type": "consistency_error",
+              "correction": "Remove the 'new_grammar_rules' section. The language specification already dictates allophonic shifts and negation via vowel lengthening. Do not create new rules that conflict or confuse existing ones.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss '1SG' is not supported by the sentence structure.",
+              "type": "grammatical_violation",
+              "correction": "The grammar specification states: 'If the subject is a human agent, the pronoun is typically dropped.' Since the subject is 'ni' (1SG), and it is present, it is emphatic or specific, but the glossing should be consistent with the morphology. The sentence 'ni p'is-p'is ze:k-si' effectively says 'I do not see the fish'. The gloss is technically '1SG fish-PL see-NEG-OBS', which is acceptable, but ensure the 'NEG' is recognized as prosodic lengthening, not a suffix.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 821,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The plural formation of 'p'is' uses hyphens incorrectly based on the echo-reduplication rule.",
+              "type": "grammatical_violation",
+              "correction": "The rule for pluralization is echo-reduplication of the initial consonant cluster. 'p'is' starts with /p'/, so the plural should be 'p'i-p'is'. The current 'p'a-p'is' erroneously inserts /a/ instead of the root vowel /i/.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb root 'zak' (to see) is incorrectly conjugated for negation.",
+              "type": "grammatical_violation",
+              "correction": "Negation is achieved by doubling the duration of the initial vowel of the verb root. 'zak' starts with 'z' (coronal), so 'a' shifts to 'e' -> 'zek'. Doubling the vowel makes it 'ze:k'. However, the vowel shift rule for the root 'zak' (peripheral 'z' is actually coronal, let me recheck table: yes, /z/ is coronal) means 'zak' -> 'zek'. The negation rule applies to the vowel. 'zek' -> 'ze:k'. The translation 'ze:k-si' is correct, but 'zak' is the dictionary entry. Wait, the root is /zak/. Peripheral vs Coronal: /z/ is Coronal (1. /t, d, n, s, z, l, t'/). So /zak/ -> [zek]. Negation [ze:k]. This part is actually correct. However, check 'p'a-p'is' again.",
+              "priority": 3
+            },
+            {
+              "issue": "Inconsistent vowel shift for 'p'is'.",
+              "type": "phonological_violation",
+              "correction": "The noun 'p'is' is already provided in the lexicon. Pluralization is 'p'i-p'is'. The translation 'p'a-p'is' is an error because it uses 'a' instead of the root vowel.",
+              "priority": 2
+            },
+            {
+              "issue": "Negation placement/gloss conflict.",
+              "type": "glossing_error",
+              "correction": "The gloss 'see-NEG-OBS' implies negation is a morpheme, but the grammar specifies negation is a prosodic feature (lengthening). The gloss should be 'see-OBS' with the understanding that the lengthening in 'ze:k' represents the negation.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 216,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss '1SG' for 'ni' implies a subject; however, the grammar states: 'if the subject is a human agent, the pronoun is typically dropped.' While using it for emphasis is permitted, the gloss suggests a standard declarative rather than an emphatic one.",
+              "type": "grammatical_violation",
+              "correction": "Ensure the pronoun usage matches the intended pragmatic context (emphasis).",
+              "priority": 3
+            },
+            {
+              "issue": "The pluralization of 'p'is' uses simple reduplication 'p'i-p'is'. According to the grammar, 'Plurality is marked through Echo-Reduplication where the initial consonant cluster... of the noun is repeated as a syllable, followed by the vowel /a/.'",
+              "type": "grammatical_violation",
+              "correction": "The plural of 'p'is' should follow the echo-reduplication rule (e.g., p'i-p'os or similar depending on shift rules), not simple reduplication of the root.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb root 'zak' (to see) ends in a 'k' (peripheral). When negated, the root vowel 'a' should shift to 'o' because it is preceded by a peripheral consonant 'z' (wait, 'z' is coronal). Let's recheck the shift.",
+              "type": "phonological_violation",
+              "correction": "Wait, 'z' is coronal, so 'zak' becomes 'zek'. Negation adds length: 'ze:k'. This is actually correct phonologically.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'see-NEG' for 'ze:k' is slightly confusing because the 'NEG' is a prosodic feature (vowel lengthening), not a suffix. The gloss should reflect that 'NEG' is a process, perhaps 'see.NEG' or just 'see' with a note.",
+              "type": "glossing_error",
+              "correction": "Gloss as '1SG fish-PL see:NEG' or '1SG fish-PL see(NEG)' to indicate it is a feature modification.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 622,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "Incorrect pluralization derivation. The echo syllable for 'p'is' should be 'p'a' (consonant + /a/), which shifts to 'p'o' because 'p'' is a peripheral consonant. The translation incorrectly uses 'p'i'.",
+              "type": "grammatical_violation",
+              "correction": "Use 'p'o-p'is' as the plural form.",
+              "priority": 1
+            },
+            {
+              "issue": "Unjustified modification of the noun root vowel during pluralization. The root 'p'is' should remain 'p'is' in the plural form. The translation incorrectly changes the root to 'p'as'.",
+              "type": "grammatical_violation",
+              "correction": "Retain the original root vowel in the second part of the reduplication: 'p'o-p'is'.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification provided in the source text claims that the reduplicant vowel must be /a/ and implies changing the root vowel to /a/ to match, which is not supported by the language's grammar rules.",
+              "type": "grammatical_violation",
+              "correction": "The reduplicant syllable is a separate morphological prefix; it should not necessitate changing the internal vowel of the noun root.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1057,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The 'New Grammar Rule' for pluralization introduces a conflict with the existing grammar specification. The grammar text states pluralization is the initial consonant + vowel /a/, whereas the new rule claims the requirement is to preserve the root vowel, which is not supported by the provided text.",
+              "type": "grammatical_violation",
+              "correction": "Adhere to the pluralization rule defined in the Grammar section: repeat the initial cluster/consonant + /a/ (subject to allophonic shift). For 'p'is', this would result in 'p'o-p'is' (as the root vowel /i/ remains stable), but the rule justification needs to align with the provided specification rather than contradicting it.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'fish-PL see:NEG' implies the fish is the agent of the seeing, but the Grammar specification notes that human agent pronouns are omitted, not non-human subjects. It is unclear if 'fish' is intended as the subject or object of the verb.",
+              "type": "glossing_error",
+              "correction": "Ensure the gloss clearly indicates if 'fish' is the agent (volitional) or patient, perhaps by using standard glossing conventions (e.g., NOM vs ABS if applicable, or explicit subject marking).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1161,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Incorrect allophonic shift for pluralization.",
+              "type": "phonological_violation",
+              "correction": "The plural form of 'p'is' should be 'p'op'is'. The prefix 'p'a-' must shift to 'p'o-' because the preceding consonant 'p'' is a peripheral consonant, not because of the following consonant as stated in the rule justification.",
+              "priority": 1
+            },
+            {
+              "issue": "Misstatement of phonological rule in grammar explanation.",
+              "type": "consistency_error",
+              "correction": "The justification for the pluralization rule incorrectly attributes the vowel shift to the following consonant ('before bilabial consonants'). The rule should state the shift is triggered by the preceding consonant 'p'' (a peripheral consonant).",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1138,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Syntactic incompleteness: The verb 'see' is typically transitive, yet the sentence lacks an explicit object, which violates the implied SOV structure.",
+              "type": "grammatical_violation",
+              "correction": "Include an object noun phrase (e.g., 'fish-PL object see:NEG') to satisfy the transitive requirement.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rule' regarding 'explicit marking' of non-human subjects is ambiguous and lacks a corresponding morphological definition in the core grammar.",
+              "type": "consistency_error",
+              "correction": "Define whether 'explicitly marked' requires a specific particle or if the noun's presence alone satisfies this constraint.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1095,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Phonological violation: In the word 'moka', the vowel /a/ following the peripheral consonant /k/ should undergo the allophonic shift to /o/, resulting in 'moko'.",
+              "type": "phonological_violation",
+              "correction": "Change 'moka' to 'moko'.",
+              "priority": 1
+            },
+            {
+              "issue": "Lexical inconsistency: The language specification already includes 't'ut' for 'water'. Creating a new word 'moka' is unnecessary and complicates the lexicon.",
+              "type": "lexical_error",
+              "correction": "Use the existing lexicon entry 't'ut' instead of introducing 'moka'.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1415,
+        "amended": false
+      }
+    ]
+  }
+}

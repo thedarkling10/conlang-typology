@@ -1,0 +1,34 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "bo p'on fosk ni-un gopt",
+            "gloss": "DET.ADJ red bird 1SG-DAT give-IMP.[2SG]",
+            "new_words": [
+                {
+                    "p'on": "red"
+                },
+                {
+                    "gop": "give"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Imperative Mood: Marked by the suffix -t attached to the verb root, implying a 2SG subject.",
+                    "justification": "Provides necessary subject clarity while maintaining efficient morphological structure."
+                },
+                {
+                    "rule": "Dative Case Marking: Indirect objects are marked via the suffix -un attached to the pronoun base, ensuring distinction from the possessive suffix -in.",
+                    "justification": "Resolves the identified morphological ambiguity where -in was previously overloaded with possessive semantics."
+                },
+                {
+                    "rule": "Phonotactic Vowel Harmony: Root vowels shift from /a/ to /o/ when preceded by a peripheral ejective consonant (p', t', k') to satisfy phonological constraints.",
+                    "justification": "Corrects the lexical realization of 'p'an' to 'p'on' to comply with established sound laws."
+                },
+                {
+                    "rule": "SOV Syntactic Ordering: The direct object (The red bird) precedes the indirect object (to me), which precedes the imperative verb (give).",
+                    "justification": "Resolves syntactic ambiguity by standardizing the constituent order for imperative transitive clauses."
+                }
+            ]
+        }
+    ]
+}

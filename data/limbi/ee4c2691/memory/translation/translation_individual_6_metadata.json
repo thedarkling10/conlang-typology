@@ -1,0 +1,144 @@
+{
+  "input_sentence": "Give me the red bird!",
+  "lexicon_available": true,
+  "sentence_index": 6,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": []
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Syntactic structure deviates from SOV constraints",
+              "type": "grammatical_violation",
+              "correction": "The sentence order [Object] [Indirect Object] [Verb] is ambiguous regarding the language's SOV (Subject-Object-Verb) constraints. In an imperative context, a standard construction might place the indirect object before the object, or utilize an adposition if the language requires it to distinguish oblique arguments.",
+              "priority": 2
+            },
+            {
+              "issue": "Unjustified glossing of pronoun case",
+              "type": "glossing_error",
+              "correction": "The gloss labels 'ni' as '1SG.OBJ'. However, the provided grammar specification does not include a case system for pronouns (only mentioning the pronoun 'ni'). Assigning case without a defined grammatical rule for pronoun inflection is inaccurate.",
+              "priority": 2
+            },
+            {
+              "issue": "Ambiguity in Imperative formation",
+              "type": "grammatical_violation",
+              "correction": "While the imperative suffix -t is a reasonable construction, the language specification does not define how verbal roots interact with suffixes regarding the final coda consonant. If the root ends in a stop (like 'gap'), adding -t creates a cluster. The phonotactic rules allow 'Oral Stop + Oral Stop', but the impact of this on the root's integrity should be explicitly defined in the grammar rules.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 768,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Inconsistent application of allophonic vowel shift rules in verb conjugation.",
+              "type": "phonological_violation",
+              "correction": "The verb root 'gap' with the imperative suffix '-t' requires an epenthetic vowel. Since the preceding consonant 'p' is peripheral, the epenthetic 'a' must shift to 'o'. The form should be 'gapo-t', not 'gapa-t'.",
+              "priority": 1
+            },
+            {
+              "issue": "Inconsistent handling of underlying vs. surface forms.",
+              "type": "consistency_error",
+              "correction": "The translation uses surface forms for the determiner ('bo') and noun ('fosk') but presents the verb in a mixed state. Either represent the entire sentence in underlying phonemic form (e.g., 'ba p'an fask ni gapat') or consistently in surface form (e.g., 'bo p'an fosk ni gapot').",
+              "priority": 2
+            },
+            {
+              "issue": "Lack of overt Dative case marking on the pronoun 'ni'.",
+              "type": "grammatical_violation",
+              "correction": "The grammar notes specify that Dative case is marked via postpositional clitic or pronoun inflection, but 'ni' is the nominative pronoun base. The translation should explicitly indicate the case marking (e.g., 'ni-in' or a particle) to be grammatical.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1297,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The rule for imperative suffixation includes an unnecessary epenthetic vowel (-a-), resulting in 'gapot' instead of the phonotactically valid 'gapt'.",
+              "type": "consistency_error",
+              "correction": "Remove the epenthetic vowel rule for the imperative. Since 'pt' (Oral Stop + Oral Stop) is a permitted final cluster according to the language specification, the suffix should simply be -t, resulting in 'gapt'.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammatical rule for the imperative justification claims that 'gap-a-t' became 'gapot' due to a vowel shift error, but the root 'gap' should technically be realized as 'gop' in isolation if the vowel shift applies to all surface forms.",
+              "type": "phonological_violation",
+              "correction": "Ensure that the root 'gap' adheres to the peripheral vowel shift rule, realizing as 'gop' in surface forms, unless specific rules indicate that roots in compound/inflected states maintain underlying vowel values.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1704,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Phonological violation: The word 'p'an' (red) contains the vowel '/a/', but is preceded by 'p'' (an ejective peripheral consonant). According to the phonology rules, /a/ must shift to [o] when preceded by a peripheral consonant. Therefore, the word should be realized as 'p'on'.",
+              "type": "phonological_violation",
+              "correction": "Change 'p'an' to 'p'on'.",
+              "priority": 1
+            },
+            {
+              "issue": "Grammatical/Syntactic ambiguity: The sentence structure is S-IO-V ('The red bird' + 'to me' + 'give!'). As an imperative, the sentence lacks a direct object (the thing being given), or the constituent 'the red bird' is misplaced if it is intended to be the object being given. Given the SOV constraint, 'the red bird' (Object) should appear before the indirect object or the verb.",
+              "type": "grammatical_violation",
+              "correction": "Ensure the direct object (the red bird) is clearly defined within the SOV structure, or clarify if the 'red bird' is the target of the imperative (vocative).",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing limitation: The gloss marks the sentence as an imperative, but the word 'bo' (the/a) suggests a definite noun phrase which is unusual for the direct object of an imperative verb unless the speaker is pointing to a specific item. The glossing does not explicitly resolve the implied second-person subject.",
+              "type": "glossing_error",
+              "correction": "Add a note or structure indicating the implied subject (e.g., [2SG] for the imperative).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1549,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The suffix '-in' is used for the dative case, but the grammar specification already defines '-in' (following coronal consonants) as the possessive suffix. This creates ambiguity between the dative and possessive cases.",
+              "type": "grammatical_violation",
+              "correction": "Use a distinct suffix for the dative case (e.g., '-at' or '-un') to ensure morphological clarity and prevent overlap with possessive marking.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1676,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": []
+        },
+        "content_length": 1765,
+        "amended": false
+      }
+    ]
+  }
+}

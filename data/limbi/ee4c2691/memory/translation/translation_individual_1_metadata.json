@@ -1,0 +1,342 @@
+{
+  "input_sentence": "The big dog is sleeping.",
+  "lexicon_available": true,
+  "sentence_index": 1,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 5,
+      "issues": [
+        {
+          "issue": "The provided sentence fails to apply the mandatory allophonic vowel shift to produce the surface realization.",
+          "type": "phonological_violation",
+          "correction": "The sentence should be realized as: 'bo zem nex fok-si' to correctly reflect the underlying forms 'ba', 'zam', 'nax', and 'fak' after coronal/peripheral shifting.",
+          "priority": 1
+        },
+        {
+          "issue": "The word 'fak' is incorrectly identified as a 'new_word'.",
+          "type": "lexical_error",
+          "correction": "Remove 'fak' from the 'new_words' list, as it is already defined in the provided lexicon.",
+          "priority": 3
+        },
+        {
+          "issue": "The explanation of the phonological rule in the JSON metadata acknowledges the shift (e.g., 'zam' -> 'zem'), but the example sentence ignores it.",
+          "type": "consistency_error",
+          "correction": "Ensure the sentence field reflects the surface forms derived from the grammatical analysis.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new word 'gok' violates the allophonic vowel shift rules. 'g' is a peripheral consonant, so '/a/' in the underlying root /gak/ should be realized as [go] in the surface form, which matches 'gok'. However, the syllable coda is 'k'. Since 'k' is a peripheral consonant, the root underlyingly must be /gak/. The proposed new word 'gok' seems to be confusing surface form with underlying form.",
+              "type": "phonological_violation",
+              "correction": "The underlying root should be /gak/. In the sentence, it will appear as [gok] due to the allophonic rule. The word should be listed as /gak/ (surface [gok]).",
+              "priority": 2
+            },
+            {
+              "issue": "The grammatical rule states: 'Modifiers, including adjectives... must strictly precede the head noun.' The translation 'gok gaf' follows this rule correctly. However, the lexicon already contains the word 'gaf' (dog). The construction uses 'gaf' correctly.",
+              "type": "grammatical_violation",
+              "correction": "N/A - the word order is correct, but the new word definition is slightly redundant/confusing regarding the underlying form.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'PRS.OBS' for '-si' is technically inaccurate based on the provided grammar. The grammar defines '-si' as 'Direct Observation Suffix' (evidentiality), not specifically 'Present Tense'. While present tense might be implied, the suffix marks evidentiality.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'DIR.OBS' (Direct Observation) rather than 'PRS.OBS' (Present Tense).",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon lists 'gaf' as 'noun, dog'. The word 'fak' is listed as 'verb, to sleep'. Using 'fak-si' is correct for 'sleep-DIR.OBS'.",
+              "type": "lexical_error",
+              "correction": "None, lexical use is correct.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 741,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "Misinterpretation of phonological rule as morphological",
+              "type": "grammatical_violation",
+              "correction": "The vowel shift (/a/ -> [o] or [e]) is an automatic, allophonic phonological process, not a morphological strategy for 'Adjective formation.' The user should remove the claim that this is an adjective-formation rule.",
+              "priority": 1
+            },
+            {
+              "issue": "Phonological violation in particle 'ba'",
+              "type": "phonological_violation",
+              "correction": "The particle 'ba' must undergo the allophonic vowel shift because 'b' is a peripheral consonant. The sentence should start with 'bo', not 'ba'.",
+              "priority": 1
+            },
+            {
+              "issue": "Lexical collision",
+              "type": "lexical_error",
+              "correction": "The root 'gak' is already defined in the lexicon as 'verb, to wake'. The user should choose a new root for 'big' to avoid ambiguity.",
+              "priority": 2
+            },
+            {
+              "issue": "Incorrect glossing labels",
+              "type": "glossing_error",
+              "correction": "The label '(DIR)' on the adjective 'big' is incorrect because the vowel change is allophonic, not a grammatical 'Direct' case or category marker. Remove the '(DIR)' label.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 726,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "Incorrect vowel shift on /u/.",
+              "type": "phonological_violation",
+              "correction": "The phonology specification states that /u/ is stable and not subject to harmonic shifting. 'guk' should remain 'guk' or be realized as 'guk' on the surface, not 'gok'.",
+              "priority": 1
+            },
+            {
+              "issue": "Failure to apply allophonic vowel shift to verb root.",
+              "type": "phonological_violation",
+              "correction": "The verb root 'fak' starts with a peripheral consonant (/f/). According to the grammar, when a suffix is attached, the root vowel /a/ must shift to [o]. The word should be 'fok-si', not 'fak-si'.",
+              "priority": 1
+            },
+            {
+              "issue": "Incorrect description of the vowel shift rule in new_grammar_rules.",
+              "type": "consistency_error",
+              "correction": "The user defined a rule stating /a/ shifts to [o] or [u]. The language specification explicitly limits this shift to [o] when following a peripheral consonant. The extra inclusion of [u] in the rule is unsupported.",
+              "priority": 2
+            },
+            {
+              "issue": "Inconsistent lexical representation.",
+              "type": "consistency_error",
+              "correction": "The text uses 'bo' in the sentence (which is the correct surface form of 'ba' after a peripheral consonant), but the user should clarify in the glossing that this is a surface realization of the lexical item 'ba' to avoid confusion.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 633,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The translation identifies 'ba' and 'fak' as 'new_words', but both are already present in the provided lexicon.",
+              "type": "consistency_error",
+              "correction": "Remove 'ba' and 'fak' from the 'new_words' list as they are existing lexical items.",
+              "priority": 3
+            },
+            {
+              "issue": "The phrase lacks a head noun, making the translation 'The big [something] sleeps' rather than a complete standard sentence.",
+              "type": "semantic_error",
+              "correction": "If the intent is to imply the noun, context should be provided, or a noun should be included (e.g., 'bo guk [noun] fok-si').",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 845,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The word 'guk' is used for 'big', but there is no such entry in the provided lexicon. Additionally, 'guk' violates the vowel shift rule because it uses 'u', which is fixed/stable, but the user implies a vowel shift happened to 'gak' (if that were the root) or similar, yet the shift rule only applies to /a/.",
+              "type": "lexical_error",
+              "correction": "Ensure lexical entries exist in the provided dictionary or justify new derivations. If 'big' is the intended meaning, provide the root. Additionally, check if 'guk' implies a specific grammatical derivation.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'bo' is used as 'DEF' (definite article), but the lexicon defines 'ba' as the particle for 'the/specific'. While 'ba' becomes 'bo' after a peripheral consonant, the word 'bo' is used in isolation at the start of the sentence, where the initial consonant would not be preceded by anything, so it should be 'ba'.",
+              "type": "phonological_violation",
+              "correction": "Use 'ba' at the start of the sentence as there is no preceding peripheral consonant to trigger the allophonic shift to 'bo'.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'fok-si' is derived from 'fak' (to sleep). The root 'fak' starts with 'f' (peripheral), so the vowel /a/ shifts to [o], resulting in 'fok-si'. This is correct usage of the vowel shift rule.",
+              "type": "consistency_error",
+              "correction": "The derivation is correct, but the documentation in the 'new_grammar_rules' section implies 'fak' becomes 'fok' as a general rule, rather than explaining it as a standard allophonic shift already defined in the main grammar. This is redundant.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'DEF' (definite) is used, but the lexicon defines 'ba' as 'the/specific'. Using 'DEF' is acceptable, but ensure terminology aligns with the lexicon definitions.",
+              "type": "glossing_error",
+              "correction": "Standardize glossing tags with lexicon entries (e.g., SPEC).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 741,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "Incorrect interpretation of phonological vowel shift for 'gak'. 'g' is a peripheral consonant, so 'gak' should shift to [gok].",
+              "type": "phonological_violation",
+              "correction": "The surface form should be 'gok'. The vowel shift applies to all content words.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'nax' is a violation of phonotactic constraints.",
+              "type": "phonological_violation",
+              "correction": "The phonotactics state the language uses CCVC or CVC. While 'nax' is CVC, the lexicon provided did not include it, and no derivation was provided. Furthermore, 'n' is a coronal consonant, so if 'nax' were a word, it should shift to 'nex'.",
+              "priority": 2
+            },
+            {
+              "issue": "Lexical misuse: 'gak' is defined as a verb meaning 'to wake' in the lexicon, but used here as an adjective 'big'.",
+              "type": "lexical_error",
+              "correction": "Choose a different word for 'big' or define a new root for 'big' that adheres to phonotactics, as 'gak' is already reserved for the verb 'to wake'.",
+              "priority": 2
+            },
+            {
+              "issue": "Inconsistency in vowel shift justification for 'fok-si'.",
+              "type": "consistency_error",
+              "correction": "The justification mentions 'Fak' (sleep) becomes 'fok-si'. The shift is correct, but the root is 'fak'. The explanation is fine, but the overall sentence construction lacks coherence due to the other errors.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 836,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The word 'zom' (big) violates the phonological system. The language only has /i/, /u/, /a/ as underlying vowels. Allophonic shifts only apply to /a/. Therefore, a word cannot contain an underlying /o/.",
+              "type": "phonological_violation",
+              "correction": "The root should likely be /zam/. Because 'z' is coronal, /a/ shifts to /e/, resulting in 'zem'.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'ba' (particle) violates the phonological shift rule. 'b' is a peripheral consonant, so 'ba' should shift to 'bo'.",
+              "type": "phonological_violation",
+              "correction": "Change 'ba' to 'bo'.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'nax' (cat) contains an underlying /a/ preceded by a coronal 'n'. The phonological rules state /a/ shifts to [e] when preceded by a coronal consonant.",
+              "type": "phonological_violation",
+              "correction": "Change 'nax' to 'nex'.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'zom' is listed as a new word without being defined in the context of the root phonology.",
+              "type": "lexical_error",
+              "correction": "Ensure all new roots use only the allowed phonemes /i, u, a/.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 903,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The word 'fak' (to sleep) is included in the 'new_words' list, but it already exists in the provided lexicon.",
+              "type": "consistency_error",
+              "correction": "Remove 'fak' from the 'new_words' list as it is an existing lexical item.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1017,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The word 'bo' (SPEC) is incorrectly derived from 'ba'. The language specification states 'ba' is the particle. The vowel /a/ shifts to [o] after peripheral consonants (like /b/). So 'ba' becomes [bo], which is correct, but 'bo' should not be listed as a 'new word'. It is an allophonic realization of the existing word 'ba'.",
+              "type": "lexical_error",
+              "correction": "Remove 'bo' from 'new_words' as it is a surface realization of the existing word 'ba'.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'zem' (big) is defined as a 'new word'. While it is not in the provided lexicon, the phonotactics allow for it. However, the rule description states 'zem' shifts from 'zam'. If the word is 'zam', it should be listed as the underlying form.",
+              "type": "lexical_error",
+              "correction": "List 'zam' as the underlying root for 'big' instead of 'zem'.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'nex' (cat) is defined as a 'new word'. Similar to 'zem', if the root is 'nax', 'nex' is the surface form. The underlying root should be 'nax'.",
+              "type": "lexical_error",
+              "correction": "List 'nax' as the underlying root for 'cat' instead of 'nex'.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'SPEC' is used, but the grammar specification identifies 'ba' as a particle with the translation 'the/specific'. The glossing should consistently use 'SPEC' or 'DEF'.",
+              "type": "glossing_error",
+              "correction": "Ensure the gloss tag aligns with the lexicon entry (e.g., 'the').",
+              "priority": 3
+            },
+            {
+              "issue": "The phonological rule justification mentions 'fok-si' shifts from 'fak-si'. While 'fok-si' is the correct surface form of 'fak-si' (where 'fak' is the verb 'to sleep'), the rule description is accurate, but the notation in the json could be clearer that 'fak' is the existing lexical root.",
+              "type": "consistency_error",
+              "correction": "Clarify that the underlying verb root is 'fak' (existing).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 945,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The provided sentence fails to apply the mandatory allophonic vowel shift to produce the surface realization.",
+              "type": "phonological_violation",
+              "correction": "The sentence should be realized as: 'bo zem nex fok-si' to correctly reflect the underlying forms 'ba', 'zam', 'nax', and 'fak' after coronal/peripheral shifting.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'fak' is incorrectly identified as a 'new_word'.",
+              "type": "lexical_error",
+              "correction": "Remove 'fak' from the 'new_words' list, as it is already defined in the provided lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The explanation of the phonological rule in the JSON metadata acknowledges the shift (e.g., 'zam' -> 'zem'), but the example sentence ignores it.",
+              "type": "consistency_error",
+              "correction": "Ensure the sentence field reflects the surface forms derived from the grammatical analysis.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 945,
+        "amended": false
+      }
+    ]
+  }
+}

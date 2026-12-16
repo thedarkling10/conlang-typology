@@ -1,0 +1,82 @@
+# Phonology
+
+## Consonants
+
+| | Labial | Alveolar | Velar | Glottal |
+| :--- | :---: | :---: | :---: | :---: |
+| **Plosive** | p, b | t, d | k, g | ʔ |
+| **Nasal** | m | n | ŋ | |
+| **Fricative** | f, v | s, z | x | h |
+| **Approximant**| | l | | |
+| **Ejective** | p' | t' | k' | |
+
+*Note: For the purpose of phonotactic constraints, Oral Stops are defined as {p, b, t, d, k, g}.*
+
+## Vowels
+
+| | Front | Back |
+| :--- | :---: | :---: |
+| **Close** | i | u |
+| **Open** | | a |
+
+The language possesses a stable three-vowel system consisting of /i/, /u/, and /a/. The vowel /a/ undergoes frequent, heavy allophonic shifts determined by the consonant immediately preceding it within the same syllable. For the purpose of these shifts, consonants are divided into two categories:
+
+1. **Coronal:** /t, d, n, s, z, l, t'/
+2. **Peripheral:** /p, b, m, f, v, k, g, ŋ, x, p', k'/
+
+When the preceding consonant is coronal, /a/ shifts to [e]. When the preceding consonant is peripheral, /a/ shifts to [o]. Glottal consonants /ʔ/ and /h/ do not trigger allophonic shifts. If /a/ is not preceded by a consonant (e.g., following a prothetic glottal stop where the /ʔ/ is treated as a separate onset, or if hiatus were to occur), the vowel preserves the [a] quality. The vowels /i/ and /u/ are not subject to this harmonic shifting. Lexical transcriptions provided represent underlying phonemic forms; surface realizations vary according to these allophonic rules.
+
+## Phonotactics
+
+The language permits a syllable structure of up to CCVC. All syllables must be consonant-initial. Roots that are underlyingly vowel-initial are mandated to take a prothetic glottal stop /ʔ/ to satisfy this constraint. 
+
+**Initial Clusters:**
+Word-initial clusters must adhere to one of the following patterns:
+1. **Oral Stop + Liquid/Fricative:** Oral Stop {p, b, t, d, k, g} + {l, f, v, s, z, x, h}
+2. **Fricative + Oral Stop:** Fricative {f, v, s, z, x, h} + Oral Stop {p, b, t, d, k, g}
+
+The liquid /l/ cannot serve as the initial segment of a cluster. The glottal stop /ʔ/ is strictly prohibited from participating in any initial cluster. 
+
+**Final Clusters:**
+Word-final clusters are permitted only if they exhibit a falling sonority profile. Valid final cluster combinations are restricted to:
+*   Nasal + Oral Stop
+*   Fricative + Oral Stop
+*   Oral Stop + Oral Stop
+*   Fricative + Fricative
+*   Oral Stop + Ejective
+
+## Suprasegmentals
+
+Prosody is governed by a rigid, fixed-stress system where the initial syllable of every root always bears the primary stress. This stress is purely demarcative, serving to clearly mark the boundaries of lexical items; there are no tonal or pitch-accent distinctions to carry semantic weight. The lack of pitch variation is compensated for by the use of distinct vowel lengthening on the stressed syllable only when the verb phrase is negated, creating a unique prosodic signature for negative polarity that is absent in declarative statements.
+
+## Word Shapes and Lexical Statistics
+
+The language exhibits a constrained distribution of word shapes, dictated by its rigid phonotactic rules and demarcative stress. Content words may utilize any structure up to the CCVC maximum (CV, CVC, or CCVC), often appearing as disyllabic or trisyllabic constructions through compounding or affixation, though monosyllabic roots are also abundant. Function words are predominantly monosyllabic and frequently favor simple CV or CVC structures, with a notable preference for clusters involving sonorants. While content words show a diverse range of onsets—including the ejective series and complex clusters—function words are largely restricted to simpler onset phonology to maintain rhythmic speed. Rare word shapes are those exceeding three syllables, which are generally avoided in favor of compounding.
+
+### Lexical Items
+
+1. /plak/ - Content (Common)
+2. /t'ut/ - Content (Common)
+3. /k'in/ - Content (Rare)
+4. /ba/ - Function (Common)
+5. /stak/ - Content (Common)
+6. /vum/ - Content (Rare)
+7. /naf/ - Function (Common)
+8. /k'a/ - Content (Uncommon)
+9. /gux/ - Content (Uncommon)
+10. /pal/ - Content (Rare)
+11. /si/ - Function (Common)
+12. /ʔaŋ/ - Content (Uncommon)
+13. /k'at/ - Content (Common)
+14. /nu/ - Function (Common)
+15. /faks/ - Content (Uncommon)
+16. /dap'/ - Content (Rare)
+17. /t'uŋ/ - Content (Uncommon)
+18. /li/ - Function (Rare)
+19. /xak/ - Content (Common)
+20. /p'is/ - Content (Uncommon)
+21. /ma/ - Function (Common)
+22. /bux/ - Content (Common)
+23. /zuv/ - Content (Rare)
+24. /hi/ - Function (Uncommon)
+25. /kap/ - Content (Rare)
