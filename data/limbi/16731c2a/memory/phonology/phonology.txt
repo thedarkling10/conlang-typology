@@ -1,0 +1,71 @@
+# Phonology
+
+## Consonants
+
+| | Labial | Velar | Uvular |
+| :--- | :---: | :---: | :---: |
+| **Plosive** | p | k | q |
+| **Fricative** | ɸ | x | χ |
+| **Nasal** | m | ŋ | ɴ |
+
+The velar nasal /ŋ/ and the uvular nasal /ɴ/ are distinct phonemes in all positions, including onsets and codas. The distinction is saliently preserved in coda position, ensuring they do not neutralize word-finally.
+
+## Vowels
+
+| | [+ATR] | [-ATR] |
+| :--- | :---: | :---: |
+| **Close** | i, u | ɪ, ʊ |
+| **Open** | e, o | æ, ɑ |
+
+Vowel length is phonemic, with long vowels (e.g., iː, ɪː) contrasting with their short counterparts. Vowel length does not affect ATR status; long vowels belong to the same ATR set as their short counterparts. The language utilizes a strict binary [±ATR] vowel harmony system. All vowels within a word must belong to the same ATR set. This harmony is a static lexical constraint; all roots and derived forms must maintain internal ATR consistency. There are no co-occurrence restrictions between specific consonants and ATR sets; unlike many natural languages where uvulars might exhibit a preference for [-ATR] environments, this language allows any consonant to appear with any vowel set.
+
+*   [+ATR] word set: {i, u, e, o, iː, uː, eː, oː}
+*   [-ATR] word set: {ɪ, ʊ, æ, ɑ, ɪː, ʊː, æː, ɑː}
+
+## Phonotactics
+
+The language employs a (C)V(:)(C) syllable structure. Polysyllabic words are formed by the concatenation of these syllables. Syllabification follows the general pattern (C)V(:)(C).(C)V(:)(C), allowing both open and closed syllables. Word-internal transitions may occur between any permissible coda and onset combination, including V.V and V.C. In V.V sequences, an allophonic glottal stop may occur to mediate the transition, but this does not override the word-wide [±ATR] harmony constraint; all vowels within the word must belong to the same ATR set, regardless of syllable boundaries.
+
+## Suprasegmentals
+
+The language utilizes a high-density tone system consisting of four distinct phonemic tones—High (á), Low (à), Rising (ǎ), and Falling (â)—which interact with phonation types. Every syllable is realized with either modal, breathy (subscript diacritic ◌̤), or creaky (subscript diacritic ◌̰) voice. Suprasegmentals operate independently of the [±ATR] vowel harmony system. Importantly, tone and phonation type are properties of the individual syllable; there is no cross-syllabic spreading of tone or phonation within a word. While glottal phonation is phonemic, the glottal stop [ʔ] is not a phoneme. It occurs only as an allophonic component of creaky phonation or as an allophonic boundary marker between vowels; its presence does not interfere with vowel length.
+
+## Word Shapes and Lexical Statistics
+
+The lexicon is characterized by a high degree of morphological economy, favoring mono- and bisyllabic structures. Most content words are disyllabic, while function words are predominantly monosyllabic. There is a strong preference for "echo" structures in disyllabic roots, where the vowel quality is harmonically consistent. While function words tend to be structurally simpler (monosyllabic) and content words more complex (disyllabic), there is no rigid structural rule separating the two classes; word class is determined by lexical entry rather than phonological shape.
+
+### Lexical Items
+
+| IPA | Type | Frequency |
+| :--- | :--- | :--- |
+| **qɑ̰̀ː** | Content | Very common |
+| **mùː** | Function | Very common |
+| **pì̤ŋ** | Content | Common |
+| **xæ̀χ** | Function | Common |
+| **qúm.pù** | Content | Common |
+| **kæ̰̀.kæ̰̀** | Content | Rare |
+| **ŋɑ̤́ɴ** | Function | Very common |
+| **pì.qú** | Content | Common |
+| **χɑ̂ː** | Content | Common |
+| **mṵ̀.mṵ̀** | Function | Rare |
+| **kùː** | Function | Very common |
+| **qǽ̤.qæ̀ŋ** | Content | Common |
+| **xḭ̀ː** | Content | Common |
+| **mæ̂ŋ** | Function | Common |
+| **pɑ̀.kɑ́** | Content | Common |
+| **qì̤ŋ.χṳ̀** | Content | Rare |
+| **ŋɑ̂** | Content | Common |
+| **xǽ̰.pæ̰̀** | Content | Common |
+| **ɴùː** | Function | Common |
+| **qṳ̀.pì̤** | Content | Common |
+| **kɑ̰̀ɴ** | Function | Common |
+| **pæ̂.pæ̀** | Content | Rare |
+| **χì̤.qṳ̀** | Content | Common |
+| **mɑ́.ŋɑ̀** | Content | Common |
+| **pæ̰̂ː** | Function | Very common |
+| **qɪ̀ŋ** | Content | Common |
+| **kʊ̀χ** | Content | Common |
+| **pʊ̂ː** | Function | Common |
+| **mɪ̤̀ː** | Content | Rare |
+| **ɸæ̀.qæ̀** | Content | Rare |
+| **ɸìː** | Content | Rare |

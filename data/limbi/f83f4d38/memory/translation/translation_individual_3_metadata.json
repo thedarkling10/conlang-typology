@@ -1,0 +1,320 @@
+{
+  "input_sentence": "She will give him water.",
+  "lexicon_available": true,
+  "sentence_index": 3,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 8,
+      "issues": [
+        {
+          "issue": "The new function item ɖi˩ (future) and the new pronoun ɲa˧ have no entries in the LEXICON table, and the word-class table is not updated to include the new function-item and pronoun extensions, even though the translation's own rule says the notes should record this.",
+          "type": "consistency_error",
+          "correction": "Add lexicon entries for ɖi˩ (future marker, [ext.]) and ɲa˧ (free pronoun, Class I, [ext.]), and update the Word Classes table to list pronouns and preverbal function items as proposed extensions.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss tags the free pronoun as PRON.CLI but the pronoun is introduced as a new word class without any lexicon-level justification that it is a function item rather than a noun, leaving the new_words entry for ɲa˧ and the grammar rule partly inconsistent with the grammar's statement that pronouns are not listed in the source.",
+          "type": "consistency_error",
+          "correction": "Keep the [ext.] tag on the pronoun and explicitly state in the lexicon that it is a function item that does not pluralize, matching its description in new_words.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The future marker ɖiː˩ is placed between the subject marker phrase and the object NP (ɲa˧ ta˧ ɖiː˩ ʋaːðu˧ ʔu˩ ...). The new rule states it goes immediately before the verb and after the object NP, so the sentence contradicts the translation's own rule.",
+              "type": "grammatical_violation",
+              "correction": "Move ɖiː˩ to immediately before the verb: ɲa˧ ta˧ ʋaːðu˧ ʔu˩ ɖiː˩ sa˧ɣu˧ɾa˩ɣi˧ŋi˧, with the gloss updated accordingly (FUT after OBJ, before the verb)."
+            },
+            {
+              "issue": "The new pronoun ɲa˧ is glossed as '3SG.F' and described as 'third person feminine'. The grammar defines no person or gender distinctions beyond Class I/II, and it explicitly states that person distinctions are undefined. Feminine gender is not part of the system.",
+              "type": "consistency_error",
+              "correction": "Gloss ɲa˧ as a generic third-person free pronoun (e.g., 3 or PRON) with Class I agreement, and remove 'feminine' from the lexical entry and gloss."
+            },
+            {
+              "issue": "The verb carries the animate indirect-object prefix sa˧- (IO.ANIM), but the clause has no overt or pronominal recipient to correspond to it. The English translation 'she will give water' omits any recipient, so the prefix is unexplained and the semantics are incomplete.",
+              "type": "semantic_error",
+              "correction": "Either add an overt animate recipient NP with kin˩ (or otherwise make the animate recipient explicit in the translation), or remove the sa˧- prefix if no animate indirect object is intended. The gloss should identify what the IO prefix refers to."
+            },
+            {
+              "issue": "The new grammar rule claims that pronominal objects and indirect objects are indexed by prefixes and not free pronouns, but the free pronoun ɲa˧ is introduced as a subject. This is acceptable, but the justification says 'pronominal subjects are expressed by a free pronoun', while the translation then leaves the recipient implicit. This creates an unclear division between subject pronoun and indexed IO.",
+              "type": "glossing_error",
+              "correction": "Clarify in the rule and gloss that the IO prefix indexes an unexpressed animate recipient, and state the recipient's referent explicitly in the gloss (for example, 'IO.ANIM[3]')."
+            }
+          ]
+        },
+        "content_length": 1842,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new pronoun ɲa˧ is glossed as 'third-person singular' and the gloss uses '3.PRON', but the grammar states that person distinctions are not defined. The new rule also says the pronoun encodes no person distinctions, which contradicts its own gloss.",
+              "type": "consistency_error",
+              "correction": "Gloss ɲa˧ as a generic free pronoun (e.g., 'PRON' or 'free pronoun, Class I') and remove 'third-person singular' from new_words and '3' from the gloss, or explicitly flag person as an extension [ext.] consistent with the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule for the future marker justifies its placement by citing 'the rule stated for function items', but no such placement rule exists in the specification.",
+              "type": "grammatical_violation",
+              "correction": "Remove the unsupported justification or mark the preverbal placement of ɖiː˩ as a proposed [ext.] extension.",
+              "priority": 3
+            },
+            {
+              "issue": "The bracketed-referent gloss convention 'IO.ANIM[3]' is an invented notation not defined in the grammar's gloss conventions, and the rule introducing it presupposes a third-person referent the grammar does not define.",
+              "type": "glossing_error",
+              "correction": "Use the standard gloss IO.ANIM with an explanatory note marking the unexpressed recipient as an [ext.] convention, without assigning a person value.",
+              "priority": 3
+            },
+            {
+              "issue": "No free English translation is provided, and the intended meaning ('he/she will give water to someone') is not stated, so semantic fidelity cannot be fully verified against the source.",
+              "type": "semantic_error",
+              "correction": "Add an explicit free translation (e.g., 'He will give water (to someone).') to confirm the intended meaning and the unexpressed recipient.",
+              "priority": 3
+            },
+            {
+              "issue": "The new function item ɖiː˩ and the pronoun ɲa˧ are introduced as new words but are not added to the lexicon in a consistent format with the existing entries (which record POS, notes, and tone/length behavior).",
+              "type": "lexical_error",
+              "correction": "Add ɖiː˩ (FUT, does not pluralize) and ɲa˧ (free pronoun, Class I, does not pluralize) to the lexicon with full entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2100,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The free pronoun rule introduces new grammar (pronoun behavior, Class I assignment) but is not tagged [ext.], even though the grammar states that pronouns are not listed in the source.",
+              "type": "consistency_error",
+              "correction": "Prefix the pronoun rule with [ext.] to mark it as a proposed extension, consistent with the other new rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The English translation 'He/She' imposes a gender/person reading that the grammar does not define. The gloss 'PRON' correctly avoids this, so the translation and gloss are slightly inconsistent in what they assert.",
+              "type": "semantic_error",
+              "correction": "Translate as 'They/It/S/he' or 'Someone will give water' with the pronoun left person-neutral, or note in the gloss that the English is an approximation of an unspecified referent.",
+              "priority": 3
+            },
+            {
+              "issue": "The future marker ɖiː˩ is a new function item with a long vowel and low tone, placed preverbally. The placement and marker are invented. The rule is tagged [ext.] as proposed, but the new_words entry for ɖiː˩ is not flagged as an extension.",
+              "type": "consistency_error",
+              "correction": "Flag ɖiː˩ in new_words as a proposed [ext.] item, matching the [ext.] label on its placement rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2155,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The English rendering 'Someone' adds an indefinite-person reading, while the gloss and rule state the free pronoun ɲa˧ carries no person or gender specification. The translation overreaches slightly relative to the gloss.",
+              "type": "semantic_error",
+              "correction": "Render ɲa˧ more neutrally, e.g., 'A (certain) one will give water...' or keep the gloss-level PRON and note the pronoun is unspecified for person, rather than asserting 'someone'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new function item ɖiː˩ (FUT) and the free pronoun ɲa˧ are proposed extensions with lexical entries not present in the lexicon. The new_words field uses an irregular format (keys containing the word with [ext.] tag), making the lexical addition harder to integrate.",
+              "type": "consistency_error",
+              "correction": "Format new lexical entries consistently in the lexicon format (word, translation, pos, notes) and mark them [ext.] there so they are registered for future use.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for the IO.ANIM rule states that arguments are 'indexed rather than expressed as free pronouns', but the grammar only states that pronominal objects/indirect objects are prefix-indexed while subject pronouns are free pronouns. The justification is slightly inaccurate in its description of the source grammar.",
+              "type": "glossing_error",
+              "correction": "Restate the justification to match the grammar: pronominal objects and indirect objects are expressed by verb prefixes alone, while pronominal subjects use free pronouns.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2382,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new words ɲa˧ (free pronoun) and ɖiː˩ (FUT) are not added to the LEXICON, so the lexicon no longer matches the sentence's vocabulary.",
+              "type": "consistency_error",
+              "correction": "Add ɲa˧ (pronoun, Class I, PRON) and ɖiː˩ (FUT function item, preverbal, long vowel with low tone) to the lexicon with their POS, tone, and notes.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss label PRON is not in the grammar's list of standard abbreviations, and the pronoun's Class I status is not shown in the gloss.",
+              "type": "glossing_error",
+              "correction": "Add PRON to the glossing conventions as an [ext.] abbreviation, or gloss the item as a class-marked form such as PRON.CLI, so the gloss matches the stated rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The new rules are tagged [ext.] and justified, but the sentence's future marker ɖiː˩ is a long vowel with low tone, which the grammar describes as a less common function-item shape. The choice is allowed but is not flagged as unusual.",
+              "type": "lexical_error",
+              "correction": "Note in the lexicon entry that ɖiː˩ is an uncommon long-vowel function item, or consider a short-vowel future marker to match the typical function-item shape.",
+              "priority": 3
+            },
+            {
+              "issue": "The English translation 'A certain one' is an unnatural rendering of an unspecified-person free pronoun, and it adds a sense of identity the source does not express.",
+              "type": "semantic_error",
+              "correction": "Translate ɲa˧ as 'someone' or 'one (unspecified)' to better reflect the unspecified person and gender noted in the rules.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2421,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new function items ɲa˧ (PRON.CLI) and ɖiː˩ (FUT) are not added to the lexicon, so they are undocumented outside the translation's own notes.",
+              "type": "consistency_error",
+              "correction": "Add ɲa˧ and ɖiː˩ to the lexicon with their POS, tone, and tags as [ext.] items so the proposed extensions are consistent across the specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field is formatted as a list of single-key objects with the word as the key and its description as the value. This structure is inconsistent and hard to parse.",
+              "type": "glossing_error",
+              "correction": "Format new_words as objects with explicit fields (e.g., word, pos, gloss, notes) to match a consistent schema.",
+              "priority": 3
+            },
+            {
+              "issue": "The pronoun ɲa˧ is described as a function item that takes ta˧, but the grammar says pronominal subjects are expressed by a free pronoun that is not defined for person. The translation's gloss 'PRON.CLI' does not indicate that this extension conflicts with the spec's statement that pronouns are not listed. The extension is tagged as [ext.], so this is acceptable but should be marked explicitly in the gloss.",
+              "type": "glossing_error",
+              "correction": "Mark the extension in the gloss (e.g., PRON.CLI[ext.]) so the proposed status is visible in the interlinear form.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2526,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The lexicon entry for the new pronoun ɲa˧ gives its tone as '55 (mid-high)', but the transcription uses ˧ (mid), and 55 is a high level in Chao notation. The tone description does not match the transcribed form.",
+              "type": "consistency_error",
+              "correction": "Make the tone notation agree with the transcription. If the intended tone is mid, change the description to '33 (mid)' or '˧'. If it is high, write ɲa˥ and describe it as '55 (high)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon entry for the new future marker ɖiː˩ gives its tone as '51 (falling)', but the transcription ɖiː˩ is a low level tone. A falling contour would be written ˥˩ or ˧˩.",
+              "type": "consistency_error",
+              "correction": "Either write the future marker with a falling contour (e.g., ɖiː˥˩) or change the description to 'tone: 11 (low)' so the lexicon entry matches the transcription.",
+              "priority": 2
+            },
+            {
+              "issue": "ɲa˧ is classified as POS 'pronoun', but the new grammar rule states that free pronouns are function items. The word class is inconsistent with the proposed extension.",
+              "type": "consistency_error",
+              "correction": "Classify ɲa˧ as a function item (free pronoun) in the lexicon entry, matching the grammar rule, or revise the rule to define pronouns as a separate word class.",
+              "priority": 3
+            },
+            {
+              "issue": "The new rule says the free pronoun 'encodes no person or gender distinctions', yet the gloss assigns it Class I (animate), which is the grammar's gender class. The statement is internally contradictory.",
+              "type": "consistency_error",
+              "correction": "Reword the rule to say the pronoun encodes no person distinction and is marked as Class I (animate) for agreement, or drop the claim about gender distinctions.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2703,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The lexicon entry for the new pronoun ɲa˧ gives its tone as '33 (mid)', which does not follow the specification's tone notation (˧).",
+              "type": "glossing_error",
+              "correction": "Write the tone as ˧ (mid) in the lexicon entry, matching the notation used for every other syllable.",
+              "priority": 3
+            },
+            {
+              "issue": "The new function item ɖiː˩ has a long vowel with a low tone. The specification says long-vowel function items are uncommon, and the entry notes this, but the entry gives no justification for the chosen tone beyond matching the transcription.",
+              "type": "lexical_error",
+              "correction": "Keep the form but note in the lexicon that it is a rare long-vowel function item, or consider a short-vowel alternative to match the common function-item shapes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2801,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new words are given as dictionary-style objects whose keys are the word forms and whose values are free-text strings, rather than following the lexicon's word,translation,pos,notes format.",
+              "type": "consistency_error",
+              "correction": "Format the new lexicon entries as rows matching the existing lexicon schema (word, translation, pos, notes), with the [ext.] tag placed in the notes field.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for ɲa˧ includes the [ext.] tag on the PRON.CLI label, but the justification and the lexicon entry describe a free pronoun whose person value is undefined. The gloss does not indicate that person is unspecified, so 'PRON.CLI' alone could be read as a complete pronoun category.",
+              "type": "glossing_error",
+              "correction": "Gloss the form as PRON.CLI[ext.] with an explicit note that person is unspecified, for example 'PRON.CLI[ext., person unspecified]'.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for ɖi˩ says the short vowel 'matches common function-item form' and the rule says it is placed between the object NP and the verb. This is consistent with the grammar, but the new FUT item is not reflected in the word-class table, which lists function items as case markers, postpositions and question words only.",
+              "type": "consistency_error",
+              "correction": "Note in the new-rule entry that the FUT item extends the function-item class beyond the listed categories, or add it to the word-class notes as an [ext.] addition.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2908,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new function item ɖi˩ (future) and the new pronoun ɲa˧ have no entries in the LEXICON table, and the word-class table is not updated to include the new function-item and pronoun extensions, even though the translation's own rule says the notes should record this.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for ɖi˩ (future marker, [ext.]) and ɲa˧ (free pronoun, Class I, [ext.]), and update the Word Classes table to list pronouns and preverbal function items as proposed extensions.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss tags the free pronoun as PRON.CLI but the pronoun is introduced as a new word class without any lexicon-level justification that it is a function item rather than a noun, leaving the new_words entry for ɲa˧ and the grammar rule partly inconsistent with the grammar's statement that pronouns are not listed in the source.",
+              "type": "consistency_error",
+              "correction": "Keep the [ext.] tag on the pronoun and explicitly state in the lexicon that it is a function item that does not pluralize, matching its description in new_words.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2948,
+        "amended": false
+      }
+    ]
+  }
+}

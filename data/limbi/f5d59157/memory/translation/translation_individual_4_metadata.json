@@ -1,0 +1,690 @@
+{
+  "input_sentence": "This child walked to that house yesterday.",
+  "lexicon_available": true,
+  "sentence_index": 4,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The gloss labels 'DEM' and 'DEM.DIST' are inconsistent with grammatical documentation. According to the grammar, 'e' is a proximal demonstrative and 'æ' is a distal demonstrative. The sentence uses 'e' (proximal) for the subject and 'æ' (distal) for the locative object, but the gloss shows both as generic 'DEM'.",
+          "type": "glossing_error",
+          "correction": "Change 'DEM' for 'e' to 'DEM.PROX' and ensure 'DEM.DIST' is only used for 'æ'. Current gloss uses 'DEM' for 'e pɹi-pis' and 'DEM.DIST' for 'æ tʃõŋ.kɑ˩', which is inconsistent notation.",
+          "priority": 2
+        },
+        {
+          "issue": "The nominalization rule description is excessively detailed and somewhat unclear in distinguishing when -nt˥ marks past tense versus relative clause marking. The rule states it marks 'definite relative clause subordination' but the example sentence shows it marking past tense on a matrix verb (i-vɑp˩-nt˥). The distinction should be clearer: on matrix verbs = past tense; on embedded verbs = relative clause marker.",
+          "type": "glossing_error",
+          "correction": "Clarify that -nt˥ in this sentence functions as a past tense marker (on matrix verb i-vɑp˩-nt˥), not as a relative clause marker. The rule justification should explicitly state this is a matrix clause, not an embedded relative clause.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss '3SG.ANIM.AGREEMENT' is used for the prefix 'i-' on the adjective 'i-pɹim˥', but the grammar documentation consistently uses '3SG.ANIM' for animate gender agreement markers on adjectives modifying animate nouns. The 'AGREEMENT' label is redundant since gender/number marking on adjectives is inherently agreement marking.",
+          "type": "glossing_error",
+          "correction": "Change '3SG.ANIM.AGREEMENT' to '3SG.ANIM' or 'ANIM' to match the documented glossing conventions for gender agreement prefixes on adjectives.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss includes '3SG.ANIM.SUBJ' for the prefix on the verb, but the grammar uses '3SG.ANIM' as the standard notation for subject agreement markers. The addition of 'SUBJ' label is inconsistent with how the grammar documents subject agreement (which is implied by verb position).",
+          "type": "glossing_error",
+          "correction": "Change '3SG.ANIM.SUBJ' to '3SG.ANIM' to match grammatical conventions for subject agreement marking on verbs.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule justification states that the locative oblique 'æ tʃõŋ.kɑ˩' uses 'lexicalized nasal vowel marking (tʃõŋ) with low tone preserved from the base form for locative case.' However, according to the lexicon (entry 63), tʃoŋ.kɑ is a compound with the final syllable marked for locative through nasal vowel (tʃõŋ.kɑ˩). The description correctly identifies this as one of three lexicalized exceptions, which is accurate.",
+          "type": "consistency_error",
+          "correction": "No correction needed - this is correctly identified as one of the three lexicalized locative exceptions (tʃoŋ.kɑ, pʃiʃ, θɑu). The glossing is accurate but could be clearer by noting '(LOC via nasal vowel; lexicalized exception)' instead of the longer description.",
+          "priority": 3
+        },
+        {
+          "issue": "The translation 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ˩ i-vɑp˩-nt˥' presents a potential word order issue. The grammar specifies SOV order: [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. The sentence shows [Subject] [Locative Oblique] [Verb], which is correct, but the locative 'æ tʃõŋ.kɑ˩' appears to function as a destination/goal (locative in directional sense) rather than a true oblique. The grammar does not explicitly document directional vs. locative positioning, which could cause ambiguity.",
+          "type": "grammatical_violation",
+          "correction": "Verify that the locative 'æ tʃõŋ.kɑ˩' (at/in that house) is correctly positioned before the verb per SOV word order. If this is a goal/destination sense (suggesting 'go TO the house'), the positioning and case marking appear correct per documented SOV pattern.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule documentation states 'Lexical tone of the verb stem is preserved independent of tense suffixes' and gives example 'vɑp˩ retains low tone on the stem syllable before past tense suffix.' However, in the sentence 'i-vɑp˩-nt˥', the verb stem 'vɑp' carries low tone (vɑp˩) and the suffix '-nt˥' carries high tone, which is consistent with the documented rule. This is accurate but the phrasing in the rule could be clearer that the tone is preserved on the stem vowel, not affected by the suffix tone.",
+          "type": "consistency_error",
+          "correction": "The analysis is correct. The rule is applied accurately: vɑp˩ (low tone on stem) + -nt˥ (high tone on suffix) = i-vɑp˩-nt˥. No correction needed to the translation, though the rule documentation could clarify that tone is specified per morpheme, not across the entire word.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule documentation claims that 'tense suffixes carry their own tonal specifications (e.g., past tense -nt˥ carries high tone)' and treats -nt˥ as a suffix. However, examination of the lexicon (entry 1) shows -nt˥ is documented as a 'suffix' that marks 'past tense marker; definite relative clause marker'. The rule correctly identifies this. However, the rule does not explain when -nt˥ is a bound suffix (attached to verb) versus when it might function differently, though the grammar adequately distinguishes matrix vs. embedded contexts.",
+          "type": "consistency_error",
+          "correction": "The rule correctly identifies -nt˥ as a suffix with high tone specification. No correction needed to the translation analysis. The grammar adequately distinguishes the two functions of -nt˥ based on clause position.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule states 'On adjectives within the same nominal phrase, the prefix 'i-' marks animate gender agreement with the head noun, distinct from verbal subject agreement but sharing the same morpheme.' This is accurate and correctly applied in the analysis. However, the rule could be clearer that 'i-' on the adjective 'i-pɹim˥' specifically marks animate agreement with the noun 'pis' (person), not a specificity marker.",
+          "type": "glossing_error",
+          "correction": "The analysis correctly identifies 'i-pɹim˥' as carrying animate gender agreement. The gloss could be more explicit: '3SG.ANIM.AGREEMENT-small' should perhaps be glossed as 'ANIM-small' to avoid confusion with the subject agreement system. The current gloss is acceptable but could be clearer.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule documentation includes extensive explanation of subject agreement marking, including that 'Subject agreement prefixes on intransitive verbs signal that the subject position is the argument gap (nominative), with the prefix itself functioning as the obligatory subject agreement marker.' This is accurate for the sentence, where 'i-vɑp˩-nt˥' marks the subject agreement 'i-' (3SG.ANIM) for the animate subject 'pis' (person). However, the concept of 'argument gap' is typically associated with relative clauses, not with simple subject agreement on matrix verbs. This phrasing is misleading.",
+          "type": "grammatical_violation",
+          "correction": "Revise the rule statement to clarify that subject agreement prefixes mark the grammatical person, number, and gender of the nominative subject. The 'argument gap' concept should only be used for relative clauses where a position is left empty. For matrix clauses with overt subjects, subject agreement simply encodes the subject's grammatical features.",
+          "priority": 1
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'DIM-child' for 'pɹi-pis' is inconsistent with the grammar documentation. The diminutive prefix 'pɹi-' marks small/young entities, but 'pis' (person) is a common noun. The gloss should be 'DIMINUTIVE-person' or 'small-person' rather than 'DIM-child', which implies a lexicalized diminutive form. While pragmatically a 'small person' may be a child, the morphology does not encode child-hood as a semantic feature.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'DIM-child' to 'DIMINUTIVE-person' or 'small-person' to accurately reflect that pɹi- is a derivational prefix on the common noun pis, not a lexicalized term for 'child'",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'ANIM-small' for 'i-pɹim˥' is misleading. The 'i-' prefix here marks animate gender agreement on the adjective pɹim (small), not an indefinite specific marker. However, the gloss suggests a morphological breakdown that conflates the gender agreement function with the stem. The gloss should be more explicit about the gender agreement function.",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'ANIM-small' or '3SG.ANIM-small' to clarify that i- marks animate gender agreement on the adjective, distinguishing it from the specificity marker use on nouns",
+              "priority": 2
+            },
+            {
+              "issue": "The word order in the conlang sentence follows [DEM] [ADJECTIVE+NUM] [ADJECTIVE] [DEM] [LOC-NOUN] [VERB], but according to the grammar, the canonical order within a nominal phrase should be [Determiner] [Quantifier] [Adjective] [Noun]. The sequence 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ˩' shows two demonstratives (e, æ) with intervening morphology, which is unusual. The grammar does not explicitly address cases where demonstratives appear both before and within/after a noun phrase.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the structural relationship between the two demonstratives and ensure the word order aligns with the documented [Determiner] [Quantifier] [Adjective] [Noun] structure. The dual demonstrative marking needs explicit justification or correction.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line uses 'go-PST' for 'vɑp-nt˥', but according to the lexicon entry for vɑp (entry 71), this is an intransitive motion verb meaning 'go; move; leave'. The -nt˥ suffix marks past tense on matrix verbs (entry 1). The gloss 'go-PST' is correct in meaning but the breakdown could be more explicit as 'go.3SG.ANIM-PST' if subject agreement is marked, or the sentence analysis should clarify whether subject agreement marking is null/zero here.",
+              "type": "glossing_error",
+              "correction": "Provide more complete glossing: 'go.MOTION-PST' or add subject agreement marker if present. If vɑp takes subject agreement in this construction, the gloss should reflect it (e.g., 'PL-go-PST' if plural subject is marked).",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule provided claims that 'yesterday' is 'implicitly marked through the past tense suffix -nt˥' and states that 'creating an explicit yesterday adverbial would be a pragmatic embellishment but is not grammatically necessary.' However, the grammar documentation for temporal adverbials (Section Syntax) does not explicitly state that temporal adverbials (like 'yesterday') are OPTIONAL or that they must be omitted when past tense is marked. The rule oversimplifies the relationship between tense marking and temporal specification.",
+              "type": "consistency_error",
+              "correction": "The grammar rule should acknowledge that while -nt˥ encodes past tense, specific temporal references like 'yesterday' vs. 'last year' may require additional temporal adverbials in full sentences. The rule conflates 'marking past tense' with 'specifying exact temporal distance,' which are related but distinct grammatical functions. Revise to clarify that optional temporal adverbials can appear in the adverbial position for semantic specificity beyond what -nt˥ alone provides.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence is translated without an explicit English equivalent provided in the problem statement. The semantic content appears to describe movement ('The small person went to the house'), but the two demonstratives (e and æ) functioning at different positions in the phrase suggest additional complexity (possibly deictic contrast or focus marking) that is not explained or justified by the translation task.",
+              "type": "semantic_error",
+              "correction": "Provide explicit English translation of the conlang sentence to verify semantic accuracy. Clarify the pragmatic/semantic function of the dual demonstrative marking (e at phrase-initial, æ marking a different entity or contrastive focus). Without the target English, semantic evaluation cannot be fully completed.",
+              "priority": 1
+            },
+            {
+              "issue": "The nominalized form used in the new grammar rule description refers to 'yesterday' as a 'temporal noun or adverbial' that would appear 'in the adverbial slot,' but the grammar provides no lexical entry for a word meaning 'yesterday' in the language. The rule assumes existence of temporal nouns like 'yesterday' without providing their phonological form or grammatical status in this language.",
+              "type": "lexical_error",
+              "correction": "Either provide the phonological form of temporal adverbials like 'yesterday' (e.g., constructed using existing morphology for 'day' + temporal prefixes), or revise the grammar rule to focus on how -nt˥ adequately marks simple past without requiring an explicit 'yesterday' adverbial in the target sentence.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DEM' for both 'e' and 'æ' is under-specified. According to the grammar, 'e' is proximal (this) and 'æ' is distal (that). The glosses should distinguish between these demonstratives to show their pragmatic/semantic difference.",
+              "type": "glossing_error",
+              "correction": "Change glosses to 'DEM.PROX' for 'e' and 'DEM.DIST' for 'æ' to distinguish proximal and distal demonstrative functions",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2040,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss 'DEM.PROX DIMINUTIVE-person 3SG.ANIM-small DEM.DIST LOC-house go-PST' does not match the phonological form 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ˩ vɑp-nt˥'. Specifically, the correspondence between glossed elements and phonemic segments is unclear.",
+              "type": "glossing_error",
+              "correction": "The gloss should map each morpheme more precisely: 'e' (DEM.PROX), 'pɹi-pis' (DIMINUTIVE-person), 'i-pɹim˥' (3SG.ANIM-small), 'æ' (DEM.DIST), 'tʃõŋ.kɑ˩' (LOC-house using nasal vowel), 'vɑp-nt˥' (go-PST). However, the current gloss omits the intermediate morphological analysis.",
+              "priority": 1
+            },
+            {
+              "issue": "The nominalization rule description in the new_grammar_rules section is excessively complex and somewhat incoherent. It discusses 'demonstrative doubling for pragmatic emphasis' and 'information structure prominence' but the actual linguistic evidence for this interpretation from the sentence is weak. The sentence structure could be simpler SOV ordering without requiring the special demonstrative doubling analysis.",
+              "type": "grammatical_violation",
+              "correction": "Simplify the grammatical rule to focus on basic SOV word order and standard case marking patterns rather than invoking complex pragmatic information structure arguments. The sentence 'this small person that house go-PST' follows standard SOV ordering (subject, object, verb) without requiring special demonstrative doubling analysis.",
+              "priority": 2
+            },
+            {
+              "issue": "The locative marking 'tʃõŋ.kɑ˩' is correctly identified as using the nasal vowel lexicalized exception (tʃoŋ.kɑ → tʃõŋ.kɑ for LOC), but the gloss 'LOC-house' could be misleading since this is not a productive prefix but a lexicalized stem alternation.",
+              "type": "glossing_error",
+              "correction": "Consider using 'house.LOC' or 'house-LOC' to indicate that the locative is marked through internal stem modification (nasal vowel) rather than a prefix, distinguishing it from productive tæ- marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The diminutive prefix 'pɹi-' is applied to 'pis' (person) creating 'pɹi-pis', which correctly forms a diminutive 'small person; child'. However, the gloss shows 'DIMINUTIVE-person' which is correct. The issue is whether this form should carry the animate gender marker. According to the grammar, nouns do not carry gender markers directly (gender is expressed on adjectives and verbs); 'pɹi-pis' should not be marked with 'i-'. However, the lexicon entry for 'pis' and diminutive formation rules don't explicitly clarify whether the diminutive output inherits or requires gender marking in nominal position.",
+              "type": "consistency_error",
+              "correction": "Confirm whether 'pɹi-pis' or 'i-pɹi-pis' is correct. The grammar states that specificity marker 'i-' marks indefinite specific reference on nouns (distinct from animate gender marker). If the diminutive is meant to mark a specific small person, then 'pɹi-i-pis' might be more accurate, though the grammar description doesn't explicitly state whether diminutives obligatorily take specificity marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The subject agreement marking in the gloss is absent. According to the grammar, verbs agree with their subject in person, number, and gender through prefixal/infixal markers. The sentence has subject 'this small person' (3rd person, singular, animate), so the verb 'vɑp' (go) should carry subject agreement 'i-vɑp' (3SG.ANIM-go). However, the phonemic form shows 'vɑp-nt˥' with no subject agreement prefix.",
+              "type": "grammatical_violation",
+              "correction": "According to the grammar, 'The nominative case is unmarked on nouns and pronouns.' and 'Subject agreement is obligatory on the verb in contexts with nominal subjects.' The verb should include subject agreement: 'i-vɑp-nt˥' (3SG.ANIM-go-PST) rather than 'vɑp-nt˥'.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'vɑp-nt˥' as 'go-PST' is correct in marking past tense with -nt˥, but according to the lexicon entry for 'vɑp˩', this verb is listed as intransitive with 'subject agreement only; no object agreement'. The absence of an object is consistent with the intransitive status, but the missing subject agreement prefix 'i-' is a significant omission.",
+              "type": "grammatical_violation",
+              "correction": "Include subject agreement prefix on the verb: 'i-vɑp-nt˥' to mark 3rd person singular animate subject agreement, making the complete form grammatically accurate for an intransitive verb with singular animate subject.",
+              "priority": 1
+            },
+            {
+              "issue": "The nominalized suffix documentation in the new_grammar_rules mentions tense suffixes on nominalizations, but according to the grammar, nominalizations are derived nominals functioning as nouns, not verbs. Nominalizations do not take tense suffixes. The statement 'The -nt˥ past tense suffix on the verb vɑp (go) encodes completed past action' is correct for matrix verbs, but the mention of nominalizations taking tense seems inconsistent with the grammatical description.",
+              "type": "grammatical_violation",
+              "correction": "The rule description conflates matrix verb tense marking with nominalization. Keep these separate: matrix verbs take -nt˥ for past tense; nominalizations use obligatory nasal vowel (and optional nominalizer suffix -ɑ˥/-ɑ˩) but do not take tense suffixes.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammatical rule description refers to 'SOV languages that use demonstrative doubling for pragmatic emphasis' but the language grammar describes this as SOV with fixed word order. The claim about demonstrative doubling creating pragmatic emphasis through showing proximal/distal contrast is not well-supported by the sentence structure, which appears to follow standard word order without special pragmatic marking.",
+              "type": "semantic_error",
+              "correction": "The sentence shows standard SOV word order: subject (this small person) + object (house) + verb (go-PST). Remove the unsupported claim about demonstrative doubling serving pragmatic emphasis; this appears to be an over-interpretation of the basic syntactic pattern.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1914,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Subject agreement marking on intransitive verb 'vɑp' is marked as obligatory on nominal subjects, but the grammar documentation states that subject agreement is optional in neutral discourse when pronominal subjects are present. The example uses an intransitive verb with a nominal subject ('e pɹi-pis i-pɹim˥'), which should trigger obligatory subject agreement. The form 'i-vɑp' correctly shows subject agreement for 3SG.ANIM.",
+              "type": "grammatical_violation",
+              "correction": "The subject agreement marking is actually correct per the grammar rules: when the subject is a nominal (e.g., 'e pɹi-pis i-pɹim˥' = 'this small person'), subject agreement is obligatory on verbs. The form 'i-vɑp-nt˥' correctly shows the 3SG.ANIM subject agreement prefix 'i-' on the intransitive verb 'vɑp' with past tense suffix '-nt˥'. However, the gloss provided in the new_grammar_rules section slightly mischaracterizes when subject agreement is obligatory vs. optional.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DEM.DIST' for 'æ' is provided in the translation, but according to the lexicon (entry for 'æ', the distal demonstrative), 'æ' is listed as a determiner marked as 'distal demonstrative.' The provided gloss 'DEM.DIST' is abbreviated and non-standard compared to the more explicit glosses used elsewhere in the grammar documentation.",
+              "type": "glossing_error",
+              "correction": "Use the full gloss 'DIST' or 'DISTAL.DEM' to match the glossing conventions used throughout the grammar documentation (compare with 'DEM.PROX' which uses similar structure). Alternatively, use the specific abbreviation convention established elsewhere: 'DISTAL' or 'DEM' with clarification.",
+              "priority": 3
+            },
+            {
+              "issue": "The nominalized stem 'pɹim' in the phrase 'i-pɹim˥' (glossed as '3SG.ANIM-small') appears to be an adjectival modifier, not a verb nominalization. According to the grammar, nominalizations are formed through obligatory vowel nasalization of the stem vowel. The adjective 'pɹim˥' (small) should not carry the subject agreement prefix 'i-' in a prenominal position.",
+              "type": "grammatical_violation",
+              "correction": "The adjective 'pɹim˥' should agree with the noun in gender and number. If the noun 'pɹi-pis' is animate, the adjective should carry the animate gender marker: 'i-pɹim˥' (animate-small). However, the structure shown ('e pɹi-pis i-pɹim˥') appears to have two separate marked elements. Verify that adjective agreement is being applied correctly: the structure should be 'e pɹi-pis i-pɹim˥' where 'i-' marks animate gender on both the noun prefix 'pɹi-' and the adjective. The diminutive prefix 'pɹi-' and the animate gender marker 'i-' on the adjective are distinct morphemes, which may be causing the glossing confusion.",
+              "priority": 1
+            },
+            {
+              "issue": "The analysis of the verb form 'i-vɑp-nt˥' in the new_grammar_rules section states: 'The intransitive verb 'vɑp' (go) requires the subject agreement prefix 'i-vɑp' when governed by a singular animate subject like 'e pɹi-pis i-pɹim˥' (this small person).' However, 'go' (vɑp) is listed in the lexicon as an intransitive motion verb 'vɑp˩' (with low tone), not 'vɑp' (unmarked). The form 'i-vɑp' should carry the lexical tone of the stem: 'i-vɑp˩' (3SG.ANIM-go-low.tone).",
+              "type": "consistency_error",
+              "correction": "Change the verb form in the sentence to match the lexical tone specification: 'i-vɑp˩-nt˥' (3SG.ANIM-go-PST). The intransitive verb 'vɑp' is specified in the lexicon as 'vɑp˩' (low tone), so subject agreement marking should not alter the inherent tone of the stem.",
+              "priority": 1
+            },
+            {
+              "issue": "The locative case marking in the sentence is applied to the noun 'tʃõŋ.kɑ' (house-LOC), which is one of three lexicalized exceptions that uses nasal vowel alternation instead of the productive 'tæ-' prefix. The gloss shows 'tʃõŋ.kɑ˩' with a nasal vowel in the first syllable, which is correct according to the grammar (entry 63 specifies this exception). However, the phonological transcription should verify that the nasal vowel appears in the correct syllable position.",
+              "type": "phonological_violation",
+              "correction": "According to the grammar, 'tʃoŋ.kɑ˩' (house) in locative becomes 'tʃõŋ.kɑ˩' (in/at house). The provided form matches this correctly. However, ensure that the tone marking '-nt˥' on the verb is not conflicting with the tone system. Verify: 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ˩ i-vɑp-nt˥' - the final verb should show past tense '-nt˥' with high tone on that suffix.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules section emphasizes that subject agreement is 'obligatory on the verb in contexts with nominal subjects,' which correctly aligns with the grammar documentation. However, the justification states this as a rule that 'ensures compliance with obligatory agreement rules.' The grammar actually specifies that subject agreement is optional in neutral discourse when pronominal subjects are present (entry for pronoun 'ɑ̃'). The rule stated seems to only address nominal subjects, which is accurate but may create a false impression of obligatory agreement in all contexts.",
+              "type": "consistency_error",
+              "correction": "Clarify in the new_grammar_rules that subject agreement is obligatory specifically when the subject is expressed as a full nominal NP (not pronominal). The rule is correctly stated for this sentence, but the broader grammatical principle should distinguish between nominal and pronominal subjects.",
+              "priority": 2
+            },
+            {
+              "issue": "The diminutive prefix 'pɹi-' (entry 36) is applied to the noun 'pis' to create 'pɹi-pis' (little person; child). According to the grammar, diminutive prefixes attach to 'nouns and noun stems' and can receive pragmatic affective interpretations in marked contexts. The form is well-formed phonologically and morphologically. However, the gloss 'DIMINUTIVE-person' may not clearly distinguish between the diminutive morphology and any potential animate gender agreement that might appear on this word.",
+              "type": "glossing_error",
+              "correction": "The gloss 'DIMINUTIVE-person' is appropriate and clear. However, in the full noun phrase 'e pɹi-pis i-pɹim˥,' verify that gender agreement is properly marked on all elements. If the diminutive noun 'pɹi-pis' is animate (which it should be, as 'pis' is animate), and if the adjective 'pɹim˥' is marked with animate gender 'i-pɹim˥,' then the glossing should reflect this gender agreement chain: 'DIMINUTIVE-person ANIM-small' or similar.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ˩ i-vɑp-nt˥' follows the canonical SOV word order: [Determiner] [Subject NP with adjective] [Demonstrative] [Locative Oblique] [Verb]. However, the structure appears to have two demonstratives ('e' and 'æ'), which is unusual. According to the grammar, demonstratives appear in determiner position (phrase-initial). The placement of 'æ' (distal demonstrative) before the locative phrase 'tʃõŋ.kɑ˩' suggests it may be functioning differently than expected.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the syntactic structure. If 'æ' is meant to serve as a demonstrative for the entire locative phrase, it should appear phrase-initially before the locative NP, following the [Demonstrative] [Adjective] [Noun] structure documented in the grammar. The current structure 'æ tʃõŋ.kɑ˩' could mean 'that house [in distal location].' If this is the intended meaning, the structure is correct. However, if 'æ' is meant to have a different function (e.g., as a conjunction or other particle), its role should be clarified in the gloss and grammatical justification.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb stem 'vɑp' is used in the sentence, but the lexicon lists this verb as 'vɑp˩' (low tone). The form 'i-vɑp-nt˥' shows the subject agreement marker 'i-' and the past tense suffix '-nt˥' (high tone), but does not indicate the inherent tone of the verb stem itself. The lexical tone specification 'vɑp˩' should be preserved in the form: the stress/tone of the verb stem in this morphologically complex form should be 'i-vɑp˩-nt˥'.",
+              "type": "phonological_violation",
+              "correction": "Ensure that the inherent tone of the verb stem 'vɑp˩' is preserved even when morphological affixes are added. The form should be written as 'i-vɑp˩-nt˥' (3SG.ANIM-go.low.tone-PST.high.tone) to show both the stem tone and the suffix tone. The tone system documentation indicates that tone is 'obligatory on the final syllable of each word,' so the final syllable '-nt˥' carries high tone on the final suffix, but the stem tone should not be lost in transcription.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules section introduces a rule about 'Subject agreement marking on intransitive verbs' as if this is a new rule being documented for the first time. However, the grammar documentation (Section Morphology: Verb Agreement) already extensively documents subject agreement marking on all verbs (both transitive and intransitive). This rule is not new; it is an existing rule being applied to this sentence.",
+              "type": "consistency_error",
+              "correction": "The new_grammar_rules section should clarify whether this entry represents: (1) a new grammatical rule not previously documented, (2) an application of an existing rule, or (3) a correction/clarification of an existing rule. If this is simply an example of applying existing rules to the sentence, it should be labeled as 'clarification' or 'application' rather than 'new_grammar_rules.' The documentation suggests this is a new rule, but it aligns completely with the existing grammar, so the metadata classification may be misleading.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1430,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Subject agreement marking rule justification is overly verbose and contains redundant explanation",
+              "type": "glossing_error",
+              "correction": "The rule explanation repeats the same information multiple times. Simplify to: 'Intransitive verbs obligatorily mark subject agreement with 3rd person singular animate prefix i- when the subject is a full nominal noun phrase. The agreement prefix encodes person, number, and gender of the nominative subject and appears before tense suffixes: [i-] VERB-TONE-TENSE.'",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line uses 'ANIM' in the subject agreement marking position, but according to grammar rules, 'i-' should mark '3SG.ANIM' (third person singular animate), not just animate gender",
+              "type": "glossing_error",
+              "correction": "Change 'ANIM-small' to '3SG.ANIM-small' to properly indicate both person and number features encoded in the agreement marker",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states the structure is '[i-] VERB-TONE-TENSE' but the actual form shown is 'i-vɑp˩-nt˥' where vɑp˩ is the verb stem with low tone and -nt˥ is the past tense suffix",
+              "type": "consistency_error",
+              "correction": "Clarify that the template '[i-] VERB-TONE-TENSE' means [subject_agreement_prefix] [verb_stem_with_lexical_tone] [tense_suffix], and explicitly note that -nt˥ marks past tense with high tone specification on the suffix itself",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'e pɹi-pis i-pɹim˥' contains two separate adjective markings (pɹi- diminutive prefix and i-pɹim˥ animate gender agreement on adjective), but the gloss doesn't clearly show how these interact",
+              "type": "glossing_error",
+              "correction": "The gloss should show: 'e [DEM.PROX] pɹi-pis [DIMINUTIVE-person] i-pɹim˥ [ANIM-small] æ [DISTAL] tʃõŋ.kɑ [HOUSE-LOC] i-vɑp˩-nt˥ [3SG.ANIM-go-PST]' to clarify that pɹim˥ agrees with the noun in gender (animate i-) and that the diminutive modifies 'person' not the entire nominal phrase",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss contains 'DISTAL house-LOC' but 'æ' is listed as a distal demonstrative separate from the noun. The gloss incorrectly associates DISTAL with the noun phrase rather than showing it as the demonstrative determining the entire phrase",
+              "type": "glossing_error",
+              "correction": "Show the structure more clearly: 'æ pɹæ˥ tʃoŋ.kɑ' should gloss as '[DISTAL] [big] [house]' where DISTAL modifies the entire noun phrase, not just the locative marking",
+              "priority": 2
+            },
+            {
+              "issue": "The rule states the past tense suffix is '-nt˥' (with high tone specification), but the lexicon entry for '-nt˥' (entry 1) indicates this is the same morpheme used for 'definite relative clause marker' in relative clauses, which appears 'regardless of temporal reference'",
+              "type": "consistency_error",
+              "correction": "The rule should explicitly note that -nt˥ functions as past tense marker on matrix verbs but as relative clause marker on subordinate verbs, and that this is a single homophonous morpheme with dual functions determined by clause position/structure, as documented in the lexicon",
+              "priority": 2
+            },
+            {
+              "issue": "The locative marking on the house noun uses nasal vowel 'tʃõŋ.kɑ' but the gloss shows 'tʃõŋ.kɑ i-vɑp˩-nt˥' with the verb marked with subject agreement 'i-' and not showing any locative case marking on the verb",
+              "type": "semantic_error",
+              "correction": "According to grammar rules, 'tʃõŋ.kɑ' (house-LOC) with nasal vowel marking is a locative noun phrase modifier. The verb 'i-vɑp˩-nt˥' (he/she went-PST) shows only subject agreement, not locative case. This is correct: the verb marks the subject agreement, while the noun shows locative case marking for the location. The gloss is accurate but could clarify the relationship more explicitly as 'in house' vs 'at/to house'",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1720,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss indicates 'i-pɹim˥' as '3SG.ANIM-small' but according to the grammar, 'i-' on adjectives marks animate gender agreement, not subject agreement. The adjective should be glossed as 'animate-small' not '3SG.ANIM-small'.",
+              "type": "glossing_error",
+              "correction": "Change gloss for 'i-pɹim˥' from '3SG.ANIM-small' to 'ANIM-small' to accurately reflect that this is gender agreement marking on the adjective, not subject agreement.",
+              "priority": 2
+            },
+            {
+              "issue": "The noun phrase 'e pɹi-pis i-pɹim˥' contains both the demonstrative 'e' (this) and the specificity marker 'pɹi-' on the noun 'pis'. According to the grammar, 'pɹi-' is the diminutive prefix marking 'small/young', not a specificity marker. The form 'pɹi-pis' means 'small person/child', not 'specific person'.",
+              "type": "lexical_error",
+              "correction": "The translation correctly uses 'pɹi-pis' as the diminutive form meaning 'small person; child', which is accurate. The gloss 'DIMINUTIVE-person' is correct. No correction needed to the sentence itself, but the morphological analysis is accurate.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule description states that subject agreement prefix 'i-' on verbs marks '3rd person singular animate' agreement. However, in the example sentence, 'i-vɑp˩-nt˥' is glossed as '3SG.ANIM-go-PST'. The rule states that on the verb, 'i-' marks 3rd person singular animate, which is correct. However, the rule description could be clearer that this is both person AND number AND gender information encoded in a single fused morpheme.",
+              "type": "glossing_error",
+              "correction": "The glossing is technically correct but could be more explicit. Consider whether the gloss format '3SG.ANIM-go-PST' adequately represents that 'i-' encodes person+number+gender. This is acceptable as written but minor clarification in linguistic conventions would help.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure follows SOV word order correctly: [Subject 'e pɹi-pis i-pɹim˥'] [Oblique 'æ tʃõŋ.kɑ'] [Verb 'i-vɑp˩-nt˥']. However, the locative marking on 'tʃoŋ.kɑ' uses nasal vowel (tʃõŋ.kɑ) rather than the productive prefix 'tæ-tʃoŋ.kɑ', which is correct according to the grammar (tʃoŋ.kɑ is one of three lexicalized exceptions using nasal vowels for locative).",
+              "type": "consistency_error",
+              "correction": "The translation correctly uses the lexicalized nasal vowel marking for the locative of 'tʃoŋ.kɑ' (house). No correction needed; this demonstrates proper understanding of the lexicalized exceptions.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule statement says 'The lexical tone of the verb stem is preserved' - the verb stem 'vɑp' carries inherent low tone (vɑp˩), and this is correctly preserved in 'i-vɑp˩-nt˥'. The past tense suffix '-nt˥' carries high tone, which is correctly indicated. The rule is accurately reflected in the sentence.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the tonal marking accurately reflects the rule as stated.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description mentions that '-nt˥' functions as both a past tense marker on matrix verbs AND a definite relative clause marker on subordinate verbs. In this sentence, '-nt˥' appears on a matrix verb in a main clause, so it correctly marks past tense. The rule documentation is accurate.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the usage is consistent with the stated rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line uses 'DEM.PROX' for 'e', which is correct (proximal demonstrative). The gloss uses 'DIMINUTIVE-person' for 'pɹi-pis', which is correct according to the entry for 'pɹi-' (entry 42). The gloss uses 'DISTAL' for 'æ', which should be more fully glossed as 'DEM.DIST' or 'that' to match the glossing convention used for the proximal 'e'.",
+              "type": "glossing_error",
+              "correction": "Change 'DISTAL' to 'DEM.DIST' in the gloss for consistency with the demonstrative glossing convention, or expand it to match the detail level of other demonstratives.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1738,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Minor glossing inconsistency: The gloss shows 'DEM.PROX' for 'e' but according to the grammar, 'e' is marked as determiner (not specifically labeled DEM.PROX in the lexicon entry)",
+              "type": "glossing_error",
+              "correction": "Change 'DEM.PROX' to 'DEM' or 'PROX' to match the lexicon terminology more precisely, though the interpretation is correct",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description states that i- marks animate gender agreement on adjectives, and this appears correctly in 'i-pɹim˥' (animate-small). However, the gloss should clarify whether this is gender agreement or if the prefix serves a different function in this specific context",
+              "type": "glossing_error",
+              "correction": "The gloss is acceptable but could be more explicit: 'ANIM-small' (animate gender agreement marker) rather than just 'ANIM-small'",
+              "priority": 3
+            },
+            {
+              "issue": "The morphological analysis of verb 'i-vɑp˩-nt˥' correctly shows subject agreement (i-), verb stem (vɑp˩), and past tense (-nt˥). However, the phonological representation needs verification: vɑp˩ should maintain its low tone before the past tense suffix -nt˥. The result 'i-vɑp˩-nt˥' shows this correctly",
+              "type": "phonological_violation",
+              "correction": "The phonological representation appears correct; no change needed. The low tone on vɑp˩ is preserved before the high-tone past suffix",
+              "priority": 2
+            },
+            {
+              "issue": "The rule explanation mentions that the definite relative clause marker -nt˥ appears on matrix verbs as past tense marker vs. on relative verbs to mark subordination. The example sentence uses -nt˥ on the matrix verb 'i-vɑp˩-nt˥', which should be interpreted as past tense (not relative clause marking). The sentence structure confirms this is a matrix clause with past tense, not a relative clause",
+              "type": "consistency_error",
+              "correction": "The analysis is consistent; -nt˥ correctly marks past tense on this matrix verb. The rule statement is accurate",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalized form entry (rule text) states that nominalization of verb stems requires obligatory nasal vowel marking. However, in the given sentence, the verb 'vɑp' (go) appears as a verb stem in the matrix clause, not as a nominalization, so nasal vowel marking should not and does not appear",
+              "type": "consistency_error",
+              "correction": "No correction needed; the sentence correctly shows 'vɑp˩' as a verbal stem (not nominalized), not 'vɑ̃p˩'",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1981,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'DEM DIMINUTIVE-person ANIM-small' treats 'i-pɹim˥' as 'ANIM-small' but according to the grammar, 'i-' on adjectives marks animate gender agreement, not on the noun. The noun 'pis' would carry specificity marking if present, but here the adjective 'pɹim˥' correctly carries 'i-' for animate gender agreement. However, the gloss should clarify this is gender agreement on the adjective, not animacy marking of the adjective itself.",
+              "type": "glossing_error",
+              "correction": "Change 'ANIM-small' to 'animate.agreement-small' or similar to clarify this is gender agreement marking, not an animacy classification of the adjective. The gloss line should read 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ i-vɑp˩-nt˥' with 'DEM DIMINUTIVE-person animate.agreement-small DEM.DIST house-LOC 3SG.ANIM-go-PST'",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss includes 'æ tʃõŋ.kɑ' but the grammar rule description does not explain why 'æ' (distal demonstrative) appears here or what 'tʃõŋ.kɑ' represents. According to the lexicon, tʃoŋ.kɑ uses nasal vowel marking (tʃõŋ.kɑ) for locative case. However, the sentence structure and semantic meaning of this phrase are unclear from the gloss alone.",
+              "type": "glossing_error",
+              "correction": "Clarify the structure: 'æ tʃõŋ.kɑ' likely means 'that house-LOC' (distal demonstrative + locative house). The gloss should be 'DEM.DIST house.LOC' or the demonstrative and locative relationship needs clearer explanation.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states 'The lexical tone of the verb stem is preserved before tense suffixes (e.g., 'vɑp˩' retains low tone before past tense)' but then shows 'i-vɑp˩-nt˥'. The tense suffix '-nt˥' carries high tone specification, which correctly appears. However, the description could be clearer about whether the stem tone and suffix tone co-occur or interact.",
+              "type": "consistency_error",
+              "correction": "Clarify in the rule that both the stem tone (vɑp˩ with low tone) and the suffix tone (-nt˥ with high tone) are retained/specified, appearing on different syllables of the final word form. The description is not incorrect but could be more explicit.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'DEM DIMINUTIVE-person ANIM-small DEM.DIST house-LOC 3SG.ANIM-go-PST' does not parse clearly as a coherent sentence. The demonstratives 'e' and 'æ' appear in sequence, and their relationship to each other and to the rest of the clause is not explained. Standard clause structure should be [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb], but the arrangement here does not follow this clearly.",
+              "type": "semantic_error",
+              "correction": "Clarify the semantic structure: Is this '(the small person) went to that house' or some other meaning? The gloss should indicate clause bracketing: '[e pɹi-pis i-pɹim˥] [æ tʃõŋ.kɑ] [i-vɑp˩-nt˥]' to show subject-oblique-verb structure more clearly.",
+              "priority": 2
+            },
+            {
+              "issue": "According to the grammar, subject agreement marking on intransitive verbs is 'obligatory on all finite verbs when the subject is expressed nominally.' The subject here is 'e pɹi-pis i-pɹim˥' (the small person), a full nominal NP. The verb 'i-vɑp˩-nt˥' correctly carries the 3SG.ANIM prefix 'i-' for subject agreement. This appears correct, but the rule description in the new_grammar_rules could be more explicit about why this specific prefix appears (it must agree with the animate gender of the nominal subject).",
+              "type": "consistency_error",
+              "correction": "The morphological analysis is correct. The rule description could strengthen the connection between nominal subject properties (gender/number) and the specific subject agreement prefix required on the verb. The current description is not wrong but could be more systematic.",
+              "priority": 3
+            },
+            {
+              "issue": "The diminutive prefix 'pɹi-' is documented as carrying pragmatic affective meanings in marked contexts, but the gloss 'DIMINUTIVE-person' treats it as purely a morphological marker without noting the potential for affective interpretation in this specific context. The rule description does not indicate whether this instance of 'pɹi-pis' is intended literally (small person/child) or with affective meaning.",
+              "type": "glossing_error",
+              "correction": "Either specify '(small/young)-person' to indicate literal meaning, or if affective meaning is intended, note this in the gloss or rule description with contextual justification (e.g., use with family members, specific prosody, etc.).",
+              "priority": 3
+            },
+            {
+              "issue": "The rule states 'On adjectives within the same nominal phrase, the prefix 'i-' marks animate gender agreement rather than subject agreement.' This is correct for 'i-pɹim˥' in the noun phrase 'e pɹi-pis i-pɹim˥'. However, the rule description conflates the specificity marker 'i-' on the noun (if present) with the gender agreement marker 'i-' on the adjective. The grammar lexicon clarifies that 'i-pis' would use 'i-' for specificity (indefinite specific reference), not gender. The sentence as given does not show 'i-' on 'pis' itself, so this point may not apply here, but the rule description should distinguish more clearly between these uses.",
+              "type": "consistency_error",
+              "correction": "The rule should explicitly state that the specificity marker 'i-' on nouns (e.g., 'i-pis' meaning 'a certain person') is distinct from the gender agreement marker 'i-' on adjectives and verbs. In this sentence, only the adjective 'i-pɹim˥' carries the gender agreement marker. The noun 'pis' does not carry a specificity marker here (it appears as 'pɹi-pis' with diminutive prefix only).",
+              "priority": 2
+            },
+            {
+              "issue": "The grammar specifies that 'tʃoŋ.kɑ' (house) is one of three lexicalized exceptions that use nasal vowel marking for locative case (tʃõŋ.kɑ) instead of the productive 'tæ-' prefix. The sentence shows 'tʃõŋ.kɑ' correctly marked with nasal vowel. This is correct, but the gloss 'house-LOC' does not clearly indicate that the nasal vowel itself is the locative marker, which is a distinctive feature of this exception.",
+              "type": "glossing_error",
+              "correction": "The gloss could clarify: 'house.LOC[nasal.marking]' or similar notation to indicate that locative marking here is non-standard (nasal vowel rather than prefix). Alternatively, simply 'house.LOC' is acceptable if the lexical note about the exception is understood.",
+              "priority": 3
+            },
+            {
+              "issue": "The morphological template for verbs includes the slot for object agreement infix, but the intransitive verb 'vɑp' (go) should not carry object agreement infixes. The form 'i-vɑp˩-nt˥' correctly shows no object agreement infix (no morpheme appears between subject agreement and stem). This is correct application of the rule, but the gloss does not explicitly indicate the absence of object agreement, which could confuse learners about intransitive verb morphology.",
+              "type": "glossing_error",
+              "correction": "The gloss is accurate as given. No change is strictly necessary, but noting that intransitive verbs do not carry object agreement infixes (or showing the absence with zero marking ∅) could improve pedagogical clarity: '3SG.ANIM-∅-go-PST' or similar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2153,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Subject agreement marking inconsistency in gloss: The gloss shows '3SG.ANIM-∅-go-PST' with an explicit ∅ object slot marker, but the grammatical documentation states that object agreement infixes are simply absent (zero morpheme) for intransitive verbs and should not be explicitly marked with ∅ notation in the morphological breakdown. The ∅ notation is confusing and contradicts the standard glossing practice described in the grammar.",
+              "type": "glossing_error",
+              "correction": "Change the gloss from '3SG.ANIM-∅-go-PST' to '3SG.ANIM-go-PST' to reflect that intransitive verbs simply lack object agreement infixes without requiring explicit ∅ notation. The object agreement position is not marked in glosses for intransitive verbs.",
+              "priority": 2
+            },
+            {
+              "issue": "Inconsistent treatment of nasal vowel in locative marking: The sentence uses 'tʃõŋ.kɑ' (with nasal vowel õ) for the locative form of the house noun. However, according to the grammar (entries 63), the locative form should be 'tʃõŋ.kɑ˩' with the low tone marking preserved. The tone marking is present in the phonetic representation but the gloss lists 'house.LOC[nasal.marking]' without clarifying that the tone is maintained from the base form.",
+              "type": "consistency_error",
+              "correction": "Ensure consistency in representing both the nasal vowel AND the tone marking in glossed forms. Either represent it as 'tʃõŋ.kɑ˩' consistently or clarify in the gloss that tone marking is maintained alongside nasal vowel marking.",
+              "priority": 2
+            },
+            {
+              "issue": "Gloss notation for locative case on exceptional noun is non-standard: The gloss 'house.LOC[nasal.marking]' uses bracket notation '[nasal.marking]' which is not part of the standard Leipzig Glossing Rules or the grammar's documented gloss format. Standard notation would be either 'house.LOC' or the nasal vowel should be represented in the orthographic form itself.",
+              "type": "glossing_error",
+              "correction": "Change the gloss to either: (1) 'tʃõŋ.kɑ-LOC' using standard case marking notation, or (2) simply 'tʃõŋ.kɑ' if the locative is considered inherent to this form. Remove the non-standard '[nasal.marking]' bracket notation.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential ambiguity in demonstrative and adjective agreement: The sentence contains 'e pɹi-pis i-pɹim˥' where the diminutive prefix 'pɹi-' is applied to 'pis' (person), but the following word 'i-pɹim˥' shows the animate gender marker 'i-' on the adjective 'pɹim˥' (small). According to the grammar, diminutive adjectives should also carry gender agreement markers. The gloss is correct, but the complex interaction between diminutive marking and gender agreement could be clearer.",
+              "type": "glossing_error",
+              "correction": "While the analysis is correct, consider adding more detailed segmentation in the gloss: 'e DIMINUTIVE-person ANIMATE-small' would make the morphological structure clearer.",
+              "priority": 3
+            },
+            {
+              "issue": "New grammatical rule documentation contains some internal inconsistencies: The rule states that the past tense suffix '-nt˥' marks past tense on matrix verbs and 'marks definite relative clause on subordinate verbs,' but then notes that this 'same morpheme serves as a definite relative clause marker on subordinate verbs, with clause position and finiteness determining its function.' The documentation could be clearer about whether this is one morpheme with context-dependent interpretation or homophonous distinct morphemes.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the rule statement: Explicitly state that '-nt˥' is a single morpheme whose grammatical function (tense marker vs. relative clause marker) is determined by clause position and structure. Provide explicit examples showing the same morpheme in both functions.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject-verb agreement not fully marked: According to the grammar, subject agreement is obligatory on intransitive verbs when the subject is expressed nominally. The sentence 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ i-vɑp˩-nt˥' shows the intransitive verb 'vɑp' (go) with subject agreement prefix 'i-' (3SG.ANIM). This is correct, but the gloss should explicitly show that the subject agreement marks the nominative subject gap position.",
+              "type": "glossing_error",
+              "correction": "In the gloss for the verb complex, explicitly mark subject agreement: '3SG.ANIM.SUBJ-go-PST' or similar notation to clarify that the 'i-' represents obligatory subject agreement marking triggered by the full nominal subject.",
+              "priority": 2
+            },
+            {
+              "issue": "Tone marking specification in past tense morpheme: The rule documentation correctly notes that '-nt˥' carries high tone, but it describes this as 'separate syllable' carrying tone. However, '-nt˥' appears to be a single-syllable suffix. The phrasing 'suffix syllable' could be clearer about whether this is a monosyllabic or polysyllabic affix.",
+              "type": "consistency_error",
+              "correction": "Clarify that '-nt˥' is a monosyllabic suffix carrying high tone specification on its single syllable, not multiple syllables. Revise the phrasing in the rule documentation.",
+              "priority": 3
+            },
+            {
+              "issue": "Potential phonotactic violation: The form 'æ tʃõŋ.kɑ' shows a vowel-initial word (æ, the distal demonstrative). According to the phonology section, the demonstratives 'e' and 'æ' are listed as 'vowel-only morphemes' and are explicitly stated to be 'designated exceptions to phonotactic constraints on vowel-initial words.' This is correctly handled, but the segmentation in the sentence breaks could be clearer about demonstrative constituency.",
+              "type": "phonological_violation",
+              "correction": "Ensure the sentence segmentation clearly marks 'æ tʃõŋ.kɑ' as [demonstrative + noun phrase]. The current transcription is correct, but could benefit from explicit boundary marking.",
+              "priority": 3
+            },
+            {
+              "issue": "Incomplete representation of locative case chain: The sentence contains a locative oblique 'æ tʃõŋ.kɑ' but the grammar specifies that locative case marking can create case chains similar to genitive case chains. The grammar does not explicitly state whether demonstratives trigger case chain agreement on adjectives/determiners in the same way. This ambiguity should be addressed in the rule documentation.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the rule documentation whether demonstratives trigger case chain agreement (like they trigger gender/number agreement) or whether case marking is restricted to nominal modifiers within the NP. Provide an example with a full adjective-noun-demonstrative construction in a locative NP.",
+              "priority": 2
+            },
+            {
+              "issue": "Gloss for nominative subject gap marking is implicit rather than explicit: The rule documentation claims that nominative (subject) gaps are marked through 'only subject agreement appears without additional case marking; the subject agreement prefix itself signals that the subject position is the gap.' However, the current example sentence is not a relative clause, so this cannot be directly verified in the provided data. The documentation is theoretically sound but lacks a concrete example in the provided sentence.",
+              "type": "consistency_error",
+              "correction": "While the analysis of the provided sentence is correct, add a relative clause example to the rule documentation demonstrating how nominative gaps are marked distinctly from accusative gaps through subject agreement patterns alone.",
+              "priority": 3
+            },
+            {
+              "issue": "Temporal specification ambiguity in rule documentation: The rule states that the verb 'takes the -nt˥ suffix in a declarative main clause' to 'mark past tense,' and that 'this same morpheme serves as a definite relative clause marker on subordinate verbs.' The provided sentence shows past tense marking, but the documentation could be more explicit about distinguishing temporal subordinates (marked by locative case) from past tense relative clauses (marked by -nt˥ with no temporal restriction).",
+              "type": "grammatical_violation",
+              "correction": "In the rule documentation, explicitly distinguish three contexts: (1) matrix verbs with -nt˥ = past tense; (2) relative clause verbs with -nt˥ = definite subordination (any temporal reference); (3) temporal subordinates with tæ- = when/if (no -nt˥). Provide contrastive examples.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2837,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss indicates 'DEM DIMINUTIVE-person' but the phonological form 'e pɹi-pis' shows the diminutive prefix pɹi- attached to 'pis' (person). The gloss should clarify that 'pɹi-pis' means 'small person' or 'little person', not just 'diminutive-person'. The form is grammatically correct but the gloss could be more explicit.",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'e pɹi-pis i-pɹim˥' → 'DEM diminutive-person ANIMATE-small' to make it clear that both the diminutive prefix and the animate gender agreement adjective modify the noun, or provide a fuller translation like 'this small person'",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'ANIMATE-small' for 'i-pɹim˥' is accurate but potentially ambiguous. According to the grammar, the 'i-' here is an animate gender agreement marker on the adjective 'pɹim˥' (small), not a specificity marker. The gloss correctly labels this as ANIMATE agreement, but could be clearer by showing it as 'ANIM-small' or '3SG.ANIM.AGREEMENT-small' to distinguish from the specificity marker on nouns.",
+              "type": "glossing_error",
+              "correction": "Consider changing 'ANIMATE-small' to 'ANIM.AGREEMENT-small' or '3SG.ANIM-small' to disambiguate the animate gender agreement function from the specificity marker function",
+              "priority": 2
+            },
+            {
+              "issue": "The locative marking 'æ tʃõŋ.kɑ˩' shows a nasal vowel (õ) in the locative form of 'tʃoŋ.kɑ' (house). According to the grammar, tʃoŋ.kɑ is one of three lexicalized exceptions that uses nasal vowel alternation (tʃõŋ.kɑ) for locative marking instead of the productive tæ- prefix. This is correctly represented in the data, but the gloss 'house-LOC' should be expanded to show this is the lexicalized nasal vowel form, not the productive prefix form.",
+              "type": "glossing_error",
+              "correction": "The gloss is acceptable as 'house-LOC' but could note in a comment that this represents the lexicalized nasal vowel alternation form (tʃõŋ.kɑ) rather than a productive tæ- prefix. The form is phonologically and grammatically correct.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure 'æ tʃõŋ.kɑ˩ i-vɑp˩-nt˥' places the locative oblique (house-LOC) before the verb, which is correct for SOV word order. However, the gloss shows '3SG.ANIM.SUBJ-go-PST' which correctly identifies the subject agreement, past tense, and intransitive nature. This is grammatically accurate but the placement of the oblique before the verb in the conlang sentence is correctly following SOV word order where obliques appear before the verb.",
+              "type": "consistency_error",
+              "correction": "No correction needed; this is correct SOV word order. The grammar rule states obliques appear before the verb, which is followed here.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule documentation states that the subject agreement prefix 'i-' on intransitive verbs marks 3rd person singular animate subject agreement. The documentation correctly identifies this as obligatory subject agreement marking on intransitive verbs when the subject is a nominal. However, the full NP 'e pɹi-pis i-pɹim˥' (this small person) should trigger mandatory subject agreement on the verb 'i-vɑp˩' (3SG.ANIM-go). This is correctly shown but the documentation could clarify why the subject agreement appears even though the subject is a full NP (which is stated as obligatory in the grammar).",
+              "type": "consistency_error",
+              "correction": "The translation correctly shows obligatory subject agreement 'i-' on 'vɑp' (go) due to the nominal subject. No correction needed; this demonstrates correct application of the rule that subject agreement is obligatory on intransitive verbs when the subject is expressed nominally.",
+              "priority": 3
+            },
+            {
+              "issue": "The past tense marker '-nt˥' is correctly attached to the verb 'vɑp' to form 'vɑp˩-nt˥'. However, the phonological representation shows the verb stem carrying low tone (vɑp˩) and the past tense suffix carrying high tone (-nt˥). According to the grammar, 'The lexical tone of the verb stem is preserved independent of tense suffixes' and 'Tense suffixes carry their own tonal specifications'. This is correctly implemented in the form 'vɑp˩-nt˥' where the stem tone (low) is preserved and the suffix has its own tone (high). The form is phonologically correct.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The form 'vɑp˩-nt˥' correctly preserves the stem's low tone while adding the high-tone past tense suffix, following the documented rule about tonal independence.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule documentation in 'new_grammar_rules' is very long and somewhat repetitive. It could be consolidated, but this is a documentation quality issue rather than a translation error. The rule itself is correctly identified and justified with reference to the grammar.",
+              "type": "glossing_error",
+              "correction": "The rule documentation could be condensed, but the core information is accurate. No change required for translation correctness.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence is stated as a main declarative clause, and the '-nt˥' suffix is glossed as 'PST' (past tense). According to the grammar, '-nt˥' has dual functions: (1) on matrix verbs it marks past tense, (2) on relative/embedded verbs it marks definite relative clause subordination. The documentation correctly identifies this as a matrix verb use (past tense), not a relative clause use. This is correct.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the use of '-nt˥' as past tense marker on a matrix verb is correctly identified.",
+              "priority": 3
+            },
+            {
+              "issue": "The determiner 'æ' in 'æ tʃõŋ.kɑ˩' should trigger gender and number agreement on the following adjectives and nouns according to the grammar. No adjective appears between the determiner and the noun in the locative phrase, so this rule cannot be evaluated here. However, the demonstrative is correctly used in phrase-initial position.",
+              "type": "consistency_error",
+              "correction": "The demonstrative 'æ' is correctly used phrase-initially. The lack of an adjective between the determiner and noun does not violate any rules, as adjectives are not obligatory.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'æ' is listed as a distal demonstrative (that) but in this sentence it appears to modify 'tʃõŋ.kɑ' (house) in a context suggesting 'to that house'. The use is grammatically correct—demonstratives trigger agreement on following elements and appear phrase-initially. No error here.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the demonstrative is correctly positioned and used.",
+              "priority": 3
+            },
+            {
+              "issue": "Minor: The documentation mentions that the demonstrative 'æ' is 'gender-neutral' and that 'the gender of the entire noun phrase is determined by the head noun'. The noun 'tʃoŋ.kɑ' is marked as animate. If an adjective were present, it would need animate gender agreement marking (i-). Since no adjective is present, this cannot be verified in this sentence. The structure is consistent with the grammar.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the structure is grammatically sound even without an adjective following the determiner.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2830,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss labels 'DEM' and 'DEM.DIST' are inconsistent with grammatical documentation. According to the grammar, 'e' is a proximal demonstrative and 'æ' is a distal demonstrative. The sentence uses 'e' (proximal) for the subject and 'æ' (distal) for the locative object, but the gloss shows both as generic 'DEM'.",
+              "type": "glossing_error",
+              "correction": "Change 'DEM' for 'e' to 'DEM.PROX' and ensure 'DEM.DIST' is only used for 'æ'. Current gloss uses 'DEM' for 'e pɹi-pis' and 'DEM.DIST' for 'æ tʃõŋ.kɑ˩', which is inconsistent notation.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalization rule description is excessively detailed and somewhat unclear in distinguishing when -nt˥ marks past tense versus relative clause marking. The rule states it marks 'definite relative clause subordination' but the example sentence shows it marking past tense on a matrix verb (i-vɑp˩-nt˥). The distinction should be clearer: on matrix verbs = past tense; on embedded verbs = relative clause marker.",
+              "type": "glossing_error",
+              "correction": "Clarify that -nt˥ in this sentence functions as a past tense marker (on matrix verb i-vɑp˩-nt˥), not as a relative clause marker. The rule justification should explicitly state this is a matrix clause, not an embedded relative clause.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss '3SG.ANIM.AGREEMENT' is used for the prefix 'i-' on the adjective 'i-pɹim˥', but the grammar documentation consistently uses '3SG.ANIM' for animate gender agreement markers on adjectives modifying animate nouns. The 'AGREEMENT' label is redundant since gender/number marking on adjectives is inherently agreement marking.",
+              "type": "glossing_error",
+              "correction": "Change '3SG.ANIM.AGREEMENT' to '3SG.ANIM' or 'ANIM' to match the documented glossing conventions for gender agreement prefixes on adjectives.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss includes '3SG.ANIM.SUBJ' for the prefix on the verb, but the grammar uses '3SG.ANIM' as the standard notation for subject agreement markers. The addition of 'SUBJ' label is inconsistent with how the grammar documents subject agreement (which is implied by verb position).",
+              "type": "glossing_error",
+              "correction": "Change '3SG.ANIM.SUBJ' to '3SG.ANIM' to match grammatical conventions for subject agreement marking on verbs.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule justification states that the locative oblique 'æ tʃõŋ.kɑ˩' uses 'lexicalized nasal vowel marking (tʃõŋ) with low tone preserved from the base form for locative case.' However, according to the lexicon (entry 63), tʃoŋ.kɑ is a compound with the final syllable marked for locative through nasal vowel (tʃõŋ.kɑ˩). The description correctly identifies this as one of three lexicalized exceptions, which is accurate.",
+              "type": "consistency_error",
+              "correction": "No correction needed - this is correctly identified as one of the three lexicalized locative exceptions (tʃoŋ.kɑ, pʃiʃ, θɑu). The glossing is accurate but could be clearer by noting '(LOC via nasal vowel; lexicalized exception)' instead of the longer description.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation 'e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ˩ i-vɑp˩-nt˥' presents a potential word order issue. The grammar specifies SOV order: [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. The sentence shows [Subject] [Locative Oblique] [Verb], which is correct, but the locative 'æ tʃõŋ.kɑ˩' appears to function as a destination/goal (locative in directional sense) rather than a true oblique. The grammar does not explicitly document directional vs. locative positioning, which could cause ambiguity.",
+              "type": "grammatical_violation",
+              "correction": "Verify that the locative 'æ tʃõŋ.kɑ˩' (at/in that house) is correctly positioned before the verb per SOV word order. If this is a goal/destination sense (suggesting 'go TO the house'), the positioning and case marking appear correct per documented SOV pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule documentation states 'Lexical tone of the verb stem is preserved independent of tense suffixes' and gives example 'vɑp˩ retains low tone on the stem syllable before past tense suffix.' However, in the sentence 'i-vɑp˩-nt˥', the verb stem 'vɑp' carries low tone (vɑp˩) and the suffix '-nt˥' carries high tone, which is consistent with the documented rule. This is accurate but the phrasing in the rule could be clearer that the tone is preserved on the stem vowel, not affected by the suffix tone.",
+              "type": "consistency_error",
+              "correction": "The analysis is correct. The rule is applied accurately: vɑp˩ (low tone on stem) + -nt˥ (high tone on suffix) = i-vɑp˩-nt˥. No correction needed to the translation, though the rule documentation could clarify that tone is specified per morpheme, not across the entire word.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule documentation claims that 'tense suffixes carry their own tonal specifications (e.g., past tense -nt˥ carries high tone)' and treats -nt˥ as a suffix. However, examination of the lexicon (entry 1) shows -nt˥ is documented as a 'suffix' that marks 'past tense marker; definite relative clause marker'. The rule correctly identifies this. However, the rule does not explain when -nt˥ is a bound suffix (attached to verb) versus when it might function differently, though the grammar adequately distinguishes matrix vs. embedded contexts.",
+              "type": "consistency_error",
+              "correction": "The rule correctly identifies -nt˥ as a suffix with high tone specification. No correction needed to the translation analysis. The grammar adequately distinguishes the two functions of -nt˥ based on clause position.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule states 'On adjectives within the same nominal phrase, the prefix 'i-' marks animate gender agreement with the head noun, distinct from verbal subject agreement but sharing the same morpheme.' This is accurate and correctly applied in the analysis. However, the rule could be clearer that 'i-' on the adjective 'i-pɹim˥' specifically marks animate agreement with the noun 'pis' (person), not a specificity marker.",
+              "type": "glossing_error",
+              "correction": "The analysis correctly identifies 'i-pɹim˥' as carrying animate gender agreement. The gloss could be more explicit: '3SG.ANIM.AGREEMENT-small' should perhaps be glossed as 'ANIM-small' to avoid confusion with the subject agreement system. The current gloss is acceptable but could be clearer.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule documentation includes extensive explanation of subject agreement marking, including that 'Subject agreement prefixes on intransitive verbs signal that the subject position is the argument gap (nominative), with the prefix itself functioning as the obligatory subject agreement marker.' This is accurate for the sentence, where 'i-vɑp˩-nt˥' marks the subject agreement 'i-' (3SG.ANIM) for the animate subject 'pis' (person). However, the concept of 'argument gap' is typically associated with relative clauses, not with simple subject agreement on matrix verbs. This phrasing is misleading.",
+              "type": "grammatical_violation",
+              "correction": "Revise the rule statement to clarify that subject agreement prefixes mark the grammatical person, number, and gender of the nominative subject. The 'argument gap' concept should only be used for relative clauses where a position is left empty. For matrix clauses with overt subjects, subject agreement simply encodes the subject's grammatical features.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 2943,
+        "amended": false
+      }
+    ]
+  }
+}

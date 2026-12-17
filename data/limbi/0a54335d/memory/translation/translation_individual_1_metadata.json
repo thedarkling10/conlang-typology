@@ -1,0 +1,402 @@
+{
+  "input_sentence": "The big dog is sleeping.",
+  "lexicon_available": true,
+  "sentence_index": 1,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 5,
+      "issues": [
+        {
+          "issue": "The sentence has no verb or predicate. The language is SOV and the clause is only a subject marker plus a noun, so it is an incomplete clause rather than a full sentence.",
+          "type": "grammatical_violation",
+          "correction": "Add a verb with appropriate agreement (e.g., a verb-final predicate such as ní kùlɔ́ ... with a verb like sɔ́ɾɔ̀-lù) or, if the source is a nominal fragment, mark it explicitly as a noun phrase fragment.",
+          "priority": 2
+        },
+        {
+          "issue": "No free English translation is provided, so the intended meaning of 'ní kùlɔ́' cannot be verified against the source and the gloss alone does not convey a complete meaning.",
+          "type": "semantic_error",
+          "correction": "Provide a free translation (e.g., 'the dog' or 'the dog [subject]') and ensure the source sentence is reflected accurately.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The noun kùlɔ́ (back harmony) and the adjective ħɛ̀l (front harmony) are juxtaposed as separate content words. The justification that each word is its own phonological word is invented. The spec makes harmony hold within a phonological word, and it defines separate phonological words only for function items.",
+              "type": "phonological_violation",
+              "correction": "Choose an adjective or noun phrase that respects harmony, or define the NP as one phonological domain. Otherwise, justify the mismatch with an explicit spec-consistent rule, such as a phrase boundary that is only allowed for adjectives.",
+              "priority": 2
+            },
+            {
+              "issue": "The adjective-after-noun rule is an invented grammatical rule. The spec gives no adjective placement, and the translator's claim that adjectives behave like kà and lɔ́m is an extrapolation. It is not a direct consequence of the stated typology.",
+              "type": "grammatical_violation",
+              "correction": "Mark the adjective placement as a tentative new rule, or avoid the adjective by using a construction the spec supports, such as a relative clause.",
+              "priority": 3
+            },
+            {
+              "issue": "The new progressive particle tɛ̀ is introduced as a new function word. The spec's function-item list does not include it, and it is not described in the aspect section. Although the spec says other aspects are free words, the specific progressive form is not sourced from the spec.",
+              "type": "lexical_error",
+              "correction": "Mark tɛ̀ clearly as a new invented function item, and note that the spec does not list it. Alternatively, express progressive meaning using only the spec's described means, such as ħà or habitual reduplication, with a semantic note.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses PROG, which is not among the spec's listed glosses. The glossary does not define it.",
+              "type": "glossing_error",
+              "correction": "Add PROG to the glossary as a new gloss, or use an existing gloss convention with a note explaining the new category.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that intransitive verbs take no agreement suffix is an extension. The spec describes only transitive agreement pairs, and the lexicon describes a-only roots as taking default front-class suffixes. The claim that a-only roots take no suffix contradicts the stated default for a-only roots.",
+              "type": "grammatical_violation",
+              "correction": "Explain that the intransitive form is an exception to the a-only default, or state that intransitive verbs are bare roots as a new rule while noting the conflict with the spec's a-only default.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation is semantically acceptable overall ('The big dog is sleeping'), but the sentence drops the definiteness or indefiniteness of the NP, which the spec does not mark. This is consistent with the spec, so it is not a real error.",
+              "type": "semantic_error",
+              "correction": "No correction needed. Optionally note that the gloss could read 'the big dog' or 'a big dog' depending on context.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2188,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The adjective 'big' is coined as ħɔ̀l, but the lexicon already has ħɛ̀l 'big' (monosyllabic, front harmonic set). The translation creates a duplicate meaning instead of using the existing word.",
+              "type": "lexical_error",
+              "correction": "Use the existing adjective ħɛ̀l 'big'. If a back-harmony form is needed, it should be justified, but the sentence should not invent a second 'big' without noting the conflict with the lexicon.",
+              "priority": 1
+            },
+            {
+              "issue": "The adjective placement is invented as a postposed content word, and the spec gives no adjective placement. The justification also claims that noun-final modifier patterns (kà, lɔ́m) support it, but those are function markers, not adjectives.",
+              "type": "grammatical_violation",
+              "correction": "Mark the adjective-after-noun placement as a new, unsupported extension, or avoid building a sentence that depends on it. Do not present it as grounded in the existing grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that an adjective must share the harmony class of the noun it modifies is not in the spec. Harmony applies within a phonological word, and separate content words are not constrained to match.",
+              "type": "grammatical_violation",
+              "correction": "Remove the invented adjective-noun harmony constraint, or flag it clearly as a new rule. The harmony choice for ħɔ̀l should not rely on it.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb ɲàlà 'to sleep' is not in the lexicon and is used as a bare root. The spec gives all verbs agreement suffixes (-lỳ/-ɲỳ or -lù/-ɲù), and the translation invents an intransitive exception without any basis in the spec.",
+              "type": "grammatical_violation",
+              "correction": "Either give ɲàlà a standard agreement suffix (e.g., ɲàlà-lỳ 'sleeps it'-type forms are not appropriate for intransitives, so a clearly flagged new intransitive form is needed), or explicitly mark the bare-root verb as a new, unsupported exception in the lexicon notes.",
+              "priority": 2
+            },
+            {
+              "issue": "The new verb ɲàlà and new adjective ħɔ̀l are not listed as new items with notes in the lexicon, even though the output asserts they are new.",
+              "type": "lexical_error",
+              "correction": "Mark both as new lexical items and add lexicon entries, noting the relation to ħɛ̀l where applicable.",
+              "priority": 3
+            },
+            {
+              "issue": "The source meaning is not given, so the translation's semantic faithfulness cannot be fully checked. The past/progressive loss is acknowledged, but the sentence's intended aspect and definiteness remain unclear.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence so the intended meaning can be verified, and state the default reading used for the bare verb.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2316,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Adjective placement is invented. The spec defines no adjective position, and the translation places ħɛ̀l after the noun. The translation flags this as provisional, but the sentence still relies on an unsupported rule.",
+              "type": "grammatical_violation",
+              "correction": "Either find a spec-supported construction for the modifier, such as a relative clause ('the dog that is big'), or mark the adjective placement as an unresolved gap rather than building the sentence on it.",
+              "priority": 2
+            },
+            {
+              "issue": "The intransitive verb ɲàlà is used as a bare root with no agreement or other marking. The spec describes only transitive A/O agreement, so this form has no grammatical support.",
+              "type": "grammatical_violation",
+              "correction": "Mark the bare intransitive form as a provisional extension, as the translation does, or propose a sourced intransitive pattern. Avoid presenting it as a settled form.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word ɲàlà ('to sleep') is not in the lexicon and is used without a finalised entry.",
+              "type": "lexical_error",
+              "correction": "Add a lexicon entry for ɲàlà with its POS (intransitive verb), harmonic class, and the note that it is provisional, before the sentence is treated as valid.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the harmony rule says the earlier adjective-noun harmony requirement was 'not in the spec'. The spec does state that harmony applies within a phonological word, so the rule is restated as a change when it is not a new extension.",
+              "type": "consistency_error",
+              "correction": "Describe the harmony rule as a reading of the spec's phonological-word domain, and remove the reference to an earlier requirement that the spec does not contain.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence carries no source-language translation, so the intended meaning (e.g., whether the source meant the progressive 'is sleeping') cannot be verified. The translation drops the progressive sense and acknowledges this.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence and check whether the progressive or other aspect is intended. If so, find a spec-supported way to convey it rather than omitting it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2231,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The intransitive verb ɲàlà 'to sleep' is invented as a bare root with no agreement or other marking. The spec describes no intransitive verb form, so the lexical entry and its use are unsupported.",
+              "type": "grammatical_violation",
+              "correction": "Either drop the new intransitive verb in favour of a spec-attested verb with a documented form, or clearly flag the sentence as unverifiable. Do not present the bare root as a grammatical pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The placement of the adjective ħɛ̀l after the noun is an unsourced construction. The spec defines no adjective position, and the translation relies on it anyway.",
+              "type": "grammatical_violation",
+              "correction": "Remove the adjective from the sentence or express 'big' through a spec-supported construction, such as a relative clause or a verb-based predicate.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule claiming that separate content words fall under the same vowel-harmony domain contradicts the spec, which treats each content word as its own phonological word. The justification misstates the harmony domain even though the output form happens to be correct.",
+              "type": "consistency_error",
+              "correction": "Remove this rule. State that kùlɔ́ (back) and ħɛ̀l (front) are separate phonological words, so harmony does not apply between them.",
+              "priority": 3
+            },
+            {
+              "issue": "The source sentence is not provided, so the meaning of the translation cannot be verified. The output also leaves tense/aspect and predicate structure underdetermined, and the gloss 'NOM dog big sleep' does not show a clear predicate for the adjective.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence, or limit the output to forms that can be justified from the spec and state explicitly that the semantic mapping is uncertain.",
+              "priority": 2
+            },
+            {
+              "issue": "Several new-rule entries are hedged placeholders rather than settled analysis, which reduces the reliability of the translation as a usable rendering.",
+              "type": "glossing_error",
+              "correction": "Consolidate the provisional items into a single clearly marked note, and gloss the verb and adjective with their status rather than through the invented bracket notation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2311,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 2,
+          "issues": [
+            {
+              "issue": "The output does not translate a source sentence. It gives only a two-word fragment, 'ní kùlɔ́' ('NOM dog'), and the source meaning is absent, so the translation cannot be checked for semantic accuracy.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence and produce a complete clause translation with a verb, using only lexicon items and attested constructions, or state explicitly that no translation was possible.",
+              "priority": 1
+            },
+            {
+              "issue": "The 'new_grammar_rules' entries are not grammar rules. They are translator notes about omissions and provisional status, and they add unsupported claims to the grammar.",
+              "type": "consistency_error",
+              "correction": "Remove these entries from new_grammar_rules. Put any notes about omissions in a separate field, and only record genuinely new rules that are supported by the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that content words are separate phonological words, so harmony does not apply across them, is not stated in the specification. The spec applies harmony within a phonological word and treats only function items as separate words. The claim that the 'phonological-word domain' was 'corrected in the assessment' has no basis in the given spec.",
+              "type": "phonological_violation",
+              "correction": "Delete this rule. Apply the spec's rule: harmony is within a phonological word, and function items are separate words that keep fixed vowels.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification refers to 'ɲàlà' as an earlier verb form for 'sleep'. This item does not appear in the lexicon, and no 'sleep' verb is listed. The omission of 'sleep' is therefore unexplained, and it removes content without grounds.",
+              "type": "lexical_error",
+              "correction": "Either find a lexicon-attested verb for 'sleep' or state that the lexicon has no such item and that a new root is needed. Do not cite unlisted forms as earlier output.",
+              "priority": 2
+            },
+            {
+              "issue": "The adjective 'big' is omitted even though the lexicon lists ħɛ̀l 'big' (adjective, front harmonic set). The claim that the spec 'could not justify' it is only partly correct, since the spec leaves adjective position unstated. The item should be included with a justified position or the omission should be explained accurately.",
+              "type": "lexical_error",
+              "correction": "Include ħɛ̀l 'big' in the translation, with its position noted as unspecified in the spec, or explain that its placement is undetermined. Do not drop it silently.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'NOM dog' is incomplete. It gives no English translation of the phrase, no tense or agreement, and no verb. As a standalone fragment it does not form a grammatical clause, since the spec's examples always include a verb.",
+              "type": "glossing_error",
+              "correction": "Provide a full gloss for every morpheme of a complete clause, including the verb with its agreement suffix, and a free English translation.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1127,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 2,
+          "issues": [
+            {
+              "issue": "No conlang sentence was produced. The conlang_sentence field is empty, so the output does not deliver a translation.",
+              "type": "semantic_error",
+              "correction": "Produce a translation of the source sentence, or if no source was provided, state that clearly without a placeholder entry, and do not return an empty sentence object.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss field contains a meta-note about the missing source rather than a morpheme-by-morpheme gloss or a translation of any sentence.",
+              "type": "glossing_error",
+              "correction": "Replace the meta-commentary with an interlinear gloss of the produced sentence, using the required conventions (NOM, ACC, 3SG.A.3SG.O, etc.).",
+              "priority": 2
+            },
+            {
+              "issue": "The fragment 'ní kùlɔ́' is mentioned as withdrawn but is not analysed. It is also not a complete clause, since the language requires a verb and the fragment lacks one. The output gives no explanation tied to the spec.",
+              "type": "consistency_error",
+              "correction": "If the fragment is referenced, state that it lacks a verb and is therefore not a well-formed clause under the SOV grammar, rather than only saying it is withdrawn.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 338,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 2,
+          "issues": [
+            {
+              "issue": "The translation claims that 'ní' and 'kùlɔ́' have no attested glosses, but the lexicon defines ní as the NOM subject marker (function item) and kùlɔ́ as 'dog' (common noun, back harmonic set).",
+              "type": "lexical_error",
+              "correction": "Use the lexicon entries: ní = NOM (subject marker) and kùlɔ́ = dog. Gloss the fragment as 'NOM dog' and note that it is an incomplete clause, not a claim that the words are unattested.",
+              "priority": 1
+            },
+            {
+              "issue": "No interlinear gloss or translation is produced, even though the fragment can be partially glossed from the given lexicon. The output only states that translation cannot be verified.",
+              "type": "glossing_error",
+              "correction": "Provide an interlinear gloss of the fragment: 'ní kùlɔ́ / NOM dog', with a free translation such as 'the dog (as subject, with no verb)', and mark the missing predicate as incomplete.",
+              "priority": 2
+            },
+            {
+              "issue": "The fragment is judged not well-formed because it lacks a verb. The grammar does not state that a clause must contain a verb, so this is an unsupported grammatical claim. Fragments with a nominal subject marker are not ruled out by the specification.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim that the fragment is ill-formed, or state only that it is an incomplete clause with no predicate, which the grammar does not explicitly forbid.",
+              "priority": 2
+            },
+            {
+              "issue": "The output does not provide a translation of any source sentence and includes no new words or rules, so no meaning is conveyed.",
+              "type": "semantic_error",
+              "correction": "Request the source sentence in the output, or, if none is available, state that and give the partial gloss from the lexicon rather than a refusal-style note.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 565,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss field combines the morpheme-by-morpheme gloss with a free translation and a grammatical commentary in one string, instead of giving a clean interlinear gloss.",
+              "type": "glossing_error",
+              "correction": "Separate the fields: gloss as 'NOM dog', free translation as 'the dog (as subject)', and move the commentary on fragment status to a notes field.",
+              "priority": 2
+            },
+            {
+              "issue": "The output is labelled as a sentence but is an incomplete clause with no predicate. The spec describes ní as a subject marker preceding a subject noun phrase within a clause, so this is a noun phrase fragment, not a sentence.",
+              "type": "grammatical_violation",
+              "correction": "Either supply a predicate (for example, add a verb such as sɔ́ɾɔ̀-lù or another verb with its suffix) to form a full SOV clause, or relabel the entry as a noun phrase fragment rather than a sentence.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'Incomplete clause' remark is a self-contradictory claim about grammaticality, and the entry does not state the source text it translates, so its semantic fidelity cannot be verified.",
+              "type": "semantic_error",
+              "correction": "Provide the source-language text being translated and ensure the conlang output reflects its full meaning, including any predicate.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 347,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The verb sɔ́ɾɔ̀ is an existing lexicon item meaning 'to see', but the translation presents it as a new word meaning 'to bark'. This duplicates an existing form with a different meaning and contradicts the lexicon.",
+              "type": "lexical_error",
+              "correction": "Do not list sɔ́ɾɔ̀ as a new word. Choose an appropriate existing verb for 'bark' or coin a new, harmonic, well-formed root (for example, a new back-harmonic disyllable) and add it as a new entry with a distinct form.",
+              "priority": 1
+            },
+            {
+              "issue": "The suffix -lù is glossed as 'IPFV' (imperfective). The specification defines -lù as a fused verbal agreement suffix meaning 3SG.A.3SG.O. The grammar states that no other bound aspect affixes are described; imperfective meaning is not expressed by suffixes.",
+              "type": "glossing_error",
+              "correction": "Gloss -lù as 3SG.A.3SG.O. If an imperfective meaning is intended, use a free word or the habitual reduplicant as the grammar describes.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule invents an imperfective suffix -lù, which contradicts the specification. It also states that the verb 'takes a suffix (-lù, imperfective) to form the predicate', which misrepresents the existing agreement system.",
+              "type": "grammatical_violation",
+              "correction": "Remove the invented imperfective rule. Any predicate suffix must follow the existing agreement paradigm (e.g., -lù encodes 3SG.A.3SG.O, requiring an object referent).",
+              "priority": 1
+            },
+            {
+              "issue": "The clause has no object, yet the suffix -lù encodes a third-person singular object. The agreement marker therefore has no supported referent, and the clause is internally inconsistent with the agreement system.",
+              "type": "grammatical_violation",
+              "correction": "Either use an intransitive verb form without object agreement (an invented form that is consistent with the paradigm) or include an object noun phrase with kà and use the object-agreement form appropriately.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification claims the clause follows SOV order, but the output is only SV with no object. The rationale does not match the actual sentence structure.",
+              "type": "consistency_error",
+              "correction": "Correct the justification to describe the actual clause structure, or revise the sentence so that it includes an object in SOV order.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation changes the original bare nominal fragment ('NOM dog') into a full predicate describing barking. The semantic content is added without a basis in the source, which alters the meaning significantly.",
+              "type": "semantic_error",
+              "correction": "Preserve the original meaning if it was a nominal fragment, or document clearly that the predicate was added and justify its semantic content from the source.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 631,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The sentence has no verb or predicate. The language is SOV and the clause is only a subject marker plus a noun, so it is an incomplete clause rather than a full sentence.",
+              "type": "grammatical_violation",
+              "correction": "Add a verb with appropriate agreement (e.g., a verb-final predicate such as ní kùlɔ́ ... with a verb like sɔ́ɾɔ̀-lù) or, if the source is a nominal fragment, mark it explicitly as a noun phrase fragment.",
+              "priority": 2
+            },
+            {
+              "issue": "No free English translation is provided, so the intended meaning of 'ní kùlɔ́' cannot be verified against the source and the gloss alone does not convey a complete meaning.",
+              "type": "semantic_error",
+              "correction": "Provide a free translation (e.g., 'the dog' or 'the dog [subject]') and ensure the source sentence is reflected accurately.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 189,
+        "amended": false
+      }
+    ]
+  }
+}

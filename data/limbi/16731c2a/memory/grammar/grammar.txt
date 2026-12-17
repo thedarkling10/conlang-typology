@@ -1,0 +1,43 @@
+# Grammar
+
+## Morphology
+
+The language is highly synthetic, utilizing extensive affixation to pack complex propositional content into single word tokens. While the language exhibits some agglutinative features, it is fundamentally fusional. The final syllable of a root undergoes morphophonemic changes in tone and phonation when a case or valency suffix is attached, effectively merging the two and often rendering morpheme boundaries opaque. Roots are typically disyllabic (e.g., *qúm.pù*), while affixes are monosyllabic. Consonant phonemes are neutral and do not participate in [±ATR] harmony; only vowels strictly adhere to [±ATR] classes.
+
+The language features a highly complex case system with eight cases (Nominative, Accusative, Dative, Locative, Genitive, Instrumental, Comitative, and Ablative). For vowel harmony purposes, suffixes with high vowels exist in two forms: [-ATR] (e.g., *ʊ*) and [+ATR] (e.g., *u*).
+*Example (Dative fusion):* The root *qúm.pù* [person] + *-kùχ* [DAT] results in *qúm.pʊ̀χ*, where the root's final vowel /u/ is lowered and merged with the suffix vowel to accommodate the transition, obscuring the boundary.
+
+Possession is marked via a clitic chain, distinguishing between *intrinsic* (inalienable, such as body parts or kin) using the suffix *-ɴuː* (with [-ATR] allomorph *-ɴʊː*) and *extrinsic* (alienable, such as objects or tools) using the suffix *-mæŋ* (with [+ATR] allomorph *-meŋ*).
+
+Verbal agreement is extensive, using prefixes for subject and suffixes for objects, including gender/class (determined by animacy) and number.
+*Example:* *mù-pì̤ŋ-ŋɑ̀* [1SG.SUBJ-see-3SG.OBJ] "I see him/her/it."
+
+Valency-changing operations are highly productive. Verbs must take at least one valency marker, even if it is a "neutral" marker. Common productive affixes include the causative *-pæ̰̂ː* ([-ATR]) / *-pḛ̂ː* ([+ATR]) and the applicative *-ŋɑ̂ɴ* ([-ATR]) / *-ŋêɴ* ([+ATR]).
+*Example (Causative):* *qɑ̰̀ŋ.χɑ̰̀-pæ̰̂ː* [eat-CAUS] "To make (someone) eat."
+
+The verbal system is tense-heavy, prioritizing temporal location over aspect. It includes a past tense suffix *-qæ̀ŋ* and a "deictic-distance" suffix *-kùː*, which indicates the event's physical distance from the speaker. Additionally, the language employs Olfactory Evidentiality, marked with the suffix *-mɪ̤̀ː*, which denotes that the information is known through smell.
+
+Negation is achieved via suffixing. To maintain vowel harmony, the suffix has two allomorphs: *-xæ̀χ* (for [-ATR] roots) and *-xéχ* (for [+ATR] roots). However, a specific morphosyntactic constraint known as "Uvular-Blocking" forbids this suffix if the verb root ends in a uvular consonant (/q/, /χ/, or /ɴ/). When Uvular-Blocking is triggered, negation is expressed by reduplicating the final syllable of the verb root and appending the particle *ŋɑ̰̀ː*.
+*Example (Standard [+ATR]):* *pì̤ŋ-xéχ* [see-NEG] "I do not see."
+*Example (Uvular-Blocking):* *kɑ̰̀χ-kɑ̰̀χ ŋɑ̰̀ː* [eat-REDUP NEG] "I do not eat."
+
+Lexical creation occurs via "harmonic compounding." Two roots are joined.
+1. If the final segment of the first root is a voiceless stop (/p/, /k/, /q/), a fricative (/ɸ/, /x/, /χ/), or a vowel, the second root undergoes Standard Harmony (adopting the ATR class of the first root’s final vowel).
+2. If the final segment of the first root is a nasal (/m/, /ŋ/, /ɴ/), the nasal is deleted from the first root, the vowel of the first root undergoes compensatory lengthening, and the entire second root undergoes Inverse Harmony (its [±ATR] class is inverted relative to the first root’s original class).
+
+*Example (Standard):* *qúm.pùk + kʊ̀χ* → *qúm.pù.kʊ̀χ* [person + walk] "A traveler (a walker-person)."
+*Example (Inverse):* *pì̤ŋ + qúm* → *pì̤ː.qʊ̀m* [see + person] "A spy (a see-person)."
+
+## Syntax
+
+The language follows a strict SOV word order. It is head-final, meaning all modifiers follow the noun and postpositions are used instead of prepositions.
+
+The alignment system is strictly Nominative-Accusative. The nominative subject is unmarked, while the accusative object is marked by specific tone shifts on the noun's final syllable.
+*Example:* *mɑ́.ŋɑ̀* [NOM: the cat]; *mɑ́.ŋɑ̂* [ACC: the cat]. *mɑ́.ŋɑ̀ χǽ̰.pæ̰̀ mɑ́.ŋɑ̂ pì̤ŋ-ŋɑ̀* [Cat dog cat-ACC see-3SG.OBJ] "The cat sees the dog."
+
+Relative clauses are formed using a nominalization strategy where the clause is bracketed and treated as a genitive noun phrase modifying the head. The nominalizer suffix *-qɑ̰̀ː* (or *-qḛ̀ː* for [+ATR]) is attached to the verb of the relative clause.
+
+Interrogative syntax requires appending the suffix *-ŋɑ̂* or *-ŋê* (depending on root ATR harmony) to the subject, which marks the subject as the focus of the inquiry.
+
+"Tone-Echo Agreement" governs syntactic cohesion. In complex sentences, the echo-link suffix *-ki̤* (for [+ATR] roots) or *-kʊ̀* (for [-ATR] roots) must be attached to the main verb. This suffix inherits the tone and phonation of the subsequent verb's initial syllable. The final syllable of the main verb is then tonally modified to match the echo-link suffix, creating a unified rhythmic contour.
+*Example:* *qúm.pù pì̤ŋ-ki̤ kʊ̀χ-kʊ̀χ* [person see-LINK walk-walk] "The person sees [and] walks."

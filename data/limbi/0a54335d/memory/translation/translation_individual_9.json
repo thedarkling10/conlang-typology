@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ʈɾɤ̀ɲ ʂɨ́lɨ̀",
+            "gloss": "ʈɾɤ̀ɲ mountain.N ʂɨ́lɨ̀ dark.ADJ (NOUN ADJ → 'dark mountain')",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Provisional: an attributive adjective follows the noun it modifies, so NOUN ADJ is glossed as 'ADJ NOUN' in English (e.g., ʈɾɤ̀ɲ ʂɨ́lɨ̀ = 'dark mountain'). This applies to attributive use only.",
+                    "justification": "The source grammar does not specify adjective order. This rule is a provisional extension by analogy with the postposed noun-final dependent lɔ́m, and it should be reviewed before adoption. Predicative adjective use is unspecified and is not covered by this rule."
+                }
+            ]
+        }
+    ]
+}

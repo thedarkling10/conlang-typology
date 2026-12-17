@@ -1,0 +1,385 @@
+{
+  "input_sentence": "Give me the red bird!",
+  "lexicon_available": true,
+  "sentence_index": 6,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The new rule places the recipient NP and /kin˩/ before the direct object NP in ditransitive clauses. The base grammar's own ditransitive example orders the object before the recipient (ʋar˥ti˥˩ ta˧ ba˧la˧˥ ʔu˩ ʋu˧li˧ kin˩ sa˧ɣu˧ɾa˩ɣi˧ŋi˧), so the extension contradicts the existing grammar.",
+          "type": "grammatical_violation",
+          "correction": "Remove or revise the new word-order rule so it matches the base example: direct object NP + ʔu˩, then recipient NP + kin˩, then the verb. Reorder the translated sentence accordingly (mu˩ ʁaː˧ɲi˩ ʋar˥ti˥˩ ʔu˩ ʃuː˧ni˩ kin˩ sa˧ɾa˩ɣi˧ŋi˧), or justify the change as a separate, explicitly marked [ext.] rule that does not conflict with the base example.",
+          "priority": 1
+        },
+        {
+          "issue": "The new word ʃuː˧ni˩ 'person' reuses the form of the interrogative ʃuː˧ 'what', with an added suffix-like syllable. Its entry is not stated to be a lexicon addition in the proper format, and the lexicon does not list it.",
+          "type": "lexical_error",
+          "correction": "Choose a form that does not overlap with the interrogative, or add a complete lexicon entry (word, translation, POS, class, notes) for ʃuː˧ni˩ in the required format.",
+          "priority": 2
+        },
+        {
+          "issue": "The new_words field is malformed. Each entry is a dictionary keyed by the word itself with the description as its value, rather than separate word, translation, and POS fields matching the lexicon format.",
+          "type": "consistency_error",
+          "correction": "Reformat new_words entries as objects with explicit fields (word, translation, pos, class, notes) consistent with the LEXICON table.",
+          "priority": 3
+        },
+        {
+          "issue": "The imperative rule assigns a default Class I agreement suffix to a verb with no subject. The base grammar ties agreement to an actual subject, so this default is an invented extension. Its justification is weak, and the gloss 'CL.I' for an unexpressed subject is unsupported by the base grammar.",
+          "type": "grammatical_violation",
+          "correction": "Mark the default-class rule clearly as [ext.] (it already partly is) and justify it against the base grammar's agreement system, or use a clearly defined imperative agreement form. Keep the gloss consistent with the stated rule.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss lists IO.ANIM for the recipient but gives no breakdown of the verb's indexing relative to the overt object. It does not note that the object bird is Class I and is not indexed because it is overt, which is an optional-indexing choice that should be stated.",
+          "type": "glossing_error",
+          "correction": "Expand the gloss to note the overt object and the optional indexing, for example by annotating the object NP as Class I and noting that its prefix is omitted because it is overt.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The rule that the IO prefix sa˧- expresses first-person 'me' conflicts with the specification, which states that person distinctions are not defined. The prefix only indexes an animate indirect object, so the recipient's identity as 'me' is an unsupported interpretation.",
+              "type": "semantic_error",
+              "correction": "Either gloss the recipient as an unspecified animate indirect object, or add a documented (ext.) first-person pronoun or person distinction and cite it explicitly in the new rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule states that the omitted imperative addressee is indexed by the subject suffix ŋi˧. The grammar states that the subject suffix carries no person information, so this extends the agreement system in a way that contradicts the existing description.",
+              "type": "grammatical_violation",
+              "correction": "Mark the subject suffix as a proposed extension, or leave the imperative subject as implicit without asserting that the suffix indexes the addressee.",
+              "priority": 2
+            },
+            {
+              "issue": "The new imperative particle mu˩ is introduced in new_words but is not added to the LEXICON, and no imperative mood is defined in the grammar's word-class or function-item tables.",
+              "type": "consistency_error",
+              "correction": "Add mu˩ to the lexicon as an [ext.] function item with its gloss IMP, and update the function-item and mood documentation to match.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'IO.ANIM-give-NPST.CLI' omits the object-prefix position and does not indicate that the subject suffix's Class I value is being used for an implicit addressee, so the morpheme breakdown is incomplete.",
+              "type": "glossing_error",
+              "correction": "Gloss the implicit addressee and the recipient explicitly (e.g., 'IO.ANIM[1SG?]-give-NPST.CLI') or annotate the implicit subject so each morpheme's function is clear.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1832,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss 'NPST.CLASS-I' does not use the grammar's defined gloss label. The grammar specifies NPST.CLI for the nonpast Class I subject suffix.",
+              "type": "glossing_error",
+              "correction": "Change the gloss to 'IMP red bird OBJ IO.ANIM-give-NPST.CLI'.",
+              "priority": 2
+            },
+            {
+              "issue": "The bird is marked as OBJ (/ʔu˩/) while the verb is 'give' with an unspecified animate recipient and no overt theme. The clause therefore implies that the bird is the thing being given, which conflicts with the stated 'red bird' as a likely addressee or recipient. The semantic role of the bird is ambiguous and may not match the intended meaning.",
+              "type": "semantic_error",
+              "correction": "Clarify the argument structure. If the bird is the recipient, it should be indexed as an animate IO and marked with /kin˩/ rather than /ʔu˩/. If the bird is the theme, state the recipient explicitly or justify the unspecified IO.",
+              "priority": 1
+            },
+            {
+              "issue": "The new imperative rule says the subject suffix /-ŋi˧/ carries Class I agreement with an implicit addressee. The grammar defines no person and no addressee gender, so assigning Class I to an implicit 'you' is unsupported and creates an unstated agreement requirement.",
+              "type": "grammatical_violation",
+              "correction": "Either specify how agreement is determined for an implicit imperative subject (for example, default Class I as an explicit extension), or avoid claiming the suffix has a fixed gender value for the addressee.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexicon entry for /mu˩/ is listed only in new_words with a free-text description, not in the lexicon's standard format (word, translation, pos, notes).",
+              "type": "consistency_error",
+              "correction": "Add /mu˩/ to the lexicon using the standard columns, marked as [ext.] imperative function item, with the same tonal and vowel-length notation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1786,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The imperative rule assigns the subject suffix the default Class I value (-ŋi˧) for an addressee with no overt subject. The grammar defines the suffix only by the subject's gender class, so this implies an agreement category the grammar does not establish for imperatives.",
+              "type": "grammatical_violation",
+              "correction": "Either state that the imperative uses a fixed, explicitly defined default suffix with no claim about addressee class, or add a note that the default is a proposed convention and does not reflect addressee gender.",
+              "priority": 3
+            },
+            {
+              "issue": "The IO.ANIM prefix sa˧- marks an animate recipient, but the translation gives no overt or pronominal recipient and the rule only says the recipient is 'unspecified'. The semantic intent of the source (who receives the bird) cannot be verified from the output.",
+              "type": "semantic_error",
+              "correction": "Confirm the intended recipient from the source. If the recipient is meant to be unspecified, state this explicitly in the gloss or notes; if it is specified, add the overt noun phrase with kin˩ or the appropriate indexing.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2312,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb suffix /-ŋi˧/ is reused as a fixed imperative default, but it is the same form as the NPST.CLI suffix defined in the grammar. This blurs the gender-agreement function and conflicts with the rule that running-text verbs carry a gender-class suffix.",
+              "type": "grammatical_violation",
+              "correction": "Either define a distinct imperative suffix or form, or explicitly state that the imperative uses a separate invariant form that is not the CLI agreement suffix, and do not reuse the CLI form without justification.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss NPST.DEF is not defined anywhere in the grammar's gloss conventions, and the gloss list does not include IMP.",
+              "type": "glossing_error",
+              "correction": "Add NPST.DEF and IMP to the gloss conventions, or gloss the suffix with an existing, defined label consistent with the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation asserts an unspecified animate recipient via the IO.ANIM prefix, a semantic commitment not present in the grammar or the source; the source translation is not given to confirm that the recipient is omitted.",
+              "type": "semantic_error",
+              "correction": "Flag the recipient as an assumption or confirm from the source that the animate recipient is genuinely unexpressed before indexing it with sa˧-.",
+              "priority": 3
+            },
+            {
+              "issue": "The new function item mu˩ is proposed but not added to the lexicon in the expected format, and its status is only given in a dictionary-style entry within new_words.",
+              "type": "consistency_error",
+              "correction": "Add mu˩ to the lexicon with a standard entry (word, translation, pos, notes) so the new item is consistent with the existing lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2549,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The verb ɾa˩ɣi˧ appears as a bare stem in running text. The grammar states that bare stems are citation forms and that a verb must carry its tense and gender suffix in running text.",
+              "type": "grammatical_violation",
+              "correction": "Add a tense and subject-gender suffix to the verb, for example ɾa˩ɣi˧ŋi˧ (NPST.CLI) or an appropriate suffix for the intended subject class. If the imperative is meant to be a distinct mood, define it in a way that keeps the required suffix or sets out a consistent, explicitly justified exception, rather than dropping the suffix altogether."
+            },
+            {
+              "issue": "The new imperative rule claims the bare stem avoids undefined glosses and suffix reuse, but the proposed rule itself introduces an undefined gloss (IMP) and an unattested verb form pattern. The justification is internally inconsistent with the stated constraints.",
+              "type": "consistency_error",
+              "correction": "Either reuse an existing suffix with a clear rationale, or formally define the imperative mood in the grammar (including its gloss and how it interacts with the required verb suffix), and remove the claim that bare stems are acceptable in running text."
+            },
+            {
+              "issue": "The gloss IMP is not listed in the grammar's gloss conventions, and the gloss line does not show any verb suffix, so the verb is glossed as a bare 'give' with no agreement or tense information.",
+              "type": "glossing_error",
+              "correction": "Add IMP to the gloss conventions and gloss the verb with its full suffix (e.g., give-NPST.CLI or the chosen form), so the gloss matches the morphology required by the grammar."
+            },
+            {
+              "issue": "The verb ɾa˩ɣi˧ 'give' is listed as ditransitive, but the sentence provides no recipient and no indirect-object prefix. The command 'give the red bird' is therefore semantically incomplete relative to the lexicon's valence.",
+              "type": "semantic_error",
+              "correction": "Either include an explicit recipient marked with kin˩ (and an animate IO prefix if animate), or note in the translation that the recipient is unspecified and keep the gloss consistent with that reading."
+            }
+          ]
+        },
+        "content_length": 1600,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The recipient is left unexpressed, but the grammar states that object and indirect-object prefixes are obligatory when the argument is dropped. If the unexpressed recipient is animate, the sa˧- IO.ANIM prefix must appear on the verb, and the translation omits it.",
+              "type": "grammatical_violation",
+              "correction": "Either add the sa˧- IO.ANIM prefix (making the verb sa˧ɾa˩ɣi˧ŋi˧ or similar) with an explicit animate recipient, or specify the recipient overtly with an appropriate noun phrase and dative kin˩. Alternatively, revise the [ext.] rule so that it is clearly limited to inanimate or contextually recoverable recipients, consistent with the indexing rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The new [ext.] rule allowing an unspecified recipient to go unexpressed conflicts with the existing obligatory-indexing rule for dropped arguments. The two rules are not reconciled, and the exception is not stated for animate versus inanimate recipients.",
+              "type": "consistency_error",
+              "correction": "Reword the rule to state that a dropped recipient is indexed only if animate (IO.ANIM sa˧-), and that an inanimate recipient is left unindexed. Alternatively, state that the rule applies only when the recipient is non-referential or recoverable from context.",
+              "priority": 2
+            },
+            {
+              "issue": "The new function word mu˩ is introduced in a new_words entry with a nonstandard format, and it is not added to the LEXICON table with its word class, gloss, and notes.",
+              "type": "lexical_error",
+              "correction": "Add mu˩ to the LEXICON as a function item with gloss IMP, marked as an imperative marker that does not pluralize, and add IMP to the gloss conventions in the Grammar section.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1657,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The imperative rule introduces a clause with no overt subject but still uses the Class I subject-agreement suffix -ŋi˧ (CLI). The gender of an unexpressed addressee is not defined, so the choice of CLI agreement is unmotivated.",
+              "type": "grammatical_violation",
+              "correction": "Specify which agreement class an unexpressed imperative subject takes, or state that imperatives use a fixed default form, and gloss the suffix accordingly.",
+              "priority": 2
+            },
+            {
+              "issue": "The new recipient rule exempts non-referential recipients from obligatory IO indexing. The base grammar states that object and indirect-object indexing is obligatory when the argument is dropped or pronominal, so the extension contradicts an existing rule.",
+              "type": "grammatical_violation",
+              "correction": "Reconcile the extension with the base rule explicitly, for example by stating that generic recipients count as non-pronominal and are unindexed, or by avoiding the exception and using an overt recipient NP with kin˩.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence leaves the recipient of the ditransitive verb ɾa˩ɣi˧ unexpressed and unindexed. The source gives no recipient, so the generic reading is an unsupported addition that changes the meaning of the utterance.",
+              "type": "semantic_error",
+              "correction": "Either provide a recipient via an overt NP with kin˩, or flag the generic reading as an assumption in the translation notes.",
+              "priority": 2
+            },
+            {
+              "issue": "The new function word mu˩ is said to be added to the LEXICON, but the LEXICON in the specification was not updated with its entry. The new_words field is also presented as a loose key-value object rather than a lexicon row.",
+              "type": "consistency_error",
+              "correction": "Add a row for mu˩ (function item, IMP, clause-initial, non-inflecting) to the LEXICON in standard word,translation,pos,notes format.",
+              "priority": 3
+            },
+            {
+              "issue": "The imperative clause is glossed with 'give-NPST.CLI' but the new rule describes the IMP marker as the only mood marker. The gloss does not indicate that the non-past form is used for the imperative, leaving the tense function unclear.",
+              "type": "glossing_error",
+              "correction": "Clarify in the rule whether the imperative uses the non-past form by convention, and gloss it consistently with that convention.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1873,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The dative postposition kin˩ is used as a noun meaning 'person' and placed after the verb. The lexicon defines kin˩ only as DAT, a postposition that follows its noun phrase, so it cannot be the recipient noun.",
+              "type": "lexical_error",
+              "correction": "Replace kin˩ with an actual animate content noun for 'person' (added to the lexicon with class and plural information), and place the dative kin˩ after that noun phrase, before the verb."
+            },
+            {
+              "issue": "Word order violates the verb-final SOV rule. The recipient NP and dative marker follow the verb ɾa˩ɣi˧ŋi˧.",
+              "type": "grammatical_violation",
+              "correction": "Move the recipient phrase (NP + kin˩) before the verb, e.g. mu˩ ʁaː˧ɲi˩ ʋar˥ti˥˩ ʔu˩ [recipient] kin˩ ... verb-final."
+            },
+            {
+              "issue": "The imperative verb suffix -ŋi˧ is reinterpreted as a 'fixed default' form (NPST.DFLT) with no subject-gender agreement. The grammar defines -ŋi˧ as NPST.CLI and requires every running verb to carry a gender suffix. The new rule contradicts the verb template.",
+              "type": "grammatical_violation",
+              "correction": "Use the verb form consistent with the grammar's suffix system (e.g. the NPST form with the agreement suffix for the subject class) and remove the invented NPST.DFLT category, or formally define an imperative paradigm consistently with the template."
+            },
+            {
+              "issue": "The new rule claims that obligatory IO indexing applies to the recipient, citing a base rule. The base grammar states that object and IO indexing is optional when the argument is an overt noun phrase. The translation also omits the sa˧- prefix even though the recipient is animate, so the verb form and the claimed rule are inconsistent.",
+              "type": "consistency_error",
+              "correction": "Either index the animate recipient with sa˧- (correctly, if the recipient is treated as dropped) or state that overt NP recipients are not indexed, citing the optional-indexing rule accurately. Make the rule and the verb form agree."
+            },
+            {
+              "issue": "The new word mu˩ is entered in the new_words field with a malformed LEXICON row rather than the lexicon's word,translation,pos,notes format. The imperative marker is also not added to the grammar's function-word inventory.",
+              "type": "glossing_error",
+              "correction": "Add mu˩ to the LEXICON with the standard columns (word, translation, pos, notes) and cross-reference it in the grammar's function-item list."
+            },
+            {
+              "issue": "The gloss 'person' for kin˩ is inconsistent with the lexicon entry, where kin˩ means DAT. The gloss also misrepresents the grammatical function of the word.",
+              "type": "glossing_error",
+              "correction": "Gloss the recipient noun with its own lexical gloss (e.g. PERSON) and gloss kin˩ as DAT."
+            },
+            {
+              "issue": "The rule 'no gender of unexpressed addressee' is an unsupported extension. The grammar does not define imperative clauses or second-person indexing, and the rule's justification conflicts with the verb template that always indexes subject class.",
+              "type": "grammatical_violation",
+              "correction": "Define the imperative addressee and its agreement within the existing template, or avoid inventing a fixed-form exception that conflicts with the base rules."
+            }
+          ]
+        },
+        "content_length": 2050,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The noun ʃuː˧ni˩ 'person' is used but is absent from the lexicon, and the new-word entry gives no gender class. Its class determines the verb's agreement suffix and whether IO.ANIM indexing applies.",
+              "type": "lexical_error",
+              "correction": "Add ʃuː˧ni˩ 'person' to the lexicon with an explicit gender class (Class I, given the animate indexing) and any plural behavior, and make the new_words entry consistent with it.",
+              "priority": 2
+            },
+            {
+              "issue": "The imperative clause has no subject, yet the verb takes the Class I agreement suffix -ŋi˧. The grammar says the subject suffix encodes the subject's gender class, so with no subject the suffix's class is unmotivated. The rule's claim that the template's agreement requirements are 'unchanged' does not resolve this.",
+              "type": "grammatical_violation",
+              "correction": "Specify how agreement works in imperatives with an unexpressed subject (e.g., a default class, or an explicit rule for the agreement slot), and justify the choice of Class I -ŋi˧.",
+              "priority": 2
+            },
+            {
+              "issue": "The imperative is handled by a new [ext.] rule that attaches a non-past agreement suffix. The rule is extension-based and not attested, and the gloss 'NPST.CLI' for an imperative is not clearly separated from the non-past meaning.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix so it is clear that it is the imperative's default form (e.g., IMP-marked agreement) or justify it explicitly as a non-past form used in imperatives.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word ʃuː˧ni˩ is glossed as 'person', but the translation is inferred without a source. The new_words entry describes it as an 'animate common noun', which does not state whether it is the same class as the existing animate nouns (ʋar˥ti˥˩, ʋu˧li˧).",
+              "type": "semantic_error",
+              "correction": "Mark the gloss as inferred and state the noun's gender class, so its semantics and agreement behavior are documented.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1745,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new rule places the recipient NP and /kin˩/ before the direct object NP in ditransitive clauses. The base grammar's own ditransitive example orders the object before the recipient (ʋar˥ti˥˩ ta˧ ba˧la˧˥ ʔu˩ ʋu˧li˧ kin˩ sa˧ɣu˧ɾa˩ɣi˧ŋi˧), so the extension contradicts the existing grammar.",
+              "type": "grammatical_violation",
+              "correction": "Remove or revise the new word-order rule so it matches the base example: direct object NP + ʔu˩, then recipient NP + kin˩, then the verb. Reorder the translated sentence accordingly (mu˩ ʁaː˧ɲi˩ ʋar˥ti˥˩ ʔu˩ ʃuː˧ni˩ kin˩ sa˧ɾa˩ɣi˧ŋi˧), or justify the change as a separate, explicitly marked [ext.] rule that does not conflict with the base example.",
+              "priority": 1
+            },
+            {
+              "issue": "The new word ʃuː˧ni˩ 'person' reuses the form of the interrogative ʃuː˧ 'what', with an added suffix-like syllable. Its entry is not stated to be a lexicon addition in the proper format, and the lexicon does not list it.",
+              "type": "lexical_error",
+              "correction": "Choose a form that does not overlap with the interrogative, or add a complete lexicon entry (word, translation, POS, class, notes) for ʃuː˧ni˩ in the required format.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words field is malformed. Each entry is a dictionary keyed by the word itself with the description as its value, rather than separate word, translation, and POS fields matching the lexicon format.",
+              "type": "consistency_error",
+              "correction": "Reformat new_words entries as objects with explicit fields (word, translation, pos, class, notes) consistent with the LEXICON table.",
+              "priority": 3
+            },
+            {
+              "issue": "The imperative rule assigns a default Class I agreement suffix to a verb with no subject. The base grammar ties agreement to an actual subject, so this default is an invented extension. Its justification is weak, and the gloss 'CL.I' for an unexpressed subject is unsupported by the base grammar.",
+              "type": "grammatical_violation",
+              "correction": "Mark the default-class rule clearly as [ext.] (it already partly is) and justify it against the base grammar's agreement system, or use a clearly defined imperative agreement form. Keep the gloss consistent with the stated rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss lists IO.ANIM for the recipient but gives no breakdown of the verb's indexing relative to the overt object. It does not note that the object bird is Class I and is not indexed because it is overt, which is an optional-indexing choice that should be stated.",
+              "type": "glossing_error",
+              "correction": "Expand the gloss to note the overt object and the optional indexing, for example by annotating the object NP as Class I and noting that its prefix is omitted because it is overt.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1947,
+        "amended": false
+      }
+    ]
+  }
+}

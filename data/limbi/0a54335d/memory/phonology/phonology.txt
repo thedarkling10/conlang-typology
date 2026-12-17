@@ -1,0 +1,94 @@
+# Phonology
+
+## Consonants
+
+| | Labial | Coronal | Retroflex | Palatal | Velar | Uvular | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|---|---|
+| **Stop** | p | t | ʈ | c | k | q | | ʔ |
+| **Fricative** | f | s | ʂ | ç | x | | ħ | |
+| **Nasal** | m | n | | ɲ | | | | |
+| **Approximant / Liquid** | w* | l, ɾ | | j | w* | | | |
+
+\* w is a labial-velar approximant and patterns with both labial and velar places. It is listed in both the Labial and Velar columns.
+
+## Vowels
+
+| | Front unrounded | Front rounded | Central/Back unrounded | Back rounded |
+|---|---|---|---|---|
+| **Close** | i | y | ɨ | u |
+| **Close-mid** | e | ø | ɤ | o |
+| **Open-mid** | ɛ | œ | | ɔ |
+| **Open** | a | | | |
+
+**Harmonic classes:** Front vowels are i, y, e, ø, ɛ, œ. Back vowels are ɨ, ɤ, u, o, ɔ. The open vowel a is neutral and may occur in words of either class.
+
+## Phonotactics
+
+Syllables take the form (C)(C)V(C). A complex onset is allowed only if the second consonant is a liquid or approximant (l, ɾ, j, w). Codas are limited to nasals and the glottal stop. In this description, N is not a separate segment. Nasal codas are written out explicitly as m, n, or ɲ, and CVN denotes a syllable with any one of these nasal codas.
+
+**Backness harmony:** All non-neutral vowels within a phonological word belong to the same class, either front or back. The vowel a is compatible with both classes. Harmony is defined by backness alone. Rounding is not independently constrained: front rounded vowels (y, ø, œ) occur only in front-class words, and back rounded vowels (u, o, ɔ) occur only in back-class words, as a consequence of backness harmony.
+
+**Domain of harmony:** Harmony applies within a phonological word, including roots and suffixes. A root's first non-neutral vowel determines the harmonic class of every suffix attached to it. If a root contains only the neutral vowel a, its suffixes take the front class by default, and the first non-neutral vowel of the resulting word then governs any further suffixes. The function items listed below are free words, not clitics or suffixes, even when they follow a noun phrase. Each is a separate phonological word that keeps its fixed vowels regardless of the preceding word, and it does not undergo harmony. Monosyllabic words are trivially harmonic.
+
+**Lowering:** Close vowels lower when a uvular or pharyngeal consonant (q or ħ) occurs in the same syllable or in an adjacent syllable (the immediately preceding or immediately following syllable) within the same phonological word. Lowering does not cross word boundaries, so a function item does not trigger or undergo lowering with the noun phrase it follows. The lowering rule applies as follows: i → e, y → ø, ɨ → ɤ, u → o. Lowering applies to every eligible close vowel in the word, and no other blocking conditions exist. It is an allophonic, surface-level process: underlying /i/ surfaces as [e] in these environments, and the resulting [e] is neutralised with underlying /e/ in those environments (this neutralisation is intended). For example, /qusɔ/ surfaces as [qosɔ].
+
+**Glottal stop:** The glottal stop cannot occur word-initially. It may occur word-medially as an onset or as a coda.
+
+## Suprasegmentals
+
+The language has two level tones, High and Low. Tone is lexically contrastive and marks some inflectional distinctions. Every syllable carries a tone, marked on the nucleus vowel. Stress falls on the first syllable of every word and is not contrastive. Vowel length is not phonemic.
+
+Gemination occurs only in a few morphological contexts:
+
+- **Intensive:** Applies only to roots whose root-initial consonant is ħ. The intensive doubles that root-initial ħ (ħ → ħħ). The intensive is the only morphological process that applies to ħ-initial roots. For example, the intensive ħħɛ̀l is derived from the root ħɛ̀l, and the intensive ħħɔ̀ɾɔ̀ is derived from the root ħɔ̀ɾɔ̀.
+- **Diminutive:** Applies only to roots with a root-initial consonant onset other than ʔ and ħ. Vowel-initial roots form no diminutive. Because ʔ cannot occur word-initially, no root begins with ʔ. ħ-initial roots are excluded and take only the intensive. For a simple onset (C), the diminutive doubles the root-initial consonant (C → CC). For a complex onset (C₁C₂), the diminutive geminates C₁ and deletes C₂. The result is a single long consonant, written C₁C₁, occupying one onset position, so the surface onset is a geminate consonant with no C₂.
+
+Gemination does not otherwise contrast lexical items.
+
+## Word Shapes and Lexical Statistics
+
+Most words are disyllabic, and a large share of content words fall into the two- and three-syllable range. Monosyllabic words are common among function items. Monosyllabic content words are uncommon but do occur, and they are less frequent than disyllabic content words. Words of four or more syllables are rare and mostly found in longer content roots or in compounds.
+
+Typical syllables are open CV, with CVN and CVʔ closed syllables appearing in some items. Complex onsets and closed syllables with both onset clusters and codas are uncommon. Most words with complex onsets are content words.
+
+Function items are typically short, with most being monosyllabic or disyllabic. Many carry a single vowel with a simple CV or CVC shape. Several are very frequent. They are mainly case-like postpositions and particles that follow their noun phrases, consistent with SOV order.
+
+Content items are more varied in shape. Most have two or three syllables, and a smaller number have four syllables. Harmonic vowel sets are consistent across each word, so a word's first non-neutral vowel largely determines the shape of its suffixes. Tonal contrast is present in both classes. Morphologically derived forms, such as intensives and diminutives, are uncommon and show gemination in their root-initial position.
+
+**Function items**
+
+- kà (function, very frequent; Low tone, object marker following the object noun)
+- ní (function, very frequent; High tone, subject marker)
+- mɔ́ (function, frequent; High tone, locative postposition)
+- ɾí (function, frequent; High tone, comitative postposition)
+- wɨ̀ (function, common; Low tone, genitive particle)
+- ħà (function, common; Low tone, past marker)
+- lɔ́m (function, uncommon; High tone, plural particle)
+- ʂɛ̀n (function, uncommon; Low tone, conjunction)
+- jɛ́ʔ (function, uncommon; High tone, negation)
+- qɤ́ (function, uncommon; High tone, interrogative)
+
+**Content items**
+
+- sɔ́lɔ̀ (content, common; disyllabic)
+- cɨ̀ɾɨ́ (content, common; disyllabic)
+- kwɔ́nɔ̀ (content, common; disyllabic with complex onset)
+- ʂjɛ̀ʔ (content, uncommon; monosyllabic with complex onset and glottal coda)
+- plɨ̀m (content, uncommon; monosyllabic with complex onset and nasal coda)
+- ʈɾɤ̀ɲ (content, uncommon; monosyllabic with complex onset and palatal nasal coda)
+- ħɔ̀ɾɔ̀ (content, common; disyllabic)
+- ħħɔ̀ɾɔ̀ (content, uncommon; intensive form of the disyllabic root ħɔ̀ɾɔ̀, with geminated root-initial ħ)
+- ħħɛ̀l (content, uncommon; intensive form of the monosyllabic root ħɛ̀l)
+- kùlɔ́ (content, common; disyllabic)
+- kkùlɔ́ (content, uncommon; diminutive form of the disyllabic root kùlɔ́, with geminated root-initial consonant)
+- qɔ́sɤ̀ (content, common; disyllabic)
+- xɔ́lɔ̀ (content, common; disyllabic)
+- ɲɔ̀ɾɔ́ (content, common; disyllabic)
+- jɛ̀wɛ́ (content, uncommon; disyllabic with glide onset)
+- wɛ́ɲɛ̀ (content, common; disyllabic)
+- sø̀ʔ (content, uncommon; monosyllabic with glottal coda)
+- ɾýɲ (content, rare; monosyllabic with nasal coda)
+- ʈœ́ɾœ̀ (content, uncommon; disyllabic, front rounded harmonic set)
+- mɔʔɔ̀lɔ́ (content, uncommon; trisyllabic with medial glottal stop, back harmonic set)
+- kɤ̀lɔ̀mɔ́ (content, uncommon; trisyllabic, back harmonic set)
+- ʈɨ́ɾɨ̀kɔ́nɔ̀ (content, rare; tetrasyllabic, back harmonic set)

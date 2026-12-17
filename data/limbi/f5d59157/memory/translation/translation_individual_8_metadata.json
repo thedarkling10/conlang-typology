@@ -1,0 +1,810 @@
+{
+  "input_sentence": "I do not see three cats.",
+  "lexicon_available": true,
+  "sentence_index": 8,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 8,
+      "issues": [
+        {
+          "issue": "The gloss 'NEG 1SG PL-ACC-cat 1SG-see-PFV' uses abbreviation 'PFV' (perfective) but the new grammar rule (perfective aspect marking through lexical aspect interaction) states that perfective is marked through ZERO morphology (unmarked). The gloss should indicate this is zero-marked perfective derived from lexical aspect, not an overt perfective morpheme.",
+          "type": "glossing_error",
+          "correction": "Change gloss to 'NEG 1SG PL-ACC-cat 1SG-see' or explicitly indicate 'NEG 1SG PL-ACC-cat 1SG-see-∅.PFV' to show perfective is derived from zero marking + lexical aspect of visual perception verb.",
+          "priority": 2
+        },
+        {
+          "issue": "The sentence 'fɑ˥ ɑ̃˥ pɹu-ɑ-ɡæt˥ ɑ̃-θuk˥' has clause-initial negation particle fɑ˥ which triggers emphatic subject agreement (ɑ̃- on θuk˥). However, the grammar rule states this 'creates redundant marking that explicitly foregrounds subject agency.' The gloss should clarify that this emphatic interpretation is pragmatically triggered by the negation.",
+          "type": "glossing_error",
+          "correction": "Add pragmatic interpretation note to gloss: 'NEG 1SG PL-ACC-cat 1SG-see [emphatic context: I do NOT see cats]' to reflect that the subject agreement redundancy marks emphasis.",
+          "priority": 2
+        },
+        {
+          "issue": "The morpheme template for nominalizations states: '[Negation] [Specificity] [Derivational] [Number] [Gender/Case] [Stem] [Nominalizer Suffix]'. However, the grammar section on nominalization (entry 2) shows the nominalizer suffix -ɑ˥/-ɑ˩ optionally attaches AFTER the nasal vowel marking of the stem. This creates potential ambiguity: does the template position refer to suffixes on the nominalized form or the base verb? The relationship between nasal vowel marking (obligatory) and nominalizer suffix (optional) should be explicitly clarified in the template.",
+          "type": "consistency_error",
+          "correction": "Clarify that the morpheme template for nominalizations shows final suffix position, and that obligatory nasal vowel marking of the stem vowel precedes any nominalizer suffix. Example: θɑŋk (verb) → θɑ̃ŋk (obligatory nasal vowel) → θɑ̃ŋk-ɑ˥ (optional suffix). The template should note that nasal vowel is obligatory structural marking, not a morpheme in the left-to-right template.",
+          "priority": 2
+        },
+        {
+          "issue": "The new grammar rule on 'Perfective aspect marking through lexical aspect interaction' states that aspect interpretation derives from 'the interaction between explicit morphological marking and lexical verb semantics.' However, it also states 'When a transitive verb carries no aspect prefix and no -nt˥ past tense marker, the aspect interpretation derives from the inherent lexical aspect class of the verb itself, independent of tense marking.' This creates a logical issue: the first statement says aspect depends on INTERACTION between morphology and semantics, while the second says it depends on semantics INDEPENDENT of tense. These should be reconciled to clarify whether tense marking affects aspect interpretation or not.",
+          "type": "consistency_error",
+          "correction": "Clarify that: (1) Aspect derives from lexical verb semantics when NO explicit aspect morpheme is present AND NO -nt˥ past tense marker is present. (2) When -nt˥ is present, it marks TENSE (past), not aspect. (3) Aspect interpretation is therefore independent of tense in this morphological configuration. Revise to: 'When no explicit aspect prefix is present and no -nt˥ past tense marker appears, aspect interpretation derives solely from the inherent lexical aspect class of the verb, independent of tense marking.'",
+          "priority": 2
+        },
+        {
+          "issue": "The new word 'wan˥' (one; cardinal numeral) includes extensive documentation about its distinction from quantifier 'tæ' and from the locative prefix 'tæ-'. However, the lexicon entry for 'tæ' (entry 58) is documented as 'quantifier' with no cross-reference to 'wan˥'. This creates inconsistency: if 'tæ' and 'wan˥' are both cardinal/quantifier numerals, their relationship and complementary distribution should be explicitly clarified. The documentation suggests both mark 'one' but serve different functions—this needs clearer explanation in both entries.",
+          "type": "consistency_error",
+          "correction": "Add cross-reference between 'wan˥' and 'tæ' entries. Clarify in both entries: (1) 'wan˥' is used in compound numerals (du˥ wan˥ for three) and when specific cardinality is marked; (2) 'tæ' is used as indefinite quantifier for 'a single one' in indefinite quantification within noun phrases. Add example: 'tæ pis' (a single person; indefinite) vs. 'wan˥ pis' (one person; cardinal). Currently unclear why language needs both forms.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule 'Accusative case marking interaction with plural prefix' states the morpheme order is 'pɹu-ɑ-[noun]' (plural-accusative-root). However, the morpheme template in the grammar section lists: '[Number] [Case] [Stem]'. The rule confirms this, but should explicitly note that this represents the ONLY permitted order and that *ɑ-pɹu-[noun] is NOT grammatical. The rule is clear but could be strengthened by stating what orderings are NOT permitted.",
+          "type": "consistency_error",
+          "correction": "Add explicit statement to the rule: 'The morpheme order MUST be [plural/dual-accusative-root]. Reverse ordering (accusative-plural) is ungrammatical and does not occur in this language.' This strengthens the prescription.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule on 'Compound numeral construction for cardinality 3-10' states that numerals 3-10 are constructed through 'left-to-right addition compounds' and gives examples like 'five' = du˥ du˥ wan˥ (two+two+one). However, the phonological system specifies that word-initial consonant clusters follow strict constraints, and the word-final coda system restricts final consonants. The compound numerals in this rule are described as 'separate phonological words,' which raises a question: how do these multiple words interact phonologically? Can they form phonological phrases with tone spreading or stress assignment? This phonological integration is not addressed.",
+          "type": "consistency_error",
+          "correction": "Clarify the phonological status of numeral compounds: (1) Are they separate orthographic words but phonologically integrated as single prosodic units? (2) If separate words, do tone marking and stress apply independently to each component? (3) Can intermediate words in compounds undergo phonological reduction or elision? Examples needed: how does 'du˥ du˥ wan˥' (five) differ phonologically from three separate words 'du˥' + 'du˥' + 'wan˥' in isolation?",
+          "priority": 2
+        },
+        {
+          "issue": "The new word 'θuk˥' (see; perceive visually) is documented as 'transitive verb' with the note that 'subject agreement obligatory with nominal subjects; conditionally obligatory with pronominal subjects only in emphatic contexts.' However, the new grammar rule on 'Subject agreement marking with pronominal subjects in emphatic negation contexts' states this pattern applies to 'transitive verbs' generally, not just to θuk˥. The rule should specify whether this pattern applies to ALL transitive verbs or only to certain ones (like visual perception verbs). The documentation makes it sound like a general transitive pattern, but the verb entry suggests it may be specific to visual perception semantics.",
+          "type": "consistency_error",
+          "correction": "Clarify scope of subject agreement conditionally rule: Does it apply to (a) all transitive verbs, (b) only visual perception verbs like θuk˥, or (c) all transitive verbs but with particular pragmatic prominence in visual perception contexts? The grammar rule currently presents it as a general transitive pattern, but the verb entry seems to suggest semantic specificity. Add clarification to both the grammar rule and verb entry explaining the generality/specificity of this pattern.",
+          "priority": 2
+        },
+        {
+          "issue": "The sentence provided is 'fɑ˥ ɑ̃˥ pɹu-ɑ-ɡæt˥ ɑ̃-θuk˥' (I do not see cats). The morpheme 'pɹu-ɑ-ɡæt˥' correctly shows plural-accusative-cat order per the new rule. However, the documentation for 'θuk˥' states: 'object agreement suppressed when object is overt nominal with plural/case marking.' The sentence shows the object 'pɹu-ɑ-ɡæt˥' is overt and marked for both plural and accusative. The verb 'ɑ̃-θuk˥' shows only subject agreement (ɑ̃-) with no object agreement infix. This is consistent with the stated rule. However, the verb entry for θuk˥ states this is a 'visual perception verb' and that aspect is 'default perfective due to lexical aspect of punctual visual perception events.' The sentence glossing does mark perfective (θuk˥ glossed as 'see-PFV'), which is correct. This appears internally consistent, but could be verified more explicitly.",
+          "type": "consistency_error",
+          "correction": "No correction needed for sentence grammar, but add clarification to θuk˥ entry: explicitly state 'Object agreement suppression example: ɑ̃-θuk˥ with overt object pɹu-ɑ-ɡæt˥ shows no object agreement infix (zero morphology in object position)' to show how this verb demonstrates the documented rule. This would strengthen the lexical documentation.",
+          "priority": 3
+        },
+        {
+          "issue": "The new grammar rule on perfective aspect states: 'When a transitive verb carries no aspect prefix and no -nt˥ past tense marker, the aspect interpretation derives from the inherent lexical aspect class of the verb itself.' This rule correctly identifies that θuk˥ in 'ɑ̃-θuk˥' has no -nt˥ (past marker) and no aspect prefix, so aspect should be determined by lexical verb class. However, the rule states this applies to 'transitive verbs' but θuk˥ is described as transitive with obligatory case marking on objects. The rule should specify: does lexical aspect determination apply ONLY to transitive verbs, or to all verbs (both transitive and intransitive)? The rule as stated seems to restrict it to transitives.",
+          "type": "consistency_error",
+          "correction": "Clarify whether lexical aspect determination applies to: (a) all verbs (transitive and intransitive), or (b) only transitive verbs. If transitive only, explain why intransitive verbs follow different rules. If all verbs, revise rule statement to remove 'transitive' specification or clarify it applies to all verbs when morphological conditions (no aspect prefix, no -nt˥) are met. Current statement says 'When a transitive verb carries...' which could suggest transitivity is a prerequisite.",
+          "priority": 2
+        },
+        {
+          "issue": "The documented example sentence translation is: 'I do not see cats' for 'fɑ˥ ɑ̃˥ pɹu-ɑ-ɡæt˥ ɑ̃-θuk˥'. However, the negation particle 'fɑ˥' creates emphatic context (per the new grammar rule), and subject agreement 'ɑ̃-' is obligatory in emphatic contexts. The translation 'I do not see cats' does not explicitly capture the EMPHATIC nature of this utterance. In contrast, a neutral negation might be 'ɑ̃˥ pɹu-ɑ-ɡæt˥ fɑ˥ θuk˥' (without subject agreement), which would mean 'I see cats? No' or similar. The translation should perhaps be 'I do NOT see cats' (with emphasis on negation) or should include a note that this is emphatic/focused negation.",
+          "type": "semantic_error",
+          "correction": "Revise translation to: 'I do NOT see cats [emphatic negation]' or add pragmatic note explaining that clause-initial negation with subject agreement creates emphatic/contrastive interpretation, as opposed to neutral object-negation 'I see no cats' (without subject agreement marking). The morphological structure carries emphatic pragmatic force that should be reflected in translation.",
+          "priority": 1
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Incomplete translation structure: The input sentence should translate 'I do not see three cats' but the translation provided only glosses 'NEG 1SG PL-cat 1SG-see' without explicitly capturing 'three' or addressing how to express a specific numeral in the language.",
+              "type": "semantic_error",
+              "correction": "The grammar rule justification acknowledges this limitation and opts to express 'cats' (plural) rather than 'three cats' (specific cardinal). However, this represents a significant semantic reduction. The translation should either: (1) explain how to express cardinals beyond 'two' in the language, or (2) explicitly acknowledge that expressing 'three' requires either inventing a new numeral (which the analysis avoids) or accepting semantic loss.",
+              "priority": 1
+            },
+            {
+              "issue": "Object agreement suppression rule application may be incorrectly justified: The analysis states that object agreement is suppressed when the object is an overt nominal (ɡæt). However, the sentence contains 'pɹu-ɡæt' (PL-cat), which is a nominal form with plural marking. The absence of object agreement infix in 'ɑ̃-θuk˥' (1SG-see) appears correct, but the justification should explicitly clarify that pɹu-ɡæt counts as an overt nominal for purposes of agreement suppression.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the grammatical justification that plural-marked nominals (pɹu-ɡæt) are considered 'overt nominals' for the purpose of agreement suppression rules. The current explanation is not incorrect, but could be more explicit about why the plural marker does not change the agreement suppression pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "Negation scope and word order: The translation 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' follows [NEG] [Subject] [Object] [Verb] word order. However, the analysis claims this follows the SOV clause structure specified in the grammar. The negation particle appearing clause-initially creates a [NEG-SOV] pattern rather than standard SOV. This is grammatically correct per the grammar rules (clause-initial negation particles), but the structural analysis could be clearer.",
+              "type": "grammatical_violation",
+              "correction": "The word order is correct per grammar rules for clause-initial negation particles. However, the grammatical justification should more explicitly reference the grammar section stating that 'clause-level particles (future mo˩, negation fɑ˥...) appear clause-initially, preceding the subject' and that this creates [Clause Particles] [SOV] structure rather than disrupting SOV ordering.",
+              "priority": 2
+            },
+            {
+              "issue": "Invented word 'ɡæt˥' (cat) is phonologically well-formed but adds to lexicon without etymological justification or cross-reference to existing fauna vocabulary in the language.",
+              "type": "lexical_error",
+              "correction": "While the form ɡæt˥ is phonologically consistent with the language's constraints (CVC syllable structure with stops, oral vowel, and obligatory tone marking), the translation should acknowledge that this is a new lexical item. Consider whether any existing fauna vocabulary (ɡæs˥ 'fish', entry 94) provides morphological patterns for creating animal terms, or whether ɡæt˥ should be treated as a simple root noun without further justification.",
+              "priority": 3
+            },
+            {
+              "issue": "Invented word 'θuk˥' (see; perceive visually) uses phonologically valid structure but duplicates semantic territory already covered by existing verb 'kɑn˩' (eye; vision; sight), which is marked as an animate noun rather than a verb. The language appears to have visual-related vocabulary (kɑn 'eye'), but the translation invents a new visual perception verb rather than using derivational morphology to create a verb from kɑn.",
+              "type": "lexical_error",
+              "correction": "Consider whether 'θuk˥' should be invented as a new visual perception verb, or whether an existing or derivable verb form would be more appropriate. The language has 'kɑn˩' (eye/vision/sight) which could potentially serve as a base for verbal derivation. If a new verb must be created, justify why existing derivational patterns (causative kæ-, etc.) could not create the needed meaning from existing vocabulary.",
+              "priority": 2
+            },
+            {
+              "issue": "Tone marking on invented nouns: 'ɡæt˥' and 'θuk˥' both carry high tone (˥). The analysis states that tone is 'obligatory on the final syllable of each word' and distinguishes minimal pairs. However, the choice of high tone for these new words appears arbitrary. The analysis should justify why high tone was selected for these particular entries (e.g., semantic field conventions, frequency-based tone marking patterns, etc.).",
+              "type": "consistency_error",
+              "correction": "The analysis should explicitly justify the tonal assignments for invented words ɡæt˥ and θuk˥. If tone selection follows morphosemantic patterns (e.g., animate nouns favoring one tone, verbs another), this should be stated. If tone is arbitrary for new lexical items, this should also be explicitly acknowledged.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marking: The translation marks subject agreement on the verb as 'ɑ̃-' (1SG), which is correct. However, the grammar states that 'when the subject is a pronominal in non-emphatic/neutral discourse contexts, subject agreement marking on the verb is typically omitted.' The sentence 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' includes both a pronominal subject 'ɑ̃˥' (I) and subject agreement on the verb 'ɑ̃-θuk˥'. The analysis should clarify whether this represents a neutral or emphatic context.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether the inclusion of subject agreement 'ɑ̃-' on the verb represents neutral, emphatic, or focused discourse context. Per grammar: subject agreement is 'typically omitted' in non-emphatic contexts with pronominal subjects but becomes 'obligatory in emphatic or focused contexts.' If this is neutral context, the subject agreement should potentially be omitted: 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ θuk˥' (without ɑ̃- marking). The analysis should explicitly justify retention of subject agreement.",
+              "priority": 1
+            },
+            {
+              "issue": "Glossing accuracy: The gloss 'NEG 1SG PL-cat 1SG-see' does not fully represent the morphological structure. Specifically, 'PL-cat' should be glossed as 'PL-cat' or 'PL.INAN-cat' (noting inanimate gender), and '1SG-see' glosses the subject agreement marker 'ɑ̃-' but does not separately indicate the verb stem 'θuk'. The glossing is functional but could be more precise in separating derivational from inflectional morphology.",
+              "type": "glossing_error",
+              "correction": "Provide more granular morpheme-by-morpheme glossing: 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' should gloss as 'NEG.PRT 1SG.NOM PL.INAN-cat 1SG-see.3SG.INAN.OBJ' or similar, clearly separating: negation particle, pronominal, plural prefix + noun, subject agreement + object agreement (if present, or note suppression) + verb. Current gloss conflates some elements.",
+              "priority": 2
+            },
+            {
+              "issue": "Object agreement infix notation: The analysis justifies suppression of object agreement when the object is overt (pɹu-ɡæt). However, the glossing and morphological breakdown do not explicitly show the zero morpheme in the object agreement position. The form 'ɑ̃-θuk˥' should be glossed to make clear that the object agreement position is empty (zero), following the pattern established in the grammar (e.g., 'ɑ̃-∅-θuk˥' or similar notation).",
+              "type": "glossing_error",
+              "correction": "Use explicit zero morpheme notation in the glossing to indicate where object agreement would appear but is suppressed: 'ɑ̃-∅-θuk˥' (1SG-OBJ.AGR:suppressed-see) or similar notation. This makes the object agreement suppression transparent and aligns with the grammar rule documentation.",
+              "priority": 3
+            },
+            {
+              "issue": "Plural marking interaction with negation: The translation uses 'pɹu-ɡæt˥' (plural cats) with negation 'fɑ˥'. The grammar states that 'fɑ-pis˥ fɑ˥ ɑ̃-θɑŋk˥' (no-person NEG 1SG-kick) creates emphatic negation, but it's unclear whether negation with plural objects follows the same pattern or creates a distinct meaning (e.g., 'I do not see [any] cats' vs. 'I do not see [all] cats'). The analysis should clarify the semantic scope of negation with plural objects.",
+              "type": "semantic_error",
+              "correction": "Clarify the semantic interaction between negation particle 'fɑ˥' and plural object 'pɹu-ɡæt˥'. In many languages, negation with plural objects can be ambiguous between universal quantification ('I do not see any of the cats') and existential quantification ('I see none of the cats'). The analysis should specify which reading applies in this construction, or note that both readings are possible.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule justification: The analysis provides two distinct 'new_grammar_rules' entries, but both concern aspects of the same sentence construction (negation with plural objects and transitive verbs). The rules could be consolidated or the distinction between them could be clarified. Rule 1 addresses negation scope and object agreement suppression; Rule 2 addresses plural marking and cardinal numerals. These are related but distinct issues.",
+              "type": "consistency_error",
+              "correction": "Consider reorganizing the grammar rules to either: (1) combine them into a single rule addressing 'Negation with plural objects and transitive verb agreement,' or (2) more clearly distinguish the two rules by explicitly stating what aspect of grammar each addresses. Currently, the separation is based on pragmatic justification (accounting for missing numerals vs. documenting negation patterns) rather than grammatical function.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3753,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The negation particle fɑ˥ appears clause-initially, but the gloss shows 'NEG.PRT' preceding a nominative pronoun 'ɑ̃˥' marked as '1SG.NOM'. According to the grammar, clause-initial particles should precede subjects, making the word order correct (fɑ˥ ɑ̃˥ pɹu-ɡæt˥ θuk˥). However, the grammatical justification claims this represents 'emphatic negation' with 'subject agreement obligatory in emphatic/focused contexts', yet the verb θuk˥ shows NO overt subject agreement marker (no ɑ̃- prefix). The gloss lists '1SG-∅.OBJ-see' but the ∅ notation is non-standard and confusing—it should clarify whether object agreement is suppressed or absent.",
+              "type": "glossing_error",
+              "correction": "The gloss should read 'θuk˥' as either '3SG.INAN-see' or simply 'see' with explicit notation explaining why subject agreement is absent despite claimed emphatic context. If emphatic context requires obligatory subject agreement, the verb should carry ɑ̃-θuk˥ (1SG-see). Currently the morphology contradicts the grammatical rule statement.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'ɡæt˥' is introduced as a new lexical item meaning 'cat', but the language specification contains no existing entries for animals or fauna-related nouns except ɡæs˥ (fish). The phonological form ɡæt˥ follows CVC structure with velar stop and oral vowel (consistent with constraints), but the semantic domain (domestic animals) lacks established patterns in the existing lexicon. The invention is phonologically sound but semantically unmotivated by existing word families.",
+              "type": "lexical_error",
+              "correction": "Justify the creation of ɡæt˥ by either: (1) demonstrating its derivational relationship to existing morphemes if any exist for animal categories, or (2) acknowledging it as a simple root noun in an underdeveloped semantic domain. The current justification focuses only on phonological structure, not semantic appropriateness within the language system.",
+              "priority": 2
+            },
+            {
+              "issue": "The plural marker pɹu- is applied to ɡæt˥ to create pɹu-ɡæt˥, but the gloss lists 'PL.INAN-cat'. The specification states that gender is marked through vowel quality or dedicated gender prefixes on modifiers. The entry for ɡæt˥ claims it is an 'inanimate animal noun' that 'allows full case marking and number inflection following standard plural morphology', yet no gender prefix marker (o- for inanimate) appears on the noun itself. According to the grammar, gender markers appear on determiners, adjectives, and verbs—not necessarily on the noun. However, the gloss 'PL.INAN-cat' suggests gender marking on the noun, which contradicts the stated morphological system where pɹu- marks only number, not gender.",
+              "type": "glossing_error",
+              "correction": "The gloss should read 'pɹu-ɡæt˥' as either 'PL-cat' (number only) or, if gender-marked agreement is intended elsewhere, explicitly note that gender agreement appears on modifying elements (determiners, adjectives, verbs), not on the noun itself. The current gloss conflates number and gender marking in a way inconsistent with the stated morphological system.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb θuk˥ ('see; perceive visually') is claimed to be transitive with 'object agreement obligatory in emphatic/focused contexts' and 'object agreement suppressed with overt nominal objects'. The sentence has an overt nominal object (pɹu-ɡæt˥ 'cats'), so object agreement should be suppressed. However, the gloss notation '1SG-∅.OBJ-see' uses a non-standard ∅ symbol and claims subject agreement is marked (1SG-) while also showing object position empty. The grammar states object agreement is marked through infixes (post-aspect, pre-stem position), yet no infix appears in θuk˥. The gloss should clarify the morphological structure more precisely.",
+              "type": "glossing_error",
+              "correction": "Rewrite the verb gloss as either: (1) 'ɑ̃-θuk˥' with gloss '1SG-see' if subject agreement is intended, or (2) 'θuk˥' with gloss 'see' (unmarked for subject agreement in neutral context). Remove the ∅.OBJ notation and simply note in the grammatical rule that object agreement is suppressed because the object is an overt nominal (pɹu-ɡæt˥). The current notation is morphologically non-standard.",
+              "priority": 1
+            },
+            {
+              "issue": "The first grammatical rule states 'subject agreement marker ɑ̃- on θuk˥ marks emphatic/focused subject', yet ɑ̃- does not actually appear in the transcribed sentence. The sentence reads 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ θuk˥', where ɑ̃˥ is a pronoun (1SG nominative) and θuk˥ is the bare verb stem. If emphatic context requires obligatory subject agreement, the morphology should reflect this: 'ɑ̃-θuk˥' (with ɑ̃- prefix). The rule description refers to subject agreement that is not present in the actual transcription.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) add the subject agreement marker to create 'ɑ̃-θuk˥', or (2) revise the grammatical rule to explain why subject agreement is absent despite the claimed emphatic context. The current mismatch between the rule description (which claims subject agreement is 'obligatory in emphatic contexts') and the actual morphology (which shows no subject agreement) is a core grammatical inconsistency.",
+              "priority": 1
+            },
+            {
+              "issue": "The second grammatical rule about plural marking without explicit cardinal numerals is well-reasoned, acknowledging that the language lacks a morpheme for 'three' and using the plural prefix pɹu- (which marks 'multiple' without specific cardinality) is pragmatically appropriate. However, the original semantic goal ('I do not see three cats') is now expressed as 'I do not see cats' (plural indefinite). While pragmatically defensible under lexical limitations, this represents a semantic reduction: specific cardinal information is lost. The rule justification adequately addresses this trade-off, but the translation still fails to preserve the specific cardinality (three) requested in the original.",
+              "type": "semantic_error",
+              "correction": "Acknowledge in the translation notes that the specific cardinality 'three' cannot be precisely expressed due to lexical gaps in the language. The translation successfully expresses the core negated action (not seeing the plural cats) but loses the specific numerical quantity. This is a legitimate pragmatic compromise given lexical constraints, but should be explicitly noted in the final translation notes rather than presenting it as equivalent to the original.",
+              "priority": 2
+            },
+            {
+              "issue": "The word order is stated as [NEG.PRT] [Subject.NOM] [Object.NOM] [Verb], which matches 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ θuk˥' and aligns with the grammar's statement that 'clause-level particles (future mo˩, negation fɑ˥, evidentials) appear clause-initially, preceding the subject' and 'SOV word order'. However, the grammatical rule description claims 'The sentence structure follows [NEG.PRT] [Subject.NOM] [Object.NOM] [Verb] word order, where clause-level particles precede SOV clause structure.' This phrasing is awkward but technically accurate: the negation particle precedes an SOV clause. The notation is correct but could be clearer.",
+              "type": "consistency_error",
+              "correction": "Rewrite the word order description to be more precise: 'The sentence structure follows clause-initial negation particle fɑ˥, followed by SOV clause structure: [NEG.PRT] [[S] [O] [V]]. This clarifies that the particle precedes the entire SOV clause rather than appearing within it.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words section defines θuk˥ as 'transitive verb; high tone marking; subject agreement obligatory in emphatic/focused contexts; object agreement suppressed with overt nominal objects; derived from visual perception semantic field distinct from kɑn˩ 'eye'.' However, the verb stem θuk˥ is not marked as 'derived'—it appears to be a simple root verb. The comparison to kɑn˩ 'eye' (noun) is etymologically suggestive but not explained. The claim that θuk˥ is 'derived from visual perception semantic field' is vague: does this mean it has a morphological derivation, or is it semantically related to visual perception vocabulary? The description conflates etymology with morphological derivation.",
+              "type": "lexical_error",
+              "correction": "Clarify whether θuk˥ is: (1) a simple root verb with visual semantics, or (2) a derived verb with morphological structure that should be analyzed. If derived, provide the morphological breakdown. If a simple root, remove the phrase 'derived from visual perception semantic field' and replace with 'belongs to visual perception semantic domain' or 'semantic field'. The current phrasing suggests derivation without supporting morphological evidence.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss lists 'PL.INAN-cat' but the grammar section on gender states that gender is marked through vowel quality in the stem OR through dedicated gender prefixes on MODIFIERS (determiners, adjectives, verbs), not on the noun itself. The noun pɹu-ɡæt˥ should carry only number marking (pɹu-), not gender marking. Gender agreement appears on adjectives and other modifiers. The gloss incorrectly suggests the noun carries inanimate gender marking.",
+              "type": "glossing_error",
+              "correction": "Change the gloss of 'pɹu-ɡæt˥' from 'PL.INAN-cat' to 'PL-cat'. Gender marking (if applicable) should appear on modifying adjectives and verbs, not on the noun. If the sentence intended gender-marked agreement, it would appear on a prenominal adjective (e.g., 'pɹu-ɡæt˥ o-pɹæ˥' with o- marking inanimate agreement on the adjective).",
+              "priority": 1
+            },
+            {
+              "issue": "According to the grammar, relative clause verbs obligatorily carry '-nt˥' (definite relative clause marker) and case marking to indicate the gap position. The simple verb 'θuk˥' in the sentence does not carry '-nt˥' and does not appear in a relative clause position (it is the matrix verb). The sentence structure is correctly SOV with negation preceding the subject, so there is no issue with the actual translation. However, the grammatical rule description should distinguish matrix clauses from relative clauses to avoid confusion about when '-nt˥' obligatorily appears.",
+              "type": "consistency_error",
+              "correction": "Ensure the grammatical rule notes explicitly state that '-nt˥' appears only on RELATIVE/EMBEDDED clause verbs, not on matrix clause verbs. The current sentence structure is correct (matrix clause with simple verb stem), but clarification would prevent misinterpretation.",
+              "priority": 3
+            },
+            {
+              "issue": "The negation particle fɑ˥ (high tone) is claimed to be mutually exclusive with evidential particles at the clause level, yet negation prefix fɑ- on nominals can co-occur with evidential particles on verbs. The sentence uses negation particle fɑ˥ on a nominal object (pɹu-ɡæt˥, which does not carry a negation prefix in the transcription, but could co-occur with one). The current sentence has only the negation particle, not both particle and prefix, so there is no violation. However, the distinction between clause-level mutual exclusivity (particle vs. evidential) and word-level co-occurrence (prefix + particle/evidential) should be clarified in the morphological structure.",
+              "type": "consistency_error",
+              "correction": "Explicitly state in the morphological notes that negation particle (fɑ˥, clause-level) is mutually exclusive with evidential particles (tʃe˥, fɑ˩, also clause-level), but negation prefix (fɑ-, word-level on nominals) can co-occur with either negation particle or evidential particles. The current grammar adequately addresses this, but cross-referencing the two levels of negation marking would improve clarity.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 4165,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The negation particle fɑ˥ is marked as NEG.PRT in the gloss, but according to the grammar, negation particles can appear clause-initially or immediately before the verb. The gloss position suggests clause-initial position, which is correct, but the morphological status should clarify whether this is a particle or prefix.",
+              "type": "glossing_error",
+              "correction": "The gloss is acceptable as written since fɑ˥ is indeed a negation particle appearing clause-initially. However, the documentation could be clearer about distinguishing this from the negation prefix fɑ- on nominals.",
+              "priority": 3
+            },
+            {
+              "issue": "The proposed rule states that object agreement is 'suppressed with overt nominal objects,' but the sentence has ɑ̃˥ (1SG.NOM subject), pɹu-ɡæt˥ (plural object), and ɑ̃-θuk˥ (1SG subject agreement + verb). According to the grammar, when an overt nominal object is present, object agreement infixes should be absent. The form ɑ̃-θuk˥ correctly shows no object agreement infix, which is consistent with the rule.",
+              "type": "grammatical_violation",
+              "correction": "No correction needed; the grammar rule is correctly applied. The verb form ɑ̃-θuk˥ correctly lacks an object agreement infix because pɹu-ɡæt˥ is an overt nominal object.",
+              "priority": 3
+            },
+            {
+              "issue": "The word ɡæt˥ (cat) is marked as a new word in the translation. According to the lexicon provided, the entry for 'fish' is ɡæs˥, not ɡæt˥. While the phonological form ɡæt˥ follows the CVC pattern with velar stop and oral vowel, it was not attested in the provided lexicon. The creation of this new animal noun is justified morphologically but represents a lexical gap.",
+              "type": "lexical_error",
+              "correction": "Either use an existing animal noun from the lexicon if one exists (the lexicon includes ɡæs˥ 'fish'), or document ɡæt˥ as a new derived animal noun. If creating new fauna vocabulary, ensure the documentation explains the derivational pattern or justifies the form as a novel lexical addition.",
+              "priority": 2
+            },
+            {
+              "issue": "The word θuk˥ (see/perceive visually) is marked as a new word. The lexicon includes kɑn˩ (eye; vision; sight), but no verb meaning 'see' or 'perceive visually' is provided. The proposed θuk˥ follows phonotactic rules (θ-fricative initial, CVC structure, high tone), but its creation as a novel verb should be more explicitly justified in the new_words documentation.",
+              "type": "lexical_error",
+              "correction": "Document θuk˥ as a new transitive verb with explicit justification for its phonological form and grammatical category. Clarify whether this is a derived form or a novel lexical root. Consider whether a related form exists in the lexicon (e.g., from the kɑn 'eye' root).",
+              "priority": 2
+            },
+            {
+              "issue": "The first grammar rule attempts to explain emphatic negation with plural objects and subject agreement. The rule states: 'the subject agreement marker ɑ̃- on the verb marks emphatic/focused subject foregrounding.' However, according to the grammar documentation (entries 24-26 on subject agreement), subject agreement is obligatory when the subject is a nominal. In the sentence provided, ɑ̃˥ is a pronominal subject (1SG pronoun), not a nominal. The rule's explanation conflates two different contexts: (1) subject agreement with nominal subjects (obligatory), and (2) subject agreement with pronominal subjects in emphatic contexts (optional becoming obligatory).",
+              "type": "grammatical_violation",
+              "correction": "Revise the grammar rule to clarify that subject agreement marking on the verb is obligatory when the subject is a nominal, but optional in neutral discourse contexts when the subject is pronominal. In the example sentence, the presence of subject agreement ɑ̃- on the verb with a pronominal subject ɑ̃˥ indicates an emphatic or focused context. The rule should explicitly distinguish between these two contexts.",
+              "priority": 1
+            },
+            {
+              "issue": "The second grammar rule about plural marking without explicit cardinal numerals states: 'When the original semantic intent requires specific cardinality (such as 'three') but no morpheme exists in the language for that numeral, the plural marker alone expresses plurality.' This rule is pragmatically appropriate, but the documentation suggests that the language has 'du˥' for 'two' (entry 5) and entries 7-9 suggest compound construction for numerals 3-10. The rule should acknowledge whether the language system actually lacks a morpheme for 'three' or whether compound construction (du˥ + 'one') is the standard method.",
+              "type": "consistency_error",
+              "correction": "Clarify whether numerals 3-10 are formed through productive compounding (du˥ + cardinal for 3; du˥ + du˥ for 4; etc.) as entries 7-9 suggest, or whether these morphemes are genuinely absent from the language. If compounds are productive, the rule should recommend using that construction rather than simply falling back to plural marking. The current rule suggests a limitation that may not actually exist in the language system.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥ follows SOV word order with clause-initial negation particle. The word order is: [Negation particle] [Subject NOM] [Object] [Subject agreement + Verb]. This is consistent with the documented clause structure (entries 10, 23 in grammar). However, the negation particle fɑ˥ should precede the subject according to the documented clause structure. The documented ordering is: [Clause-initial particles] [Subject]. The sentence correctly places the negation particle before the subject.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the word order is correct. The negation particle fɑ˥ correctly appears clause-initially, followed by the subject ɑ̃˥, then the object pɹu-ɡæt˥, then the verb with subject agreement ɑ̃-θuk˥.",
+              "priority": 3
+            },
+            {
+              "issue": "The plural prefix pɹu- attaches directly to ɡæt˥ without a space, forming pɹu-ɡæt˥. This follows the documented pattern for bound morphology. However, the lexicon documentation for pɹu- (entry 36) states it is a 'toneless bound prefix.' The form pɹu-ɡæt˥ inherits the tone marking from ɡæt˥ (high tone), creating pɹu-ɡæt˥. This is consistent with the grammar.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The toneless bound prefix pɹu- correctly attaches to the toned stem ɡæt˥, with the high tone inherited from the stem.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss includes '1SG-see' for ɑ̃-θuk˥, which correctly identifies the subject agreement prefix ɑ̃- (1SG) and the verb stem θuk˥. However, the verb should be marked for tense/aspect. According to the grammar, verbs without an overt aspect prefix receive a default perfective interpretation (zero perfective marking). The form ɑ̃-θuk˥ carries no visible aspect marker, so it should be interpreted as perfective. The gloss should ideally indicate this, though the perfective unmarked aspect is the default and may not require explicit glossing.",
+              "type": "glossing_error",
+              "correction": "Consider clarifying whether ɑ̃-θuk˥ should be glossed as '1SG-see.PFV' (perfective, unmarked) or simply '1SG-see' (with perfective understood as default). The current gloss '1SG-see' is acceptable if the perfective default is understood from context.",
+              "priority": 3
+            },
+            {
+              "issue": "The proposed rule in new_grammar_rules states: 'negation particle fɑ˥ with plural object creates emphatic negation scope: the negated clause denies the act of seeing the cats, semantically compatible with both universal scope ('I see none of the cats') and existential scope ('I do not see any cats').' This explanation is pragmatically reasonable, but it does not derive from the documented grammar rules for negation and negation scope. The grammar documentation (entries 10, negation section) does not specifically address how plural objects interact with negation scope. The rule appears to be an inferential extension rather than a documented grammatical pattern.",
+              "type": "consistency_error",
+              "correction": "Either ground this rule in documented negation scope patterns from the grammar, or explicitly mark it as a pragmatic inference based on negation and plurality interaction. The rule is pragmatically sensible but represents an extension of documented grammar rather than application of an existing rule.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 4400,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "New word θuk˥ phonotactics: The CVC structure with θ-u-k follows phonotactic rules, but the high tone on a monosyllabic verb is well-formed. However, the gloss describes it as a visual perception verb 'see; perceive visually' but no comparison is made to the existing verb kep˩ 'know; understand; recognize' which also takes objects. The semantic domain distinction is claimed but not clearly justified.",
+              "type": "semantic_error",
+              "correction": "Clarify the semantic distinction between θuk˥ (visual perception) and kep˩ (knowing/understanding). The gloss mentions they are 'distinct from kep˩' but should provide more explicit semantic differentiation or usage context.",
+              "priority": 2
+            },
+            {
+              "issue": "New word ɡæt˥ phonotactics: The CVC structure ɡæt˥ (cat) follows phonotactic rules correctly with velar stop k and oral vowel æ, and high tone marking is appropriate. However, the gloss states it 'allows full case marking and number inflection following standard plural morphology' but doesn't explicitly show examples of these inflections (e.g., pɹu-ɡæt˥, ɑ-ɡæt˥, vɑ-ɡæt˥, tæ-ɡæt˥, etc.).",
+              "type": "glossing_error",
+              "correction": "Add explicit examples of ɡæt˥ with case and number inflections in the lexical entry to demonstrate that these paradigms are correctly formed.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marking rule (new grammar rule 1): The rule states that emphatic negation context (triggered by clause-initial fɑ˥) makes subject agreement marking 'obligatory' with pronominal subjects. However, the gloss in the example sentence shows ɑ̃˥ (1SG.NOM pronoun) with ɑ̃-θuk˥ (subject agreement marker ɑ̃- on verb). The rule correctly describes this pattern, but it creates a theoretical distinction between 'grammatically obligatory' (with nominals) and 'contextually/pragmatically obligatory' (with pronouns in emphatic contexts) that may not be sufficiently distinct in the grammar's formal machinery.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether emphatic negation creates a syntactic or pragmatic trigger for subject agreement, and whether this distinction is necessary. Consider whether the rule should be formalized as a syntactic constraint or remain pragmatic.",
+              "priority": 2
+            },
+            {
+              "issue": "Object agreement suppression (new grammar rule 1): The rule correctly states that object agreement is suppressed when the object is an overt nominal. However, the example shows pɹu-ɡæt˥ (PL-cat) as the object with no object agreement infix on the verb. The rule correctly identifies this pattern but should clarify whether the absence of an object agreement infix represents a true zero morpheme or simply the lack of morphological marking in this configuration.",
+              "type": "consistency_error",
+              "correction": "Explicitly state in the grammar rule whether suppressed object agreement is marked by a zero morpheme or is simply unmarked. Ensure consistent terminology throughout.",
+              "priority": 2
+            },
+            {
+              "issue": "Plural marking with compound numerals (new grammar rule 2): The rule describes construction of numerals 3-10 through addition compounds (du˥ + wan˩ for 'three', du˥ + du˥ for 'four', etc.). However, the lexicon does not include entries for wan˩ ('one') or any compound numerals (du˥-wan˩, etc.). These forms are referenced in the rule but not documented in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Add lexical entries for wan˩ ('one') and compound numerals (du˥-wan˩, du˥-du˥, etc.) to the lexicon, or remove the reference to 'addition compounds' if these forms are not intended to be productive in the actual lexicon.",
+              "priority": 1
+            },
+            {
+              "issue": "Plural marking rule and existing dual/plural system: Grammar rule 2 addresses plural marking with compound numerals but the existing grammar (entries 4-5, 36-39) already documents dual (du-) and plural (pɹu-) prefixes. The rule adds clarity about compound numerals but doesn't address whether the existing entries 7-9 (mentioned as 'entries 7-9' for numerals 3-10) are actually documented in the provided grammar section.",
+              "type": "consistency_error",
+              "correction": "Verify that entries 7-9 for compound numerals exist in the full grammar specification or clarify that the new rule introduces these as novel productive patterns. Cross-reference should be clear and consistent.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marking with emphatic negation: The new rule states that emphatic negation 'foregrounding the subject's agency' triggers obligatory subject agreement. However, the theoretical distinction between 'pragmatic foregrounding' and 'grammatical requirement' is not clearly formalized. In formal grammar theory, this distinction may require explicit encoding in the syntax.",
+              "type": "grammatical_violation",
+              "correction": "Formalize the distinction between (1) obligatory subject agreement triggered by nominal subjects (grammatical constraint), and (2) obligatory subject agreement in emphatic/focused contexts with pronominal subjects (pragmatic/discourse-driven). Consider whether a separate discourse-pragmatic component is needed to capture this distinction formally.",
+              "priority": 2
+            },
+            {
+              "issue": "Negation particle scope and emphasis: The example sentence glosses fɑ˥ as 'NEG.PRT' but the analysis in rule 1 describes this as creating an 'emphatic negation context'. The relationship between negation marking and emphasis is not fully explicit in the grammar documentation. The particle fɑ˥ is described in entry 10 as clause-level negation marker but entry 10 doesn't explicitly state whether the negation particle itself carries emphatic force or whether emphasis is contextually inferred.",
+              "type": "consistency_error",
+              "correction": "Clarify in the grammar whether negation particle fɑ˥ inherently carries emphatic force or whether emphasis is pragmatically inferred from clause structure. Update entry 10 (fɑ˥) to reflect this distinction if applicable.",
+              "priority": 2
+            },
+            {
+              "issue": "Gloss abbreviations: The gloss uses 'PL-cat' for pɹu-ɡæt˥, which correctly shows plural marking. However, the gloss for the entire sentence uses '1SG.NOM' for ɑ̃˥ but this pronoun appears in subject position in an SOV clause, so nominative marking is expected. The gloss is accurate but doesn't emphasize that this is the unmarked nominative case.",
+              "type": "glossing_error",
+              "correction": "Consider whether adding explicit 'NOM' marking to subject nominals would improve clarity, or whether current glossing convention (unmarked nominative) is sufficient. Ensure consistency across all glosses.",
+              "priority": 3
+            },
+            {
+              "issue": "Relative clause marker vs. past tense marker: The entry -nt˥ (entry 1 in lexicon) describes this morpheme as having dual functions: (1) past tense marker on matrix verbs, (2) definite relative clause marker on relative verbs. The example sentence shows ɑ̃-θuk˥ with no -nt˥ suffix, so this is correctly analyzed as a matrix verb in present/neutral tense without past marking. However, the gloss provided ('1SG-see.PFV') explicitly marks perfective aspect, suggesting the absence of -nt˥ creates perfective interpretation. This is consistent with grammar entry 54 (sa- habitual) and default perfective marking.",
+              "type": "consistency_error",
+              "correction": "Verify that the absence of -nt˥ on the matrix verb correctly indicates perfective aspect, not just present tense. The gloss marks 'PFV' (perfective) which may need clarification about whether this is a formal feature or pragmatic inference from tense/aspect interaction.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 4650,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss for 'pɹu-ɡæt˥' is marked as 'PL-cat' but the grammatical notes state that 'ɡæt˥' is an inanimate animal noun. The plural prefix 'pɹu-' should trigger inanimate gender agreement marking (o-) on modifying adjectives and verbs, but this is not reflected in the gloss or the grammar rule explanations for this specific construction.",
+              "type": "glossing_error",
+              "correction": "The gloss 'PL-cat' is correct as written, but the new grammar rule should explicitly clarify how inanimate gender agreement interacts with plural marking on the object in emphatic negation contexts. Consider adding: 'The plural-marked inanimate object pɹu-ɡæt˥ maintains inanimate gender agreement (o-) on any associated verbs or adjectives, though object agreement infixes are suppressed because the object is overt.'",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' is glossed with 'NEG.PRT 1SG.NOM PL-cat 1SG.SUBJ-see.PFV', but according to the grammar, 'ɑ̃˥' is a pronoun in nominative case (marked as inherently animate). The gloss correctly shows '1SG.NOM' but the grammar rule states that 'subject agreement marking becomes obligatory when the clause contains an emphatic/focused trigger (clause-initial negation particle fɑ˥...).' The gloss correctly shows 'ɑ̃-' on the verb, so this is consistent. However, the gloss label 'NEG.PRT' should clarify that 'fɑ˥' is specifically the negation particle (high tone), to distinguish it from the evidential 'fɑ˩'.",
+              "type": "glossing_error",
+              "correction": "Change 'NEG.PRT' to 'NEG' or 'NEG.PRTL' to maintain consistency with glossing abbreviations used elsewhere. Alternatively, ensure all particle glosses use consistent labeling (e.g., 'EVID.DIRECT' in entry 60 vs. 'NEG.PRT' here).",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for 'θuk˥' is marked 'see.PFV', indicating perfective aspect. According to the grammar rule 'Perfective aspect marking through tense/aspect interaction' (entry 1), 'The example sentence shows ɑ̃-θuk˥ (verb without -nt˥ and without sa-), correctly glossed as 'see.PFV' (perfective aspect).' This is consistent with the phonological form (high tone, no aspect prefix, no past tense suffix), so the gloss is accurate.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the gloss is consistent with the grammar rules. This is noted as a verification.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule on 'Subject agreement marking with pronominal subjects in emphatic negation contexts' states: 'subject agreement marking is pragmatically conditional: it becomes obligatory when the clause contains an emphatic/focused trigger (clause-initial negation particle fɑ˥...).' However, the lexicon entry for 'ɑ̃' (1SG pronoun) states: 'Subject agreement marker ɑ̃- on verbs (obligatory when subject is a nominal; optional in neutral discourse when pronominal subject is present, obligatory in emphatic/focused contexts).' These are consistent, but the phrasing in the new rule could more clearly distinguish between nominative pronouns and nominal subjects.",
+              "type": "consistency_error",
+              "correction": "Clarify the new rule to explicitly state: 'With nominal subjects (NPs), subject agreement is obligatory as a core grammatical requirement. With pronominal subjects, subject agreement is pragmatically conditional and becomes obligatory only in emphatic/focused contexts marked by triggers such as clause-initial negation particle fɑ˥.' This separates the two grammatical systems more clearly.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'ɡæt˥' (cat) has CVC structure with velar stop /ɡ/ and oral vowel /æ/, followed by high tone marking. This is phonologically consistent with fauna domain nouns (which carry high tone obligatorily per the phonology section 'Suprasegmentals: Tone is obligatory on the final syllable of all words'). However, the entry notes state 'obligatory high tone marking consistent with fauna domain nouns' as if high tone is a special feature of fauna domain nouns. According to the phonology, high tone is obligatory on all words' final syllables. The entry should clarify that 'high tone marking is obligatory for all lexical items; fauna domain nouns like ɡæt˥ follow this general phonological requirement, not a special fauna-specific rule.'",
+              "type": "lexical_error",
+              "correction": "Revise the new_words entry for 'ɡæt˥' to remove the misleading implication that high tone is specifically required for fauna domain nouns. State instead: 'CVC structure with velar stop /ɡ/ and oral vowel /æ/; high tone marking obligatory on final syllable per phonological system (applies to all lexical items, not fauna-specific).'",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'wan˩' (one) is documented as a 'root numeral in cardinality system' with 'low tone marking.' The lexicon entry for 'du˥' (quantifier/numeral two) shows high tone. The language phonology requires tone on the final syllable of all words. The choice of low tone for 'wan˩' vs. high tone for 'du˥' is not explained. According to the new grammar rule on 'Compound numeral construction', both 'wan˩' and 'du˥' are presented as root numerals, but their different tones are not motivated by the grammar or phonology. This creates an apparent inconsistency: why would root numerals have different tones?",
+              "type": "lexical_error",
+              "correction": "Either justify the tonal difference between 'wan˩' and 'du˥' (e.g., semantic distinction, historical reason), or verify whether this tonal distinction is intentional and documented. If no justification exists, consider revising to 'wan˥' (high tone) for consistency with phonological system conventions, unless low tone has specific morphological or semantic significance in the numeral system.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule 'Compound numeral construction for cardinality 3-10' states: 'Example: pɹu-ɡæt˥ du˥-wan˩ 'cats two-one' = 'three cats' (plural-marked noun + compound numeral).' According to the grammar rule, the structure should be [plural-marked noun + compound numeral modifier]. However, the morpheme ordering for nominals (from grammar section) is: [Negation] [Specificity] [Derivational] [Number] [Gender/Case] [Stem] [Nominalizer Suffix]. The number prefix 'pɹu-' should be attached to the noun. The example 'pɹu-ɡæt˥ du˥-wan˩' shows the plural prefix correctly on the noun, so the structure is accurate. However, the compound numeral 'du˥-wan˩' is described as a single morpheme in the gloss of the sentence, but in the new words section 'wan˩' is listed separately. This may create confusion about whether the compound numeral is a single phonological word or two separate words joined by a hyphen.",
+              "type": "glossing_error",
+              "correction": "Clarify whether 'du˥-wan˩' should be written as 'du˥ wan˩' (two separate words) or 'du˥-wan˩' (a single compound form). If it is a single compound, verify that it follows the phonotactic constraints for compound word structure. If it is two separate words, adjust the gloss notation accordingly (e.g., 'du˥ wan˩' without hyphen, or with space indicating two separate words).",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on 'Perfective aspect marking through tense/aspect interaction' introduces the concept that 'The absence of -nt˥ on a matrix verb should be interpreted as default tense (non-past) with default aspect determined by verb semantics.' However, the lexicon entry for '-nt˥' (entry 1) states: 'On matrix verbs: -nt˥ marks past tense.' This creates a potential ambiguity: does the absence of '-nt˥' mean present tense or non-past tense? The rule clarifies that visual perception verbs like 'θuk˥' 'inherently profile bounded/punctual events, which receive perfective interpretation when tense marking is absent.' This is consistent with the phonological/grammatical system but requires knowledge of verb semantics to disambiguate.",
+              "type": "consistency_error",
+              "correction": "In the new grammar rule, explicitly clarify the tense interpretation: 'The absence of -nt˥ on a matrix verb indicates non-past tense (present or future, depending on context); aspect is determined by verb semantics combined with aspect prefix marking (perfective zero, imperfective we-, habitual sa-, inceptive ç-). For perfective aspect verbs like θuk˥ without aspect prefixes, the default interpretation is present perfective or recent past perfective.' This aligns with the existing grammar entries.",
+              "priority": 2
+            },
+            {
+              "issue": "In the sentence 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥', the negation particle 'fɑ˥' appears clause-initially. According to the grammar (entry 10), 'Clause-initial ordering: [mo˩ future] [fɑ˥ negation OR fɑ˩ evidential OR tʃe˥ direct evidential] [subject].' The sentence structure follows this ordering: [fɑ˥] [ɑ̃˥ subject] [pɹu-ɡæt˥ object] [ɑ̃-θuk˥ verb]. This is correct and consistent with the grammar.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the sentence order is consistent with the grammar rules. This is verified.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule on 'Subject agreement marking with pronominal subjects in emphatic negation contexts' distinguishes between obligatory subject agreement 'with nominal subjects' and 'pragmatically conditional' agreement with pronominal subjects. However, the example sentence uses a pronominal subject 'ɑ̃˥' (I), and the rule states that subject agreement 'becomes obligatory when the clause contains an emphatic/focused trigger (clause-initial negation particle fɑ˥...).' The sentence demonstrates this correctly: 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' shows the negation particle trigger with obligatory subject agreement 'ɑ̃-' on the verb. This is consistent.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the rule and example are consistent. This is verified.",
+              "priority": 3
+            },
+            {
+              "issue": "The morpheme 'wan˩' (one) is a new word not previously documented in the lexicon. The lexicon entries for numerals and quantifiers include 'du˥' (two, entry 5), 'tæ' (one, single, entry 58), and 'tʃoŋ' (all, every, entry 61), but 'wan˩' (one) does not appear. The new grammar rule treats 'wan˩' as a 'root numeral in cardinality system', but this word may conflict with or duplicate the function of 'tæ' (one; single). According to the lexicon, 'tæ' appears 'in quantifier position within noun phrases' and can 'function as indefinite quantifier.' The distinction between 'tæ' (one; single) and 'wan˩' (one; root numeral) is not clarified. Are these two different words with different grammatical functions, or does 'wan˩' replace 'tæ' in certain contexts?",
+              "type": "lexical_error",
+              "correction": "Clarify the relationship between 'tæ' (one; quantifier, entry 58) and 'wan˩' (one; root numeral). If 'wan˩' is a distinct root numeral used specifically in compound numeral formation (du˥-wan˩ 'three', etc.), state this explicitly. If they are synonymous or have overlapping functions, explain the distinction in usage or grammatical context. Add a note to the lexicon entry for 'tæ' cross-referencing 'wan˩' if they serve related but distinct functions.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 8009,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "Gloss for 'ɑ̃˥' marked as '1SG.NOM' in the sentence gloss, but according to grammar, first person pronouns do not carry overt nominative case marking in the pronominal form itself. The nominative is unmarked across all pronouns. This is technically correct (unmarked = nominative) but the gloss notation is potentially confusing.",
+              "type": "glossing_error",
+              "correction": "Consider glossing as simply '1SG' rather than '1SG.NOM' to avoid suggesting overt nominative marking. The grammar states: 'The nominative case is unmarked on nouns and pronouns.' Alternatively, if including case, the notation should explicitly indicate unmarked status.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' glossed as 'NEG 1SG.NOM PL-cat 1SG.SUBJ-see.PFV' uses subject agreement marker 'ɑ̃-' on θuk˥. According to the new grammar rule (Subject agreement marking with pronominal subjects in emphatic negation contexts), subject agreement marking with pronominal subjects becomes obligatory in emphatic contexts marked by clause-initial negation particle fɑ˥. This is correctly applied in the sentence.",
+              "type": "consistency_error",
+              "correction": "The application is correct and consistent with the new grammar rule. No correction needed. The gloss accurately reflects the obligatory subject agreement triggered by emphatic negation.",
+              "priority": 3
+            },
+            {
+              "issue": "Lexical entry for 'θuk˥' (see; perceive visually) states the verb 'inherently profiles bounded/punctual events' with 'semantically distinct from kep˩ \"know/understand/recognize\" which requires epistemic interpretation rather than direct visual perception.' However, the distinction between 'know' and 'see' is not explicitly formalized in the grammar regarding aspect interpretation mechanisms. The claim that θuk˥ 'inherently profiles bounded/punctual events' depends on lexical semantics, not stated morphological rules.",
+              "type": "consistency_error",
+              "correction": "The perfective aspect interpretation of θuk˥ in the sentence is correctly derived from the verb's inherent lexical aspect (punctual visual perception events naturally receive perfective interpretation under default unmarked conditions). This is consistent with the grammar rule 'Perfective aspect marking through tense/aspect interaction' which states: 'verbs that profile punctual or bounded events (such as visual perception verbs like θuk˥ \"see\") receive perfective interpretation.' No correction needed.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word 'ɡæt˥' (cat) is claimed to be 'CVC structure with velar stop /ɡ/ and oral vowel /æ/'. The structure is actually CVC correctly (ɡ-æ-t). However, the description 'permits full case inflection: nominative unmarked (ɡæt˥), accusative ɑ-ɡæt˥, genitive vɑ-ɡæt˥, locative tæ-ɡæt˥' should note that according to the grammar, nouns with lexically exceptional locative marking (like tʃoŋ.kɑ, pʃiʃ, θɑu) use nasal vowels instead of productive tæ- prefix. The entry does not indicate whether ɡæt˥ is such an exception or follows the productive tæ- system. Implicitly, by showing 'tæ-ɡæt˥', it appears to follow the productive system, which is reasonable for a newly introduced animal noun.",
+              "type": "consistency_error",
+              "correction": "No correction required. The entry appropriately shows ɡæt˥ as following the productive locative marking system (tæ- prefix), which is standard for non-exceptional nouns. The entry is consistent with grammar.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence demonstrates 'object agreement suppressed when object is overt nominal with plural/case marking'. According to grammar entry 36-39, object agreement is 'obligatorily suppressed (zero morphology) when the object is an overt nominal phrase, regardless of case or number marking on that nominal.' In the sentence 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥', the object 'pɹu-ɡæt˥' (PL-cat) is an overt nominal. The verb form 'ɑ̃-θuk˥' correctly shows only subject agreement (ɑ̃-) with no object agreement infix, matching the rule.",
+              "type": "consistency_error",
+              "correction": "The application is correct and consistent with the grammar. The gloss appropriately shows zero object agreement. No correction needed.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule 'Compound numeral construction for cardinality 3-10' specifies that wan˥ (one; root numeral) is 'distinct from quantifier tæ \"one; single\" used in indefinite quantification within noun phrases.' However, the lexicon entry for 'tæ' (quantifier, entry 58) is marked as appearing 'in quantifier position within noun phrases' and can 'function as indefinite quantifier'. The rule correctly distinguishes between wan˥ (cardinal numeral for cardinality) and tæ (quantifier for indefinite reference), but the lexicon entry for tæ does not explicitly state its quantifier status or its distinction from the locative prefix tæ-. This is a minor documentation inconsistency.",
+              "type": "consistency_error",
+              "correction": "The lexicon entry 57 (tæ- locative prefix) correctly references entry 58 (tæ quantifier) for distinction. Entry 58's description could be enhanced to explicitly state: 'distinct from locative prefix tæ- (toneless bound prefix) through morphological status (independent word vs. bound prefix) and distinct from cardinal numeral wan˥ (entry [X]) used for specific cardinality.' Current documentation is adequate but could be clearer.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence gloss marks θuk˥ with '.PFV' indicating perfective aspect. According to the new grammar rule 'Perfective aspect marking through tense/aspect interaction', perfective is marked through zero (absence of aspect prefix). The word θuk˥ indeed carries no aspect prefix (no we-, sa-, or ç- prefix), so the perfective interpretation is correct. However, the gloss notation '.PFV' (using a dot separator) differs from standard Leipzig Glossing Rules which use hyphens for affixes. The gloss should use standard notation: 'see-PFV' or just 'see' with the PFV marker clarified separately.",
+              "type": "glossing_error",
+              "correction": "Change gloss notation from 'see.PFV' to 'see-PFV' or separate the aspect marking more clearly according to standard glossing conventions. The semantic content is correct (θuk˥ carries perfective aspect through zero marking), but notation should follow glossing standards.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word entry for 'θuk˥' (see; perceive visually) includes a detailed description of when subject agreement is 'conditionally obligatory with pronominal subjects when clause-initial negation particle or other emphatic/focused markers create foregrounded subject-agency contexts.' This description is accurate but verbose for a lexical entry. It would be better placed entirely in the grammar rule where it is fully elaborated, with the lexical entry simply cross-referencing the relevant grammar rule.",
+              "type": "consistency_error",
+              "correction": "Move the detailed pragmatic conditions for subject agreement from the lexical entry for θuk˥ to the grammar rule entry (which already covers this extensively). The lexical entry should note: 'transitive verb; subject agreement obligatory with nominals; conditionally obligatory with pronominal subjects in emphatic contexts (see grammar rule [entry X]); object agreement suppressed with overt nominal objects.' This reduces redundancy.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word entry for 'wan˥' (one; root numeral) describes the 'productive addition compounds to form numerals 3-10: du˥-wan˥ \"three\" (two+one), du˥-du˥ \"four\" (two+two), du˥-wan˥-du˥ \"five\" (two+one+two), etc.' This notation uses lowercase form (du˥-wan˥) but according to the compound numeral grammar rule, these should follow the language's normal phonological and morphological patterns. The compounds appear to be written as hyphenated forms in the entry, which is not standard notation for the language (compounds appear as either single phonological words or as separate words with space). This is a documentation/notation issue, not a language error.",
+              "type": "glossing_error",
+              "correction": "In the lexical entry, write compounds without hyphens to match the language's notation system: 'du˥ wan˥' (written as two words) or 'du˥wan˥' (written as one word if compounds are written without spaces in this language). Currently, the entry uses hyphens which are descriptive notation for English glossing, not reflection of the language's orthography. Check the existing lexicon for how compounds are written (e.g., 'kɑ.mɑŋ˥', 'tʃoŋ.kɑ', 'ro.ʃɑ̃nt˥') and use consistent notation.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule 'Perfective aspect marking through tense/aspect interaction' states that θuk˥ 'inherently profiles bounded/punctual events, yielding perfective interpretation under default marking conditions.' While this is semantically reasonable, the grammar does not explicitly provide a mechanism for distinguishing which verbs 'inherently profile bounded/punctual events' from those that profile unbounded events. The rule relies on semantic/lexical knowledge without a formal system for classification. This is not necessarily an error (many languages rely on lexical aspect), but it could cause inconsistency if other verbs are added without clear guidelines.",
+              "type": "consistency_error",
+              "correction": "The grammar rule is adequately formulated for the current lexicon. To ensure future consistency, establish criteria for lexical aspect classification when adding new verbs: (1) punctual/bounded events (perfective default): visual perception verbs, motion verbs with definite endpoints, achievement verbs; (2) unbounded events (imperfective default): state verbs, durative processes, activity verbs. The current rule is acceptable as written.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 8980,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' is marked as 'NEG 1SG PL-cat 1SG.SUBJ-see-PFV' but the negation particle fɑ˥ appears clause-initially in the conlang sentence 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥'. The gloss omits the negation marker from the break-down.",
+              "type": "glossing_error",
+              "correction": "The gloss should be 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' glossed as 'NEG 1SG PL-cat 1SG.SUBJ-see-PFV' with the negation particle explicitly included in the morpheme-by-morpheme breakdown.",
+              "priority": 1
+            },
+            {
+              "issue": "The word ɡæt˥ (cat) is described as a 'CVC structure with velar stop /ɡ/ and oral vowel /æ/'. However, according to the phonology, word-final /t/ is permitted as a single consonant coda, and /æ/ is an oral vowel. The structure ɡæt is CVC (consonant-vowel-consonant), which is correct. However, the description does not mention that tone marking (high tone ˥) is obligatory on the final syllable, which the entry itself includes (ɡæt˥). This is not an error per se, but the new_words entry for ɡæt˥ could be more concise.",
+              "type": "lexical_error",
+              "correction": "The description is accurate but verbose. It could note simply that ɡæt˥ is a monosyllabic CVC noun with obligatory high tone, allowing full case/number inflection.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule on 'Subject agreement marking with pronominal subjects in emphatic negation contexts' correctly identifies that the clause-initial negation particle fɑ˥ creates an emphatic context triggering obligatory subject agreement. However, the rule states 'In such contexts, the pronominal subject and the verb's subject agreement marker create a foregrounded subject-agency interpretation.' This needs clarification: the example 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' has a nominal object (pɹu-ɡæt˥, 'cats'), not a pronominal object, so the rule correctly states object agreement is suppressed. However, the rule's explanation of the interaction between emphatic context and subject agreement could be clearer about whether the pronominal subject ɑ̃˥ itself is present or if it's elided.",
+              "type": "grammatical_violation",
+              "correction": "Clarify that in the example, the pronominal subject ɑ̃˥ ('I', 1SG) is overtly present, and the negation particle fɑ˥ creates an emphatic context that makes the subject agreement marker ɑ̃- on the verb obligatory despite the presence of the overt pronominal subject. The rule is correctly applied but could be more explicit about the cooccurrence of the pronominal subject NP and the subject agreement marker.",
+              "priority": 2
+            },
+            {
+              "issue": "The compound numeral construction rule states that numerals 3-10 are constructed via left-headed addition compounds. The example given is 'pɹu-ɡæt˥ du˥ wan˥' (plural cats + quantifier two + quantifier one = 'three cats'). However, the rule describes the structure as '[pɹu- + noun] [compound numeral modifier]', which suggests the numeral appears after the plural-marked noun. This is correct positionally but the rule could clarify whether the plural prefix on the noun is mandatory for specific-cardinality expressions or optional.",
+              "type": "grammatical_violation",
+              "correction": "The rule correctly states that '[pɹu- + noun] [compound numeral modifier] structure' applies when specific cardinality is required. Clarify that the plural prefix is mandatory in specific-cardinality contexts to mark the nominal as plural, and the numeral then specifies the exact cardinal value. The example order is correct (noun first, numeral second), consistent with the SOV order of the language.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule on 'Perfective aspect marking through tense/aspect interaction' correctly identifies that θuk˥ (see) is a punctual/visual perception verb that receives default perfective interpretation when unmarked. However, the rule's statement that 'The absence of -nt˥ on a matrix verb indicates default tense (non-past)' needs clarification: according to the grammar, -nt˥ marks past tense on matrix verbs (entry 1), and its absence indicates non-past (present or future context-dependent). The rule is correct but could more precisely state that the absence of both -nt˥ (past marker) and aspect prefixes (we-, sa-, ç-) on a matrix verb leaves the aspect and tense to be interpreted from context and lexical verb semantics.",
+              "type": "grammatical_violation",
+              "correction": "Clarify that the absence of -nt˥ on a matrix verb indicates non-past tense (present or future, context-dependent), and the absence of aspect prefixes (we-, sa-, ç-) leaves aspect to be interpreted from lexical verb semantics (perfective for punctual verbs like θuk˥). The rule correctly applies this to the example.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry for wan˥ states it is 'distinct from quantifier tæ 'one; single' used in indefinite quantification'. However, the lexicon entry for tæ (entry 58) describes it as 'independent word 'tæ' appearing in quantifier position within noun phrases; distinct from locative prefix tæ- (entry 57; toneless bound prefix); can function as indefinite quantifier'. The description in the wan˥ entry correctly identifies the distinction, but the phrasing 'distinct from quantifier tæ' could more clearly state that wan˥ is used for cardinal numerals ('one' in counting sequences) while tæ is used for indefinite singular quantification ('a single one' or 'one among many').",
+              "type": "lexical_error",
+              "correction": "Clarify that wan˥ marks cardinal numerals (one as a count) while tæ marks indefinite quantification (one as an indefinite singular). The distinction is conceptually present in the entry but could be more explicit.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥' is translated as 'I [emphatically do] not see cats'. The bracketed material '[emphatically do]' is interpretive and not part of the core meaning. The more literal gloss would be 'NEG I PL-cat 1SG-see-PFV' = 'I do not see (the) cats / I don't see cats'. The emphatic aspect is a pragmatic inference from the negation particle's presence, not an explicit grammatical marker.",
+              "type": "semantic_error",
+              "correction": "The translation could be more precisely stated as 'I do not see cats' or 'I don't see the cats', with the note that the clause-initial negation particle creates emphasis/focus through its positioning. The emphatic quality is a pragmatic effect of clause-initial negation, not part of the core semantics.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule on compound numeral construction states that numerals 3-10 are formed 'through left-headed addition compounds combining these roots as separate phonological words: (a) 'three' = du˥ wan˥ (two+one)'. This describes a right-headed structure (the head is the rightmost element, 'one'), not left-headed. Left-headed would mean the first element (two) is the head. The language description appears to use right-headedness for numerals (du˥ wan˥ means 'two+one' combining leftward), but the rule mislabels this as 'left-headed'.",
+              "type": "grammatical_violation",
+              "correction": "Correct the description from 'left-headed addition compounds' to 'right-headed addition compounds' or 'addition compounds with rightward composition' (where the leftmost elements combine to build toward the final sum). The structure du˥ wan˥ (two+one=three) shows the numerals appearing left-to-right in a sum, which is semantically additive but structurally right-headed if 'one' is the head. Alternatively, clarify the headedness terminology used in the language.",
+              "priority": 2
+            },
+            {
+              "issue": "The word ɡæt˥ is marked as '[inanimate animal noun]' in the new_words entry. However, the grammar section and lexicon entries consistently mark location-related nouns (tʃoŋ.kɑ, pʃiʃ) as conventionally animate. Animal nouns are not explicitly discussed as a special animate/inanimate class in the provided grammar. The marking of ɡæt˥ as inanimate appears reasonable (animals can be inanimate in many languages), but should be verified against any existing animal noun entries in the lexicon. No existing animal nouns are provided in the lexicon sample to compare.",
+              "type": "lexical_error",
+              "correction": "Verify that ɡæt˥ is correctly marked as inanimate. If the language has a convention of marking animals as animate (similar to some Indo-European languages), ɡæt˥ should be marked as animate. If animals are conventionally inanimate, the marking is correct. The entry should note whether this follows a productive pattern in the language.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry for ɡæt˥ lists 'nominative unmarked (ɡæt˥), accusative ɑ-ɡæt˥, genitive vɑ-ɡæt˥, locative tæ-ɡæt˥' as example case forms. However, it does not mention the three lexicalized locative exceptions (tʃoŋ.kɑ, pʃiʃ, θɑu) which use nasal vowel marking instead of tæ-. The entry for ɡæt˥ should clarify whether ɡæt˥ is a standard noun that uses productive tæ- for locative or if it is an exception. Given the description does not mention nasal vowel marking, it appears ɡæt˥ uses standard tæ- locative marking.",
+              "type": "consistency_error",
+              "correction": "Clarify in the ɡæt˥ entry that it follows the productive locative marking system with tæ- prefix (not one of the three lexicalized exceptions). This confirms consistency with the documented locative system.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence provided is 'fɑ˥ ɑ̃˥ pɹu-ɡæt˥ ɑ̃-θuk˥'. The word order is [NEG] [1SG pronoun] [PL-cat (accusative object)] [1SG.SUBJ-see-PFV verb]. According to the grammar, the clause structure should be [Future] [Negation/Evidential] [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. This sentence follows the correct order: [fɑ˥ clause-initial negation] [ɑ̃˥ subject] [pɹu-ɡæt˥ direct object] [ɑ̃-θuk˥ verb]. The object ɡæt˥ is not explicitly marked for accusative case in the sentence (no ɑ- prefix), only pluralized with pɹu-. According to the grammar, the accusative case prefix ɑ- should mark the object when no other case marking is present. This appears to be a potential violation.",
+              "type": "grammatical_violation",
+              "correction": "According to the grammar, nouns in the accusative position should carry the ɑ- case prefix (e.g., ɑ-pɹu-ɡæt˥ 'PL-cat.ACC'). The sentence as given (pɹu-ɡæt˥) lacks the accusative prefix. The sentence should be: 'fɑ˥ ɑ̃˥ ɑ-pɹu-ɡæt˥ ɑ̃-θuk˥' to fully mark the object with both plural and accusative case prefixes. However, it is possible that the plural prefix pɹu- in this context implicitly marks the object role, and accusative case is redundant. The rule should clarify this interaction.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 9484,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'ACC-PL-cat' uses hyphenation suggesting a single morpheme, but according to phonotactic constraints and morpheme ordering rules, ɑ-pɹu-ɡæt˥ should be glossed as 'ACC-PL-cat' where each prefix is a distinct bound morpheme. The current glossing is acceptable but could be clearer by separating each morpheme more explicitly (e.g., 'ACC-PL-cat' is correct but 'ɑ-pɹu-ɡæt˥' shows three distinct morphological positions).",
+              "type": "glossing_error",
+              "correction": "The glossing is technically correct but could benefit from spacing: 'ɑ- pɹu- ɡæt˥' with individual morpheme separations for maximum clarity, though the current format is acceptable within standard glossing conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule states that subject agreement marking with pronominal subjects becomes obligatory in emphatic contexts marked by clause-initial negation. The example sentence 'fɑ˥ ɑ̃˥ ɑ-pɹu-ɡæt˥ ɑ̃-θuk˥' correctly demonstrates this pattern. However, the rule description could more explicitly clarify that the overt pronominal subject (ɑ̃˥) cooccurs with the subject agreement marker (ɑ̃-) creating redundant marking specifically to foreground subject agency.",
+              "type": "consistency_error",
+              "correction": "The rule is accurate and well-documented. This is a documentation clarity issue, not a translation error. The example correctly instantiates the described pattern.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'ɡæt˥' (cat) is phonologically well-formed (CVC structure with velar /ɡ/ and oral vowel /æ/, obligatory high tone marking), and the documentation correctly notes it follows all phonotactic constraints. However, the documentation in new_words claims it 'permits full case inflection' and lists examples of nominative, accusative, genitive, and locative forms. The accusative form is used in the sentence (ɑ-pɹu-ɡæt˥), which is consistent.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the lexical documentation is accurate and consistent with the sentence's usage.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'θuk˥' (see; perceive visually) is documented as a transitive verb with semantic features including 'inherently profiles bounded/punctual events' and 'semantically distinct from kep˩ which requires epistemic interpretation.' The perfective gloss 'see-PFV' is appropriate. However, the documentation states 'subject agreement obligatory with nominal subjects; conditionally obligatory with pronominal subjects only in emphatic contexts marked by clause-initial negation or focus particles.' The example sentence demonstrates this correctly with emphatic negation and overt subject agreement (ɑ̃-θuk˥). This is consistent.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the lexical documentation and example are mutually consistent.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule on 'Accusative case marking interaction with plural prefix' states that the morpheme ordering is 'ɑ-pɹu-[noun]' (accusative-plural-root). The example 'ɑ-pɹu-ɡæt˥' follows this ordering correctly, confirming the rule is properly applied in the sentence.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the rule and example are consistent.",
+              "priority": 3
+            },
+            {
+              "issue": "The compound numeral construction rule documents the system for numerals 3-10 using addition-based compounds (du˥ wan˥ for three, etc.). However, the example sentence 'fɑ˥ ɑ̃˥ ɑ-pɹu-ɡæt˥ ɑ̃-θuk˥' does not include a specific numeral; it uses plural marking (pɹu-) without an explicit cardinality. According to the rule, this indefinite plural without a numeral compound is acceptable. The sentence is consistent with the documented system.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the sentence correctly uses plural marking without explicit cardinality, which is consistent with the grammar rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The perfective aspect marking rule states that when a transitive verb carries no tense suffix (-nt˥) and no aspect prefix, the aspect interpretation derives from the inherent lexical aspect of the verb itself. The verb θuk˥ (see) has inherent punctual/bounded semantics, so the perfective interpretation is correct. The sentence demonstrates this correctly.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the application of the perfective aspect rule is accurate.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word 'wan˥' (one; cardinal numeral) is documented as 'distinct from quantifier tæ' and carrying obligatory high tone. The documentation claims wan˥ combines with du˥ in productive compounds for numerals 3-10. However, the example sentence does not use wan˥, so this cannot be verified in context. The lexical documentation itself is internally consistent.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the lexical documentation is complete and internally consistent, though not demonstrated in the example sentence.",
+              "priority": 3
+            },
+            {
+              "issue": "The negation particle fɑ˥ (high tone) appears in clause-initial position in the example sentence 'fɑ˥ ɑ̃˥ ɑ-pɹu-ɡæt˥ ɑ̃-θuk˥'. According to the grammar, this particle should be mutually exclusive with evidential particles. The sentence correctly uses only negation without evidentials, which is consistent with the documented constraint.",
+              "type": "consistency_error",
+              "correction": "No correction needed; negation particle usage is consistent with grammatical rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the entire sentence reads 'NEG 1SG ACC-PL-cat 1SG.SUBJ-see-PFV', which translates as 'I do not see cats'. This is semantically correct for the morphological structure provided. The negation scope encompasses the entire clause (verb and object), which is the standard interpretation for clause-initial negation particles according to the grammar.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the gloss is semantically and grammatically accurate.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 11947,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'ACC-PL-cat' uses hyphenation suggesting a single fused morpheme, but the grammar specifies that accusative prefix ɑ- and plural prefix pɹu- are stacked separate morphemes in the order ɑ-pɹu-[noun]. The gloss should be formatted as 'ACC-PL-cat' or 'ACC PL cat' to reflect the linear ordering of distinct prefix elements.",
+              "type": "glossing_error",
+              "correction": "Change gloss notation to clearly indicate separate morpheme boundaries while maintaining the established prefix order. Consider using spacing or different notation if hyphenation suggests fusion: 'ɑ-pɹu-ɡæt˥' should gloss as either 'ACC-PL-cat' (if using hyphenation consistently for prefixes) or be more explicit about morpheme boundaries",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'ɡæt˥' (cat) is well-formed phonologically following CVC structure with velar stop /ɡ/ and oral vowel /æ/, and obligatory high tone marking. However, the gloss description states it is 'monosyllabic CVC structure' but the entry in the lexicon search would need verification that this noun is not already present under a different form or spelling.",
+              "type": "lexical_error",
+              "correction": "Verify that ɡæt˥ does not duplicate an existing lexicon entry. If this is confirmed as a novel addition, the lexical entry is appropriately justified.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word 'θuk˥' (see; perceive visually) is marked as inherently carrying perfective aspect due to its lexical aspectual class (punctual visual perception events). The gloss 'see-PFV' correctly represents this. However, the new grammar rule #5 ('Perfective aspect marking through tense/aspect interaction') states that verbs without -nt˥ and without aspect prefixes receive default perfective interpretation from lexical aspect. This is consistent with the example, but the interaction between inherent lexical aspect and the aspect system should be explicitly verified against the existing grammar to ensure no conflicts with the documented aspect prefix ordering template.",
+              "type": "grammatical_violation",
+              "correction": "The new grammar rule #5 is well-formulated and consistent with the existing grammar. The statement that visual perception verbs like θuk˥ have default perfective interpretation due to their punctual semantics aligns with the documented lexical aspect classification system. No correction needed; this represents a coherent extension of existing rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule #1 (Subject agreement marking with pronominal subjects in emphatic negation contexts) specifies that clause-initial negation particle fɑ˥ creates an emphatic context triggering obligatory subject agreement. This creates potential ambiguity: the grammar also states that subject agreement is 'obligatory as a core grammatical requirement' with nominal subjects. The rule should clarify whether the emphatic context OVERRIDES or simply REINFORCES an existing requirement that subject agreement would be optional without the negation particle.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the rule to explicitly state: 'With pronominal subjects, subject agreement marking becomes obligatory ONLY when an emphatic/focused trigger (such as clause-initial negation fɑ˥) is present. Without such triggers, subject agreement marking with pronominal subjects is optional in neutral discourse.' The current rule description is accurate but could be more explicit about the optionality baseline.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule #2 specifies 'ɑ-pɹu-[noun]' (accusative-plural-root) as the morpheme order for plural direct objects. However, the grammar section on 'Nominal Morphology: Case and Number Ordering' provides a comprehensive template: '[Negation] [Specificity] [Derivational] [Number] [Gender/Case] [Stem]'. This template shows [Number] appearing BEFORE [Gender/Case], which would yield [Number]-[Case]-[Stem] or pɹu-ɑ-[noun], not ɑ-pɹu-[noun]. This is a critical inconsistency.",
+              "type": "grammatical_violation",
+              "correction": "Resolve the contradiction between the morpheme ordering template in the Nominal Morphology section and the stated ordering in Rule #2. If the documented template is correct, then 'ɑ-pɹu-ɡæt˥' should be corrected to 'pɹu-ɑ-ɡæt˥'. If the Rule #2 ordering is intended, then the morpheme template must be revised. The current example sentence 'fɑ˥ ɑ̃˥ ɑ-pɹu-ɡæt˥ ɑ̃-θuk˥' uses ɑ-pɹu- ordering; this must be verified against the documented template.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule #3 (Compound numeral construction for cardinality 3-10) explains that 'du˥' and 'wan˥' are root cardinals distinct from quantifiers and from inflectional markers. The lexicon entry for 'wan˥' (entry added via 'new_words') is not present in the provided lexicon but is referenced in the grammar rule. The lexicon should include an explicit entry for 'wan˥' to document this new cardinal numeral.",
+              "type": "lexical_error",
+              "correction": "Add a lexicon entry for 'wan˥' (cardinal numeral 'one'; distinct from quantifier tæ and from other uses) explicitly documenting its use in compound numerals (du˥ wan˥ for 'three', etc.). This entry is currently missing from the lexicon despite being referenced in the grammar rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The morpheme template in Nominal Morphology shows [Gender/Case] as a single combined category position, but the grammar also documents that case prefixes (ɑ-, vɑ-, tæ-, χi-, vu-) and gender markers (i-, o-, æ-) can appear in combination (e.g., ɑ-i-o 'ACC.3SG.ANIM'). The template does not clearly show whether gender and case prefixes occupy separate positions or whether gender markers are infixed/integrated into case marking. This ambiguity affects the morpheme ordering and should be clarified.",
+              "type": "grammatical_violation",
+              "correction": "Revise the morpheme ordering template to explicitly show gender marker position relative to case markers. Example revision: '[Negation] [Specificity] [Derivational] [Number] [Case] [Gender] [Stem]' or clarify that gender markers integrate with or modify case prefixes (e.g., ɑ-i- combining accusative + animate agreement).",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence glossing shows '1SG.SUBJ-see-PFV' using the label '1SG.SUBJ' to mark subject agreement. However, the grammar uses the notation 'ɑ̃-' (the actual morpheme) for subject agreement marking. The gloss should either use the standard abbreviation consistently (e.g., '1SG-see-PFV' for subject agreement, '3SG.ANIM-see-PFV' for different persons) or explain the notation system (why 'SUBJ' is added to distinguish subject agreement from other uses of person/number marking).",
+              "type": "glossing_error",
+              "correction": "Standardize gloss notation. The gloss 'ɑ̃-θuk˥' should be '1SG-see-PFV' or '1SG.SUBJ-see-PFV' consistently throughout. If using '1SG.SUBJ', clarify this notation in the grammar rules section.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule #5 on perfective aspect states that in the example 'ɑ̃-θuk˥' (without -nt˥ and without aspect prefixes), the aspect interpretation is perfective due to the punctual semantics of θuk˥. However, the grammar also documents that '-nt˥' on matrix verbs marks PAST TENSE, not aspect. The rule should clarify that the ABSENCE of -nt˥ indicates non-past tense (present or future, context-dependent), and that aspect interpretation derives independently from lexical verb semantics. This distinction is correct but could be more explicitly stated.",
+              "type": "grammatical_violation",
+              "correction": "Revise Rule #5 to more explicitly state: 'The morpheme -nt˥ marks past tense on matrix verbs; its absence indicates non-past tense (present or future, determined by discourse context). Aspect interpretation is independent of tense marking and derives from: (1) explicit aspect prefixes (we- imperfective, sa- habitual, ç- inceptive), or (2) lexical verb semantics when no aspect prefix is present. Visual perception verbs like θuk˥ have punctual/bounded lexical aspect, yielding perfective interpretation when no aspect prefix is present.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule #4 on compound numerals states that 'five' is formed as 'du˥ wan˥ du˥' (two+one+two), which is unusual additive structure. Most numeral systems use linear addition (3 = 2+1, 4 = 2+2, 5 = 2+2+1 or 3+2). The documented pattern 'five' = du˥ wan˥ du˥ suggests a non-standard structure. This should be verified or explained. If this is intentional, the rule should clarify the additive algorithm (is it truly (2+1)+2 or should it be interpreted differently?).",
+              "type": "semantic_error",
+              "correction": "Clarify the numeral construction algorithm. Does 'du˥ wan˥ du˥' (5) represent strict left-to-right addition (2+1+2=5) or a different system? If this is correct, explain why 'five' uses this pattern. If the intended meaning was 2+2+1, the form should be 'du˥ du˥ wan˥'. This affects Rule #4 clarity and correctness.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 11160,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss 'NEG 1SG PL-ACC-cat 1SG-see-PFV' uses abbreviation 'PFV' (perfective) but the new grammar rule (perfective aspect marking through lexical aspect interaction) states that perfective is marked through ZERO morphology (unmarked). The gloss should indicate this is zero-marked perfective derived from lexical aspect, not an overt perfective morpheme.",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'NEG 1SG PL-ACC-cat 1SG-see' or explicitly indicate 'NEG 1SG PL-ACC-cat 1SG-see-∅.PFV' to show perfective is derived from zero marking + lexical aspect of visual perception verb.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'fɑ˥ ɑ̃˥ pɹu-ɑ-ɡæt˥ ɑ̃-θuk˥' has clause-initial negation particle fɑ˥ which triggers emphatic subject agreement (ɑ̃- on θuk˥). However, the grammar rule states this 'creates redundant marking that explicitly foregrounds subject agency.' The gloss should clarify that this emphatic interpretation is pragmatically triggered by the negation.",
+              "type": "glossing_error",
+              "correction": "Add pragmatic interpretation note to gloss: 'NEG 1SG PL-ACC-cat 1SG-see [emphatic context: I do NOT see cats]' to reflect that the subject agreement redundancy marks emphasis.",
+              "priority": 2
+            },
+            {
+              "issue": "The morpheme template for nominalizations states: '[Negation] [Specificity] [Derivational] [Number] [Gender/Case] [Stem] [Nominalizer Suffix]'. However, the grammar section on nominalization (entry 2) shows the nominalizer suffix -ɑ˥/-ɑ˩ optionally attaches AFTER the nasal vowel marking of the stem. This creates potential ambiguity: does the template position refer to suffixes on the nominalized form or the base verb? The relationship between nasal vowel marking (obligatory) and nominalizer suffix (optional) should be explicitly clarified in the template.",
+              "type": "consistency_error",
+              "correction": "Clarify that the morpheme template for nominalizations shows final suffix position, and that obligatory nasal vowel marking of the stem vowel precedes any nominalizer suffix. Example: θɑŋk (verb) → θɑ̃ŋk (obligatory nasal vowel) → θɑ̃ŋk-ɑ˥ (optional suffix). The template should note that nasal vowel is obligatory structural marking, not a morpheme in the left-to-right template.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on 'Perfective aspect marking through lexical aspect interaction' states that aspect interpretation derives from 'the interaction between explicit morphological marking and lexical verb semantics.' However, it also states 'When a transitive verb carries no aspect prefix and no -nt˥ past tense marker, the aspect interpretation derives from the inherent lexical aspect class of the verb itself, independent of tense marking.' This creates a logical issue: the first statement says aspect depends on INTERACTION between morphology and semantics, while the second says it depends on semantics INDEPENDENT of tense. These should be reconciled to clarify whether tense marking affects aspect interpretation or not.",
+              "type": "consistency_error",
+              "correction": "Clarify that: (1) Aspect derives from lexical verb semantics when NO explicit aspect morpheme is present AND NO -nt˥ past tense marker is present. (2) When -nt˥ is present, it marks TENSE (past), not aspect. (3) Aspect interpretation is therefore independent of tense in this morphological configuration. Revise to: 'When no explicit aspect prefix is present and no -nt˥ past tense marker appears, aspect interpretation derives solely from the inherent lexical aspect class of the verb, independent of tense marking.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'wan˥' (one; cardinal numeral) includes extensive documentation about its distinction from quantifier 'tæ' and from the locative prefix 'tæ-'. However, the lexicon entry for 'tæ' (entry 58) is documented as 'quantifier' with no cross-reference to 'wan˥'. This creates inconsistency: if 'tæ' and 'wan˥' are both cardinal/quantifier numerals, their relationship and complementary distribution should be explicitly clarified. The documentation suggests both mark 'one' but serve different functions—this needs clearer explanation in both entries.",
+              "type": "consistency_error",
+              "correction": "Add cross-reference between 'wan˥' and 'tæ' entries. Clarify in both entries: (1) 'wan˥' is used in compound numerals (du˥ wan˥ for three) and when specific cardinality is marked; (2) 'tæ' is used as indefinite quantifier for 'a single one' in indefinite quantification within noun phrases. Add example: 'tæ pis' (a single person; indefinite) vs. 'wan˥ pis' (one person; cardinal). Currently unclear why language needs both forms.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule 'Accusative case marking interaction with plural prefix' states the morpheme order is 'pɹu-ɑ-[noun]' (plural-accusative-root). However, the morpheme template in the grammar section lists: '[Number] [Case] [Stem]'. The rule confirms this, but should explicitly note that this represents the ONLY permitted order and that *ɑ-pɹu-[noun] is NOT grammatical. The rule is clear but could be strengthened by stating what orderings are NOT permitted.",
+              "type": "consistency_error",
+              "correction": "Add explicit statement to the rule: 'The morpheme order MUST be [plural/dual-accusative-root]. Reverse ordering (accusative-plural) is ungrammatical and does not occur in this language.' This strengthens the prescription.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule on 'Compound numeral construction for cardinality 3-10' states that numerals 3-10 are constructed through 'left-to-right addition compounds' and gives examples like 'five' = du˥ du˥ wan˥ (two+two+one). However, the phonological system specifies that word-initial consonant clusters follow strict constraints, and the word-final coda system restricts final consonants. The compound numerals in this rule are described as 'separate phonological words,' which raises a question: how do these multiple words interact phonologically? Can they form phonological phrases with tone spreading or stress assignment? This phonological integration is not addressed.",
+              "type": "consistency_error",
+              "correction": "Clarify the phonological status of numeral compounds: (1) Are they separate orthographic words but phonologically integrated as single prosodic units? (2) If separate words, do tone marking and stress apply independently to each component? (3) Can intermediate words in compounds undergo phonological reduction or elision? Examples needed: how does 'du˥ du˥ wan˥' (five) differ phonologically from three separate words 'du˥' + 'du˥' + 'wan˥' in isolation?",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'θuk˥' (see; perceive visually) is documented as 'transitive verb' with the note that 'subject agreement obligatory with nominal subjects; conditionally obligatory with pronominal subjects only in emphatic contexts.' However, the new grammar rule on 'Subject agreement marking with pronominal subjects in emphatic negation contexts' states this pattern applies to 'transitive verbs' generally, not just to θuk˥. The rule should specify whether this pattern applies to ALL transitive verbs or only to certain ones (like visual perception verbs). The documentation makes it sound like a general transitive pattern, but the verb entry suggests it may be specific to visual perception semantics.",
+              "type": "consistency_error",
+              "correction": "Clarify scope of subject agreement conditionally rule: Does it apply to (a) all transitive verbs, (b) only visual perception verbs like θuk˥, or (c) all transitive verbs but with particular pragmatic prominence in visual perception contexts? The grammar rule currently presents it as a general transitive pattern, but the verb entry seems to suggest semantic specificity. Add clarification to both the grammar rule and verb entry explaining the generality/specificity of this pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence provided is 'fɑ˥ ɑ̃˥ pɹu-ɑ-ɡæt˥ ɑ̃-θuk˥' (I do not see cats). The morpheme 'pɹu-ɑ-ɡæt˥' correctly shows plural-accusative-cat order per the new rule. However, the documentation for 'θuk˥' states: 'object agreement suppressed when object is overt nominal with plural/case marking.' The sentence shows the object 'pɹu-ɑ-ɡæt˥' is overt and marked for both plural and accusative. The verb 'ɑ̃-θuk˥' shows only subject agreement (ɑ̃-) with no object agreement infix. This is consistent with the stated rule. However, the verb entry for θuk˥ states this is a 'visual perception verb' and that aspect is 'default perfective due to lexical aspect of punctual visual perception events.' The sentence glossing does mark perfective (θuk˥ glossed as 'see-PFV'), which is correct. This appears internally consistent, but could be verified more explicitly.",
+              "type": "consistency_error",
+              "correction": "No correction needed for sentence grammar, but add clarification to θuk˥ entry: explicitly state 'Object agreement suppression example: ɑ̃-θuk˥ with overt object pɹu-ɑ-ɡæt˥ shows no object agreement infix (zero morphology in object position)' to show how this verb demonstrates the documented rule. This would strengthen the lexical documentation.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule on perfective aspect states: 'When a transitive verb carries no aspect prefix and no -nt˥ past tense marker, the aspect interpretation derives from the inherent lexical aspect class of the verb itself.' This rule correctly identifies that θuk˥ in 'ɑ̃-θuk˥' has no -nt˥ (past marker) and no aspect prefix, so aspect should be determined by lexical verb class. However, the rule states this applies to 'transitive verbs' but θuk˥ is described as transitive with obligatory case marking on objects. The rule should specify: does lexical aspect determination apply ONLY to transitive verbs, or to all verbs (both transitive and intransitive)? The rule as stated seems to restrict it to transitives.",
+              "type": "consistency_error",
+              "correction": "Clarify whether lexical aspect determination applies to: (a) all verbs (transitive and intransitive), or (b) only transitive verbs. If transitive only, explain why intransitive verbs follow different rules. If all verbs, revise rule statement to remove 'transitive' specification or clarify it applies to all verbs when morphological conditions (no aspect prefix, no -nt˥) are met. Current statement says 'When a transitive verb carries...' which could suggest transitivity is a prerequisite.",
+              "priority": 2
+            },
+            {
+              "issue": "The documented example sentence translation is: 'I do not see cats' for 'fɑ˥ ɑ̃˥ pɹu-ɑ-ɡæt˥ ɑ̃-θuk˥'. However, the negation particle 'fɑ˥' creates emphatic context (per the new grammar rule), and subject agreement 'ɑ̃-' is obligatory in emphatic contexts. The translation 'I do not see cats' does not explicitly capture the EMPHATIC nature of this utterance. In contrast, a neutral negation might be 'ɑ̃˥ pɹu-ɑ-ɡæt˥ fɑ˥ θuk˥' (without subject agreement), which would mean 'I see cats? No' or similar. The translation should perhaps be 'I do NOT see cats' (with emphasis on negation) or should include a note that this is emphatic/focused negation.",
+              "type": "semantic_error",
+              "correction": "Revise translation to: 'I do NOT see cats [emphatic negation]' or add pragmatic note explaining that clause-initial negation with subject agreement creates emphatic/contrastive interpretation, as opposed to neutral object-negation 'I see no cats' (without subject agreement marking). The morphological structure carries emphatic pragmatic force that should be reflected in translation.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 12027,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "input_sentence": "There is a black mountain.",
+  "lexicon_available": true,
+  "sentence_index": 9,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The rule justification says the existence verb ʔaɾi˩ is 'documented in the lexicon', but ʔaɾi˩ does not appear in the lexicon. The rule text also calls it 'newly coined'. The two claims contradict each other.",
+          "type": "consistency_error",
+          "correction": "Remove the claim that ʔaɾi˩ is documented in the lexicon, or add a lexicon entry for it. Describe it consistently as a new stem throughout the rule and its justification."
+        },
+        {
+          "issue": "The new words mu˧ɾa˩ 'black' and ʔaɾi˩ 'exist' are introduced without any lexicon entries, and the translation does not flag them as proposed extensions, although the grammar marks proposed additions with [ext.].",
+          "type": "lexical_error",
+          "correction": "Add lexicon entries for mu˧ɾa˩ and ʔaɾi˩ (with class, tone and perfective information) and mark them as [ext.] items, consistent with the grammar's convention for proposed extensions."
+        },
+        {
+          "issue": "The justification states that the ADJ abbreviation was added to the gloss conventions list in the Morphology section. The grammar's conventions list does not contain ADJ, so the claimed addition is not reflected in the specification.",
+          "type": "glossing_error",
+          "correction": "Add ADJ to the gloss conventions list in the grammar, marked [ext.], or stop claiming it was added."
+        },
+        {
+          "issue": "The existential rule says the sentence has no copula, which is consistent with the spec. However, the subject-marking rule for existentials is not grounded in any attested example, so the rule relies on an extrapolation that the justification presents as settled.",
+          "type": "grammatical_violation",
+          "correction": "Mark the existential construction as an [ext.] rule in the justification, and state that it extends the intransitive subject pattern rather than being attested."
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new words mu˧ɾa˩ ('black') and ʔaɾi˩ ('exist') are not added to the LEXICON, so the proposed vocabulary is not integrated with the specification.",
+              "type": "consistency_error",
+              "correction": "Add entries for mu˧ɾa˩ (modifier, black) and ʔaɾi˩ (verb stem, exist) to the lexicon with word class, gender/harmony notes, and perfective forms if applicable.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for ʔaɾi˩'s harmony class says it is front 'since it contains only /a/ and /i/ with final /i/'. The rule is that the rightmost harmonizing vowel determines the class, and the stated reason is imprecise even though the resulting front suffix -ʃi˧ is correct.",
+              "type": "glossing_error",
+              "correction": "Reword the note to say the rightmost harmonizing vowel is /i/, so the front alternant -ʃi˧ is used.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1816,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new grammar rule states that the language has 'no existential verb,' yet the translation introduces ʔaɾi˩ 'exist' as an intransitive verb that functions as the existential predicate. The justification contradicts the rule it supports.",
+              "type": "consistency_error",
+              "correction": "Either revise the justification to say existence is expressed by a general intransitive verb 'exist' (acknowledging it is a lexical verb, not a copula), or drop the claim that no existential verb exists and state that existence uses the ordinary intransitive verb ʔaɾi˩.",
+              "priority": 2
+            },
+            {
+              "issue": "The new modifier mu˧ɾa˩ 'black' and the new verb stem ʔaɾi˩ 'exist' are introduced in new_words but are not added to the LEXICON table, so the lexicon is inconsistent with the translation.",
+              "type": "consistency_error",
+              "correction": "Add entries for mu˧ɾa˩ (modifier, black, uninflected) and ʔaɾi˩ (verb stem, exist, with front alternants) to the lexicon with their notes.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'exist-NPST.CLII' does not show that ʔaɾi˩ is a stem with the front-harmony suffix ʃi˧ separated from the stem; the gloss and conlang form are otherwise consistent, but the English 'there is' is not glossed, so the existential meaning is not reflected in the gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss the existential usage explicitly, e.g., 'black mountain SUBJ exist-NPST.CLII (there is)', to show that the English 'there is' corresponds to the verb.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2022,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new verb ʔaɾi˩ 'exist' and the new modifier mu˧ɾa˩ 'black' are not entered in the lexicon table, and the new_words entries use a key-value format that differs from the lexicon's word,translation,pos,notes structure.",
+              "type": "consistency_error",
+              "correction": "Add ʔaɾi˩ and mu˧ɾa˩ to the LEXICON table using the same column format (word, translation, pos, notes), and record the suffix and harmony notes in the notes column.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss omits the indefinite article 'a' in the English gloss line, even though the translation is intended to express 'there is a black mountain' and the rule states that the bare noun expresses indefinite reference.",
+              "type": "glossing_error",
+              "correction": "Keep the bare-noun gloss but note in the free translation that the indefinite reading comes from the bare noun, e.g. 'there is a black mountain'. Consider a gloss such as 'black mountain SUBJ exist-NPST.CLII' with the free translation 'there is a black mountain'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new existential construction is built from an invented verb ʔaɾi˩ 'exist' that was not in the source lexicon. The grammar was extended without an [ext.] flag, although the grammar's convention requires proposed extensions to be marked as such.",
+              "type": "consistency_error",
+              "correction": "Mark the existential rule and the verb ʔaɾi˩ with [ext.] in the grammar and lexicon, consistent with the convention used for other proposed extensions.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2232,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new verb ʔaɾi˩ 'exist' and the adjective mu˧ɾa˩ 'black' are coined without any lexicon entry. They are marked [ext.], but the lexicon is not updated, so the translation cannot be checked against a defined form.",
+              "type": "lexical_error",
+              "correction": "Add ʔaɾi˩ (intransitive verb, 'exist') and mu˧ɾa˩ (modifier, 'black') to the lexicon with their POS, notes, and perfective forms, or flag them explicitly as proposed extensions in the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The existential rule states the verb ʔaɾi˩ takes NPST/PST suffixes, but the stem's perfective form and tone-shift behaviour are not specified. The new verb is therefore incomplete relative to the verb templates used for other stems.",
+              "type": "consistency_error",
+              "correction": "Specify the perfective form of ʔaɾi˩ (e.g., ʔaɾi˥) in the lexicon entry so it follows the same stem-final tone-shift rule used for other verbs.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line presents 'black mountain' as a bare gloss, but the free-translation parenthetical is embedded in the gloss field. The gloss does not separately label the modifier and noun as modifier/head or note the head-final ordering rule.",
+              "type": "glossing_error",
+              "correction": "Gloss the modifier and noun separately (e.g., black.MOD mountain) and place the modifier-precedes-head rule in the grammar note rather than inside the gloss string.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2335,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'mountain.N-II' uses a noun-class annotation that the glossing conventions do not define. Nouns take no marking of their own, and the Class II status is shown only through verb agreement.",
+              "type": "glossing_error",
+              "correction": "Gloss the noun as 'mountain' (optionally 'mountain-CLII' only if the class is marked on the noun, which it is not). Remove the '.N' and '-II' annotations from the noun.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for the modifier rule calls pre-nominal modification an 'exception' to the head-final pattern. Under the specification, modifiers precede the nouns they modify, which is already the head-final pattern, so this is not an exception.",
+              "type": "consistency_error",
+              "correction": "Reword the justification to state that pre-nominal modifiers are consistent with the head-final noun phrase pattern in the specification, rather than an exception to it.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words mu˧ɾa˩ 'black' and ʔaɾi˩ 'exist' are introduced only in the new_words list and are not added to the lexicon, even though the lexicon is the reference for existing items.",
+              "type": "lexical_error",
+              "correction": "Add entries for mu˧ɾa˩ (modifier, black) and ʔaɾi˩ (verb stem, exist, perfective ʔaɾi˥) to the lexicon with their word class, harmony and plural notes so the new vocabulary is consistent with the existing lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2972,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new words 'mu˧ɾa˩' (black) and 'ʔaɾi˩' (exist) are introduced without the [ext.] marking that the grammar uses for proposed extensions beyond the source material.",
+              "type": "consistency_error",
+              "correction": "Mark both new lexical items with [ext.] in the new_words entries, consistent with how the specification flags other proposed extensions.",
+              "priority": 3
+            },
+            {
+              "issue": "The existential rule asserts that the verb 'takes the same tense and agreement suffixes as other intransitive verbs' and that the subject takes ta˧, but it does not state the lexical status of the existence verb (whether it is a new verb stem or an existing one). The justification relies on an unstated premise.",
+              "type": "grammatical_violation",
+              "correction": "State explicitly in the rule's justification that ʔaɾi˩ is a newly coined intransitive stem, and note that its tense and agreement behavior follows the general intransitive paradigm already given in the grammar.",
+              "priority": 3
+            },
+            {
+              "issue": "The new modifier 'mu˧ɾa˩' is described as having 'no harmony alternation' and as an MOD class entry, but the grammar defines modifiers only as uninflected words of the 'Modifiers (adjectives)' class, with no 'MOD' class. The new class label is not reconciled with the existing word-class table.",
+              "type": "consistency_error",
+              "correction": "Describe 'mu˧ɾa˩' as an uninflected modifier (adjective) in line with the existing word-class table, and gloss it as MOD only with a note that this is a gloss label for the adjective class.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2955,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_words field uses non-standard key-value objects instead of a consistent structure with separate fields for form, gloss, and definition.",
+              "type": "consistency_error",
+              "correction": "Restructure new_words entries as objects with explicit 'form', 'gloss', and 'notes' fields.",
+              "priority": 3
+            },
+            {
+              "issue": "The adjective 'black' (mu˧ɾa˩) and the verb 'exist' (ʔaɾi˩) are newly coined, although the lexicon has no existing word for either. The extension is marked [ext.], but the lexicon should be updated to include both items with their classes and tone forms.",
+              "type": "lexical_error",
+              "correction": "Add 'mu˧ɾa˩' (modifier, black) and 'ʔaɾi˩' (verb stem, exist; perfective ʔaɾi˥) to the lexicon so the new items are recorded alongside the existing entries.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'black.MOD' is a gloss label for an adjective class that the grammar's word-class table does not standardize as a gloss abbreviation. The grammar only lists 'Modifiers' as a class and defines no MOD gloss.",
+              "type": "glossing_error",
+              "correction": "Either add MOD to the conventions list in the grammar or gloss the modifier as ADJ, and make the conventions match the gloss used.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3264,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss field embeds a free translation and an explanatory note in parentheses, mixing glossing with commentary and departing from the interlinear gloss format used elsewhere in the specification.",
+              "type": "glossing_error",
+              "correction": "Split the morpheme-by-morpheme gloss from the free translation into separate fields, for example gloss: 'black.ADJ mountain SUBJ exist-NPST.CLII' and free_translation: 'there is a black mountain'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries use non-standard structures, with the word form and the [ext.] marker combined as a dictionary key and the lexicon information stored as a string value. The entry for 'black' also gives no harmony or class information beyond 'modifier'.",
+              "type": "consistency_error",
+              "correction": "Use a consistent schema for new lexical items with separate fields for form, gloss, word class, and notes, and add the new entries (mu˧ɾa˩ 'black', ʔaɾi˩ 'exist') to the lexicon table in the same format as existing entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3121,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new verb stem ʔaɾi˩ 'exist' and the new modifier mu˧ɾa˩ 'black' are not added to the LEXICON section, so they are undocumented in the specification.",
+              "type": "consistency_error",
+              "correction": "Add entries for ʔaɾi˩ (verb stem, exist, perfective ʔaɾi˥, front-harmony suffixes) and mu˧ɾa˩ (modifier, black, uninflected) to the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'black.ADJ' uses a dot-separated convention, while the other glosses use hyphens or spaces. The ADJ abbreviation is also a new gloss convention that the translation says was added to the list, but the conventions section does not reflect this.",
+              "type": "glossing_error",
+              "correction": "Use the same gloss format as the rest of the grammar (e.g., 'black ADJ' or 'black-ADJ') and add ADJ to the gloss conventions list in the Morphology section.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are formatted as single-key objects mapping the word to its definition, which does not match the lexicon's column format (word, translation, pos, notes).",
+              "type": "consistency_error",
+              "correction": "Restructure the new_words entries to follow the lexicon schema with separate fields for word, translation, part of speech, and notes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2968,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The rule justification says the existence verb ʔaɾi˩ is 'documented in the lexicon', but ʔaɾi˩ does not appear in the lexicon. The rule text also calls it 'newly coined'. The two claims contradict each other.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that ʔaɾi˩ is documented in the lexicon, or add a lexicon entry for it. Describe it consistently as a new stem throughout the rule and its justification."
+            },
+            {
+              "issue": "The new words mu˧ɾa˩ 'black' and ʔaɾi˩ 'exist' are introduced without any lexicon entries, and the translation does not flag them as proposed extensions, although the grammar marks proposed additions with [ext.].",
+              "type": "lexical_error",
+              "correction": "Add lexicon entries for mu˧ɾa˩ and ʔaɾi˩ (with class, tone and perfective information) and mark them as [ext.] items, consistent with the grammar's convention for proposed extensions."
+            },
+            {
+              "issue": "The justification states that the ADJ abbreviation was added to the gloss conventions list in the Morphology section. The grammar's conventions list does not contain ADJ, so the claimed addition is not reflected in the specification.",
+              "type": "glossing_error",
+              "correction": "Add ADJ to the gloss conventions list in the grammar, marked [ext.], or stop claiming it was added."
+            },
+            {
+              "issue": "The existential rule says the sentence has no copula, which is consistent with the spec. However, the subject-marking rule for existentials is not grounded in any attested example, so the rule relies on an extrapolation that the justification presents as settled.",
+              "type": "grammatical_violation",
+              "correction": "Mark the existential construction as an [ext.] rule in the justification, and state that it extends the intransitive subject pattern rather than being attested."
+            }
+          ]
+        },
+        "content_length": 3082,
+        "amended": false
+      }
+    ]
+  }
+}

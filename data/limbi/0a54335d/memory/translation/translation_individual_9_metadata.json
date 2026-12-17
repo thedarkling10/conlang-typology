@@ -1,0 +1,318 @@
+{
+  "input_sentence": "There is a black mountain.",
+  "lexicon_available": true,
+  "sentence_index": 9,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The new grammar rule fixes adjective placement as NOUN ADJ (postnominal). The specification does not state adjective order. The rule is flagged as provisional, but it still adds an unsupported rule to the language.",
+          "type": "grammatical_violation",
+          "correction": "Either mark the sentence as dependent on an unconfirmed rule, or express the attributive relation in a way the specification already supports. Do not add adjective order to the grammar without source evidence. Adding it to the grammar should be deferred until the source grammar is checked.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss line mixes the conlang word order with the English order ('NOUN ADJ → dark mountain'), which may confuse the interlinear reading.",
+          "type": "glossing_error",
+          "correction": "Gloss the words in conlang order and give the free translation separately, for example: 'mountain dark' with the free translation 'dark mountain'.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The existential particle fɛ̀ is introduced as a new function item, but it is not added to the function-item list in the specification or to the lexicon. Its status as a function word with a fixed vowel is asserted rather than established in the existing system.",
+              "type": "consistency_error",
+              "correction": "Add fɛ̀ (existential, EXIST, Low tone, free function word with fixed vowel) to the function-item list and the lexicon so the new item is recorded alongside ní, kà, and the other function words.",
+              "priority": 2
+            },
+            {
+              "issue": "The new adjective ɾɨ́mɨ̀ 'black' is not entered in the lexicon, even though it is declared as a new word. The specification already contains adjectives (jɔ́ɾɔ̀ 'good', pɛ́ɾɛ̀ 'red', ʂɨ́lɨ̀ 'dark'), and 'black' may overlap semantically with ʂɨ́lɨ̀ 'dark' without any note on the distinction.",
+              "type": "lexical_error",
+              "correction": "Add ɾɨ́mɨ̀ to the lexicon with its POS, harmonic class, and syllable shape, and clarify how it differs from ʂɨ́lɨ̀ 'dark' or justify its addition.",
+              "priority": 3
+            },
+            {
+              "issue": "The new postposed-adjective rule is justified partly by the claim that adjectives are 'noun-final dependents' alongside lɔ́m and kà. This framing is inconsistent with the specification, which describes lɔ́m and kà as postposed markers and does not treat the noun-modifier order in the same way. The rule also contradicts the head-initial framing used for possessives in the same justification.",
+              "type": "grammatical_violation",
+              "correction": "Restate the justification so it relies on the existing head-first possessive and relative-clause ordering (head noun followed by modifier), without describing the adjective as a noun-final marker.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses EXIST, which is not in the specification's list of glossing abbreviations, and the gloss does not indicate a tone or class for the new function word.",
+              "type": "glossing_error",
+              "correction": "Add EXIST to the list of glossing conventions, or gloss fɛ̀ as an existential particle consistent with the existing style (e.g., EXIST as a function item label).",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words JSON entries use the word itself as the key with its description as the value, which departs from the intended format of word, gloss, and category fields.",
+              "type": "consistency_error",
+              "correction": "Restructure new_words entries as objects with explicit fields such as word, translation, pos, and notes, matching the lexicon schema.",
+              "priority": 3
+            },
+            {
+              "issue": "The source sentence is not provided, so the semantic accuracy of 'there is a black mountain' cannot be verified against the intended meaning, and the translation does not indicate whether a definite or indefinite reading is intended.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence and confirm the intended meaning, particularly the indefinite reading, which the existential construction implies but does not state.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1742,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The justification for the existential rule claims that fɛ̀ 'is recorded in the function-item list and lexicon.' It is in neither. The specification's function-item list and lexicon do not contain fɛ̀, so this is a false claim about the existing system.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that fɛ̀ is already listed, or explicitly add fɛ̀ to the function-item list and the lexicon as a new entry, with its POS, tone, and notes.",
+              "priority": 2
+            },
+            {
+              "issue": "The adjective rule states that adjectives 'agree in harmonic class with their head.' The specification defines harmony only within a phonological word, and free content words are separate phonological words. Cross-word agreement is therefore an unsupported extension of the harmony system, not a documented rule.",
+              "type": "grammatical_violation",
+              "correction": "Remove the agreement claim. State that ɾɨ́mɨ̀ is back-harmonic only because it is a separate lexical item with its own harmonic set, and that harmony does not operate across word boundaries.",
+              "priority": 2
+            },
+            {
+              "issue": "The new adjective ɾɨ́mɨ̀ 'black' is not entered into the lexicon in the same format as existing entries (word, translation, pos, notes). It is given as an inline dictionary with a free-text description, so it is not properly integrated.",
+              "type": "lexical_error",
+              "correction": "Add ɾɨ́mɨ̀ to the lexicon with the fields word, translation, pos (adjective), harmonic class (back), frequency, and notes, using the same format as other entries.",
+              "priority": 3
+            },
+            {
+              "issue": "The output contains no English translation of the whole sentence. The gloss is given, but the free translation (e.g., 'There is a black mountain') is missing, which weakens the semantic check.",
+              "type": "glossing_error",
+              "correction": "Provide a free English translation, such as 'There is a black mountain.' (or 'A black mountain exists.'), alongside the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The meaning of fɛ̀ is glossed as an existential particle, but the justification says it 'takes no case marker,' while the grammar describes case as free words. The phrase is well-formed, but the new rule is not tied to any stated existing grammatical pattern beyond the general claim that grammatical meanings are free words.",
+              "type": "grammatical_violation",
+              "correction": "Cite the specific existing pattern (for example, the free function-word system for case, tense, and negation) and state whether fɛ̀ is a free word that does not undergo harmony, consistent with function items.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1848,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The justification states that free content words are separate phonological words and so are exempt from harmonic agreement. The specification only states that function items are separate phonological words. It does not say that adjacent free content words are separate domains, so this rule is an unsupported extension of the system.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the adjective-noun non-agreement using only the specified rules (e.g., state that adjectives are separate lexical items as the spec implies for pronouns), or flag the phonological-word status of content-word sequences as a new, explicitly stated rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that adjectives follow the noun is presented as following from possessive and relative-clause order. The specification does not describe adjective placement, and the possessed-noun-first pattern is a different construction, so the claim that adjectives follow 'in line with' this order is an inference rather than an attested pattern.",
+              "type": "grammatical_violation",
+              "correction": "Note explicitly that adjective placement is a new rule, not derived from the specified possessive or relative-clause patterns, or justify the placement with a stated parallel.",
+              "priority": 3
+            },
+            {
+              "issue": "The new existential particle fɛ̀ is introduced as a function item with fixed vowel ɛ and Low tone, but the specification's function-item list does not mention existential expression, and the 'no copula or existential verb' premise is asserted rather than stated in the spec.",
+              "type": "consistency_error",
+              "correction": "Mark fɛ̀ and ɾɨ́mɨ̀ as new items in the lexicon with explicit provenance, and state the no-copula premise as a new grammatical fact alongside the existential rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2038,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The existential particle fɛ̀ is an invented function item. The specification's function-item inventory does not include it, and the specification describes no existential construction.",
+              "type": "grammatical_violation",
+              "correction": "Either express existence with an existing construction or mark the sentence as an unsupported extension of the grammar. If the new item is kept, add it to the lexicon and note that the specified function inventory is being extended.",
+              "priority": 2
+            },
+            {
+              "issue": "The noun–adjective order (N ADJ) is invented. The specification does not describe adjective placement, and the rule is not derived from any stated pattern.",
+              "type": "grammatical_violation",
+              "correction": "Flag the rule as an extension of the specified grammar, or use a construction already defined in the specification, such as a relative-clause pattern, if one fits.",
+              "priority": 3
+            },
+            {
+              "issue": "The adjective ɾɤ́mɤ̀ 'black' is added as a new lexical item without a lexicon entry, although the lexicon already contains ʂɨ́lɨ̀ 'dark' as a colour-related adjective.",
+              "type": "lexical_error",
+              "correction": "Consider whether ʂɨ́lɨ̀ 'dark' is the appropriate existing item, or add ɾɤ́mɤ̀ to the lexicon with a complete entry (POS, harmonic class, tone, and notes).",
+              "priority": 3
+            },
+            {
+              "issue": "The third new-grammar-rule justification about harmonic compatibility and phonological-word boundaries is unnecessary and does not describe a real grammatical rule. The rule adds no information beyond the lexical choice of a back-class adjective.",
+              "type": "consistency_error",
+              "correction": "Remove this rule or reduce it to a note that the adjective is back-harmonic, in line with the specified harmony rules.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2317,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The noun-then-adjective order (N ADJ) is not attested in the specification. The translation adds a new grammar rule to fix it, even though the specification never describes adjective placement and the lexicon has no attested example.",
+              "type": "grammatical_violation",
+              "correction": "Keep the flag, but state that adjective order is undetermined by the specification and avoid presenting N ADJ as a rule. Alternatively, note that the spec's noun-final dependents (kà, lɔ́m) only weakly suggest postposed modifiers, and mark the phrase as unconfirmed rather than as a new rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 866,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The noun-adjective order (ʈɾɤ̀ɲ ʂɨ́lɨ̀) is not specified by the grammar. The translation chooses noun-then-adjective without a basis in the specification, although the note hedges it as unconfirmed.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the order as undetermined in the grammar, or base it on an explicit rule (for example, noun-final modifiers parallel to kà and lɔ́m). Do not present it as established.",
+              "priority": 3
+            },
+            {
+              "issue": "The free translation 'a dark mountain' introduces an indefinite article, which conflicts with the note stating there is no indefinite marking. The English rendering is inconsistent with the stated analysis.",
+              "type": "semantic_error",
+              "correction": "Render the free translation as 'dark mountain' or 'mountain that is dark' so it matches the bare noun phrase analysis.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'mountain dark(ADJ)' is not a word-by-word interlinear gloss. It does not separately align each conlang word with its gloss, and the adjective's role is not labelled in the gloss line.",
+              "type": "glossing_error",
+              "correction": "Provide an aligned gloss such as 'mountain.N dark.ADJ' with each conlang word matched to its gloss.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 433,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The proposed rule that adjectives follow their head noun is not established anywhere in the specification. The justification relies on kà and lɔ́m, which are case and number markers rather than adjectival modifiers, so the analogy does not support the rule.",
+              "type": "grammatical_violation",
+              "correction": "Remove the rule from new_grammar_rules, or flag it explicitly as unverified. Adjective order should be derived only from attested patterns, such as the postposed-dependent and head-initial descriptions, and the translation should not depend on an unsupported rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss field mixes the morpheme-by-morpheme gloss with a free translation and a grammatical commentary, which makes the gloss harder to read and parse.",
+              "type": "glossing_error",
+              "correction": "Separate the interlinear gloss (ʈɾɤ̀ɲ mountain.N ʂɨ́lɨ̀ dark.ADJ) from the free translation ('dark mountain') and move the commentary on the rule into the justification field.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 779,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss uses word-class tags 'N' and 'ADJ' (mountain.N, dark.ADJ), which are not defined in the grammar's gloss conventions. The conventions list only grammatical glosses such as NOM, ACC, and PST.",
+              "type": "glossing_error",
+              "correction": "Gloss the lexical items with their English glosses only (mountain, dark), or add the POS tags to the documented gloss list. Keep the format consistent with the other examples in the grammar.",
+              "priority": 3
+            },
+            {
+              "issue": "The output gives no English free translation and does not indicate whether the phrase means 'dark mountain' (attributive) or 'the mountain is dark' (predicative). The specification does not describe a copula or predicate adjective construction, so the intended meaning is unclear.",
+              "type": "semantic_error",
+              "correction": "Provide an explicit free translation. If the intent is predicative, clarify how predication is marked, since the grammar describes no copula. If the intent is attributive, the noun-adjective order should be justified under the head-initial rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The noun-adjective order (ʈɾɤ̀ɲ ʂɨ́lɨ̀) is not explicitly described in the grammar. The head-initial principle is stated only for adpositions and possessives, so the adjective placement is an unstated extrapolation.",
+              "type": "grammatical_violation",
+              "correction": "Document the head-initial (noun-first) order for modifying adjectives in the grammar, or confirm that adjectives follow nouns, so the placement is licensed by the specification.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 218,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new grammar rule (adjective follows noun) is not stated anywhere in the specification. The justification overstates the case by claiming the placement is 'licensed by the existing system' rather than an extrapolation, when the spec never specifies adjective order.",
+              "type": "grammatical_violation",
+              "correction": "Reword the justification to acknowledge that adjective order is unspecified in the source grammar. Cite the postposed noun-final dependents (lɔ́m) as the closest analogy, and flag the rule as a provisional extension for review.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule text generalises beyond the evidence by describing adjectives as following the noun in general. The spec has only one adjective example (ʂɨ́lɨ̀ in this sentence) and does not describe attributive adjective syntax.",
+              "type": "consistency_error",
+              "correction": "Limit the rule to the attested construction, or note that it is a hypothesis pending further data, and check it against existing adjectives such as jɔ́ɾɔ̀ 'good' and ħɛ̀l 'big'.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss lists the words in the order the sentence is written but does not indicate the adjective's grammatical category (attributive adjective) or the translation's word order.",
+              "type": "glossing_error",
+              "correction": "Add category labels to the gloss, for example 'ʈɾɤ̀ɲ mountain.N ʂɨ́lɨ̀ dark.ADJ', and note that the English translation reverses the order.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 875,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new grammar rule fixes adjective placement as NOUN ADJ (postnominal). The specification does not state adjective order. The rule is flagged as provisional, but it still adds an unsupported rule to the language.",
+              "type": "grammatical_violation",
+              "correction": "Either mark the sentence as dependent on an unconfirmed rule, or express the attributive relation in a way the specification already supports. Do not add adjective order to the grammar without source evidence. Adding it to the grammar should be deferred until the source grammar is checked.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line mixes the conlang word order with the English order ('NOUN ADJ → dark mountain'), which may confuse the interlinear reading.",
+              "type": "glossing_error",
+              "correction": "Gloss the words in conlang order and give the free translation separately, for example: 'mountain dark' with the free translation 'dark mountain'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 824,
+        "amended": false
+      }
+    ]
+  }
+}

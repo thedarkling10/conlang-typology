@@ -1,0 +1,246 @@
+{
+  "sentences": [
+    {
+      "conlang_sentence": "ʕuː˧ɡi˩ ɡaɾu˩ ta˧ ʃɾu˩ka˧ŋu˧",
+      "gloss": "big (ADJ) dog SUBJ sleep-NPST.CLI 'The big dog sleeps (nonpast).'",
+      "new_words": [],
+      "new_grammar_rules": [],
+      "english_sentence": "The big dog is sleeping.",
+      "sentence_index": 1
+    },
+    {
+      "conlang_sentence": "ʃuː˧ ʔi˧ tɕu˧ma˩ ta˧ ʔaː˩ɾi˩ʃi˧",
+      "gloss": "what.Q at/in book SUBJ be.located-NPST.CLII || Free translation: 'Where is the book?'",
+      "new_words": [
+        {
+          "tɕu˧ma˩": "book (noun; tones ˧ ˩; rightmost harmonizing vowel /u/; proposed lexicon entry; no perfective or plural form specified)"
+        },
+        {
+          "ʔaː˩ɾi˩": "be located (intransitive verb stem; tones ˩ ˩; rightmost harmonizing vowel /i/; proposed lexicon entry; perfective form not yet specified; the stem is segmented from the nonpast suffix -ʃi˧ in the gloss)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "[ext.] Locative existential clauses use the intransitive verb stem ʔaː˩ɾi˩ 'be located' in place of a copula, followed by the nonpast suffix -ʃi˧, which agrees with the subject's noun class (Class II). The subject takes the SUBJ marker ta˧.",
+          "justification": "The specification defines no copula for locative existentials, so a locative verb stem is proposed to supply 'is'. The stem and suffix are written together in the conlang form, and the boundary is shown only in the gloss line."
+        },
+        {
+          "rule": "[ext.] The locative interrogative 'where' is formed by the question word ʃuː˧ 'what' followed by the postposition ʔi˧ 'at/in'. The postpositional question phrase is fronted to clause-initial position as a unit. This fronting of a postpositional phrase extends the existing content-question fronting rule, which is stated only for question words with their own case markers.",
+          "justification": "'Where' is not a lexicon item in the specification, so this construction is a proposed extension. Reusing ʔi˧ avoids duplicating its locative function. ʋi˧ is reserved for the animate question 'who', so ʃuː˧ is used for the non-animate 'book' question."
+        },
+        {
+          "rule": "Noun class is lexical and is glossed only on the verb. Nouns carry no class morpheme in the gloss.",
+          "justification": "The base grammar marks class agreement on the verb, not on nouns, so the gloss must not present the noun's class as a separate morpheme."
+        },
+        {
+          "rule": "The possessor is omitted, so the sentence means 'Where is the book?' rather than 'Where is my book?'.",
+          "justification": "The base grammar defines no person distinctions, and a first-person pronoun would extend the pronoun system beyond the specification. A possessed phrase can be added once the specification provides a possessor mechanism for the speaker."
+        }
+      ],
+      "english_sentence": "Where is my book?",
+      "sentence_index": 2
+    },
+    {
+      "conlang_sentence": "ɲa˧ ta˧ ʋaːðu˧ ʔu˩ ɖi˩ sa˧ɣu˧ɾa˩ɣi˧ŋi˧",
+      "gloss": "PRON.CLI[ext., person unspecified] SUBJ water OBJ FUT[ext.] IO.ANIM-OBJ.CLII-give-NPST.CLI 'Someone will give water to an unspecified animate recipient.'",
+      "new_words": [
+        {
+          "ɲa˧": "free pronoun (function item, Class I animate, non-pluralizing, person unspecified) [ext.]; tone: mid (˧)"
+        },
+        {
+          "ɖi˩": "future marker (function item, preverbal, non-pluralizing, does not alter the verb's NPST suffix) [ext.]; tone: low (˩)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "[ext.] Free pronouns are function items that take the subject marker ta˧ like other subject NPs. ɲa˧ is a Class I (animate) form, glossed PRON.CLI[ext., person unspecified], and the verb takes Class I agreement. The free pronoun encodes no person distinction; its only marking is Class I for agreement.",
+          "justification": "The source grammar does not list pronouns, so this behavior is a proposed extension and is tagged [ext.] in both the gloss and the lexicon entry for ɲa˧. Classifying it as a function item matches the rule. The Class I marking matches the verb's agreement, and the gloss states that person is unspecified, consistent with the grammar's undefined person distinctions."
+        },
+        {
+          "rule": "[ext.] The future is marked by the function item ɖi˩, placed between the object NP and the verb. It does not pluralize and does not alter the verb's NPST suffix. This extends the function-item class beyond the case markers, postpositions and question words currently listed in the word-class table, and the word-class notes should record this addition.",
+          "justification": "The grammar gives no explicit placement rule for function items, so this preverbal placement is a proposed extension, tagged [ext.] in the gloss and lexicon entry for ɖi˩. A separate function item avoids inventing a new verbal suffix and keeps SOV order. The short vowel follows the common function-item shape, and the low tone (˩) matches the transcription."
+        },
+        {
+          "rule": "[ext.] The IO.ANIM prefix on the verb indexes an animate indirect object (recipient). When the recipient is not overtly expressed, the prefix indexes an unexpressed animate recipient recoverable from context, with no person value assigned.",
+          "justification": "The grammar expresses pronominal objects and indirect objects through verb prefixes alone, while pronominal subjects are expressed by free pronouns. This rule follows that pattern. Leaving person unassigned avoids contradicting the grammar's undefined person distinctions, and the English translation 'someone' reflects this neutrality."
+        }
+      ],
+      "english_sentence": "She will give him water.",
+      "sentence_index": 3
+    },
+    {
+      "conlang_sentence": "ʃin˩ ʋu˧li˧ ta˧ ʃiːn˥ ɲuː˧ma˩ ɬa˧ ʎaː˧ʃu˩ dzaː˧ʋi˥ɭi˧",
+      "gloss": "this(near) child SUBJ that(far) house toward yesterday walk-PFV-PST.CLI",
+      "new_words": [
+        {
+          "ʎaː˧ʃu˩": "yesterday (pos: adverb, time-adverb subtype of the pending adverb class; uninflected; takes no gender class; no case marker; occurs immediately before the clause-final verb)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "[ext.] Pending adverb class extension: define a time-adverb subtype within the pending adverb class (ʒu˩ɾa˧ and related items remain in the adverb class). Time-adverbs such as /ʎaː˧ʃu˩/ 'yesterday' are uninflected, take no gender class, take no case marker, and occur immediately before the clause-final verb, after all case-marked arguments. Syntax section note: adverbs of the time-adverb subtype are placed between the last case-marked argument and the clause-final verb.",
+          "justification": "Placing time words in the existing pending adverb class avoids creating a parallel word class and keeps the word-class system internally consistent. Nouns remain limited to Class I and Class II as required, and the time-adverb subtype is defined within the adverb category rather than as a new class. Placement before the verb follows the SOV head-final pattern."
+        },
+        {
+          "rule": "[ext.] Word Classes table extension: add a row for the near/far demonstrative subtype of function words. /ʃin˩/ 'this (near)' and /ʃiːn˥/ 'that (far)' are uninflected, precede the noun they modify, and do not pluralize. Their existing lexicon entries are retained and are now classified under this subtype. The existing entry for /hu˥˩/ 'this (unmarked)' is unchanged; it is not part of the near/far contrast and is not used in this sentence.",
+          "justification": "The existing function-word entries (case markers, postpositions, conjunctions) do not describe prenominal placement, so the near/far demonstratives need an explicit subtype. Keeping /hu˥˩/ outside this subtype avoids a conflict with its existing unmarked entry, and the lexicon entries for /ʃin˩/ and /ʃiːn˥/ are reused without modification."
+        }
+      ],
+      "english_sentence": "This child walked to that house yesterday.",
+      "sentence_index": 4
+    },
+    {
+      "conlang_sentence": "nu˥ ðu˧ ta˧ ɲiɣa˩ŋi˧",
+      "gloss": "Q 2SG SUBJ hungry-NPST",
+      "new_words": [
+        {
+          "nu˥": "Q (polar question particle; function item; clause-initial; tone ˥ high level; [ext.])"
+        },
+        {
+          "ðu˧": "you (2nd person singular free pronoun; function item; does not pluralize; tone ˧ mid level; person and class assignment provisional and unresolved [ext.])"
+        },
+        {
+          "ɲiɣa˩": "hungry (intransitive stative verb stem; tone ˩ low level; takes NPST suffix; word class [ext.])"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "[ext.] A polar (yes/no) question is formed by placing the function item nu˥ at the beginning of the clause. The rest of the clause, including clause-final verb position and case marking, is unchanged, and no word order inversion occurs. Content questions continue to use word-fronting of question words. The lexicon entry for nu˥ is added as an [ext.] entry, and this polar strategy is recorded in the Questions section of the Syntax with a cross-reference to that entry.",
+          "justification": "The grammar specifies only content questions, so a polar strategy is needed. A clause-initial function item parallels the fronting strategy for content questions and fits the SOV, verb-final pattern. A lexicon entry and cross-reference keep the extension traceable."
+        },
+        {
+          "rule": "[ext.] The second person free pronoun ðu˧ is a function item that does not pluralize. Its person and class assignments are not defined in the source grammar, so the 2SG gloss is provisional. The subject marker ta˧ follows the overt subject pronoun, as the grammar specifies for subjects of both transitive and intransitive clauses. The subject may be omitted when recoverable from context, in which case ta˧ is also omitted.",
+          "justification": "The grammar states that ta˧ marks the subject of both transitive and intransitive clauses, so an overt subject pronoun must be followed by ta˧. Person and class assignments are flagged as provisional rather than treated as settled."
+        },
+        {
+          "rule": "[ext.] 'Hungry' is expressed by the intransitive stative verb stem ɲiɣa˩, which takes the existing nonpast suffix ŋi˧ as a single predicate word with a morpheme boundary at the stem-suffix juncture. The stative class is recorded as a provisional [ext.] row in the Word Classes table, and the lexicon entry for ɲiɣa˩ is added as [ext.]. The class agreement value of the nonpast suffix is left unspecified in the gloss until the class of ðu˧ is assigned. No copula is expressed separately.",
+          "justification": "Clauses require a clause-final verb, and the existing class system offers no uninflected predicate option. Using the existing nonpast suffix avoids creating a duplicate entry. Leaving the agreement class unspecified avoids committing to a value the grammar does not yet determine."
+        }
+      ],
+      "english_sentence": "Are you hungry?",
+      "sentence_index": 5
+    },
+    {
+      "conlang_sentence": "mu˩ ʃuː˧ni˩ kin˩ ʁaː˧ɲi˩ ʋar˥ti˥˩ ʔu˩ sa˧ɾa˩ɣi˧ŋi˧",
+      "gloss": "IMP person(CL.I) DAT red bird OBJ IO.ANIM-give-NPST-CL.I",
+      "new_words": [
+        {
+          "mu˩": "imperative function word (IMP); clause-initial; non-inflecting; marks imperative mood"
+        },
+        {
+          "ʃuː˧ni˩": "person (animate common noun, gender class I; recipient NP; lexicon entry added with class I, consistent with animate indexing via IO.ANIM)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "[ext.] Imperative mood is marked by the clause-initial, non-inflecting function word /mu˩/ (IMP). The verb takes the standard non-past agreement suffix. When the subject is unexpressed, as in imperatives, the agreement slot takes the default Class I suffix /-ŋi˧/ (CL.I).",
+          "justification": "The base grammar ties the subject suffix to the subject's gender class. With no overt subject, a default class is needed so the template's agreement slot is filled. Class I is chosen as the default because it is the class of the animate nouns in this lexicon, and the form is consistent across the verb template."
+        },
+        {
+          "rule": "[ext.] Ditransitive verbs with an overt recipient NP place the recipient NP plus the dative postposition /kin˩/ (DAT) before the direct object NP, and the verb stays clause-final (SOV). Postpositions follow their noun phrase. Animate recipients may be indexed on the verb with the IO.ANIM prefix /sa˧-/ under the base grammar's optional-indexing rule.",
+          "justification": "The recipient is an animate noun with its own gloss and class, and /kin˩/ is glossed only as DAT. The verb stays clause-final, and indexing is an optional choice consistent with the base rule for overt NPs."
+        }
+      ],
+      "english_sentence": "Give me the red bird!",
+      "sentence_index": 6
+    },
+    {
+      "conlang_sentence": "ʋu˧li˧ ta˧ ɣɾa˧ni˩ŋi˧",
+      "gloss": "child (translation inferred) SUBJ speak-NPST.CLI (ʋu˧li˧ = child [inferred]; ta˧ = SUBJ; ɣɾa˧ni˩ = speak; ŋi˧ = NPST.CLI). Free translation: 'The child speaks.'",
+      "new_words": [
+        {
+          "ʋu˧li˧": "child (meaning inferred; confirm against source lexicon)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "The woman and the man are talking.",
+      "sentence_index": 7
+    },
+    {
+      "conlang_sentence": "ɲa˧ ta˧ θaː˧ɣu˩ pu˧ɲi˩ ʔu˩ ɣa˩ʒa˧mi˩ ŋi˧",
+      "gloss": "PRON.CLI[ext.] SUBJ NUM 'three' cat.CLI[ext.] OBJ NEG-see NPST.CLI | Free translation: 'Someone does not see three cats.'",
+      "new_words": [
+        {
+          "ɲa˧": "someone (indefinite pronoun, assigned Class I [ext.]; does not pluralize)"
+        },
+        {
+          "pu˧ɲi˩": "cat (animate noun, assigned Class I [ext.]; full lexicon entry required)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "[ext.] Finite verbs take a nonpast suffix that agrees with the class of the subject. For Class I subjects the suffix is ŋi˧ (NPST.CLI).",
+          "justification": "The source grammar requires a tense and class suffix on every finite verb in running text. Assigning the subject to Class I gives a concrete suffix from the existing paradigm, so the verb is no longer a bare citation stem and the sentence is complete."
+        },
+        {
+          "rule": "[ext.] Unclassed pronouns and nouns of animate reference are assigned to Class I for agreement purposes. The indefinite pronoun ɲa˧ and the noun pu˧ɲi˩ 'cat' are both Class I.",
+          "justification": "The grammar defines agreement only by class and gives no default for unclassed subjects. Assigning Class I to the animate subject and the animate noun provides a consistent basis for agreement and removes the need for withheld or invented suffixes."
+        },
+        {
+          "rule": "[ext.] Numerals are uninflected modifiers that precede the bare noun they count. θaː˧ɣu˩ 'three' modifies pu˧ɲi˩ 'cat' within the object noun phrase, which is followed by the object marker ʔu˩.",
+          "justification": "The numeral's position inside the object NP before ʔu˩ follows from its role as a modifier of the object head. The rule is marked [ext.] because the source grammar does not state numeral placement explicitly."
+        }
+      ],
+      "english_sentence": "I do not see three cats.",
+      "sentence_index": 8
+    },
+    {
+      "conlang_sentence": "mu˧ɾa˩ ʒaːm˧pi˩ ta˧ ʔaɾi˩ʃi˧",
+      "gloss": "black-ADJ mountain SUBJ exist-NPST-CLII",
+      "new_words": [
+        {
+          "word": "mu˧ɾa˩",
+          "translation": "black",
+          "pos": "modifier (ADJ)",
+          "notes": "uninflected; precedes its head noun and takes no agreement"
+        },
+        {
+          "word": "ʔaɾi˩",
+          "translation": "exist",
+          "pos": "intransitive verb stem",
+          "notes": "nonpast/imperfective stem ʔaɾi˩; perfective stem ʔaɾi˥; rightmost harmonizing vowel /i/ selects front-harmony suffix alternants"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "[ext.] Existential clauses are formed without a copula or expletive. The noun phrase asserted to exist is the intransitive subject, marked with the subject particle ta˧ and placed before the verb. The predicate is the intransitive verb ʔaɾi˩ 'exist' with the appropriate tense and class suffix; here NPST-CLII ʃi˧ agrees with a Class II noun. English 'there' has no equivalent word. Free translation: 'there is a black mountain'.",
+          "justification": "The language has no copula, so existence is expressed by the newly coined intransitive verb stem ʔaɾi˩, which is documented in the lexicon. Its tense and agreement suffixes follow the general intransitive paradigm. The verb is clause-final in SOV order, and the existing case alignment assigns ta˧ to the subject of intransitive clauses, so the existence predicate follows the established intransitive pattern. Class II agreement appears on the verb only, since nouns carry no class marking. The suffix ʃi˧ is the front-harmony alternant because the rightmost harmonizing vowel of ʔaɾi˩ is /i/."
+        },
+        {
+          "rule": "[ext.] Modifiers (adjectives) are uninflected and precede their head noun. In a noun phrase, the modifier is glossed ADJ (joined to the modifier with a hyphen), and the head noun is glossed without class marking.",
+          "justification": "The grammar's word-class table places adjectives in the Modifiers class, which is uninflected. The ADJ abbreviation is added to the gloss conventions list in the Morphology section, and glosses use hyphens consistently with the rest of the grammar. The grammar is head-final, so modifiers precede the head noun. Modifiers carry no agreement, so the modifier-head relation is shown by position alone."
+        },
+        {
+          "rule": "[ext.] Indefinite reference is unmarked. The indefinite reading 'a black mountain' is expressed by the bare noun phrase, since the grammar has no articles and bare nouns are the default for definiteness-neutral reference.",
+          "justification": "Bare nouns are the default in the grammar, so an indefinite reading in an existential clause follows from bare-noun reference without new morphology. The free translation 'there is a black mountain' is therefore glossed without a separate article."
+        }
+      ],
+      "english_sentence": "There is a black mountain.",
+      "sentence_index": 9
+    },
+    {
+      "conlang_sentence": "ɖiː˧ɣa˩ ʋu˧li˧ ta˧ ʋaːɭu˧ ʔi˧ kɾa˩mi˥ɭi˧",
+      "gloss": "TWO CHILD PL SUBJ GARDEN LOC PLAY-PFV-PST.CLI",
+      "new_words": [
+        {
+          "ʋaːɭu˧": "garden (noun) [ext.]; Class II, proposed extension; harmony class is back because the rightmost harmonizing vowel of the root is /u/, so back-vowel suffix alternants are used; distinct from ɡaɾu˩ 'dog' to avoid a near-minimal pair"
+        },
+        {
+          "kɾa˩mi˩": "to play (verb, citation stem) [ext.]; front-vowel suffix alternants; perfective stem kɾa˩mi˥ is formed by the stem-final low-to-high tone shift; the sentence uses the perfective stem kɾa˩mi˥"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Gloss convention: add LOC (locative postposition ʔi˧, 'at/in', which follows its noun phrase) to the official gloss conventions list in the Morphology section, alongside SUBJ and OBJ.",
+          "justification": "LOC was used in the gloss but not listed in the gloss conventions. Recording it in the conventions list, rather than as a grammatical rule, keeps the gloss traceable and consistent with the lexicon entry for ʔi˧. The gloss also now includes ʋu˧li˧ (glossed PL), which was previously omitted, so every word in the sentence is accounted for."
+        }
+      ],
+      "english_sentence": "Two children played in the garden.",
+      "sentence_index": 10
+    }
+  ],
+  "progress": {
+    "completed": 10,
+    "total": 10
+  }
+}

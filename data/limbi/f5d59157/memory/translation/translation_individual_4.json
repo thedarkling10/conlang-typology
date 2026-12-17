@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "e pɹi-pis i-pɹim˥ æ tʃõŋ.kɑ˩ i-vɑp˩-nt˥",
+            "gloss": "DEM diminutive-person 3SG.ANIM.AGREEMENT-small DEM.DIST house-LOC 3SG.ANIM.SUBJ-go-PST",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Subject agreement marking on intransitive verbs: Intransitive verbs obligatorily take subject agreement prefixes marking person, number, and animate/inanimate gender of the nominative subject. The 3rd person singular animate prefix 'i-' attaches directly to the verb stem before tense/mood suffixes, following the pattern [subject_agreement_prefix]-[verb_stem]-[tense_suffix]. The lexical tone of the verb stem is preserved independent of tense suffixes (e.g., 'vɑp˩' retains low tone on the stem syllable before past tense suffix). Tense suffixes carry their own tonal specifications (e.g., past tense -nt˥ carries high tone). On adjectives within the same nominal phrase, the prefix 'i-' marks animate gender agreement with the head noun, distinct from verbal subject agreement but sharing the same morpheme. When the matrix verb takes the -nt˥ suffix in a declarative main clause, it marks past tense; this same morpheme serves as a definite relative clause marker on subordinate verbs, with clause position and finiteness determining its function. Subject agreement prefixes on intransitive verbs signal that the subject position is the argument gap (nominative), with the prefix itself functioning as the obligatory subject agreement marker.",
+                    "justification": "The grammar documentation specifies obligatory subject agreement on intransitive verbs with nominal subjects. In this sentence, the subject 'e pɹi-pis i-pɹim˥' (this small person) is a full nominal noun phrase where the diminutive prefix 'pɹi-' derives the diminutive noun 'pɹi-pis' (small person/child), and the adjective 'pɹim˥' (small) takes the 3rd person singular animate gender agreement prefix 'i-' marking agreement with the animate head noun 'pis' (person). The intransitive verb 'vɑp' (go) requires subject agreement with the same prefix: 'i-vɑp˩-nt˥' where 'i-' marks 3rd person singular animate subject agreement (shown in gloss as 3SG.ANIM.SUBJ), 'vɑp˩' preserves the verb's inherent low tone on the stem, and '-nt˥' marks past tense with high tone specification on the suffix syllable. The locative oblique 'æ tʃõŋ.kɑ˩' (to that house) appears before the verb, using the lexicalized nasal vowel marking (tʃõŋ) with low tone preserved from the base form for locative case on the exceptional noun 'tʃoŋ.kɑ' (house). The analysis maintains consistency with documented tonal independence between stem and suffix, subject agreement requirements across nominal and verbal domains, and the distinction between gender agreement on adjectives and verbal subject agreement."
+                }
+            ]
+        }
+    ]
+}

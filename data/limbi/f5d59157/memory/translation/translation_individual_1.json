@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "i-pɹæ˥ pis˥ i-we-ɡɑp˩",
+            "gloss": "[i-SPEC]-(pɹæ˥ big pis˥ person) i-3SG.ANIM-IMPF-ɡɑp˩ sleep",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Subject agreement markers are obligatory when the subject is expressed nominally. The subject agreement prefix encodes person, number, and gender (for 3rd person animate/inanimate distinctions) and appears on the verb stem positioned after any causative/applicative prefixes but before aspectual markers, following the template: [Causative/Applicative]-[Subject.Agreement]-[Inceptive]-[Perfective/Habitual]-[Imperfective]-[Stem]. Animate subjects trigger the 3SG.ANIM prefix 'i-', while inanimate subjects trigger 'u-'. Two functionally distinct 'i-' morphemes appear homophonously in this construction: (1) the specificity marker 'i-' on the nominal phrase indicating definite reference, and (2) the subject agreement marker 'i-' on the verb encoding third person singular animate agreement.",
+                    "justification": "The nominal subject '[i-SPEC]-(pɹæ˥ pis˥)' (the big person) contains the specificity marker 'i-' on the noun phrase, indicating a definite specific referent. The verb 'i-we-ɡɑp˩' requires the 3SG.ANIM subject agreement marker 'i-' preceding the imperfective aspect marker 'we-'. Although both morphemes are phonologically identical /i-/, they are functionally and positionally distinct: the first marks definiteness/specificity on nominals, the second marks obligatory subject agreement on verbs according to the stated morpheme template. This demonstrates proper application of obligatory subject agreement with nominally-expressed animate subjects, with bracketing clarifying which 'i-' belongs to which constituent."
+                }
+            ]
+        }
+    ]
+}

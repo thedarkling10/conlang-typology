@@ -1,0 +1,430 @@
+{
+  "final_qa": {
+    "overall_score": 6,
+    "issues": [
+      {
+        "issue": "The rule for Negation (Tonal Inversion) requires mapping 'Low-rising' to 'High-falling' and 'High-level' to 'High-falling + Low-level sequence'. However, a disyllabic root only has two syllables. If a 'High-level' root (e.g., /túkí/) is negated, it would theoretically require two syllables to host the 'High-falling + Low-level sequence'. This is fine, but the rule states 'total morpho-prosodic shift' and 'grammatical infix', yet the example /lû-pĩŋ/ only shows tonal change and nasalization, not the insertion of a Low-level tone on a second syllable.",
+        "type": "inconsistency",
+        "correction": "Clarify that for disyllabic roots, the 'High-level' to 'High-falling + Low-level' negation results in the first syllable taking High-falling and the second taking Low-level. If the root is monosyllabic, restrict the output to only High-falling as specified.",
+        "priority": 2
+      },
+      {
+        "issue": "The 'Noun Classes' section describes infixing /ʔ/ or /n/ to categorize nouns. The example provided for inanimate is /tûkì/ -> /tûʔ-ìk/. This violates the phonological coda constraint for internal syllables. /tûʔ-ìk/ creates a syllable /tûʔ/ followed by /ìk/. The coda /ʔ/ is permitted, but the structure /tûʔ/ ends in /ʔ/, and /ìk/ begins with /ì/. This results in /tûʔìk/. However, the text says this process triggers elision of the *final vowel* of the root, resulting in /tûʔ-ìk/. This seems to violate the 'no clusters' rule if the /ʔ/ attaches to a syllable boundary that causes issues, and it contradicts the bisyllabic constraint if the insertion creates a new syllable.",
+        "type": "inconsistency",
+        "correction": "Clarify the syllabic resolution. Specify that if the infixing creates a third syllable, the elision of the root-final vowel happens first, and then the infix is added to the remaining consonant to ensure a valid CVC-CVC structure is maintained.",
+        "priority": 1
+      },
+      {
+        "issue": "The 'Possession' rule states: 'The infix replaces the existing onset of the second syllable.' Root /tûkì/, Possessor /kǎlǎn/. Result /tû-kì/. This is confusing. If the infix replaces the second syllable's onset, and the original onset is /k/, replacing it with /k/ results in no change. The example provided seems to demonstrate a simple reduplication of the /k/ rather than a replacement.",
+        "type": "ambiguity",
+        "correction": "Clarify if the rule is 'replace the onset' or 'copy the onset'. If it is replacement, choose an example where the possessor's first consonant is different from the possessed root's second syllable onset to clearly demonstrate the rule.",
+        "priority": 2
+      },
+      {
+        "issue": "The 'Past Tense' rule states: 'If the root has a coda, replace it with /l/.' Example: /pàŋ/ -> /pàl/. However, the 'Phonology' section defines coda consonants as /m, n, ŋ, l, ʔ/. If a root ends in /l/, replacing /l/ with /l/ is null. More importantly, /tûkì/ (vowel-final) -> /tûkìl/. This creates a CVC-CVC structure. This is fine, but if the root were monosyllabic (e.g., /pàŋ/), the rule works. If the root is disyllabic and ends in a consonant (e.g., /kǎlǎn/), the rule /kǎlǎl/ is consistent.",
+        "type": "ambiguity",
+        "correction": "Explicitly state that if the existing coda is already /l/, the tense is unmarked, or explicitly state that the rule applies to any coda consonant, even /l/.",
+        "priority": 3
+      },
+      {
+        "issue": "The 'Negation' example /lû-pĩŋ/ shows the root /lùpǐŋ/ changing to /lû-pĩŋ/. The root has a 'Low-rising' tone. The negation rule for Low-rising is 'High-falling'. This example changes /lù/ (Low-level) to /lû/ (High-falling). The transformation of the second syllable /pǐŋ/ (which is Low-rising) to /pĩŋ/ (High-falling) is unclear regarding the tone of the first syllable. The rule says 'apply Tonal Inversion', but the example shows a split root.",
+        "type": "inconsistency",
+        "correction": "Clarify how tonal inversion applies to disyllabic roots. Does the entire root shift to High-falling, or does the inversion apply per syllable? The example /lû-pĩŋ/ implies the first syllable shifts and the second syllable shifts.",
+        "priority": 2
+      },
+      {
+        "issue": "The nominalization rule says 'replacing the onset of the second syllable with an /l/.' Root /lùpǐŋ/. Nominalized: /lù-pìŋ/. This rule would require the onset of the second syllable (/p/) to be replaced by /l/. This would result in /lù-lìŋ/. The provided example /lù-pìŋ/ contradicts the written rule.",
+        "type": "inconsistency",
+        "correction": "Either correct the example to /lù-lìŋ/ or change the rule text to match the provided example.",
+        "priority": 1
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 4,
+        "issues": [
+          {
+            "issue": "Contradiction between the definition of 'infixation' and the examples provided for Possession.",
+            "type": "inconsistency",
+            "correction": "The grammar describes possession using 'infixation' as a defining feature, but the examples (e.g., 'k-tûkì') clearly demonstrate prefixation. The grammar should either redefine the process as prefixation or provide examples that truly infix the consonant into the stem (e.g., inserting into the syllable coda or between segments).",
+            "priority": 1
+          },
+          {
+            "issue": "Possessive example violates phonotactic rules regarding clusters.",
+            "type": "error",
+            "correction": "The example /kkûkì/ creates a word-initial /kk/ geminate cluster. The phonology section states that 'clusters are disallowed within syllables' and that syllables must have an onset consonant. If the possessor is /kǎlǎn/, infixing /k/ into /tûkì/ should result in a form that respects phonotactics, such as by inserting a buffer vowel or using a structure like /t-k-ûk-ì/ instead of a geminate cluster.",
+            "priority": 2
+          },
+          {
+            "issue": "Nominalization example violates definition of infixation and phonotactics.",
+            "type": "inconsistency",
+            "correction": "The example '[l-ù-p-ì-ŋ]' applied to root '/lùpǐŋ/' results in a form beginning with /ll/. This is not infixation (it is prefixing a sound that is identical to the first consonant) and it creates an disallowed /ll/ cluster. The nominalization rule should specify an infix position that does not result in disallowed clusters or geminates.",
+            "priority": 2
+          },
+          {
+            "issue": "Negation example incorrectly describes the shift of phonemic vowel /i/ to /ĩ/.",
+            "type": "error",
+            "correction": "The grammar claims negation changes /lùpǐŋ/ to /lùpĩŋ/. Phonologically, changing an oral vowel /i/ to a phonemically nasalized vowel /ĩ/ changes the underlying identity of the vowel, not just its realization. Grammatical processes usually affect prosody or allophony, not the phonemic inventory. The negation rule should specify nasalization as an allophonic process affecting the existing vowel, or clarify that this is a unique morphophonemic exception.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4948,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The glottal bridging example /pàʔàm-ndàm/ contradicts the rule description.",
+            "type": "inconsistency",
+            "correction": "The rule states bridging occurs when a verb ends in a glottal stop /ʔ/. The example word /pàʔàm/ ends in a nasal /m/, which does not satisfy the condition. The grammar should either change the example to a verb ending in /ʔ/ (e.g., /pàʔâ/) or clarify that bridging applies to all syllable-final nasals or glottals.",
+            "priority": 1
+          },
+          {
+            "issue": "The possession buffer vowel example /m-ã̀-l-u-tù/ contradicts the buffer vowel rule.",
+            "type": "inconsistency",
+            "correction": "The rule states a buffer vowel is inserted only 'if the infixed consonant matches the following consonant.' In the example /mã̀tù/ with possessor /lùpǐŋ/ (first consonant /l/), the infixed /l/ is followed by /t/. Since /l/ does not match /t/, the inclusion of the buffer vowel /u/ is an error in the provided example.",
+            "priority": 2
+          },
+          {
+            "issue": "The past tense rule implementation contradicts the provided example.",
+            "type": "inconsistency",
+            "correction": "The rule states the liquid /l/ is infixed into the coda position of the final syllable to form a cluster. The example /pàŋ-l-à/ creates an entirely new syllable /à/ rather than modifying the coda of the existing root /pàŋ/. The example should be changed to reflect the rule, likely /pàŋ-l-ŋ/ or a version with a buffer vowel like /pà-l-ŋ/.",
+            "priority": 2
+          },
+          {
+            "issue": "Nominalization rule lacks specificity for roots beginning with the infix consonant.",
+            "type": "ambiguity",
+            "correction": "The rule mandates infixing /l/ into the first available syllable onset. If the root begins with /l/ (e.g., /lùpǐŋ/), this results in an initial /ll/ cluster, which is phonologically forbidden. The rule should clarify how to nominalize words that already begin with the infix consonant (e.g., by skipping the onset or geminating).",
+            "priority": 2
+          },
+          {
+            "issue": "The Negation Tonal Inversion rule is incomplete regarding Low-rising tones.",
+            "type": "ambiguity",
+            "correction": "The grammar defines inversion for High-level and High-falling tones but does not specify the outcome for Low-rising tones. It should clarify that Low-rising tone inverts to High-falling (or whichever tone is the logical inverse).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5259,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 4,
+        "issues": [
+          {
+            "issue": "The Negation rule definition contradicts the provided example.",
+            "type": "inconsistency",
+            "correction": "The text states that Low-rising tone becomes High-falling upon negation, but the example /lùpìŋ/ shows the second syllable having Low-level tone. The grammar should be updated to match the described tonal shift (e.g., resulting in High-falling) or the example should be corrected to reflect the rule.",
+            "priority": 1
+          },
+          {
+            "issue": "The Past Tense rule description creates illegal syllable structures and violates the definition of infixation.",
+            "type": "inconsistency",
+            "correction": "The grammar claims to infix /l/ into the coda of the final syllable of a root like /pàŋ/. The example /pà-l-à-ŋ/ creates an entirely new syllable, turning a monosyllabic root into a disyllabic one, which contradicts the morphological process described. The rule should be rewritten to clarify whether infixation triggers syllable augmentation or if it is restricted to roots where the coda is already available.",
+            "priority": 2
+          },
+          {
+            "issue": "The Nominalization rule violates phonotactic constraints.",
+            "type": "inconsistency",
+            "correction": "The grammar instructs to infix /l/ into the second available onset /p/ of /lùpǐŋ/, resulting in an /lp/ cluster. The Phonology explicitly states that clusters are disallowed. This must be corrected to either allow a buffer vowel (similar to the Possession rule) or designate a permissible infix position that avoids creating illegal clusters.",
+            "priority": 1
+          },
+          {
+            "issue": "The Possession rule relies on a non-existent coda in the first syllable of the root.",
+            "type": "ambiguity",
+            "correction": "The grammar dictates infixing a consonant into the 'coda of the first syllable' of roots like /tûkì/. However, the first syllable /tû/ is open (CV). The grammar should define the behavior for open syllables (e.g., does it force closure of the syllable or append the consonant to the vowel?).",
+            "priority": 3
+          },
+          {
+            "issue": "The Active-Stative Inflection example uses vowel insertion, but the language is described as relying on consonant infixation.",
+            "type": "inconsistency",
+            "correction": "The grammar states that all inflectional markers are realized as infixes (implied consonants), yet the example /k-á-l-á-n/ performs a vowel infixation. The grammar should explicitly permit vowel infixation or correct the example to use consonant-based markers.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 5460,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 5,
+        "issues": [
+          {
+            "issue": "The Past Tense rule explicitly creates clusters within syllables (e.g., /pà-l-à-ŋ/), which directly contradicts the Phonology rule 'Clusters are disallowed within syllables.'",
+            "type": "inconsistency",
+            "correction": "Modify the Phonology section to state that the morphological marker /l/ for Past Tense is an exception to the cluster prohibition, or change the Past Tense rule to avoid cluster formation (e.g., via vocalic epenthesis only).",
+            "priority": 1
+          },
+          {
+            "issue": "The rule for Glottal Bridging specifies only voiced plosives (/b/, /d/, /g/), but the example provided uses /t/, which is a voiceless plosive.",
+            "type": "inconsistency",
+            "correction": "Update the Glottal Bridging rule to include /t/ among the plosives that trigger bridging, or change the example /tàm/ to a word starting with a voiced plosive (e.g., /dàm/).",
+            "priority": 1
+          },
+          {
+            "issue": "The Negation rule states that Low-rising tone becomes High-falling, but the provided example /lú-pìŋ/ uses High-level and Low-level tones instead of High-falling.",
+            "type": "inconsistency",
+            "correction": "Update the rule to match the example (e.g., 'Low-rising becomes a High-level + Low-level tonal sequence') or update the example to use a circumflex for High-falling tone.",
+            "priority": 2
+          },
+          {
+            "issue": "The Possession rule states the consonant is infixed into the 'coda of the first syllable', but the example /t-û-k-u-kì/ creates an additional syllable (/ku/) rather than closing the first syllable.",
+            "type": "ambiguity",
+            "correction": "Clarify the rule wording: if the goal is the example shown, state that the possessor consonant is infixed as an onset to the second syllable, requiring an epenthetic vowel.",
+            "priority": 2
+          },
+          {
+            "issue": "The Nominalization rule requires infixing /l/ into the first syllable onset, which creates an onset cluster (e.g., Cl-), violating the Phonology rule that all syllables must have a single onset consonant and clusters are disallowed.",
+            "type": "inconsistency",
+            "correction": "Revise the nominalization process to avoid cluster formation, for example, by prefixing /l/ if the root is vowel-initial, or inserting /l/ with an obligatory buffer vowel if the root is consonant-initial.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 5300,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The Noun Class infixation rule (placing /ʔ/ or /n/ after the first onset consonant) creates illegal consonant clusters or multi-onset syllables, which violates the constraint 'Onsets must be a single consonant.'",
+            "type": "inconsistency",
+            "correction": "Revise the infixation rule to ensure that the resulting structure remains (C)V(C). For example, the infix could be placed after the first vowel or as a prefix to the root, rather than after the onset consonant, to avoid creating clusters.",
+            "priority": 1
+          },
+          {
+            "issue": "The Glottal Bridging example /pàʔ-ntàm/ uses a voiceless plosive (/t/) to demonstrate pre-nasalization, which contradicts the phonology rule stating that pre-nasalization only applies to voiced plosives (/b/, /d/, /g/).",
+            "type": "inconsistency",
+            "correction": "Update the example to use a root starting with a voiced plosive (e.g., /dàm/) to align with the phonological definition of pre-nasalized allophones.",
+            "priority": 1
+          },
+          {
+            "issue": "The Noun Class section references 'vowel-initial' roots, which contradicts the phonology requirement that 'onsetless syllables are disallowed.'",
+            "type": "inconsistency",
+            "correction": "Remove any references to vowel-initial roots, as the phonology defines all syllables as requiring an onset consonant.",
+            "priority": 2
+          },
+          {
+            "issue": "The Active-Stative Inflection section fails to specify the position of the high-level tone infix within the root.",
+            "type": "ambiguity",
+            "correction": "Explicitly define the placement of the active-stative tone infix (e.g., 'infix after the first syllable nucleus' or 'infix after the final vowel').",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5530,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The grammatical rule for 'Possession' contradicts the phonological constraints regarding onsetless syllables and buffer vowels.",
+            "type": "inconsistency",
+            "correction": "The grammar states that possessor-initial consonant infixation creates a new onset, requiring a buffer vowel. However, the phonology forbids onsetless syllables. If the infix creates a new syllable, that syllable must have an onset. Clarify that the buffer vowel acts as part of the new syllable structure and ensure the resulting structure conforms to (C)V(C).",
+            "priority": 1
+          },
+          {
+            "issue": "The grammar's 'Negation' process (Tonal Inversion) lacks a defined mechanism for the High-level + Low-level sequence on monosyllabic roots, which only have one nucleus.",
+            "type": "ambiguity",
+            "correction": "Specify how Tonal Inversion handles monosyllabic roots: for example, by splitting the tone into a contour or ignoring the 'sequence' requirement for monosyllables.",
+            "priority": 2
+          },
+          {
+            "issue": "The example for 'Past Tense' (/pàŋ/ -> /pà-l-à-ŋ/) creates an illegal syllable structure.",
+            "type": "inconsistency",
+            "correction": "The phonology permits (C)V(C). /pà-l-à-ŋ/ creates a disyllabic word. However, the rule says 'Infix the liquid /l/ after the vowel of the final syllable'. For a monosyllabic root /pàŋ/, infixing /l/ after the vowel /à/ results in /pà-l-ŋ/. This creates a cluster /l-ŋ/ which violates the rule that clusters are disallowed, and the grammar's attempt to use an echo vowel (/pà-l-à-ŋ/) creates a sequence that may conflict with coda constraints or syllable length rules defined in the phonology.",
+            "priority": 1
+          },
+          {
+            "issue": "The 'Noun Classes' rule (infix glottal stop /ʔ/ or nasal /n/) conflicts with the 'Phonotactics' rules.",
+            "type": "inconsistency",
+            "correction": "The grammar says the infix is placed after the vowel of the first syllable. For /tûkì/, this results in /tû-ʔ-kì/. While the glottal stop is a valid onset, infixing a /ʔ/ inside a syllable (post-vowel) creates a coda within the first syllable (/tûʔ/). The phonology states 'All syllables must begin with an onset consonant', which is fine, but it also says 'Permissible coda consonants are restricted to /m, n, ŋ, l, ʔ/'. This is internally consistent, but the grammar needs to explicitly state how the glottal stop functions as a coda versus an onset when infixed.",
+            "priority": 2
+          },
+          {
+            "issue": "The grammar claims 'all inflectional markers are realized as infixes', but 'Negation' is defined as 'total morpho-prosodic shift'.",
+            "type": "inconsistency",
+            "correction": "Revise the language description to acknowledge that Negation is a templatic/prosodic process that overrides the 'infixation-only' rule, or define a specific infix associated with Negation to maintain consistency.",
+            "priority": 3
+          },
+          {
+            "issue": "Nominalization example /l-ù-p-u-ì-ŋ/ produces a structure with more syllables than the original root.",
+            "type": "inconsistency",
+            "correction": "The grammar says to infix /l/ after the vowel of the first syllable. For root /lùpǐŋ/, nominalization results in /l-ù-l-p-ǐŋ/ (or similar). The example provided /l-ù-p-u-ì-ŋ/ inserts an extra vowel and changes the coda, which is not described in the nominalization rule. Clarify the transformation process for nominalization.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 5513,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 4,
+        "issues": [
+          {
+            "issue": "Grammatical rules generate trisyllabic structures (e.g., Past Tense /pà-l-à-ŋ/, Possessive /mã̀-l-à-tù/, Nominalization /l-ù-p-u-ì-ŋ/), contradicting the Phonology's constraint that words must be monosyllabic or disyllabic.",
+            "type": "inconsistency",
+            "correction": "Revise morphological derivation rules to ensure that all resulting inflected or derived forms are strictly restricted to a maximum of two syllables, or update the Phonology to allow for trisyllabic structures.",
+            "priority": 1
+          },
+          {
+            "issue": "The Grammar specifies syllable structure as (C)V(C), implying an optional onset, while the Phonology mandates an onset for every syllable, explicitly forbidding onsetless syllables.",
+            "type": "inconsistency",
+            "correction": "Update the grammar syllable structure to require an onset: '(C)V(C)' should be replaced with 'CV(C)'.",
+            "priority": 2
+          },
+          {
+            "issue": "The Noun Class example /t-û-ʔ-kì/ creates a /ʔk/ consonant cluster within the second syllable, which violates the Phonology's prohibition of consonant clusters.",
+            "type": "inconsistency",
+            "correction": "Redefine the noun class infixation rule to avoid cluster creation; for example, by inserting a buffer vowel or using a different process that respects the phonotactic constraints (e.g., /t-û-ʔ-u-kì/).",
+            "priority": 1
+          },
+          {
+            "issue": "The summary table provides an Agentive form /t-á-û-k-í/ for root /tûkì/, which violates the stated rule (infixing High-level tone) by introducing an extra vowel /á/ and retaining the original falling tone /û/.",
+            "type": "error",
+            "correction": "Correct the table entry for the Agentive form of /tûkì/ to follow the rule 'Infix High-level tone pattern', resulting in /túkí/.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5979,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The Noun Class example (/tû-ʔ-ìkì/) creates a three-syllable word, directly violating the explicit grammatical constraint that all words are limited to a maximum of two syllables.",
+            "type": "inconsistency",
+            "correction": "Revise the noun class process to include a mandatory elision of the original final vowel when the new buffered syllable is added, e.g., /tûkì/ + /ʔ/ -> /tûʔìk/ or similar.",
+            "priority": 1
+          },
+          {
+            "issue": "The Glottal Bridging example (/pàndàm/) deletes the glottal stop /ʔ/, which contradicts the phonological rule stating that the resulting sequence must be /ʔnd/.",
+            "type": "inconsistency",
+            "correction": "Update the grammar example to reflect the phonology: /pàʔâ/ + /dàm/ -> /pàʔndàm/.",
+            "priority": 1
+          },
+          {
+            "issue": "The Nominalization rule describes the process as 'infixing an /l/ as the onset', but the example (/lùpǐŋ/ -> /lù-pìŋ/) shows the replacement of the original consonant /p/ with /l/, which is a substitution, not an infixation.",
+            "type": "inconsistency",
+            "correction": "Correct the terminology from 'infix' to 'replace the onset of the second syllable' to accurately match the provided example.",
+            "priority": 2
+          },
+          {
+            "issue": "The grammar describes the language as 'deeply fusional' (level 5), but the primary morphological processes described (buffer vowels, adding syllables, nominalization) are highly agglutinative in nature, contradicting the 'fusional' characterization.",
+            "type": "ambiguity",
+            "correction": "Change the level description to 'moderately synthetic' or 'agglutinative' to better reflect the processes described in the morphological section.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5558,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The Noun Class infixation process is inconsistent with the provided example. The rule states it triggers elision of the final vowel, yet the example /tûʔ-ìk/ (from root /tûkì/) implies an addition of /-ìk/ rather than a simple infixation into the truncated root.",
+            "type": "inconsistency",
+            "correction": "Revise the noun class rule to clarify whether it is a suffixation process that replaces the final vowel, or explicitly explain how the /-ìk/ segment is generated if the root is truncated.",
+            "priority": 1
+          },
+          {
+            "issue": "Grammar states 'empty onsets are disallowed', but the Phonology lists '(C)V(C)' structure, where the parentheses typically denote optionality.",
+            "type": "inconsistency",
+            "correction": "Clarify that the onset is mandatory in both the grammar and phonology descriptions to avoid conflict.",
+            "priority": 2
+          },
+          {
+            "issue": "The Negation rule states the final vowel becomes phonetically nasalized, but the provided example /lû-pìŋ/ does not show a nasalized vowel in the final syllable.",
+            "type": "inconsistency",
+            "correction": "Update the negation example to reflect phonemic nasalization (e.g., /lû-pĩŋ/) or clarify the nature of the phonetic nasalization.",
+            "priority": 2
+          },
+          {
+            "issue": "The Tense and Aspect rule 'Replace the final coda with /l/' is ambiguous for roots ending in vowels (e.g., /tûkì/), as there is no coda to replace.",
+            "type": "ambiguity",
+            "correction": "Define the behavior of tense marking for vowel-final roots (e.g., whether the /l/ is suffixed or replaces the final vowel).",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 5437,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The rule for Negation (Tonal Inversion) requires mapping 'Low-rising' to 'High-falling' and 'High-level' to 'High-falling + Low-level sequence'. However, a disyllabic root only has two syllables. If a 'High-level' root (e.g., /túkí/) is negated, it would theoretically require two syllables to host the 'High-falling + Low-level sequence'. This is fine, but the rule states 'total morpho-prosodic shift' and 'grammatical infix', yet the example /lû-pĩŋ/ only shows tonal change and nasalization, not the insertion of a Low-level tone on a second syllable.",
+            "type": "inconsistency",
+            "correction": "Clarify that for disyllabic roots, the 'High-level' to 'High-falling + Low-level' negation results in the first syllable taking High-falling and the second taking Low-level. If the root is monosyllabic, restrict the output to only High-falling as specified.",
+            "priority": 2
+          },
+          {
+            "issue": "The 'Noun Classes' section describes infixing /ʔ/ or /n/ to categorize nouns. The example provided for inanimate is /tûkì/ -> /tûʔ-ìk/. This violates the phonological coda constraint for internal syllables. /tûʔ-ìk/ creates a syllable /tûʔ/ followed by /ìk/. The coda /ʔ/ is permitted, but the structure /tûʔ/ ends in /ʔ/, and /ìk/ begins with /ì/. This results in /tûʔìk/. However, the text says this process triggers elision of the *final vowel* of the root, resulting in /tûʔ-ìk/. This seems to violate the 'no clusters' rule if the /ʔ/ attaches to a syllable boundary that causes issues, and it contradicts the bisyllabic constraint if the insertion creates a new syllable.",
+            "type": "inconsistency",
+            "correction": "Clarify the syllabic resolution. Specify that if the infixing creates a third syllable, the elision of the root-final vowel happens first, and then the infix is added to the remaining consonant to ensure a valid CVC-CVC structure is maintained.",
+            "priority": 1
+          },
+          {
+            "issue": "The 'Possession' rule states: 'The infix replaces the existing onset of the second syllable.' Root /tûkì/, Possessor /kǎlǎn/. Result /tû-kì/. This is confusing. If the infix replaces the second syllable's onset, and the original onset is /k/, replacing it with /k/ results in no change. The example provided seems to demonstrate a simple reduplication of the /k/ rather than a replacement.",
+            "type": "ambiguity",
+            "correction": "Clarify if the rule is 'replace the onset' or 'copy the onset'. If it is replacement, choose an example where the possessor's first consonant is different from the possessed root's second syllable onset to clearly demonstrate the rule.",
+            "priority": 2
+          },
+          {
+            "issue": "The 'Past Tense' rule states: 'If the root has a coda, replace it with /l/.' Example: /pàŋ/ -> /pàl/. However, the 'Phonology' section defines coda consonants as /m, n, ŋ, l, ʔ/. If a root ends in /l/, replacing /l/ with /l/ is null. More importantly, /tûkì/ (vowel-final) -> /tûkìl/. This creates a CVC-CVC structure. This is fine, but if the root were monosyllabic (e.g., /pàŋ/), the rule works. If the root is disyllabic and ends in a consonant (e.g., /kǎlǎn/), the rule /kǎlǎl/ is consistent.",
+            "type": "ambiguity",
+            "correction": "Explicitly state that if the existing coda is already /l/, the tense is unmarked, or explicitly state that the rule applies to any coda consonant, even /l/.",
+            "priority": 3
+          },
+          {
+            "issue": "The 'Negation' example /lû-pĩŋ/ shows the root /lùpǐŋ/ changing to /lû-pĩŋ/. The root has a 'Low-rising' tone. The negation rule for Low-rising is 'High-falling'. This example changes /lù/ (Low-level) to /lû/ (High-falling). The transformation of the second syllable /pǐŋ/ (which is Low-rising) to /pĩŋ/ (High-falling) is unclear regarding the tone of the first syllable. The rule says 'apply Tonal Inversion', but the example shows a split root.",
+            "type": "inconsistency",
+            "correction": "Clarify how tonal inversion applies to disyllabic roots. Does the entire root shift to High-falling, or does the inversion apply per syllable? The example /lû-pĩŋ/ implies the first syllable shifts and the second syllable shifts.",
+            "priority": 2
+          },
+          {
+            "issue": "The nominalization rule says 'replacing the onset of the second syllable with an /l/.' Root /lùpǐŋ/. Nominalized: /lù-pìŋ/. This rule would require the onset of the second syllable (/p/) to be replaced by /l/. This would result in /lù-lìŋ/. The provided example /lù-pìŋ/ contradicts the written rule.",
+            "type": "inconsistency",
+            "correction": "Either correct the example to /lù-lìŋ/ or change the rule text to match the provided example.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 5590,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Grammar\n\n## Morphology\n\nThe language is moderately synthetic (level 3) and deeply fusional (level 5), relying heavily on infixation (level 4) for grammatical derivation, which often modifies the prosodic contour of the root. As a head-final language (level 5), all inflectional markers are realized as infixes inserted into the stem. A defining feature is \"Tonal Inflection,\" where grammatical categories like aspect or case are realized by overriding the underlying tone of the root with a specific melody while simultaneously infixing a consonant.\n\n*   **Active-Stative Inflection:** The semantic role of the argument (agent vs. patient) determines inflection. Agents of active verbs take a High-level tone pattern, while patients of stative/passive verbs take a High-falling pattern.\n    *   Example: */kǎlǎn/* (root: 'run'). Agentive: */k-á-l-á-n/* (he/she runs). Patientive: */k-â-l-â-n/* (he/she is run/chased).\n*   **Noun Classes:** Gender is marked by infixing a glottal stop /ʔ/ or a nasal /n/ into the noun root, categorizing nouns primarily by animacy and spiritual potency.\n    *   Example: */tûkì/* (root: 'stone' - inanimate). *t-ʔ-ûkì* (inanimate/earthly). *t-n-ûkì* (animate/spirit-infused).\n*   **Possession (Consonant-Resonance System):** Possession is expressed by the \"closeness\" of the relationship between the possessor and possessed. Instead of genitive markers, the language uses consonant-resonance infixation. The root of the possessed noun is modified by infixing a consonant matching the *first consonant* of the possessor. If the possessor is a patient/inanimate, the glottal stop /ʔ/ is infixed regardless of identity.\n    *   Example: *Root:* /tûkì/ (stone/object). Possessor: /kǎlǎn/ (runner). *k-tûkì* -> /k-k-û-k-ì/ (realized as *kkûkì*): \"The runner's stone.\"\n    *   Example: *Root:* /mã̀tù/ (house). Possessor: /lùpǐŋ/ (a person). *l-mã̀tù* -> /l-m-ã̀-t-ù/: \"The person's house.\"\n    *   Example: *Inanimate Possession:* /t-ʔ-ûkì/: \"The stone's (part/fragment).\"\n*   **Negation:** Negation is achieved through a total morpho-prosodic shift rather than a particle. To negate, apply Tonal Inversion (lexical tone is inverted: High-level becomes Low-level, High-falling becomes Low-rising) and Nasal Harmonic Assimilation (final vowel undergoes assimilation to the nearest preceding nasal consonant).\n    *   Example: Root verb: /lùpǐŋ/ (sees) [Low-rising]. Negated: /lùpĩŋ/ (does not see). Tone becomes Low-level.\n*   **Tense and Aspect:** Because complex coda clusters are forbidden (except for glottal bridging), temporal marking is realized by manipulating the coda of the verb.\n    *   Past Tense: Infix the liquid /l/ into the final syllable coda position. If the syllable is closed, the /l/ pushes the existing coda to form a cluster, which must be resolved by inserting a \"buffer vowel\" (an echo of the nucleus). Example: Root /pàŋ/ (to strike) -> Past: /pàŋ-l-à/ (struck).\n    *   Future/Hypothetical: Infix the nasal /ŋ/ into the coda.\n\n## Syntax\n\nThe syntax is strictly head-final (level 5) with a rigid SOV word order. Information structure is handled via post-positional clitics/particles.\n\n*   **SOV Structure & Particles:** The Subject precedes the Object, which precedes the Verb. A particle */mì/* acts as a Topic marker, while */kì/* marks the focus.\n    *   Example: *kǎlǎn (S) mã̀tù (O) kì (Foc) lùpǐŋ (V).* (/kǎlǎn/ /mã̀tù/ /kì/ /lùpǐŋ/ - \"The runner sees the house.\")\n    *   Example (Negation): *kǎlǎn mã̀tù lùpĩŋ.* (\"The runner does not see the house.\")\n*   **Nominalization:** When embedding a verb phrase as an argument, the verb is nominalized by infixing an /l/ and shifting the tone to Low-level, turning the action into an object.\n    *   Example: *tûkì (S) [l-ù-p-ì-ŋ] (O: nominalized seeing) nû (V: exists).* (/tûkì/ /lùpìŋ/ /nû/ - \"The stone is being seen,\" lit: \"The stone, the-seeing exists.\")\n*   **Glottal Bridging:** When a verb ends in a glottal stop and the subsequent object begins with a voiced plosive, the bridging rule forces a phonological fusion across word boundaries.\n    *   Example: *pàʔàm (S) tàm (O) ...* -> realized as *pàʔàm-ndàm* (\"The rare-thing is the rare-thing...\").\n*   **Evidentiality (Echo-Particle):** To indicate reliability, the final syllable of the verb is attached to the end of the sentence as a clitic. For hearsay, the clitic is prefixed with /ʔ/.\n    *   Direct Evidence: *kǎlǎn mã̀tù lùpǐŋ-pǐŋ.* (\"I saw the runner seeing the house.\")\n    *   Hearsay: *kǎlǎn mã̀tù lùpǐŋ-ʔ-pǐŋ.* (\"I heard that the runner sees the house.\")\n\n### Summary Table of Morphological Processes\n\n| Category | Process | Example (on root /tûkì/) |\n| :--- | :--- | :--- |\n| **Agentive** | Infix High-level tone | /t-á-ûk-í/ |\n| **Possession (Agent)** | Infix possessor-initial | /k-tûkì/ |\n| **Negation** | Tonal Inversion + NHA | /tùkì/ (inverted) |\n| **Past Tense** | Coda Infix /l/ + Echo vowel | /tûkì-l-ì/ |\n| **Hearsay** | Prefix /ʔ/ + Echo-verb | /tûkì-ʔ-kì/ |",
+  "content_after_qa": "# Grammar\n\n## Morphology\n\nThe language is moderately synthetic (level 3) and relies heavily on agglutinative processes, utilizing infixation and templatic prosodic modifications. As a head-final language (level 5), inflectional markers are realized as infixes or templatic prosodic modifications. A defining feature is \"Tonal Inflection,\" where grammatical categories like aspect or case are realized by overriding the underlying tone of the root with a specific melody, often in tandem with vocalic or consonantal infixes.\n\n*   **Phonological Constraints:** All syllables follow a CVC structure, where the onset is mandatory and the coda is optional. Empty onsets are disallowed. Clusters (sequences of two or more consonants) are strictly forbidden. When morphological processes necessitate an addition that would create a cluster, a buffer vowel (an echo of the syllable nucleus) is inserted to split the consonants, effectively creating a new syllable. Permissible coda consonants are limited to /m, n, ŋ, l, ʔ/. All words are limited to a maximum of two syllables; processes that would result in three syllables must involve elision of the original final vowel to maintain the bisyllabic constraint.\n\n*   **Active-Stative Inflection:** The semantic role of the argument (agent vs. patient) determines inflection. Agents of active verbs take a High-level tone pattern across the root, while patients of stative/passive verbs take a High-falling pattern across the root.\n    *   Example: Root */kǎlǎn/* ('run'). Agentive: */kálán/* (he/she runs). Patientive: */kâlân/* (he/she is run/chased).\n\n*   **Noun Classes:** Gender is marked by infixing a glottal stop /ʔ/ or a nasal /n/ into the noun root, categorizing nouns by animacy and spiritual potency. This process triggers the elision of the final vowel of the root; to maintain the bisyllabic constraint and correct CVC structure, a buffer vowel is inserted.\n    *   Example: */tûkì/* (root: 'stone' - inanimate). *tûʔ-ìk* (inanimate/earthly). *tûn-ìk* (animate/spirit-infused).\n\n*   **Possession (Consonant-Resonance System):** Possession is expressed by the \"closeness\" of the relationship between the possessor and possessed. The root of the possessed noun is modified by infixing the *first consonant* of the possessor root. To maintain syllable structure (CVC) and the bisyllabic limit, the infix replaces the existing onset of the second syllable. If the possessor is a patient/inanimate, the glottal stop /ʔ/ is infixed as the onset of the second syllable.\n    *   Example: *Root:* /tûkì/. *Possessor:* /kǎlǎn/. *tû-kì* (The runner's stone - the /k/ of the possessor replaces the original onset).\n    *   Example: *Root:* /mã̀tù/. *Possessor:* /lùpǐŋ/. *mã̀-lù*: \"The person's house.\"\n\n*   **Negation:** Negation is achieved through a total morpho-prosodic shift combined with a grammatical infix. To negate, apply Tonal Inversion: underlying Low-rising tone becomes High-falling, and High-level tone becomes a High-falling + Low-level sequence. In monosyllabic roots, the tone becomes a High-falling contour. Simultaneously, apply Nasal Harmonic Assimilation (the final vowel becomes phonetically nasalized).\n    *   Example: Root verb: /lùpǐŋ/ (sees) [Low-rising]. Negated: /lû-pĩŋ/ (does not see).\n\n*   **Tense and Aspect:** Temporal marking is realized by manipulating the coda of the verb root.\n    *   Past Tense: If the root has a coda, replace it with /l/. If the root is vowel-final, append /l/ to create a CVC syllable. Example: Root /pàŋ/ (to strike) -> Past: /pàl/ (struck). Root /tûkì/ (stone) -> Past: /tûkìl/.\n    *   Future/Hypothetical: Replace the final coda with /ŋ/. If the root is vowel-final, append /ŋ/. (Note: If the root ends in the same consonant, the tense is marked purely by tone shift).\n\n## Syntax\n\nThe syntax is strictly head-final (level 5) with a rigid SOV word order. Information structure is handled via post-positional clitics/particles.\n\n*   **SOV Structure & Particles:** The Subject precedes the Object, which precedes the Verb. A particle */mì/* acts as a Topic marker, while */kì/* marks the focus.\n    *   Example: *kálán (S) mã̀tù (O) kì (Foc) lùpǐŋ (V).* (\"The runner sees the house.\")\n\n*   **Nominalization:** When embedding a verb phrase as an argument, the verb is nominalized by changing the tone to Low-level and replacing the onset of the second syllable with an /l/.\n    *   Example: *tûkì (S) [lù-pìŋ] (O: nominalized seeing) nû (V: exists).* (\"The stone is being seen,\" lit: \"The stone, the-seeing exists.\")\n\n*   **Glottal Bridging:** When a verb ends in a glottal stop /ʔ/ and the subsequent object begins with a voiced plosive (/b, d, g/), the bridging rule forces a phonological fusion across word boundaries, retaining the stop.\n    *   Example: *pàʔâ (S) dàm (O) ...* -> realized as *pàʔndàm*.\n\n*   **Evidentiality (Echo-Particle):** To indicate reliability, the final syllable of the verb is attached to the end of the sentence as a clitic. For hearsay, the clitic is prefixed with /ʔ/.\n    *   Direct Evidence: *kálán mã̀tù lùpǐŋ-pǐŋ.* (\"I saw the runner seeing the house.\")\n    *   Hearsay: *kálán mã̀tù lùpǐŋ-ʔ-pǐŋ.* (\"I heard that the runner sees the house.\")\n\n### Summary Table of Morphological Processes\n\n| Category | Process | Example (on root /tûkì/) |\n| :--- | :--- | :--- |\n| **Agentive** | Infix High-level tone | /túkí/ |\n| **Possession (Agent)** | Replace 2nd syllable onset | /tû-kì/ |\n| **Negation** | Tonal Inversion + NHA | /tû-kĩ̀/ |\n| **Past Tense** | Coda replacement/addition (/l/) | /tûkìl/ |\n| **Hearsay** | Prefix /ʔ/ + Echo-verb | /tûkì-ʔ-kì/ |",
+  "content_changed": true
+}

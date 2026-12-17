@@ -1,0 +1,678 @@
+{
+  "input_sentence": "Where is my book?",
+  "lexicon_available": true,
+  "sentence_index": 2,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The gloss 'book.INAN' uses a period notation that is non-standard for interlinear glossing. Standard notation would be 'book-INAN' or separate the morpheme entirely.",
+          "type": "glossing_error",
+          "correction": "Change 'book.INAN' to 'book-INAN' or provide separate lines for root and grammatical markers if using three-line glossing format.",
+          "priority": 3
+        },
+        {
+          "issue": "The nominalized form θɑ̃ŋk is correctly derived with obligatory nasal vowel from θɑŋk (kick), following the documented nominalization rules. However, the gloss provided in the new grammar rule uses 'θɑ̃ŋk-ɑ˥' as an example but this form is not present in the sentence being analyzed.",
+          "type": "consistency_error",
+          "correction": "While the grammar rule explanations are thorough and accurate, ensure that examples used in rule justifications match the actual sentence structure being analyzed, or clearly mark them as separate pedagogical examples.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule justifications in 'new_grammar_rules' are exceptionally lengthy and verbose. While thorough, this exceeds typical linguistic documentation standards. The key rule information is correct but could be more concise.",
+          "type": "consistency_error",
+          "correction": "Condense the rule justifications while preserving the essential morphological and phonotactic validation information. The current justifications, while accurate, are unnecessarily elaborate.",
+          "priority": 3
+        },
+        {
+          "issue": "The locative-genitive case stacking rule correctly identifies tæ-vɑ-ɑ̃˥ as valid, following documented case prefix ordering (wider-scope cases leftmost). However, the boundary analysis between /æ/ (coda of tæ-) and /v/ (onset of vɑ-) states this is a 'valid coda-onset split pattern.' According to phonotactics, single fricatives ARE permitted as word-medial onsets, so this is correct, but the phrasing could be clearer: this is a standard morpheme boundary syllabification, not an exceptional 'split pattern.'",
+          "type": "glossing_error",
+          "correction": "Clarify that the boundary between tæ- and vɑ- represents standard syllabification across morpheme boundaries: /tæ.vɑ-/ where /v/ initiates the onset of the second syllable. This is routine syllabification, not a special 'coda-onset split' exception.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The word 'pep˥' for 'book' follows CVC phonotactics (p-e-p), but the justification claims it follows 'CVC pattern' when the phonotactic rules specify that labial stops cannot precede alveolar stops in word-initial position. However, pep˥ has labial-vowel-labial structure (p-e-p), so this is not a violation. The issue is subtle: while pep˥ itself is phonotactically valid, the justification is somewhat imprecise in not explicitly addressing why p-e-p is acceptable versus prohibited clusters.",
+              "type": "phonological_violation",
+              "correction": "The justification should more clearly state that pep˥ avoids problematic clusters entirely by using the same consonant (p) word-initially and word-finally, with an intervening vowel. This is a simple CVC structure with no clusters, making it phonotactically well-formed.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the entire sentence is 'LOC-GEN-1SG book INTERROG', but according to the grammar, the locative and genitive are marked through prefixes tæ- (LOC) and vɑ- (GEN). The gloss should reflect the actual morphological breakdown: 'tæ-vɑ-ɑ̃˥' should be glossed as something like 'LOC-GEN-1SG' (showing the stacked prefixes), not simply 'LOC-GEN-1SG' without clarifying the morpheme boundaries.",
+              "type": "glossing_error",
+              "correction": "The gloss should be more explicit: 'tæ-vɑ-ɑ̃˥' = 'LOC-GEN-1SG' is correct, but the analysis would benefit from showing: 'tæ-vɑ-ɑ̃˥ pep˥ tʃe˥' = 'LOC-GEN-1SG book INTERROG.where' or similar to make the interrogative function clearer in the glossing.",
+              "priority": 2
+            },
+            {
+              "issue": "The first grammar rule states that the genitive marking is 'nested within locative marking' creating 'tæ-vɑ-ɑ̃˥'. However, according to the case system documentation in the grammar, the nominal morpheme ordering template shows case prefixes attach directly to stems. The description of 'nesting' is somewhat misleading—these are stacked prefixes in left-to-right order (tæ- then vɑ-), not nested infixes. The term 'case chains' used elsewhere in the grammar is more accurate than 'nesting'.",
+              "type": "consistency_error",
+              "correction": "Replace the term 'nesting' with 'stacking' or 'case chain' to be consistent with how the grammar describes genitive agreement patterns elsewhere. The prefixes tæ- and vɑ- are stacked in linear order, not embedded within each other.",
+              "priority": 2
+            },
+            {
+              "issue": "The second grammar rule justification references 'case chains' and 'case stacking patterns' but then describes the construction as 'prepositional-like', which could be confusing since the language is described as having strict prefix morphology, not prepositions. The analogy to prepositional constructions, while potentially helpful for learners, may obscure the actual morphological structure.",
+              "type": "consistency_error",
+              "correction": "Revise to emphasize that this is a productive prefix-stacking construction following the documented case chain patterns, not an analogy to prepositional structures. Focus on how this extends documented case stacking patterns rather than suggesting a quasi-prepositional interpretation.",
+              "priority": 2
+            },
+            {
+              "issue": "The word pep˥ for 'book' is described as 'formed by analogy' with monosyllabic nouns, but the grammar does not explicitly state that the language permits productive word formation or analogy-based derivation for new vocabulary. This suggests a linguistic process (analogy in word creation) that is not formally documented in the grammar rules provided.",
+              "type": "semantic_error",
+              "correction": "Either: (1) justify pep˥ as a simple borrowing or basic root noun following natural vocabulary expansion patterns in spoken language, or (2) provide evidence that analogy-based derivation is a documented productive process in the language's word formation system.",
+              "priority": 2
+            },
+            {
+              "issue": "The interrogative locative particle tʃe˥ is described as 'homophonous with the direct evidential tʃe˥' and said to be 'distinct from the evidential through clause position'. However, the grammar (entry 60) documents tʃe˥ as appearing 'clause-initially' for direct evidence, and the translation shows tʃe˥ appearing 'clause-finally' for interrogative. This positional distinction is internally consistent with the language design, but the new grammar rule should explicitly cross-reference the evidential system to avoid confusion.",
+              "type": "consistency_error",
+              "correction": "In the new grammar rule, explicitly state: 'The interrogative locative particle tʃe˥ (clause-finally) is distinct from the direct evidential tʃe˥ (clause-initially; see entry 60) through morphosyntactic position and grammatical function, despite homophony. Clause position disambiguates these homophonous forms.'",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'tæ-vɑ-ɑ̃˥ pep˥ tʃe˥' lacks a verb, which is explained in the justification as acceptable because 'the question asks for location identification of the book, not an action' and 'the copular/locational predicate is implicit'. However, the grammar does not formally document verbless clauses or implicit copular constructions as a permitted sentence type. This represents an expansion of the documented syntax.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) add explicit documentation that locative interrogatives permit implicit copular predicates in the syntax section, or (2) reconstruct the sentence to include an overt verb (e.g., with ɡɑ˩ 'be' or a locational verb if one exists) to match documented sentence structure requirements.",
+              "priority": 1
+            },
+            {
+              "issue": "The word order in the translation is 'tæ-vɑ-ɑ̃˥ pep˥ tʃe˥' (marked-NP, noun, particle). According to the grammar, SOV word order is strict: [Subject] [Object] [Verb]. A locative interrogative with the structure shown does not clearly fit this documented word order template. If tæ-vɑ-ɑ̃˥ is a locative oblique argument rather than a subject, then the word order should be [Subject] [LOC-object] [Verb], but no subject or verb is present.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether this is a verbless locative interrogative (a new sentence type) or whether the sentence should include an overt verb. If verbless, formally document this construction type in the syntax section. If an overt verb is required, provide the full sentence following SOV order.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule for interrogative locative particles introduces a clause-final particle function, but the documented syntax section states that 'Clause-level particles (future mo˩, negation fɑ˥, evidentials tʃe˥ and fɑ˩) appear clause-initially'. The new use of tʃe˥ as a clause-final interrogative particle contradicts this documented pattern.",
+              "type": "grammatical_violation",
+              "correction": "Formally revise the syntax section to document that tʃe˥ can appear in both clause-initial position (direct evidential) and clause-final position (interrogative locative), with syntactic position disambiguating the function. Update the clause structure description to allow for clause-final interrogative particles.",
+              "priority": 1
+            },
+            {
+              "issue": "The derivational sequence for pep˥ claims it follows 'phonotactic pattern CVC with a monosyllabic structure'. While technically true, the justification does not engage with the documented phonotactic constraint that 'labial stops cannot precede alveolar stops' (entry 51-54). The concern is whether word-final /p/ counts as a 'labial stop' that might trigger constraints with following material. While pep˥ in isolation has no following material, this potential ambiguity should be addressed.",
+              "type": "phonological_violation",
+              "correction": "Explicitly state that pep˥ satisfies all phonotactic constraints: (1) word-initial /p/ is a permitted singleton stop; (2) word-medial /e/ is a permitted oral front vowel; (3) word-final /p/ is a permitted coda consonant; (4) no clusters occur in the word; (5) the high tone marking on the final syllable is obligatory and correct.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line uses 'INTERROG' for tʃe˥, but this abbreviation is not standard in the glossing examples provided in the grammar. Standard glosses use abbreviations like 'EVID.DIRECT' (entry 60) or 'EVID' for evidentials. The abbreviation 'INTERROG' should be explicitly defined or replaced with the documented glossing convention.",
+              "type": "glossing_error",
+              "correction": "Replace 'INTERROG' with a standard abbreviation consistent with the grammar's glossing conventions, such as 'INTERROG.LOC' or 'Q.LOC' (question-locative), or define 'INTERROG' explicitly in the glossing notes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 4403,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'LOC-GEN-1SG' for tæ-vɑ-ɑ̃˥ is misleading. According to the grammar, this should represent a case-stacked construction where genitive (vɑ-) is embedded within locative (tæ-), creating a possessive-locative meaning. The gloss should clarify this stacking relationship more explicitly.",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'LOC-GEN-1SG' with an explanatory note, or use alternative notation like 'LOC(GEN.1SG)' to show the embedding relationship. The rule explanation correctly describes this as a case chain, but the gloss doesn't clearly convey the hierarchical structure.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'pep˥' for 'book' is phonotactically well-formed (CVC with high tone), but the justification argues it follows documented patterns like 'kɑs˥ stone' and 'kəp˩ container'. However, 'kɑs˥' has a low back vowel and 'kəp˩' has schwa, while 'pep˥' has a high front vowel /e/. The justification should acknowledge this vowel diversity more explicitly or provide stronger evidence that /e/ is an appropriate choice for this semantic domain.",
+              "type": "lexical_error",
+              "correction": "Strengthen the justification by noting that the language shows considerable vowel diversity in monosyllabic inanimate nouns (kɑs with /ɑ/, kəp with /ə/, kɑp with /ɑ/, now pep with /e/). The pattern is productive enough to license /e/ as a valid choice.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule explanation for the case chain tæ-vɑ-ɑ̃˥ states that 'genitive (vɑ-) stacks under locative marking (tæ-)', and the linear order is 'locative outer, genitive inner' (tæ-vɑ-). However, the grammar's discussion of case stacking in entry 68 (referenced but not provided) is not fully explained. The rule should clarify whether this is an extension of documented case stacking or a new productive pattern.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state whether this construction follows the same case-stacking principles documented at entry 68, or whether this represents an analogical extension. The justification claims consistency with 'documented case stacking patterns' but should provide more explicit cross-reference to show this is not a novel application.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for 'tʃe˥' as 'interrogative locative particle' is used to mark a locative question ('where'). According to the grammar (entry 60), 'tʃe˥' is documented as a direct evidential particle, not primarily as an interrogative marker. The rule explanation correctly notes that the same 'tʃe˥' has 'a homophonous direct evidential counterpart' but describes them as distinguished by position (clause-initial for evidential vs. clause-final for interrogative). This requires treating 'tʃe˥' as potentially polysemous or homophonous.",
+              "type": "consistency_error",
+              "correction": "Clarify in the new_grammar_rules section whether the interrogative locative function of 'tʃe˥' is a homophonous distinct morpheme (like 'fɑ˥' vs 'fɑ˩') or a positional variant of the same morpheme. The current explanation suggests positional variation, but the lexicon treats this as requiring a new 'interrogative locative particle' sense. This ambiguity should be resolved explicitly.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule explanation states that 'tʃe˥ appears clause-finally before the VP' in interrogative locative questions, but the sentence structure shows 'tæ-vɑ-ɑ̃˥ pep˥ tʃe˥ ɡɑ˩' where 'tʃe˥' appears before the verb 'ɡɑ˩'. According to SOV word order, this placement is consistent, but the phrasing 'before the VP' is imprecise—it appears before the verb, not before a full VP. Additionally, the rule claims 'tʃe˥ appears clause-finally before the verb', which is a contradiction in terms (clause-final would be after everything).",
+              "type": "grammatical_violation",
+              "correction": "Clarify the positioning: 'tʃe˥ appears immediately before the verb (pre-verbal position, following all nominal arguments)' rather than 'clause-finally' or 'before the VP'. The sentence structure supports pre-verbal, not clause-final placement.",
+              "priority": 1
+            },
+            {
+              "issue": "The new_grammar_rules explanation claims 'An overt verb is required to satisfy SOV word order constraints,' but this is not a unique constraint of SOV order—SVO and other orders also require verbs. The statement should be rephrased as 'An overt locational verb is semantically required to identify the location in a locative question.'",
+              "type": "grammatical_violation",
+              "correction": "Replace 'to satisfy SOV word order constraints' with 'to provide the semantic predicate identifying the location in a locative question' or similar wording that accurately reflects why the verb is necessary.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule explanation states the case chain 'tæ-vɑ-ɑ̃˥' marks ''at the location of me, book, [where] is [it]?'' but this interpretation is confusing. The more precise semantic reading should be 'at the location of my book' or 'in the location of my book', reflecting possessor + possessed relationship. The gloss in the sentence itself ('LOC-GEN-1SG book Q.LOC be') supports this reading, but the English explanation conflates the structure.",
+              "type": "semantic_error",
+              "correction": "Revise the explanation to clarify: 'at the location of [possessor=1SG's] [possessed=book], where is [it]?' or more concisely 'Where is my book [located]?'",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalization of 'pep˥' (book) to 'pep˥' remains identical (no nasal vowel), suggesting either: (1) the word doesn't undergo nominalization (unusual for a noun that might appear in deverbal contexts), or (2) this entry doesn't address nominalization because books are inherently nouns. The issue is that the documentation of nominalization (entry 2 in lexicon) suggests all verbs nominalize via nasal vowel, but nouns don't typically require re-nominalization. This is consistent but should be explicitly noted.",
+              "type": "consistency_error",
+              "correction": "No correction needed if treating 'pep˥' as an inherent noun that doesn't participate in nominalization. However, the entry could note: '[Note: As an inherent noun, pep does not undergo nominalization via nasal vowel marking.]' for clarity.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'pep˥' is claimed to follow 'documented CVC phonotactics' and patterns like 'kɑs˥ stone, kəp˩ container, mɑ˩ tool'. However, only 'kəp˩' truly follows an identical CVC pattern (kəp). 'kɑs˥' is CVC but 'kɑ-s' has a coda /s/, and 'mɑ˩' is CV. The comparison should be more precisely stated: 'monosyllabic CVC pattern like kəp˩'.",
+              "type": "lexical_error",
+              "correction": "Revise to: 'The form pep˥ follows the monosyllabic CVC pattern attested in kəp˩ (container) and other high-frequency root nouns, though vowel quality varies across items (kəp with /ə/, pep with /e/, kɑp with /ɑ/).'",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 4583,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Phonotactic violation in pep˥: Word-final /p/ following /e/ creates CVC structure, but the specification states that among fricatives and other consonants, word-final stops are permitted. However, this is a monosyllabic CVC form, which is well-formed. Actually, upon review, pep˥ follows valid CVC phonotactics with permitted onset /p/, oral vowel /e/, and permitted coda /p/. No violation here.",
+              "type": "phonological_violation",
+              "correction": "No correction needed; pep˥ is phonotactically valid.",
+              "priority": 3
+            },
+            {
+              "issue": "Gloss incompleteness: The gloss 'LOC(GEN.1SG) book Q.LOC be' uses abbreviated notation 'LOC(GEN.1SG)' that could be clearer. The morpheme breakdown tæ-vɑ-ɑ̃˥ should explicitly show that tæ (locative) scopes over vɑ-ɑ̃ (genitive 1SG), creating stacked case marking. The gloss could be more transparent: 'LOC-GEN-1SG book Q.LOC be' or 'at-GEN.1SG's book Q.LOC be'.",
+              "type": "glossing_error",
+              "correction": "Provide more transparent gloss showing case stacking: 'tæ-vɑ-ɑ̃˥ pep˥ tʃe˥ ɡɑ˩' should gloss as 'LOC-GEN-1SG book Q.LOC be' or 'at-my book Q.LOC be' to clarify the stacked case structure.",
+              "priority": 2
+            },
+            {
+              "issue": "Grammatical justification circular: The first grammar rule justification states that 'direct evidential tʃe˥ appears clause-initially' and 'interrogative locative tʃe˥ appears pre-verbally,' claiming these are distinguished by position. However, the grammar specification (entry 60) describes tʃe˥ as 'direct evidential particle' with no mention of an interrogative locative function. The translation invents an interrogative locative use of tʃe˥ that is not documented in the language specification.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) Find or create a documented interrogative marker for locative questions in the lexicon, or (2) Revise the sentence to use documented grammatical structures for forming locative questions, possibly employing a different particle or construction.",
+              "priority": 1
+            },
+            {
+              "issue": "Undocumented interrogative structure: The language specification does not document any interrogative particle or interrogative formation strategy for 'where' questions. The translation assumes tʃe˥ can function as an interrogative locative marker, but this contradicts the documented use of tʃe˥ as a direct evidential marker (entry 60), which marks evidential status, not interrogativity.",
+              "type": "semantic_error",
+              "correction": "Create or identify an appropriate interrogative locative particle from the existing lexicon, or add explicit documentation of interrogative formation strategies to the grammar before attempting this translation.",
+              "priority": 1
+            },
+            {
+              "issue": "Locative verb ɡɑ˩ usage: The translation uses ɡɑ˩ 'be good' as a locative copula ('be' in locational sense). The grammar entry for ɡɑ˩ (entry 94) describes it as 'be good; show goodness' and classifies it as a predicate/verbal form, not specifically as a locative copula. While the translation justifies this as 'semantically appropriate for locative identification questions,' the grammar does not establish ɡɑ˩ as functioning in this locative existential sense.",
+              "type": "semantic_error",
+              "correction": "Either: (1) Identify an explicit locative copula in the lexicon for expressing location/existence, or (2) Add documentation that ɡɑ˩ can function as a locative copula in the grammar specification before using it in this way.",
+              "priority": 1
+            },
+            {
+              "issue": "Case stacking rule extension: The second grammar rule claims that 'case stacking patterns' are 'documented' at entry 68, but the lexicon provided does not contain 68 entries with explicit case stacking documentation beyond the genitive agreement system. The translation extends case stacking to 'locative marking has wide scope over oblique relationships,' but this specific hierarchical principle is not explicitly documented in the provided grammar for locative + genitive combinations.",
+              "type": "consistency_error",
+              "correction": "Verify that the case stacking rule for locative over genitive (tæ-vɑ-) is explicitly documented in entry 68 of the original language specification. If not, add explicit documentation of this case hierarchy before justifying the morpheme order.",
+              "priority": 2
+            },
+            {
+              "issue": "New word formation justification incomplete: The third grammar rule justifies pep˥ 'book' as a monosyllabic CVC form following documented patterns, but then claims the front vowel /e/ represents 'a productive variant within the monosyllabic CVC noun class' by reference to schwa and low back vowels in kəp˩ and kɑs˥. However, the grammar specification does not explicitly document that vowel quality in monosyllabic CVC nouns is productive and freely variable. This requires explicit statement in the phonology or morphology section.",
+              "type": "consistency_error",
+              "correction": "Add explicit documentation to the phonology or morphology section stating that monosyllabic CVC content nouns productively vary in vowel quality (front, central, back) with no semantic or grammatical constraints, supporting the creation of pep˥ with /e/.",
+              "priority": 2
+            },
+            {
+              "issue": "Interrogative function lacks grammatical support: The language specification does not document interrogative formation strategies, interrogative particles, or question morphology. The translation assumes an interrogative locative construction (tʃe˥ functioning as Q.LOC) without establishing this in the grammar first. This is a fundamental gap in the language design for the proposed sentence.",
+              "type": "grammatical_violation",
+              "correction": "Before attempting to translate 'Where is my book?', add explicit documentation of: (1) how interrogative questions are formed in this language, (2) whether interrogative particles exist and what they are, (3) word order for interrogative constructions, (4) any special marking on verbs in interrogative contexts.",
+              "priority": 1
+            },
+            {
+              "issue": "Gloss abbreviation inconsistency: The gloss uses 'Q.LOC' as an abbreviation for interrogative locative, but this abbreviation is not explained or standard in the provided grammar documentation. Standard glossing conventions should be used or explicitly defined.",
+              "type": "glossing_error",
+              "correction": "Replace 'Q.LOC' with explicit gloss components following standard grammatical abbreviation conventions, e.g., 'INTERROG.LOC' or separate into 'INTERROG' and 'LOC' components.",
+              "priority": 3
+            },
+            {
+              "issue": "Morpheme ordering assumption: The translation assumes the ordering tæ-vɑ-ɑ̃˥ for stacked locative and genitive cases, but the grammar specification does not explicitly document how case prefixes combine when multiple cases stack. The morpheme ordering template in the grammar shows case prefixes as a single layer, not as stackable elements with established ordering.",
+              "type": "grammatical_violation",
+              "correction": "Add explicit documentation of case stacking ordering to the grammar: which case takes scope (outer position), and which embeds? For tæ-vɑ-, confirm that locative scopes over genitive and appears in the leftmost position.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 5126,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss for 'ɑ̃˥' is listed as 'LOC-GEN-1SG' but according to the grammar, locative marking should appear on the entire nominal phrase, not as part of the pronoun gloss in this position. The gloss structure suggests tæ-vɑ-ɑ̃˥ breaks down as LOC-GEN-1SG, which is correct, but the presentation in the 'gloss' field could be clearer about which morpheme belongs to which element.",
+              "type": "glossing_error",
+              "correction": "The gloss is technically correct but would be clearer as 'LOC-GEN-1SG.PRON' or with explicit morpheme boundaries shown as 'tæ-vɑ-ɑ̃˥' = '[LOC]-[GEN]-[1SG]' to indicate the stacked prefixes on a single pronominal stem.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'tæ-vɑ-ɑ̃˥ pep˥ ɡɑ˩' presents a potential structural ambiguity. According to the grammar, the basic clause structure is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. Here we have [Locative-Genitive pronoun] [Book] [be.good verb]. The locative-genitive pronoun appears to be functioning as an oblique argument (location associated with possessor), but the glossing doesn't clarify whether this is meant as 'At my [location], the book is good' or whether 'book' is the direct object of an understood transitive predicate.",
+              "type": "semantic_error",
+              "correction": "The gloss should clarify the syntactic relationship. If 'ɡɑ˩' is meant as an intransitive predicate (is good), then the locative-genitive serves an oblique/locational function. Consider adding a clarifying translation such as 'At my [location], the book is good' or 'The book at my [place] is good' to make the semantic relationship explicit.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule explanation states that 'pep˥' represents a 'productive noun formation' within the CVC monosyllabic inanimate class. However, the phonological form /pep˥/ contains a vowel /e/ (front oral vowel), and the grammar (entry 53) specifies that 'front vowels occur in monosyllabic nouns.' The documented examples are kəp˩ (central vowel) and kɑs˥ (back vowel), so a front vowel /e/ variant would be justified. However, the justification does not explicitly cite which grammar entry permits front vowels in monosyllabic nouns—it should reference entry 53 more clearly.",
+              "type": "consistency_error",
+              "correction": "Strengthen the justification by explicitly citing: 'entry 53 (Monosyllabic inanimate content nouns permit front oral vowels /i/, /e/, /æ/ in word-medial position)' rather than vaguely referencing 'entry 53.' This makes the derivation more transparent and verifiable against the formal grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammar specifies (entry 68) that 'Locative marking can embed other oblique cases' and that case stacking follows a 'documented hierarchy where locative marking has wide scope over oblique relationships.' However, the specific scope ordering between locative and genitive is not explicitly formalized in the grammar provided. The rule explanation asserts that 'locative prefix appearing in the leftmost position' follows this hierarchy, but the grammar does not formally establish that LOC always has wider scope than GEN across all contexts.",
+              "type": "grammatical_violation",
+              "correction": "Either cite a specific grammar entry that establishes the LOC > GEN scope ordering, or add a clarification that this ordering (tæ-vɑ-) is a productive extension of the documented case stacking principles rather than an explicitly documented pattern. The current justification makes a reasonable inference from documented principles but slightly overstates the degree of explicit grammatical support.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexical item 'pep˥' (book) is marked as a new word, but no specific morphological structure is assigned or justified beyond phonotactic compliance. The form appears to be a simplex root with no derivational morphology. This is appropriate, but the new_grammar_rules section conflates lexical innovation (introducing a new root noun) with phonotactic validation (proving the form obeys phonotactic constraints). These are distinct operations, and the presentation somewhat obscures this distinction.",
+              "type": "consistency_error",
+              "correction": "Clarify the relationship between lexical expansion and phonotactic justification. A revised structure might separate: (1) LEXICAL EXPANSION: 'The form pep˥ is a new simplex noun root required for 'book' (a culturally significant object absent from current lexicon)'; (2) PHONOTACTIC VALIDATION: 'The form pep˥ satisfies all documented phonotactic constraints...' This makes the logical structure clearer.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss provided is 'LOC-GEN-1SG book be' which appears to treat 'ɡɑ˩' (be.good/good) as a verb 'be.' However, according to the lexicon (entry 95), ɡɑ˩ is documented as 'be good; show goodness' and can function as a 'predicate adjective' or 'verb stem.' The gloss 'be' is a simplification that may not fully capture the semantics of ɡɑ˩, which carries the meaning 'be good' rather than neutral 'be.' The gloss should be 'be.good' to maintain semantic accuracy.",
+              "type": "glossing_error",
+              "correction": "Change the gloss from 'be' to 'be.good' to accurately reflect the lexical semantics of ɡɑ˩ as documented in entry 95 of the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule explanation for the locative-possessive construction claims that 'No overt locational verb is required when the locative-possessive relationship is marked morphologically on the nominal argument.' However, the example sentence 'tæ-vɑ-ɑ̃˥ pep˥ ɡɑ˩' contains 'ɡɑ˩' (be.good), which is an overt predicate. The claim would be more accurate if it stated that 'No overt locational verb is required [beyond the predicate adjective/stative verb]' or if the rule is specifically about nominal arguments (not full clauses). The current statement could be misinterpreted as claiming the sentence contains no overt predicate, which it does.",
+              "type": "semantic_error",
+              "correction": "Revise the statement to: 'This [locative-possessive relationship] provides a grammatical alternative to periphrastic locational expressions, allowing morphologically compact expression of location-possession relationships [within the nominal argument structure], distinct from full locational predicates such as 'be.at' which may appear as the main verb.'",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3473,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss '[LOC]-[GEN]-1SG.PRON' does not explicitly show the case stacking morpheme boundaries. The form 'tæ-vɑ-ɑ̃˥' should be glossed to clearly distinguish each morpheme: 'tæ-' (LOC) + 'vɑ-' (GEN) + 'ɑ̃˥' (1SG), making it '[LOC]-[GEN]-1SG'.",
+              "type": "glossing_error",
+              "correction": "Change gloss from '[LOC]-[GEN]-1SG.PRON' to 'LOC-GEN-1SG' to match morpheme-by-morpheme analysis and avoid redundancy ('PRON' is implicit in the pronoun form).",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule for locative-possessive case stacking correctly describes the morphological pattern but lacks explicit treatment of a potential phonological issue: when 'tæ-' and 'vɑ-' attach sequentially, the resulting 'tæ-vɑ-' creates a consonant-glide sequence before the vowel 'ɑ'. While this follows the phonotactic rules (non-alveolar fricatives may precede other consonants or vowels in clusters), the rule justification should explicitly confirm this is permissible at morpheme boundaries.",
+              "type": "phonological_violation",
+              "correction": "Add explicit note in the grammar rule justification confirming that the 'tæ-vɑ-' sequence respects phonotactic constraints at morpheme boundaries, specifically that fricative 'θ' in 'tæ' (if that is the underlying form) or the 'æ' vowel adequately separates the morpheme boundary.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'book' is provided as a new word 'pep˥', but the phonological rule justification states that the word follows CVC structure with obligatory high tone. However, it claims the front vowel /e/ is 'permitted oral vowel in monosyllabic nouns' per entry 53. While entry 53 is cited, the rule justification would be stronger if it explicitly noted that /e/ is specifically documented in the inventory of vowels in monosyllabic nouns (front oral vowels /i/, /e/, /æ/ are permitted).",
+              "type": "phonological_violation",
+              "correction": "Verify that entry 53 explicitly documents /e/ as a permitted monosyllabic noun vowel. If entry 53 is correctly cited, this is not a violation; if not, provide explicit reference to phonological documentation confirming /e/ is permitted in monosyllabic inanimate nouns.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule for 'pep˥' as a monosyllabic CVC noun with high tone is internally consistent. However, the justification cites documented lexemes 'kəp˩' and 'kɑs˥' as evidence of vowel productivity. The tone marking differs: 'pep˥' has high tone while 'kəp˩' has low tone. The rule correctly accounts for this by stating 'productive noun formation within this established class' but does not explicitly address why high tone was chosen for 'book' over low tone, beyond noting that tone is obligatory.",
+              "type": "consistency_error",
+              "correction": "Add justification for high tone selection: either explain that semantic domain (concrete objects like books, stones, containers) determines tone assignment, or state that tone is not predictable and both high and low tones are valid for new CVC nouns. The current rule does not exclude low tone for 'pep˩'.",
+              "priority": 3
+            },
+            {
+              "issue": "The locative-possessive construction rule states that 'tæ-vɑ-ɑ̃˥' literally expresses 'at the location associated with [possessor's entity]'. However, the sentence example 'tæ-vɑ-ɑ̃˥ pep˥ ɡɑ˩' should mean something like 'At my [location/possession], the book is good' or 'My book is good [at a location]'. The semantic interpretation is not clearly explained in the rule or example. The rule should clarify whether this construction denotes possession with locative marking or simultaneous possession and location.",
+              "type": "semantic_error",
+              "correction": "Clarify the semantic interpretation: does 'tæ-vɑ-ɑ̃˥ pep˥' mean 'my book [at a location]', 'the book at my location', or 'the book of me [locatively marked]'? The rule states 'wide scope' but does not resolve whether the sentence means '[at (my book)]' or '[(at me) book]'.",
+              "priority": 1
+            },
+            {
+              "issue": "The morphological template for the sentence is not explicitly provided. According to the grammar, case stacking follows [LOC] [GEN] [POSSESSOR], and the example shows 'tæ-vɑ-ɑ̃˥'. However, the rule states 'locative prefix tæ- scopes over an embedded genitive relationship', suggesting a syntactic scope relationship. The morphological linearity does not clearly represent this scope relationship; a scope hierarchy diagram or explicit note on how linear morpheme order represents hierarchical scope would strengthen the rule.",
+              "type": "consistency_error",
+              "correction": "Add explicit statement: 'In morphological terms, the leftmost prefix (tæ-) represents the outermost scope; inner scope is represented by prefixes to the right. Thus tæ- [outer scope] vɑ- [inner scope] ɑ̃˥ represents locative scope over genitive scope.'",
+              "priority": 2
+            },
+            {
+              "issue": "The rule justification references 'entry 68' regarding case stacking and locative wide scope. However, the lexicon provided does not include an entry 68 (the lexicon entries range from entry 1 to approximately entry 107). This reference is to the grammar section, not the lexicon. While the grammar section is provided, the cross-reference is imprecise.",
+              "type": "consistency_error",
+              "correction": "Clarify reference: state 'per grammar entry on case stacking' or provide the specific section heading (e.g., 'per Grammar > Syntax > Case System > Nominal Morphology'). If referencing grammar documentation, provide explicit location rather than a numbered entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'tæ-vɑ-ɑ̃˥ pep˥ ɡɑ˩' (at-my book be.good) lacks explicit subject marking. According to the grammar, 'ɡɑ˩' (be.good) is an intransitive verb that should carry subject agreement marking (e.g., 'i-ɡɑ˩' for animate subjects, 'ɑ̃-ɡɑ˩' if first person). The example shows 'ɡɑ˩' without subject agreement. This violates the rule that subject agreement is obligatory when the subject is expressed nominally. If the sentence omits the subject NP, subject agreement should still appear on the verb.",
+              "type": "grammatical_violation",
+              "correction": "Either add subject agreement to the verb ('tæ-vɑ-ɑ̃˥ pep˥ i-ɡɑ˩' if the book is the subject, or 'ɑ̃-ɡɑ˩' if first person is the subject) or add an explicit subject NP to the clause. As written, the sentence violates obligatory subject agreement.",
+              "priority": 1
+            },
+            {
+              "issue": "The nominalized form 'tæ-ɑ̃-θɑŋk˥' is used as an example in the case stacking rule (entry labeled 'Nominalization and Non-Finite Verb Forms'), but the rule does not clarify whether nominalization can combine with case stacking on pronouns. The example suggests it can, but the interaction between pronoun case stacking and nominalization is not explicitly documented in the provided rule.",
+              "type": "consistency_error",
+              "correction": "Add clarification: 'Nominalized pronouns may carry case prefixes in the same order as non-nominalized pronouns, with case prefixes attaching before the nominalized stem. Example: tæ-ɑ̃-θɑŋk˥ (LOC-1SG-kick.NOM: in/during my kicking).'",
+              "priority": 2
+            },
+            {
+              "issue": "The rule for case stacking states 'locative prefix tæ- scopes over an embedded genitive relationship' but does not address whether other case combinations (e.g., instrumental + genitive, ablative + genitive) are permissible or if case stacking is restricted to locative + genitive combinations. The rule provides only one example (LOC-GEN) without indicating whether this is the sole permissible stacking pattern.",
+              "type": "consistency_error",
+              "correction": "Clarify whether case stacking is productive for all case pairs or restricted to specific combinations. State explicitly: 'Case stacking is productive and applies to any oblique case combination, with wider-scope cases appearing leftmost' or 'Case stacking is restricted to locative + other oblique cases', depending on the grammar's intended structure.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3805,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Subject agreement marking inconsistency: The original gloss shows 'i-ɡɑ˩' with subject agreement prefix 'i-' on an intransitive verb (be.good), but the grammar specifies that subject agreement is obligatory ONLY when the subject is expressed nominally. Here the subject 'pep˥' (book) is a nominal, so the agreement is correctly required.",
+              "type": "consistency_error",
+              "correction": "The correction is actually justified per the grammar rules. However, the new_grammar_rules explanation in the translation contains a subtle mischaracterization: it states 'books, treated as an animate object in evaluative predicates' when the grammar does not actually document this convention. The rule correctly identifies that agreement is obligatory with nominal subjects, but the rationale for why 'book' is treated as animate is not established in the language specification.",
+              "priority": 2
+            },
+            {
+              "issue": "Incomplete justification for animate marking of 'pep˥': The new_grammar_rules state that 'pep˥ (book)' is treated as 'animate' in evaluative predicates, but the language specification does not contain explicit documentation of this convention. The specification only documents three lexicalized animate location nouns (tʃoŋ.kɑ, pʃiʃ, θɑu) and body-part nouns as animate, but does not establish a general rule that concrete objects take animate agreement in state predicates.",
+              "type": "grammatical_violation",
+              "correction": "Either provide explicit evidence from the grammar that 'book' should receive animate treatment in evaluative predicates, or revise the correction to mark the book with inanimate gender (o-ɡɑ˩) instead, which would align with its status as an inanimate object noun (pep˥ forms as inanimate based on the phonotactic pattern for CVC content nouns).",
+              "priority": 1
+            },
+            {
+              "issue": "Contradictory gender assignment for 'pep˥': The new word entry states 'pep˥' should be inanimate based on CVC phonotactics (kəp˩ 'container' and kɑs˥ 'stone' are inanimate), yet the corrected form 'i-ɡɑ˩' marks the subject agreement as animate (i-). This is internally inconsistent.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) justify why 'book' should be animate despite being an inanimate concrete noun (contradicting the pattern of kɑs˥ 'stone' as inanimate), or (2) change the subject agreement to 'o-ɡɑ˩' (inanimate agreement) or provide alternative marking consistent with inanimate gender.",
+              "priority": 1
+            },
+            {
+              "issue": "Locative-genitive case stacking morpheme ordering inconsistency: The rule states 'tæ-vɑ-ɑ̃˥' follows '[LOC-GEN-POSSESSOR]' with locative leftmost and genitive medial. However, the grammar's standard morpheme ordering for cases on nominals and pronouns should be verified. The rule correctly identifies scope hierarchy but should explicitly reference which ordering rule (nominative ordering, case prefix ordering, etc.) validates this sequence.",
+              "type": "consistency_error",
+              "correction": "Add explicit cross-reference to the case prefix ordering rules or the morpheme template that validates [Locative] [Genitive] [Pronoun] sequencing. The rule is correct but incomplete in its justification.",
+              "priority": 2
+            },
+            {
+              "issue": "Phonotactic validation claim needs clarification: The rule states 'the fricative /æ/ in tæ- adequately separates the first prefix from the vocalic onset of vɑ-' and claims this avoids phonotactic violations. However, /æ/ is a vowel, not a fricative. The boundary is actually vowel-to-consonant (æ→v), which is standard for medial consonants.",
+              "type": "glossing_error",
+              "correction": "Correct the phonological description: 'the vocalic element /æ/ in tæ- is followed by the consonantal onset /v/ of the second prefix vɑ-, creating a permissible word-medial consonant onset (fricative /v/ as word-medial onset is standard per phonotactic rules).'",
+              "priority": 2
+            },
+            {
+              "issue": "Incomplete subject agreement rule documentation: The new_grammar_rules state that subject agreement is obligatory on intransitive predicates 'when the subject is expressed nominally,' but the rule description doesn't address whether the subject 'pep˥' (book) in this clause is definitely nominal or could be interpreted as a predicate nominative. The position suggests it is a nominal argument (direct object of a locative construction), but this should be explicitly clarified.",
+              "type": "consistency_error",
+              "correction": "Clarify the syntactic role: in 'tæ-vɑ-ɑ̃˥ pep˥ i-ɡɑ˩', is 'pep˥' an oblique nominal within the locative-genitive phrase, or is it a separate argument of the intransitive verb? The agreement pattern suggests the entire 'tæ-vɑ-ɑ̃˥ pep˥' is a locative-oblique constituent, with 'pep˥' as its head noun.",
+              "priority": 2
+            },
+            {
+              "issue": "New word 'pep˥' phonotactic validation is incomplete: The rule correctly validates CVC phonotactics and high tone marking. However, it doesn't address why high tone is specifically assigned to 'book' rather than low tone. The rule states 'High tone is selected for culturally significant concrete objects (books, stones)' but this semantic-phonological correlation is not documented elsewhere in the grammar as a productive rule.",
+              "type": "consistency_error",
+              "correction": "Either document this semantic-phonological correlation as an established pattern in the language grammar, or clarify that tone assignment to 'book' is arbitrary/lexical and not motivated by semantic domain.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marker tone specification: The rule identifies 'i-ɡɑ˩' as carrying 'high tone ˥' but the morpheme shows 'i-' (toneless bound prefix) followed by 'ɡɑ˩' (low tone). The rule description inconsistently states 'high tone ˥' when the actual form carries low tone from the stem.",
+              "type": "glossing_error",
+              "correction": "Clarify: the subject agreement prefix 'i-' is toneless; the stem 'ɡɑ˩' carries the low tone. The entire form 'i-ɡɑ˩' thus carries low tone (not high tone) on its final syllable. Revise the rule description to accurately reflect this tonal pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "Case stacking claim about precedence: The rule states that in case stacking, 'each leftward prefix has scope over all material to its right.' This is stated as a general principle, but the grammar's case system documentation doesn't explicitly establish scope hierarchy as the organizing principle for all case interactions. The specific [LOC-GEN] ordering should be justified by reference to explicit ordering rules.",
+              "type": "consistency_error",
+              "correction": "Add explicit reference to documented case stacking rules (e.g., 'entry 68' referenced in justification) or establish scope hierarchy as a documented principle governing case prefix ordering.",
+              "priority": 2
+            },
+            {
+              "issue": "Missing documentation of locative-genitive combination: The grammar document provided does not appear to include an 'entry 68' on oblique case stacking. The rule justification references 'The grammar documents case stacking patterns in oblique arguments (entry 68)' but no such entry is provided in the specification.",
+              "type": "consistency_error",
+              "correction": "Either: (1) provide the missing entry 68 documentation, or (2) revise the justification to reference the actual documented case rules that support locative-genitive stacking. Without this reference, the rule appears to extend the grammar beyond documented patterns.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 6336,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'LOC-GEN-1SG book 3SG.INAN-be.good' uses '3SG.INAN' but the grammar specifies that inanimate agreement is marked with 'o-', not a separate prefix indicating both person and number with gender. The gloss should more accurately reflect the morphological structure as shown in the verb form 'o-ɡɑ˩'.",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'LOC-GEN-1SG book INAN-be.good' or expand to show that 'o-' is the inanimate gender marker on the verb stem 'ɡɑ˩'",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'pep˥' is claimed to follow CVC phonotactics with obligatory tone marking. However, the phonotactic description in the language specification states that stops like /p/ are permitted as word-final codas, and /e/ (front oral vowel) is documented in monosyllabic nouns. The word is phonotactically valid, but the justification conflates general CVC patterns with specific evidence for this exact form.",
+              "type": "consistency_error",
+              "correction": "The phonotactic justification for 'pep˥' is sound, but should more directly cite parallels to existing documented monosyllabic CVC nouns rather than extensively explaining the general pattern already established.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description for locative-genitive case stacking states 'At the morpheme boundary between tæ- and vɑ-, the vocalic element /æ/ from the first prefix is followed by the consonantal onset /v/ of the second prefix, creating a permissible word-medial consonant cluster.' However, the phonotactics specify that word-medial consonant clusters follow onset rules at syllable boundaries. The sequence tæ-vɑ- creates an onset /v/ to the second syllable, not a cluster, which is correct but the description is misleading.",
+              "type": "glossing_error",
+              "correction": "Revise the description to clarify that the boundary involves a vowel-to-consonant transition that creates a standard word-medial onset for the following syllable, not a true consonant cluster.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule for subject agreement states that the inanimate agreement prefix is 'o-' (third-person inanimate). The gloss then uses '3SG.INAN-be.good' which correctly identifies this as inanimate agreement, but the connection between the phonological form 'o-' and the glossed label '3SG.INAN' could be clearer in the main gloss line.",
+              "type": "glossing_error",
+              "correction": "Consider whether the main gloss should explicitly show 'o-ɡɑ˩' as 'INAN.3SG-be.good' to maintain morpheme-to-gloss alignment more transparently.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description for nominalization states that high tone suffix '-ɑ˥' marks definite nominalization or punctual/bounded aspect. However, the base verb 'ɡɑ˩' has low tone, and the lexicon entry notes that the nominalized form 'ɡɑ̃' obligatorily marks nominalization through nasal vowel. The tone of the optional suffix should be independent of the verb's lexical tone to avoid confusion.",
+              "type": "consistency_error",
+              "correction": "The rule is consistent with the grammar, but the interaction between verb lexical tone and nominalizer suffix tone could be more explicitly clarified to prevent learner confusion.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss indicates '3SG.INAN-be.good' for 'o-ɡɑ˩', which correctly identifies the inanimate gender agreement. However, the second grammar rule lists the nominative gap example as 'i-o˥ i-θɑŋk-nt˥' but the main clause uses 'o-ɡɑ˩' for the same function. This inconsistency in whether animate agreement 'i-' or inanimate agreement 'o-' is used appears to depend on the gender of the subject noun, which is grammatically correct but could be explicitly stated.",
+              "type": "consistency_error",
+              "correction": "Clarify in the subject agreement rule that the choice between 'i-' (animate) and 'o-' (inanimate) depends on the gender of the subject noun 'pep˥' (inanimate), not on a fixed property of the verb.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence 'tæ-vɑ-ɑ̃˥ pep˥ o-ɡɑ˩' should follow SOV word order: [Subject] [Obliques] [Direct Object] [Verb]. The phrase 'tæ-vɑ-ɑ̃˥' (LOC-GEN-1SG) appears to be a locative oblique marking a possessor. The direct object 'pep˥' correctly appears before the verb 'o-ɡɑ˩'. The word order is correct.",
+              "type": "consistency_error",
+              "correction": "No correction needed; word order is consistent with SOV pattern.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule for case stacking specifies that locative 'tæ-' and genitive 'vɑ-' combine to mean 'at [the entity belonging to X]'. However, with the first person singular possessor 'ɑ̃˥', the full meaning should be 'at my book [is good]' or 'at [the book of mine] is good'. The semantic interpretation is preserved, but the rule could be more explicit about how possessive relationships work.",
+              "type": "semantic_error",
+              "correction": "The semantic interpretation is fundamentally correct. The locative-genitive construction marks both spatial location and possession. The sentence can be interpreted as 'At my [book], the book is good' or more naturally, 'As for the book that is mine, it is good' or similar.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'LOC-GEN-1SG book 3SG.INAN-be.good' uses '1SG' for 'ɑ̃˥' (the first person singular pronoun), which is correct. However, the case prefixes 'tæ-' and 'vɑ-' are attached to the pronoun, creating a single morphological unit that should be parsed as 'tæ-vɑ-ɑ̃˥' = LOC-GEN-1SG. The gloss correctly shows this stacking.",
+              "type": "glossing_error",
+              "correction": "No correction needed; the gloss accurately reflects the morphological structure.",
+              "priority": 3
+            },
+            {
+              "issue": "The grammar rule states that inanimate content nouns follow CVC phonotactics. The word 'pep˥' has the form /pep˥/ which is indeed CVC (consonant-vowel-consonant). However, the front vowel /e/ is listed as one of three productive vowels in monosyllabic inanimate nouns (front /e/, central /ə/, back /ɑ/). This is correctly justified in the rule.",
+              "type": "lexical_error",
+              "correction": "No correction needed; the phonotactic pattern is correctly justified.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description for locative-genitive stacking states that the 'morphological linear order (tæ- leftmost, vɑ- medial, pronoun rightmost) directly represents the semantic scope hierarchy.' However, the grammar does not explicitly define how semantic scope hierarchies are encoded in morphological position elsewhere. This principle should be more explicitly grounded in the documented morphological system.",
+              "type": "consistency_error",
+              "correction": "While the principle is consistent with other prefix ordering (derivational prefixes leftmost, then subject agreement, then aspect), it could be more explicitly connected to the documented morpheme ordering template.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence uses 'o-ɡɑ˩' (INAN-be.good) with the inanimate agreement marker 'o-'. The subject 'pep˥' (book) is inanimate, so this agreement is correct. However, the documentation does not explicitly state whether bare intransitive verbs like 'ɡɑ˩' (be.good) obligatorily require subject agreement or if the agreement can be omitted in certain contexts. The rule states subject agreement is obligatory with nominal subjects.",
+              "type": "consistency_error",
+              "correction": "The grammar rule correctly specifies that subject agreement is obligatory when the subject is a nominal. No correction needed.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'pep˥' introduces the lexeme 'book', which is culturally significant but not documented in the existing lexicon. The justification for this lexical expansion is thorough and follows natural language patterns. However, the specific phonological form /pep/ with high tone /˥/ could potentially conflict with existing phonological patterns if /p/ coda is already attested in other verbs or nouns. The parallel to 'kəp˩' (container) with /p/ coda and 'kɑs˥' (stone) with /s/ coda supports the claim.",
+              "type": "lexical_error",
+              "correction": "The lexical expansion is well-justified. The word 'pep˥' correctly follows CVC phonotactics and parallels existing monosyllabic inanimate nouns.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence can be interpreted as 'At my book, the book is good' or 'My book is good (in this location)' depending on whether the locative-genitive construction is interpreted as a true locative phrase or as a specifying genitive modifier. The rule description should clarify this ambiguity.",
+              "type": "semantic_error",
+              "correction": "The grammar states the construction creates 'at [the entity belonging to X]', which supports the first interpretation. The semantic meaning is preserved, though pragmatically ambiguous without additional context.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 5889,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'LOC-GEN-1SG' for 'tæ-vɑ-ɑ̃˥' follows the semantic scope hierarchy correctly, but the morphological breakdown could be more explicit about the prefix stacking. The gloss would be more transparent as 'LOC-[GEN-1SG]' to show that the genitive and pronoun form a unit within the locative scope.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'LOC-GEN-1SG' to 'LOC-[GEN-1SG]' or provide more explicit morphological breakdown showing the hierarchical scope structure",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun 'pep˥' (book) is well-justified phonotactically and tonally, but the justification text could more explicitly compare it to documented inanimate nouns with both CVC patterns and high tone marking. The comparison to 'kɑs˥' (stone, natural object) is excellent, but should also note that 'pep˥' represents a culturally significant object category distinct from utility objects like 'kəp˩' (container).",
+              "type": "lexical_error",
+              "correction": "Strengthen the lexical justification by explicitly noting that high tone marks both natural objects (kɑs˥) and culturally significant concrete objects (pep˥), creating a semantic category distinct from low-tone utility containers",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'INAN-be.good' for 'o-ɡɑ˩' is grammatically correct, but could be more precise. The 'o-' represents third person inanimate singular subject agreement, so the gloss could be 'o-ɡɑ˩' = '3SG.INAN-be.good' for greater clarity about the person/number specification.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'INAN-be.good' to '3SG.INAN-be.good' or 'INAN.3SG-be.good' to be more explicit about the person and number features encoded in the prefix",
+              "priority": 2
+            },
+            {
+              "issue": "The rule stating 'subject agreement is obligatory on intransitive predicates when the subject is expressed nominally' correctly reflects the grammar, but the sentence example 'tæ-vɑ-ɑ̃˥ pep˥ o-ɡɑ˩' has the subject noun 'pep˥' appearing after the locative-genitive phrase. While this is grammatically acceptable SOV order, the morphological analysis should clarify whether 'pep˥' is the subject of 'o-ɡɑ˩' or if 'tæ-vɑ-ɑ̃˥' is the subject. The agreement marker 'o-' (inanimate 3SG) correctly matches 'pep˥' (inanimate noun), confirming 'pep˥' is the subject.",
+              "type": "consistency_error",
+              "correction": "Add clarifying note that despite SOV word order placing the subject noun 'pep˥' before the verb, the subject agreement prefix 'o-' on the verb confirms that 'pep˥' is the grammatical subject, not the locative-genitive phrase",
+              "priority": 2
+            },
+            {
+              "issue": "The rule justification for case stacking correctly identifies that 'tæ-' occupies the outermost scope position and 'vɑ-' follows with the possessor pronoun, but the phonotactic justification about the 'æ→v' boundary creating 'a standard word-medial onset' could be more precise. The boundary creates a coda-onset split at the morpheme boundary (tæ-|vɑ-), which is explicitly permitted by phonotactic rules for medial onset clusters.",
+              "type": "phonological_violation",
+              "correction": "Clarify that the 'æ→v' transition creates a valid coda-onset split pattern where 'æ' occupies the coda of the locative morpheme syllable and 'v' initiates the onset of the following syllable, consistent with documented medial syllable phonotactics allowing single fricatives as word-medial onsets",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'tæ-vɑ-ɑ̃˥ pep˥ o-ɡɑ˩' presents an interesting syntactic structure where the locative-genitive phrase precedes the noun subject. While the grammar permits SOV word order with oblique arguments appearing before the direct object and subject, the placement of 'tæ-vɑ-ɑ̃˥' (a locative-genitive phrase) in sentence-initial position creates ambiguity about whether this is an adjunct or argument. The grammar states that oblique arguments appear between subject and object, suggesting this structure might be non-canonical or that 'tæ-vɑ-ɑ̃˥ pep˥' should be analyzed as a single constituent (a locative-marked possessive noun phrase).",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether 'tæ-vɑ-ɑ̃˥' is functioning as an adjunct phrase modifying the entire clause or whether 'tæ-vɑ-ɑ̃˥ pep˥' should be analyzed as a single locative-marked NP. If the former, the sentence structure may not follow the canonical oblique-subject-object-verb ordering documented in the grammar",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 5649,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Gloss for 'tæ-vɑ-ɑ̃˥' shows 'LOC-[GEN-1SG]' but the grammatical rule documentation describes this as locative-genitive case stacking with hierarchical scope. The gloss notation using brackets is non-standard and could be clearer.",
+              "type": "glossing_error",
+              "correction": "Consider using notation like 'LOC-GEN-1SG' or add clarification that the brackets indicate nested scope hierarchy, though the current notation does communicate the nesting structure.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word 'pep˥' is introduced with high tone marking. According to the lexical inventory, 'kɑs˥' (stone) is documented as an inanimate CVC noun with high tone. The rule justification claims 'pep˥' follows the pattern of 'kɑs˥' as a culturally significant concrete object. However, the semantic categorization distinguishing 'pep˥' (book, high tone, culturally significant) from 'kəp˩' (container, low tone, utility object) is not explicitly documented in the grammar as a productive rule for assigning tone based on cultural significance, though the pattern is plausible.",
+              "type": "consistency_error",
+              "correction": "The tonal assignment is well-justified through analogy to documented patterns, but could be strengthened by noting that this represents an extension of documented tonal patterns (natural objects high tone → culturally significant objects also high tone). The justification provided is adequate.",
+              "priority": 2
+            },
+            {
+              "issue": "In the gloss for the full sentence 'pep˥ tæ-vɑ-ɑ̃˥ o-ɡɑ˩', the word order SOV is correctly identified and the structure is grammatically sound. However, the final gloss line '3SG.INAN-be.good' could be more explicit about subject agreement. The notation 'o-ɡɑ˩' is correctly identified as [subject agreement prefix o-] + [verbal stem ɡɑ˩].",
+              "type": "glossing_error",
+              "correction": "Add explicit morphological breakdown: 'o-ɡɑ˩' should be glossed as '3SG.INAN-be.good' (which is done) but could benefit from noting this contains the inanimate subject agreement marker 'o-' plus the low-tone stem 'ɡɑ˩'. Current glossing is acceptable but could be more detailed.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule stating 'pep˥' parallels 'kɑs˥' in phonotactics is accurate (both CVC with high tone), but the semantic justification for high-tone assignment rests on 'cultural significance' as a category. The grammar documents that 'kəp˩' (container) receives low tone as a 'utility object'. This cultural significance distinction is pragmatically reasonable but represents a productive semantic principle not explicitly formalized in the main grammar section on the tonal system.",
+              "type": "consistency_error",
+              "correction": "The justification is sound and uses documented patterns appropriately. The cultural significance distinction mirrors the documented natural objects → high tone pattern. No correction needed; this represents legitimate extension of documented patterns.",
+              "priority": 3
+            },
+            {
+              "issue": "The locative-genitive case stacking rule correctly identifies that 'tæ-' (locative) has wider scope than 'vɑ-' (genitive), appearing leftmost, following the documented principle that wider-scope case prefixes appear leftmost. This is consistent with the grammar.",
+              "type": "consistency_error",
+              "correction": "No issue identified. The morpheme ordering and scope hierarchy are correctly applied according to documented principles.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule justification for subject agreement correctly identifies that 'pep˥' is inanimate based on its phonotactic structure (monosyllabic CVC), and therefore requires the inanimate subject agreement marker 'o-' rather than 'i-' (animate). This is properly applied.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The subject agreement marking is correct and well-justified.",
+              "priority": 3
+            },
+            {
+              "issue": "In the word order rule justification, the description correctly identifies the SOV pattern and notes that the subject agreement prefix 'o-' on the verb confirms the grammatical subject role of 'pep˥'. However, the phrasing 'subject agreement marking o- on the verb agrees with the subject noun pep˥, confirming the grammatical subject role despite the intervening oblique adjunct' could be clearer about the distinction between grammatical subject (nominative) and oblique adjunct (locative-genitive).",
+              "type": "glossing_error",
+              "correction": "The explanation is functionally correct but could clarify that subject agreement tracking (via 'o-') maintains grammatical relations despite linear separation. Current phrasing is acceptable but slightly verbose.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'pep˥ tæ-vɑ-ɑ̃˥ o-ɡɑ˩' should be semantically interpreted as '[Book] [at-of-I] [inanimate.3sg-good]' meaning something like 'The book [that is] at mine is good' or 'The book at my [place/possession] is good'. The locative-genitive construction marks a location within a possessor's domain. This semantic interpretation is implicit but could be more explicit in the gloss.",
+              "type": "semantic_error",
+              "correction": "The translation could clarify the semantic meaning: perhaps 'The book at my place is good' or 'My book, which is located at [my domain], is good'. The current glossing preserves grammatical structure but leaves semantic interpretation somewhat ambiguous. This is acceptable for a morphological gloss but pragmatic translation would benefit from clarification.",
+              "priority": 2
+            },
+            {
+              "issue": "The phonotactic rule justification correctly notes that the boundary between 'tæ-' and 'vɑ-' creates a valid coda-onset split (æ in coda position, v in onset position), consistent with documented patterns permitting single fricatives as word-medial onsets. This is correct.",
+              "type": "consistency_error",
+              "correction": "No correction needed. Phonotactic analysis is accurate.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 7494,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'book.INAN' uses a period notation that is non-standard for interlinear glossing. Standard notation would be 'book-INAN' or separate the morpheme entirely.",
+              "type": "glossing_error",
+              "correction": "Change 'book.INAN' to 'book-INAN' or provide separate lines for root and grammatical markers if using three-line glossing format.",
+              "priority": 3
+            },
+            {
+              "issue": "The nominalized form θɑ̃ŋk is correctly derived with obligatory nasal vowel from θɑŋk (kick), following the documented nominalization rules. However, the gloss provided in the new grammar rule uses 'θɑ̃ŋk-ɑ˥' as an example but this form is not present in the sentence being analyzed.",
+              "type": "consistency_error",
+              "correction": "While the grammar rule explanations are thorough and accurate, ensure that examples used in rule justifications match the actual sentence structure being analyzed, or clearly mark them as separate pedagogical examples.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule justifications in 'new_grammar_rules' are exceptionally lengthy and verbose. While thorough, this exceeds typical linguistic documentation standards. The key rule information is correct but could be more concise.",
+              "type": "consistency_error",
+              "correction": "Condense the rule justifications while preserving the essential morphological and phonotactic validation information. The current justifications, while accurate, are unnecessarily elaborate.",
+              "priority": 3
+            },
+            {
+              "issue": "The locative-genitive case stacking rule correctly identifies tæ-vɑ-ɑ̃˥ as valid, following documented case prefix ordering (wider-scope cases leftmost). However, the boundary analysis between /æ/ (coda of tæ-) and /v/ (onset of vɑ-) states this is a 'valid coda-onset split pattern.' According to phonotactics, single fricatives ARE permitted as word-medial onsets, so this is correct, but the phrasing could be clearer: this is a standard morpheme boundary syllabification, not an exceptional 'split pattern.'",
+              "type": "glossing_error",
+              "correction": "Clarify that the boundary between tæ- and vɑ- represents standard syllabification across morpheme boundaries: /tæ.vɑ-/ where /v/ initiates the onset of the second syllable. This is routine syllabification, not a special 'coda-onset split' exception.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 8834,
+        "amended": false
+      }
+    ]
+  }
+}

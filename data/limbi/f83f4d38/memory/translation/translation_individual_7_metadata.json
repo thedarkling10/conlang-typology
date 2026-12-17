@@ -1,0 +1,266 @@
+{
+  "input_sentence": "The woman and the man are talking.",
+  "lexicon_available": true,
+  "sentence_index": 7,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The noun ʋu˧li˧ 'child' is listed under new_words, but it is already in the lexicon as a Class I noun with plural ʋu˧li˧ ti˧. It is not a new word.",
+          "type": "consistency_error",
+          "correction": "Remove the new_words entry for ʋu˧li˧, or note that it is an existing lexicon item. Drop the instruction to 'confirm against source lexicon', since the lexicon already provides the entry.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss marks 'child' as 'translation inferred', which matches the lexicon note. The gloss therefore carries an unnecessary uncertainty flag for an attested entry.",
+          "type": "glossing_error",
+          "correction": "Gloss ʋu˧li˧ simply as 'child (Class I)'. The inferred-translation caveat can be dropped or kept only as a lexicon reference.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The two new nouns kiː˧ma˩ 'woman' and ɡuː˧ra˩ 'man' are not in the provided lexicon, and the translation does not flag them as proposed [ext.] additions.",
+              "type": "consistency_error",
+              "correction": "Mark the new nouns as proposed extensions ([ext.]) and add them to the lexicon with their class, tone, and harmony information.",
+              "priority": 3
+            },
+            {
+              "issue": "The coordination rule (lu˧ placed between conjuncts, no case on the first conjunct) is a new grammatical rule, but it is not marked [ext.] as the specification requires for proposed extensions.",
+              "type": "consistency_error",
+              "correction": "Label the coordination rule and the coordinated-subject agreement rule as [ext.] proposed extensions.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification says the sentence means 'are talking', but the verb ɣɾa˧ni˩ is glossed as 'speak' and the lexicon gives 'speak'. The progressive reading is implied only by a justification note, not by the gloss or the rule itself.",
+              "type": "semantic_error",
+              "correction": "Gloss the sentence as 'woman and man speak' or 'the woman and the man speak', and note that the progressive reading is pragmatic rather than grammatical, or keep the translation generic.",
+              "priority": 3
+            },
+            {
+              "issue": "The new-grammar-rules section asserts that the plural suffix is used 'only for emphasis', which the specification supports, but it also implies a dual/plural distinction is not marked on the verb. The coordinated subject's number is conveyed only by context, which is acceptable but is not spelled out in the gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss the conjunction more fully, for example 'woman AND man SUBJ speak-NPST.CLI', and note that number is not marked on the verb.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1842,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'CONJ(and)' is inconsistent with the glossing convention used elsewhere. The lexicon lists lu˧ as a function word meaning 'and', and the other glosses use plain English or small-capital labels.",
+              "type": "glossing_error",
+              "correction": "Gloss lu˧ as 'and' (or 'AND') to match the lexicon and the glossing conventions, and gloss the new nouns with their full translations for consistency."
+            },
+            {
+              "issue": "The proposed coordination rule places lu˧ between the conjuncts, while the grammar's general pattern is that function items follow the noun phrase they relate to. The rule does not explain how the conjunction attaches to the second conjunct or how the two-conjunct structure is marked relative to other function items.",
+              "type": "grammatical_violation",
+              "correction": "Either state explicitly that coordination is an exception to the postposition-after-NP pattern, or describe the conjunction as attaching to the preceding conjunct, and make the rule consistent with the stated head-final and postpositional patterns."
+            },
+            {
+              "issue": "The translation asserts that number is conveyed by the conjunction alone and that no plural marking is used. The grammar states that bare nouns are unmarked for number and are the default, so this is consistent, but the translation's justification claims the conjunction 'conveys number', which is not supported by the grammar, since lu˧ is a simple coordinator.",
+              "type": "semantic_error",
+              "correction": "Remove the claim that the conjunction conveys number. Number should be left to context, as the grammar specifies for bare nouns."
+            },
+            {
+              "issue": "The rendering 'speak' with a possible progressive reading is an unsupported pragmatic addition. The sentence is a bare nonpast with no aspect marker, so the translation should simply render it as a generic present/nonpast.",
+              "type": "semantic_error",
+              "correction": "Translate as 'The woman and the man speak' (generic nonpast) without introducing a progressive reading or extra interpretation in the rule text."
+            }
+          ]
+        },
+        "content_length": 1995,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new nouns kiː˧ma˩ 'woman' and ɡuː˧ra˩ 'man' are added as proposed extensions with lexicon entries pending. The translation depends on these unvetted entries, and they are not yet in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Add kiː˧ma˩ (Class I, animate) and ɡuː˧ra˩ (Class I, animate) to the lexicon, or flag them clearly as tentative in the final output.",
+              "priority": 3
+            },
+            {
+              "issue": "The coordination rule (lu˧ following the first conjunct, second conjunct unmarked) is an [ext.] extension. Its justification relies on a claimed 'postpositional head-final pattern' that the source grammar does not explicitly state for coordination.",
+              "type": "grammatical_violation",
+              "correction": "Mark the coordination placement as a proposed extension whose basis is the general function-item-after-NP pattern, and avoid presenting it as an established rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2111,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The coordination rule places lu˧ after the first conjunct. The source grammar does not specify coordination placement, so this rule is an invented grammatical extension.",
+              "type": "grammatical_violation",
+              "correction": "Either mark the coordination pattern as an [ext.] extension consistent with the existing grammar, as the [ext.] convention requires, or restructure the sentence to avoid coordination if the source does not support it.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that a coordinated subject takes Class I agreement is not stated in the source grammar. It is an unverified extrapolation, and the translation relies on it for the verb form ɣɾa˧ni˩ŋi˧.",
+              "type": "grammatical_violation",
+              "correction": "Label the agreement rule explicitly as an [ext.] proposal, or confirm it against the source grammar before using it as established. Alternatively, express the plural or coordinated subject in a way the grammar supports.",
+              "priority": 2
+            },
+            {
+              "issue": "The nouns kiː˧ma˩ 'woman' and ɡuː˧ra˩ 'man' are not in the lexicon. They are invented to supply meaning, and their gender class is assigned without a source basis.",
+              "type": "lexical_error",
+              "correction": "Add both words to the lexicon with full entries (class, plural behavior, notes) after vetting, or replace them with existing lexical items such as ʋu˧li˧ 'child' or ɬaː˧ki˩ 'sister' if they fit the source meaning. Verify that the source actually calls for 'woman' and 'man'.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation's semantic fidelity cannot be confirmed because the source meaning is not provided. The gloss-level reading 'woman and man speak' depends entirely on the invented words and rules.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence so the translation can be checked against it, and confirm that 'woman', 'man', and 'speak' with a coordinated subject match the intended meaning.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2166,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The 'new_grammar_rules' field contains no actual rule. It is a note stating that no new rules are needed, and the justification field contains meta-commentary about removed rules.",
+              "type": "consistency_error",
+              "correction": "Leave new_grammar_rules empty, and move the explanatory notes out of the structured output or into a separate field.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification states that the gender class of ʋu˧li˧ 'child' 'should be confirmed against its lexicon entry', but the lexicon already lists it as Class I (animate), so the hedge is unnecessary and the gloss's agreement is already supported.",
+              "type": "consistency_error",
+              "correction": "Remove the hedge and cite the lexicon entry directly as the basis for Class I agreement.",
+              "priority": 3
+            },
+            {
+              "issue": "The lexicon marks 'child' (ʋu˧li˧) as a translation inferred rather than attested, and the sentence relies on this inferred gloss without flagging it in the gloss or translation.",
+              "type": "lexical_error",
+              "correction": "Flag the inferred status of 'child' in the output, or verify the meaning against the source lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 890,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The word ʋu˧li˧ 'child' is listed under new_words, but it already exists in the lexicon (Class I noun, plural ʋu˧li˧ ti˧). It is not a new word.",
+              "type": "consistency_error",
+              "correction": "Remove the entry from new_words, or leave new_words empty, and cite the existing lexicon entry for ʋu˧li˧ 'child'."
+            },
+            {
+              "issue": "The new_words entry is formatted as a key-value object with a note saying the translation is inferred and should be verified. This does not match the expected structure for new word entries (word, translation, pos, notes), and the 'verify' note is inappropriate because the word is already documented.",
+              "type": "glossing_error",
+              "correction": "Use the lexicon's structured format for any genuinely new words. For existing words, omit the entry and keep the gloss 'child' consistent with the lexicon."
+            },
+            {
+              "issue": "The gloss 'child SUBJ speak-NPST.CLI' does not show that the verb stem is ɣɾa˧ni˩ and the suffix is ŋi˧, and it does not note that the front suffix alternant is correct for a stem with rightmost harmonizing vowel /i/. The gloss is otherwise adequate.",
+              "type": "glossing_error",
+              "correction": "Optionally gloss the morphemes explicitly, for example 'speak-NPST.CLI' with the stem ɣɾa˧ni˩ and suffix ŋi˧ identified, to make the harmony choice transparent."
+            }
+          ]
+        },
+        "content_length": 293,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": null,
+        "error": "json_parse_failed",
+        "raw_response": "{\n  \"overall_score\": 9,\n  \"issues\": [\n    {\n      \"issue\": \"The gloss line gives the morpheme breakdown in parentheses but does not separate the stem from the suffix with a hyphen in the parenthetical. The main gloss is correct, but the parenthetical mixes gloss labels with the conlang forms, which reduces clarity.\",\n      \"type\": \"glossing_error\",\n      \"correction\": \"Present the morpheme breakdown consistently, for example: ʋu˧li˧ 'child' (Class I); ta˧ 'SUBJ'; ɣɾa˧ni˩ 'speak' (stem) + ŋi˧ 'NPST.CLI' (suffix, front alternant after /i/).\"\n      \"priority\": 3\n    }\n  ]\n}",
+        "amended": false
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The interlinear gloss line writes 'speak-NPST.CLI' as a single unit, while the parenthetical breakdown separates the stem and suffix in a different format. The two glossing styles are inconsistent.",
+              "type": "glossing_error",
+              "correction": "Use one consistent format, for example 'child SUBJ speak-NPST.CLI' in the gloss line with the morpheme breakdown listed in the same order (ʋu˧li˧ = child; ta˧ = SUBJ; ɣɾa˧ni˩ = speak; ŋi˧ = NPST.CLI).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 294,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss is not a complete English rendering. The sentence is given only as an interlinear gloss, so the intended free translation (e.g., 'The child speaks.') is not stated.",
+              "type": "glossing_error",
+              "correction": "Add a free English translation line, such as 'The child speaks.', alongside the interlinear gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation of 'child' (ʋu˧li˧) is marked in the lexicon as 'translation inferred', and the gloss does not flag this.",
+              "type": "lexical_error",
+              "correction": "Note in the gloss or translation metadata that the lexical item 'child' is inferred, or confirm the meaning against the source.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 282,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The noun ʋu˧li˧ 'child' is listed under new_words, but it is already in the lexicon as a Class I noun with plural ʋu˧li˧ ti˧. It is not a new word.",
+              "type": "consistency_error",
+              "correction": "Remove the new_words entry for ʋu˧li˧, or note that it is an existing lexicon item. Drop the instruction to 'confirm against source lexicon', since the lexicon already provides the entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss marks 'child' as 'translation inferred', which matches the lexicon note. The gloss therefore carries an unnecessary uncertainty flag for an attested entry.",
+              "type": "glossing_error",
+              "correction": "Gloss ʋu˧li˧ simply as 'child (Class I)'. The inferred-translation caveat can be dropped or kept only as a lexicon reference.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 425,
+        "amended": false
+      }
+    ]
+  }
+}

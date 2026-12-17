@@ -1,0 +1,21 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ʃin˩ ʋu˧li˧ ta˧ ʃiːn˥ ɲuː˧ma˩ ɬa˧ ʎaː˧ʃu˩ dzaː˧ʋi˥ɭi˧",
+            "gloss": "this(near) child SUBJ that(far) house toward yesterday walk-PFV-PST.CLI",
+            "new_words": [
+                {"ʎaː˧ʃu˩": "yesterday (pos: adverb, time-adverb subtype of the pending adverb class; uninflected; takes no gender class; no case marker; occurs immediately before the clause-final verb)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "[ext.] Pending adverb class extension: define a time-adverb subtype within the pending adverb class (ʒu˩ɾa˧ and related items remain in the adverb class). Time-adverbs such as /ʎaː˧ʃu˩/ 'yesterday' are uninflected, take no gender class, take no case marker, and occur immediately before the clause-final verb, after all case-marked arguments. Syntax section note: adverbs of the time-adverb subtype are placed between the last case-marked argument and the clause-final verb.",
+                    "justification": "Placing time words in the existing pending adverb class avoids creating a parallel word class and keeps the word-class system internally consistent. Nouns remain limited to Class I and Class II as required, and the time-adverb subtype is defined within the adverb category rather than as a new class. Placement before the verb follows the SOV head-final pattern."
+                },
+                {
+                    "rule": "[ext.] Word Classes table extension: add a row for the near/far demonstrative subtype of function words. /ʃin˩/ 'this (near)' and /ʃiːn˥/ 'that (far)' are uninflected, precede the noun they modify, and do not pluralize. Their existing lexicon entries are retained and are now classified under this subtype. The existing entry for /hu˥˩/ 'this (unmarked)' is unchanged; it is not part of the near/far contrast and is not used in this sentence.",
+                    "justification": "The existing function-word entries (case markers, postpositions, conjunctions) do not describe prenominal placement, so the near/far demonstratives need an explicit subtype. Keeping /hu˥˩/ outside this subtype avoids a conflict with its existing unmarked entry, and the lexicon entries for /ʃin˩/ and /ʃiːn˥/ are reused without modification."
+                }
+            ]
+        }
+    ]
+}

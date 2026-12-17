@@ -1,0 +1,654 @@
+{
+  "input_sentence": "There is a black mountain.",
+  "lexicon_available": true,
+  "sentence_index": 9,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "Gloss notation inconsistency: 'o-big-INAN' and 'o-mountain-INAN' use hyphens to separate morphemes and grammatical categories, but the gloss should distinguish between morpheme boundaries (hyphens within words) and grammatical annotations. Standard glossing convention would be 'o-big' with INAN as a separate annotation or 'o.big-INAN' or similar.",
+          "type": "glossing_error",
+          "correction": "Revise gloss to follow standard morpheme-by-morpheme notation more precisely. Consider: 'o-big INAN' or restructure as 'o-big[INAN] o-mountain[INAN]' or use more explicit notation like 'o-big(INAN) o-mountain(INAN)' to distinguish morpheme divisions from grammatical category labels.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss 'o-big-INAN o-mountain-INAN' presents a slight ambiguity regarding whether INAN modifies 'big' and 'mountain' individually or is a property of the construction. While the grammar rule clarifies this, the gloss could be more explicit about the scope of the inanimate gender marking.",
+          "type": "glossing_error",
+          "correction": "Consider restructuring the gloss to clarify that 'o-' is the gender prefix appearing on both the adjective and noun, and INAN is the gender feature. Options: '(o-big)(INAN) (o-mountain)(INAN)' or 'o-[big-INAN] o-[mountain-INAN]' or separate annotation: 'o-big o-mountain / INAN.ADJECTIVE INAN.NOUN'",
+          "priority": 2
+        },
+        {
+          "issue": "The rule description states that the high tone (˥) marking is 'independent of gender agreement,' yet the gloss does not explicitly show tonal marking on the glossed forms. The IPA transcription shows 'oʃæ˥' and 'pɹɑn˥' with tones, but the gloss line omits this information.",
+          "type": "glossing_error",
+          "correction": "Add tonal marking to the gloss line or create a separate line for suprasegmental features, e.g., 'oʃæ pɹɑn / o-big o-mountain / ˥ ˥' or incorporate tone into the word-by-word gloss: 'o-big(˥) o-mountain(˥) / INAN INAN'",
+          "priority": 2
+        },
+        {
+          "issue": "The rule justification correctly identifies the morphophonological pattern (prefix 'o-' and vowel quality æ for inanimate adjective marking), but the gloss does not distinguish the vowel quality change as a distinct morphological feature. The gloss treats 'oʃæ' as a unit rather than showing 'o-' + 'ʃæ' where the æ vowel is part of the inanimate gender agreement marking.",
+          "type": "glossing_error",
+          "correction": "Restructure the gloss to show the vowel quality as an integral part of the gender marking: 'o-big[æ-quality] o-mountain[ɑ-quality]' or use a more detailed morphological breakdown showing both the prefix and the vowel ablaut/quality change as components of gender agreement.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule description states that gender agreement on adjectives is 'obligatory and automatically triggered by the head noun's inherent gender,' which is correct. However, the sentence construction provided ('oʃæ˥ pɹɑn˥') does not explicitly show which element is the adjective and which is the noun in the gloss. While the rule makes this clear, the gloss alone is ambiguous without additional context.",
+          "type": "glossing_error",
+          "correction": "Add part-of-speech labels to the gloss or provide explicit grammatical role notation: 'o-big(ADJ) o-mountain(NOUN) / INAN INAN' or restructure as 'ADJ(o-big) NOUN(o-mountain)' to make syntactic roles transparent.",
+          "priority": 3
+        },
+        {
+          "issue": "The new_grammar_rules section references 'inanimate vowel quality (æ)' for the adjective and 'inanimate vowel quality (ɑ)' for the noun. While the grammar specification documents these as features of inanimate gender marking, the gloss does not explicitly show this vowel quality alternation as a morphological component in the glossing line.",
+          "type": "consistency_error",
+          "correction": "Ensure the gloss explicitly represents vowel quality as a gender-marking feature, either through notation like 'o(æ)-big o(ɑ)-mountain' or through a separate line indicating vowel ablaut/quality alternations in gender agreement.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The word 'kɑ.ɹɑŋ˩' is proposed as a new lexical item meaning 'black' with the analysis 'kɑ (possibly earth/ground) + ɹɑŋ (dark)'. However, 'ɹɑŋ' does not appear in the lexicon, and the morpheme break is not justified by established word formation patterns.",
+              "type": "lexical_error",
+              "correction": "Either provide evidence that 'ɹɑŋ' is an established morpheme in the language, or propose the word as a simplex root rather than a compound. If it is intended as a compound, both component morphemes should be verifiable.",
+              "priority": 2
+            },
+            {
+              "issue": "The proposed new grammar rule states that 'o-pɹɑn˥' means 'mountain' with inanimate gender marking. However, the lexicon entry for 'pɹɑn˥' (entry 46) already lists it as an inanimate noun with the form 'pɹɑn˥ (high tone)'. The 'o-' prefix should not appear on the noun in nominative case without special motivation.",
+              "type": "grammatical_violation",
+              "correction": "According to grammar rules, the nominative case is unmarked on nouns. The form should be 'pɹɑn˥' not 'o-pɹɑn˥'. If the 'o-' prefix is intended to mark inanimate gender agreement on a modifier or verb, this should be clearly distinguished from the noun's case marking.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss provided is 'INAN-mountain black.INAN INAN-be.good', suggesting three separate components, but the conlang sentence 'o-pɹɑn˥ kɑ.ɹɑŋ˩ o-ɡɑ˩' appears to have only three phonological units, making the alignment unclear.",
+              "type": "glossing_error",
+              "correction": "Clarify the morpheme boundaries and ensure the gloss aligns one-to-one with the phonological units, or provide explicit morpheme breaks in the conlang sentence.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'ɡɑ˩' is established in the lexicon (entry 100) as meaning 'be good; show goodness' and is primarily a verb/predicate adjective. Using 'o-ɡɑ˩' as a copula/existential marker requires justification beyond the existing definition. The grammar rule description claims this is 'used as existential/copular marker,' but this is not documented in the verb's lexical entry.",
+              "type": "semantic_error",
+              "correction": "Either expand the lexical entry for 'ɡɑ˩' to document its use as a copular/existential marker, or select a different verb more clearly suited to this function. Alternatively, provide explicit documentation of this copular use in the grammar section.",
+              "priority": 1
+            },
+            {
+              "issue": "The proposed rule states that 'o-' prefix marks inanimate gender agreement 'on all elements within an inanimate noun phrase (noun, adjective, predicate verb)'. However, according to the case morphology rules in the grammar, nouns in nominative case are unmarked (no case prefix), and gender is typically marked through stem properties or through agreement marking on modifiers, not through obligatory prefixes on the noun itself.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether 'o-' is a gender marker (appearing on pronouns and verbs for agreement) or a case prefix. If it is a gender marker, it should appear on adjectives and verbs modifying or predicated of the noun, not necessarily on the noun itself in nominative case.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence 'o-pɹɑn˥ kɑ.ɹɑŋ˩ o-ɡɑ˩' is provided as an example of an existential construction ('there is a black mountain'), but it lacks a subject agreement marker on the verb 'o-ɡɑ˩'. According to the grammar, subject agreement is obligatory on verbs when the subject is a nominal noun phrase (here 'o-pɹɑn˥'). The expected form should include subject agreement marking reflecting the inanimate gender and singular number of the subject.",
+              "type": "grammatical_violation",
+              "correction": "Add the appropriate subject agreement marking to the verb. For an inanimate singular subject, the form should be '*o-ɡɑ˩' (with the 'o-' marking inanimate agreement) or potentially a different marking if the subject is marked differently. Verify that subject agreement is present and correctly specified.",
+              "priority": 1
+            },
+            {
+              "issue": "The proposed grammar rule invokes a distinction between 'existential' and 'copular' interpretations, but the sentence given ('there is a black mountain') does not contain explicit marking distinguishing it from a simple attributive clause ('the mountain is black'). The grammar does not document an existential-specific construction, making this analysis speculative.",
+              "type": "semantic_error",
+              "correction": "Provide clearer evidence that this construction is specifically existential rather than a simple predicate adjective construction. Alternatively, acknowledge that the sentence may be ambiguous between existential and attributive readings without additional context.",
+              "priority": 2
+            },
+            {
+              "issue": "The analysis of 'kɑ.ɹɑŋ˩' as a bisyllabic compound with the structure 'kɑ (possibly earth/ground) + ɹɑŋ (dark)' is speculative. The morpheme 'kɑ' appears in the lexicon as a component of compounds (e.g., 'kɑ.mɑŋ˥' sky-object, entry 15), suggesting it may mean something like 'thing/object' rather than 'earth/ground'. The morpheme 'ɹɑŋ' does not appear independently in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Either provide stronger evidence for the morpheme break and meanings proposed, or treat 'kɑ.ɹɑŋ˩' as a simplex lexical item (a single root) rather than a transparent compound.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states that 'o-' marks inanimate gender agreement and 'inherits inanimate gender marking o- for agreement with inanimate mountain noun'. This phrasing is confusing because it suggests the verb inherits the prefix from the noun, but prefixes do not inherit in this way. The 'o-' on the verb represents subject agreement with the inanimate subject, not an inherited prefix.",
+              "type": "glossing_error",
+              "correction": "Clarify that the 'o-' on the verb represents subject agreement with the inanimate gender of the subject noun, not inheritance or agreement 'with' the prefix itself. Subject agreement markers are assigned based on the grammatical features of the subject.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'kɑ.ɹɑŋ˩' is glossed as 'black.INAN', suggesting it carries an inanimate gender marker. However, the form does not show an overt 'o-' prefix. If 'black' is an adjective, it should carry gender agreement marking visible in the form. If the 'o-' is omitted, this violates the documented gender agreement rules for adjectives.",
+              "type": "grammatical_violation",
+              "correction": "If 'kɑ.ɹɑŋ˩' is an adjective modifying an inanimate noun, it should appear as 'o-kɑ.ɹɑŋ˩' with the inanimate gender prefix. Provide the full inflected form of the adjective with agreement marking.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 2593,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'mountain INAN-black INAN-be.good' does not clearly indicate that o-kɑ.ɹɑŋ˩ is a predicate adjective rather than an attributive modifier. The gloss structure suggests these are three separate constituents, but the grammatical rule explanation indicates o-kɑ.ɹɑŋ˩ functions predicatively.",
+              "type": "glossing_error",
+              "correction": "Consider revising the gloss to better represent predicate adjective function, such as 'mountain be-black be-good' or use formatting to show the predicate relationship more clearly, e.g., '[mountain] [INAN-black INAN-be.good]'",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule states 'The copular verb ɡɑ˩ 'be good/show quality' functions as an existential/quality copula when predicated of a nominal subject.' However, examining the lexicon entry for ɡɑ˩ (entry 94), it is listed as 'primarily verbal/predicate adjective' without explicit copular function notation. The rule's characterization of ɡɑ˩ as a 'quality copula' extends beyond what the lexicon explicitly documents.",
+              "type": "consistency_error",
+              "correction": "Either expand the lexicon entry for ɡɑ˩ to explicitly document its copular use in existential constructions, or clarify in the rule that this copular function is an extended use of the basic predicate meaning 'show goodness'",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence pɹɑn˥ o-kɑ.ɹɑŋ˩ o-ɡɑ˩ appears to violate SOV word order. According to the grammar, the basic clause structure should be [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. Here the subject is pɹɑn˥ (mountain), and the verb is o-ɡɑ˩, but o-kɑ.ɹɑŋ˩ appears between them in predicate position rather than in object position.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether predicate adjectives occupy a special position between subject and verb that is distinct from the standard SOV pattern, or verify that this construction follows an established rule in the grammar that allows for predicate position between subject and verb",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss indicates o-ɡɑ˩ as 'INAN-be.good', but no explicit documentation exists in the grammar that explains how 'be good' functions as a full copular predicate (like 'is' in English) versus maintaining its core meaning 'show goodness'. The rule justification assumes this extension without explicit grammatical documentation.",
+              "type": "semantic_error",
+              "correction": "Add explicit documentation to the grammar section on copular verbs explaining how ɡɑ˩ extends from 'show goodness' to copular function in existential and attributive contexts",
+              "priority": 2
+            },
+            {
+              "issue": "The new word entry 'o-kɑ.ɹɑŋ˩: black (inanimate quality adjective with inanimate gender agreement prefix o-; root kɑ.ɹɑŋ relates to darkness/shadow)' introduces a bisyllabic adjective stem kɑ.ɹɑŋ. However, no existing lexicon entry for kɑ.ɹɑŋ exists independently. The phonological structure kɑ.ɹɑŋ with alveolar approximant ɹ in intervocalic position follows phonotactic rules, but the segmental form is not attested elsewhere in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Either add an independent lexicon entry for the root kɑ.ɹɑŋ (darkness/shadow concept), or verify that this bisyllabic adjective is a productive or conventionalized form in the language",
+              "priority": 2
+            },
+            {
+              "issue": "The rule explanation claims that 'The nominative case on the subject noun remains unmarked, as documented in case morphology rules.' However, pɹɑn˥ shows no case marking beyond its base form, which is correct. But the rule does not account for why no number marking (du-, pɹu-) appears on the subject if it is meant to be a definite 'the mountain' versus indefinite 'a mountain'.",
+              "type": "consistency_error",
+              "correction": "Clarify in the rule whether the absence of number and specificity marking indicates indefinite singular reading or whether the sentence is semantically open to both definite and indefinite interpretation",
+              "priority": 2
+            },
+            {
+              "issue": "According to the grammar rule on adjectives: 'adjectives consistently appear before nouns (prenominal position)'. However, in the sentence pɹɑn˥ o-kɑ.ɹɑŋ˩ o-ɡɑ˩, if o-kɑ.ɹɑŋ˩ is an adjective, it appears *after* the noun pɹɑn˥ in a predicate position, violating the documented prenominal rule for attributive adjectives.",
+              "type": "grammatical_violation",
+              "correction": "The rule explanation correctly notes that this is a 'predicate adjective construction' where the adjective occupies predicate position (between subject and copular verb) rather than attributive position (before the noun). Clarify that the prenominal rule applies only to attributive adjectives, not predicative uses",
+              "priority": 1
+            },
+            {
+              "issue": "The rule states: 'Gender agreement is marked on the adjective and verb through the o- prefix, which indexes the inanimate gender of the subject noun pɹɑn˥.' This is correct, but the rule does not explain why the subject noun itself does not carry an overt inanimate gender marker like o- if inanimate gender is a primary feature.",
+              "type": "consistency_error",
+              "correction": "Clarify whether inanimate gender is inherent in the lexical entry for pɹɑn˥ (not requiring overt marking) while agreement markers (o-) must appear on dependents (adjectives, verbs), or whether nouns optionally mark gender while dependents do so obligatorily",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule references 'the example o-pɹæ˥ o-pis˥ (INAN-big INAN-person)' but pis is documented in the lexicon as animate (entry 32: 'animate; common noun'), not inanimate. This example contradicts the lexicon.",
+              "type": "consistency_error",
+              "correction": "Replace the referenced example with a correct one using an inanimate noun (e.g., o-pɹæ˥ o-kɑs˥ 'INAN-big INAN-stone'), or verify whether pis can function as inanimate in certain contexts",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'INAN-be.good' for o-ɡɑ˩ does not capture that this construction conveys existential meaning ('there is a black mountain') or attributive meaning ('the mountain is black'). The gloss is too literal and obscures the pragmatic/semantic function.",
+              "type": "glossing_error",
+              "correction": "Consider alternative glosses such as '[mountain] [be-black be-good]' or '[mountain] [exist-with-blackness-quality]' to better represent the existential/attributive function, or add explicit notation of the pragmatic meaning in the rule explanation",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3136,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Predicate adjective construction violates documented word order rules. The structure [NOM.Subject] [GENDER-ADJ(predicate)] [GENDER-COP(existential)] places the adjective between subject and verb, but SOV word order requires [Subject] [Object] [Verb]. The adjective is not an object.",
+              "type": "grammatical_violation",
+              "correction": "The predicate adjective construction needs to be justified as a special case distinct from canonical SOV order, or the adjective should be repositioned. If this is an exceptional construction, it should be explicitly marked as such in the grammar rules rather than presented as following normal SOV patterns.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'INAN-exist(COP.V)' for o-ɡɑ˩ is inconsistent with the lexicon entry for ɡɑ˩, which defines it as 'be good; show goodness' - a predicate adjective or quality verb, not an existential copula. The grammar rule claims ɡɑ˩ 'functions existentially' but the lexicon defines it as marking goodness/quality.",
+              "type": "consistency_error",
+              "correction": "Either redefine ɡɑ˩ in the lexicon as having an existential copular function, or revise the grammar rule to explain how a 'be good' verb can function as an existential copula in this context. The semantic connection between 'be good' and 'exist' needs clarification.",
+              "priority": 1
+            },
+            {
+              "issue": "New lexical item kɑ.ɹɑŋ 'darkness, shadow (noun root; abstract quality)' is introduced but marked as carrying an alveolar approximant /ɹ/ in intervocalic position. The phonotactics specify that fricatives and approximants in medial position typically occupy coda or onset of distinct syllables, not intervocalic positions within a syllable. The structure kɑ.ɹɑŋ with syllable break after kɑ and onset ɹ in second syllable is phonologically valid, but the description 'alveolar approximant ɹ in intervocalic position' is imprecise.",
+              "type": "phonological_violation",
+              "correction": "Clarify syllabification as kɑ.ɹɑŋ (two syllables: kɑ-onset, ɹɑŋ-second syllable onset), which is phonologically correct. The description of ɹ as 'intervocalic' should be replaced with 'syllable-initial onset position in medial environment'.",
+              "priority": 2
+            },
+            {
+              "issue": "The derivation of predicate adjective o-kɑ.ɹɑŋ˩ from noun root kɑ.ɹɑŋ 'darkness/shadow' is claimed to be 'semantically transparent' and follow a 'productive pattern'. However, no such pattern is documented in the grammar for deriving adjectives from abstract nouns via gender prefixing alone. The standard nominalization pattern requires obligatory nasal vowel marking (entry 2), which is not present in o-kɑ.ɹɑŋ˩.",
+              "type": "grammatical_violation",
+              "correction": "Either document this as a new derivational pattern in the grammar (adjectives from nouns via gender prefix + position), provide examples of other adjectives derived this way to establish productivity, or treat kɑ.ɹɑŋ as an existing adjective stem rather than a newly derived form from a noun root.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure [NOM.Subject] [GENDER-ADJ(predicate)] [GENDER-COP(existential)] is claimed to express 'both existential and attributive predication'. The gloss suggests this is 'distinct from SOV word order because predicate adjectives occupy an intermediate position'. However, if this construction is truly different from SOV, its grammatical status as an exception requires explicit documentation in the syntax section, which currently does not describe this structure.",
+              "type": "grammatical_violation",
+              "correction": "Add explicit documentation to the syntax section describing predicate adjective constructions and their relationship to SOV word order. Clarify whether this represents a special predicate position, a focus construction, or some other structural exception.",
+              "priority": 1
+            },
+            {
+              "issue": "Gender agreement claim: The rule states 'Gender agreement (o- prefix) marks both the adjective and verb as inanimate to agree with the subject noun's inherent inanimate gender.' However, pɹɑn˥ 'mountain' is documented in the lexicon (entry 36) as inanimate, so the gender agreement is correct, but the explanation should reference the documented gender of the head noun rather than asserting it.",
+              "type": "consistency_error",
+              "correction": "Cross-reference the lexicon entry for pɹɑn˥ to confirm inanimate gender, or add this documentation to the word entry if missing. The grammar rule's claim should be verifiable against lexical entries.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule on 'predicate adjectives carry obligatory gender agreement prefixes distinct from attributive adjectives, which appear prenominally' introduces a contrast, but the lexicon and grammar already document that adjectives carry gender agreement in both prenominal and predicate positions. This rule should clarify what is NEW about predicate adjectives rather than stating a known pattern.",
+              "type": "consistency_error",
+              "correction": "Revise the rule to clarify the actual distinction: if predicate adjectives differ from prenominal adjectives in position or function (not just agreement), specify those differences. If the only difference is position, note that agreement is consistent across both environments.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing of o-kɑ.ɹɑŋ˩ as 'INAN-black(PRED.ADJ)' uses 'black' as the English equivalent, but the lexicon entry for kɑ.ɹɑŋ defines it as 'darkness, shadow (noun root; abstract quality)', not 'black'. The semantic shift from 'darkness/shadow' to 'black' in the predicate adjective is not explained.",
+              "type": "semantic_error",
+              "correction": "Either gloss o-kɑ.ɹɑŋ˩ as 'INAN-darkness(PRED.ADJ)' or 'INAN-dark(PRED.ADJ)' to match the lexicon, or add documentation explaining how 'darkness' derives the meaning 'black' in predicative position.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule on inanimate gender states: 'Inanimate gender is an inherent lexical feature of nouns (not overtly marked)'. This is stated correctly, but the new word kɑ.ɹɑŋ 'darkness, shadow (noun root)' is introduced without explicit gender specification in its lexical entry. The assumption that it is inanimate based on its abstract semantics should be made explicit.",
+              "type": "consistency_error",
+              "correction": "Add gender specification to the new lexical entry for kɑ.ɹɑŋ (inanimate gender) to follow the pattern of documented lexical entries.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence pɹɑn˥ o-kɑ.ɹɑŋ˩ o-ɡɑ˩ is glossed with three elements but no explicit subject-verb agreement marker appears on either verb. Per the grammar, 'Subject agreement is obligatory on all finite verbs when the subject is expressed nominally.' The subject pɹɑn˥ is nominal, so o-ɡɑ˩ should carry subject agreement marking. If o- serves as both gender marker AND subject agreement marker, this conflation should be clarified.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether o- in o-ɡɑ˩ represents (1) only gender agreement (inanimate), requiring a separate subject agreement marker, or (2) fused gender + subject agreement. If fused, the morphological template should document this. If separate, add the subject agreement marker.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss line reads: 'mountain.NOM INAN-black(PRED.ADJ) INAN-exist(COP.V)'. The first element is 'mountain.NOM' but pɹɑn˥ should be glossed simply as 'mountain' (nominative is unmarked). Adding '.NOM' in the interlinear gloss is redundant unless the convention is to mark all cases explicitly.",
+              "type": "glossing_error",
+              "correction": "Standardize glossing convention: either mark all cases explicitly (including nominative as .NOM) across all examples, or use the standard convention of leaving nominative unmarked in glosses. The current mix is inconsistent.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule states the copular verb ɡɑ˩ 'functions as an existential copula in predicate adjective constructions, asserting existence or attribution'. However, the lexicon entry for ɡɑ˩ gives no hint of an existential function; it is defined simply as 'be good; show goodness'. The functional extension to existential meaning is not documented in the lexicon and represents a significant semantic shift.",
+              "type": "semantic_error",
+              "correction": "Either expand the lexicon entry for ɡɑ˩ to document its existential copular function, or provide evidence from other examples in the language that demonstrate this existential use, or reframe the grammar rule to explain how 'be good' can convey existential meaning in context.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 5373,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss 'INAN-dark' uses a hyphen to separate the gender prefix from the adjective stem, but the grammar specification consistently uses dots or no separator for morpheme boundaries in similar constructions. The gloss should follow the established convention more precisely.",
+              "type": "glossing_error",
+              "correction": "Change 'INAN-dark' to 'INAN.dark' or 'o dark' to match the glossing convention used elsewhere in the specification (e.g., 'animate-big' in examples)",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule states 'Adjectives derived from abstract nouns via gender prefix marking in predicate position' but the lexicon entry for 'kɑ.ɹɑŋ' (entry in translation) is not provided. The claim that this derives from a noun root meaning 'darkness/shadow' cannot be verified against the lexicon without this entry.",
+              "type": "lexical_error",
+              "correction": "Either add a lexicon entry for the noun root 'darkness/shadow' that kɑ.ɹɑŋ allegedly derives from, or clarify the derivation pathway more explicitly with cross-references to existing entries",
+              "priority": 2
+            },
+            {
+              "issue": "The predicate adjective construction rule claims 'no existential copula ɡɑ˩ is required' but the grammar specification documents ɡɑ˩ as a verb meaning 'be good; show goodness' (entry 93), not an existential copula. The relationship between copular and non-copular predication strategies needs clarification.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether ɡɑ˩ functions as a general copula, an existential copula, or only as a quality verb. Document the distinction between copular constructions and zero-copula predicate adjective constructions more precisely with example comparisons",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'pɹɑn˥ o-kɑ.ɹɑŋ˩' has the adjective following the noun (postnominal position), but the grammar specification explicitly states that 'Adjectives consistently appear before nouns (prenominal position)' in nominal phrases. This violates the stated word order constraint.",
+              "type": "grammatical_violation",
+              "correction": "Reorder the sentence to 'o-kɑ.ɹɑŋ˩ pɹɑn˥' (adjective before noun) to comply with the prenominal adjective position requirement, or revise the grammar rule to account for predicate adjectives as an exception to prenominal positioning",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss provided is 'mountain.NOM INAN-dark' but according to the grammar, nouns in nominative case are unmarked (carrying no case prefix). The '.NOM' notation is redundant and inconsistent with glossing conventions used elsewhere in the specification, where nominative is unmarked and not explicitly glossed.",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'mountain INAN-dark' or 'mountain INAN.dark' without the .NOM notation, or use consistent notation throughout (e.g., always marking nominative explicitly or never marking it)",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule about 'Adjectives derived from abstract nouns via gender prefix marking' claims that 'The noun root meaning \"darkness/shadow\" straightforwardly yields the adjective meaning \"dark\"' but provides no evidence that this is a productive pattern versus a one-off lexicalization. The rule is presented as general but may apply only to this specific item.",
+              "type": "consistency_error",
+              "correction": "Either provide additional examples of this derivation pattern to establish productivity, or reframe the rule as a specific case of lexicalization limited to the darkness/shadow root rather than a productive general pattern",
+              "priority": 2
+            },
+            {
+              "issue": "The tone marking in 'kɑ.ɹɑŋ˩' shows low tone on the final syllable of a bisyllabic word. According to the phonology specification, 'Tone is obligatory on the final syllable of each word' and 'tone on non-final syllables is not phonologically contrastive.' The tone placement here is correct, but the entry should clarify whether tone appears on the second syllable only or if the first syllable carries a default tone.",
+              "type": "phonological_violation",
+              "correction": "Verify that only the final syllable carries contrastive tone marking. If the first syllable of 'kɑ.ɹɑŋ' has a phonetically realized tone, clarify whether this is phonemic or phonetic. Document the tonal pattern for bisyllabic roots more explicitly",
+              "priority": 3
+            },
+            {
+              "issue": "The rule about inanimate gender agreement states 'o- prefix marks adjectives modifying or predicated of inanimate subjects' but does not clarify whether the gender marker appears on the adjective stem in predicate position (as in this example 'o-kɑ.ɹɑŋ˩') or is affixed differently. The rule should explicitly address predicate adjective positioning.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly document how gender agreement is marked on predicate adjectives: whether the gender prefix attaches before the stem (o-stem), and whether predicate adjectives follow or precede the subject noun. Provide a clear template for predicate adjective construction",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 2913,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'INAN.dark mountain' is incomplete and unclear. It should explicitly show the gender agreement morphology with o- on the adjective.",
+              "type": "glossing_error",
+              "correction": "The gloss should be 'INAN-dark INAN-mountain' or 'o-dark o-mountain' to make the gender agreement and attributive positioning explicit, following standard interlinear glossing conventions where prefixes are marked with hyphens.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule states that 'o-kɑ.ɹɑŋ˩' marks inanimate gender agreement, but according to the phonology section, nasal vowels are obligatory on specific forms (like kɑ.ɹɑŋ from a noun root meaning 'darkness'). The form 'kɑ.ɹɑŋ' should potentially show nasal vowel marking if derived from an abstract noun root, yet it appears with an oral vowel.",
+              "type": "phonological_violation",
+              "correction": "Clarify whether the adjective uses oral or nasal vowels. If 'kɑ.ɹɑŋ' is derived from an abstract noun root meaning 'darkness/shadow' and nominalized, it should carry a nasal vowel marking (kɑ̃.ɹɑ̃ŋ or similar) unless the form represents a predicativized adjective distinct from nominalizations.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule for 'adjective formation from noun roots via gender prefixing' contradicts the stated mechanism for nominalization. Nominalization requires obligatory nasal vowel marking (entry 2), but the example shows o-kɑ.ɹɑŋ˩ with an oral vowel, suggesting the form is NOT nominalized.",
+              "type": "consistency_error",
+              "correction": "The grammar rule should clarify whether adjectives derived from noun roots require (1) nominalization (nasal vowel marking) plus gender prefixing, or (2) only gender prefixing without nominalization. The current rule and example create ambiguity about the derivation process.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence 'o-kɑ.ɹɑŋ˩ pɹɑn˥' follows prenominal attributive adjective placement (which is correct per the grammar), but the grammar rule claims this expresses predication ('the mountain is dark') through attributive positioning without a copula. However, this appears to be an attributive modifier construction (a 'dark mountain'), not a predicate construction.",
+              "type": "semantic_error",
+              "correction": "Either: (A) clarify that this construction means 'dark mountain' (attributive modification) rather than 'the mountain is dark' (predication), or (B) provide an example that actually demonstrates predicate adjective construction if that is the intended meaning. The current example appears to describe the noun rather than predicate a property.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'kɑ.ɹɑŋ' (dark) is marked as a new word in the lexicon section, but no entry exists in the provided LEXICON section. The new_words entry shows only the stem form with explanation, not a fully justified lexical entry following the lexicon format.",
+              "type": "lexical_error",
+              "correction": "Add a complete lexical entry for 'kɑ.ɹɑŋ' in the LEXICON format, specifying: part of speech (adjective), tonal marking, gender/number agreement patterns, any derivational relationships to 'shadow/darkness' noun roots, and example usage.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states the adjective 'o-kɑ.ɹɑŋ˩' 'derives from an abstract noun root meaning shadow/darkness, predicativized through gender agreement and attributive positioning.' However, the grammar section on nominalization (entry 2) specifies that all nominalizations require obligatory nasal vowel marking. If kɑ.ɹɑŋ is derived from a noun root and predicativized, its derivational path is unclear.",
+              "type": "consistency_error",
+              "correction": "Explicitly describe the morphological derivation path: (1) if the form derives from a noun root and is nominalized, it must carry nasal vowel marking; (2) if the form represents a direct adjective without nominalization, clarify how adjective formation differs from nominalization; (3) provide a parallel example showing both nominalized and non-nominalized forms to illustrate the distinction.",
+              "priority": 2
+            },
+            {
+              "issue": "The tone marking ˩ (low tone) is correctly applied to the final syllable of both 'o-kɑ.ɹɑŋ˩' and 'pɹɑn˥', but the rule description does not explain why kɑ.ɹɑŋ receives low tone while mountain (pɹɑn) receives high tone. The lexicon entry for pɹɑn (entry 50) specifies 'pɹɑn˥ (high tone)', confirming the transcription is correct.",
+              "type": "glossing_error",
+              "correction": "While the tone marking is phonologically correct, the new grammar rule should acknowledge that tone is lexically determined on the stem and is not predictable from the gender agreement or predicativization process. This is a minor clarification issue.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule 'Gender agreement on attributive adjectives: o- prefix on adjectives modifying inanimate nouns' is accurate, but the rule description could be more explicit about the interaction between gender marking and tonal marking. It states 'tone ˩ marks low tone on the final syllable' but doesn't clarify whether this tone is part of the lexical entry for kɑ.ɹɑŋ or derived from the predicativization process.",
+              "type": "glossing_error",
+              "correction": "Clarify in the rule description that tone marking on final syllables is lexically determined on the adjective stem and is not affected by gender agreement or grammatical function. The o- prefix is toneless and does not alter the stem's tonal marking.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2927,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The nominalized form 'kɑ̃.ɹɑ̃ŋ' should follow the phonological constraint that only single fricatives /s/ and /z/ may appear word-finally in productive patterns. The form ends in /ŋ/ (a nasal), which is permitted word-finally. However, the nominalization process creates a form with nasal vowels that then receives gender marking. This is consistent with the grammar, but the specific phonological form needs verification against word-final nasal constraints.",
+              "type": "phonological_violation",
+              "correction": "Verify that the nominalized form kɑ̃.ɹɑ̃ŋ with final /ŋ/ is permitted. According to phonotactics, nasals are permitted word-finally, so this is acceptable. No correction needed.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss provided states 'kɑ̃.ɹɑ̃ŋ' means 'darkness/shadow (abstract noun root)' but according to the grammar, this would be an abstract noun. However, the gender marking 'o-' indicates inanimate gender, not abstract gender (which uses 'æ-'). The semantic classification as 'abstract noun root' contradicts the inanimate gender marking applied in the sentence.",
+              "type": "semantic_error",
+              "correction": "Either: (1) change the semantic description to 'darkness/shadow (inanimate noun root)' to match the o- gender marker used in the sentence, or (2) if the noun is intended to be abstract, use 'æ-kɑ̃.ɹɑ̃ŋ˩' instead of 'o-kɑ̃.ɹɑ̃ŋ˩'.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule description states that the nominalized form functions 'attributively positioned before an inanimate noun' as a 'predicative adjective.' However, according to the grammar, predicative adjectives in this language are formed from nominalized noun roots with gender agreement in prenominal position (Section 1.1 Adjectives and predicative constructions). The term 'predicative adjective' typically refers to adjectives appearing in predicate position (after the verb), not prenominal attributive position. This terminology may be confusing.",
+              "type": "glossing_error",
+              "correction": "Clarify the construction as 'attributive nominalized adjective' or 'prenominal nominalized modifier' rather than 'predicative adjective.' Alternatively, explain that in this language, predicative meanings are expressed through prenominal attributive positioning of nominalized nouns, which differs from typical predicative adjective positioning in other languages.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule states that nominalization is marked by 'obligatory nasal vowel marking applied to all vowel segments in the root' (Rule 2). The example shows 'kɑ.ɹɑŋ' (darkness/shadow) nominalizing to 'kɑ̃.ɹɑ̃ŋ.' However, the root form 'kɑ.ɹɑŋ' is not explicitly listed in the lexicon. The derivation assumes this root exists, but it should be verified or clarified whether this is a productive nominalization or a lexicalized exception.",
+              "type": "consistency_error",
+              "correction": "Either: (1) add 'kɑ.ɹɑŋ' (darkness/shadow root) to the lexicon as a base form, or (2) clarify in the grammar rule that this represents a productive nominalization process where abstract noun roots may appear in non-nominalized form in specific contexts (which contradicts the grammar stating nominalization is obligatory for abstract noun roots).",
+              "priority": 2
+            },
+            {
+              "issue": "According to the grammar (Section 1 Nominalization and Non-Finite Verb Forms), nominalization of abstract noun roots is marked by obligatory nasal vowel marking. The grammar states 'Abstract noun roots such as kɑ.ɹɑŋ (darkness/shadow) must undergo nominalization when used in any grammatical function.' This implies kɑ.ɹɑŋ is the base root. However, the sentence 'o-kɑ̃.ɹɑ̃ŋ˩ pɹɑn˥' shows this nominalized form in attributive position, which is grammatically correct. The issue is that the grammar contradicts itself: if nominalization is obligatory for abstract noun roots in any grammatical function, then the root 'kɑ.ɹɑŋ' should not appear without nasal marking in the lexicon or grammar examples.",
+              "type": "consistency_error",
+              "correction": "Clarify whether kɑ.ɹɑŋ is a linguistic root (appearing only in theoretical analysis) or an actual surface form (appearing in speech/text). If it appears in theoretical descriptions only, make this explicit. If abstract nouns must obligatorily nominalize, kɑ.ɹɑŋ should not be cited as an independent form.",
+              "priority": 2
+            },
+            {
+              "issue": "The gender agreement rule (Rule 3) states that 'o- prefix on nominalized stem marks inanimate agreement.' The rule example shows 'o-kɑ̃.ɹɑ̃ŋ˩' applied before 'pɹɑn˥' (mountain). However, according to the lexicon and grammar, 'pɹɑn˥' is listed as an inanimate noun. The nominal phrase should follow the structure [gender-marked nominalized adjective] [noun], which is correct. However, the rule description should explicitly state that gender agreement is triggered by the gender of the head noun, not independently chosen.",
+              "type": "glossing_error",
+              "correction": "Revise Rule 3 to clarify: 'The inanimate gender marker o- is prefixed to nominalized stems when they attributively modify inanimate nouns, with gender agreement triggered by the head noun's inherent gender.' This makes explicit that agreement is not arbitrary but determined by the head noun.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'o-kɑ̃.ɹɑ̃ŋ˩ pɹɑn˥' should carry a tonal specification on 'pɹɑn˥' according to phonology rules (tone is obligatory on the final syllable of all words). The lexicon lists 'pɹɑn˥' (mountain) with high tone. The sentence shows 'pɹɑn˥' correctly with high tone. However, the sentence breaks across multiple lines in the input, potentially obscuring whether both elements are present in the final rendered form.",
+              "type": "phonological_violation",
+              "correction": "Verify that the complete sentence is 'o-kɑ̃.ɹɑ̃ŋ˩ pɹɑn˥' with both high tone on the final syllable of pɹɑn and low tone on the final syllable of the nominalized adjective. The current rendering appears correct.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule states that the nasal vowel marking (kɑ̃.ɹɑ̃ŋ) is 'distinct from and obligatory independent of gender agreement or grammatical positioning.' However, the grammar (Section on Nominalization) specifies that nominalizations can optionally take a nominalizer suffix (-ɑ˥ or -ɑ˩). This means nasal vowel marking is obligatory, but the entire nominalization process can be supplemented with optional suffixes. The rule should reference this optionality.",
+              "type": "consistency_error",
+              "correction": "Revise Rule 2 to note: 'Nominalization is marked by obligatory nasal vowel marking applied to all vowel segments in the root. Additionally, an optional nominalizer suffix (-ɑ˥ or -ɑ˩) may be attached to specify aspectual meaning (definite vs. habitual/iterative), following the pattern described in entry 2 of the lexicon.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rules introduce 'predicative adjective construction' but this construction is not explicitly documented in the main Grammar section provided. The grammar describes nominalization, derivational morphology, and various case markings, but does not formally describe how nominalized nouns function as prenominal modifiers to express property attribution. This represents a gap between the new rule and the existing grammar documentation.",
+              "type": "consistency_error",
+              "correction": "Either: (1) add explicit documentation of prenominal nominalized modifier constructions to the main Grammar section, or (2) clarify in the new rules that this construction is derived from the interaction of nominalization (Section on Nominalization and Non-Finite Verb Forms) with gender agreement (Section 2 Morphology - Agreement Patterns) and word order (Section 3 Syntax).",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'pɹɑn˥' (mountain) is listed in the lexicon as inanimate. The sentence demonstrates agreement between the nominalized adjective (marked with 'o-' inanimate prefix) and the noun. This is grammatically correct according to the documented agreement rules. However, the specific mechanism by which the nominalized adjective receives inanimate marking should be explicitly stated: does the attributive nominalized adjective automatically agree with the head noun's gender, or is the gender agreement optional/pragmatic?",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether gender agreement on attributive nominalized adjectives is: (a) obligatory and automatic, triggered by the head noun's gender; (b) optional/pragmatic; or (c) determined by other factors. Based on the grammar's consistent emphasis on agreement (Section 2 Morphology - Inflectional Classes and Agreement Patterns), it should be obligatory.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 3074,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Nominal root 'kɑ.ɹɑŋ' (darkness) lacks attestation in provided lexicon",
+              "type": "lexical_error",
+              "correction": "The lexicon does not contain an entry for 'kɑ.ɹɑŋ' (darkness/shadow). The closest related form is 'tʃen˩' (shadow; shade; reflection, entry 65). Consider either: (1) justifying 'kɑ.ɹɑŋ' as a new lexical entry with full phonological justification, or (2) substituting an existing lexeme like 'tʃen' or 'wen' (night/darkness, entry 90) for the attributive modifier.",
+              "priority": 1
+            },
+            {
+              "issue": "Obligatory nominalization rule states nasal vowels apply to ALL noun roots, but nominalization is applied to 'kɑ.ɹɑŋ' (darkness) which is already a noun, not a verb",
+              "type": "grammatical_violation",
+              "correction": "According to the grammar specification, nominalization through nasal vowel marking is described in the context of deriving nominals from verbal stems (entry 2 in lexicon). The rule states: 'Nominalizations are formed through vowel nasalization of the stem vowel, which is a productive and obligatory morphological process for deriving nominal forms from VERBAL stems.' The new grammar rule claims nominalization applies to 'noun roots' used attributively, but this contradicts the specified function. If nominalizing noun roots for attributive modification is intended, this requires explicit justification showing how noun→noun nominalization differs from verb→noun nominalization in this language.",
+              "priority": 1
+            },
+            {
+              "issue": "Gloss notation 'kɑ̃.ɹɑ̃ŋ˩' shows low tone (˩) on final syllable, but phonological form 'o-kɑ̃.ɹɑ̃ŋ˩' would require tone assignment rule not explicitly stated in new grammar rules",
+              "type": "glossing_error",
+              "correction": "The new grammar rules do not explain how tone is assigned to nominalized stems used attributively. The gloss shows the nominalized form carrying low tone (˩), but the rule does not specify whether: (1) the base form 'kɑ.ɹɑŋ' has an inherent tone that is preserved during nominalization, (2) tone is assigned during nominalization based on semantic criteria, or (3) tone agreement occurs with the head noun. Add explicit tone assignment rule to new grammar rules.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule on prenominal nominalized modifiers lacks explicit explanation of how this construction differs from documented attributive derivations in the grammar",
+              "type": "grammatical_violation",
+              "correction": "The grammar specification includes rich derivational morphology (diminutives pɹi-, augmentatives ku-, agentives m-) but does not document prenominal nominalized noun roots as an attributive modification strategy. The new rule presents this as a productive construction ('prenominal nominalized modifier construction'), but the documented grammar shows adjectives (not nominalized nouns) as prenominal modifiers. Provide explicit justification for why this construction is productive and how it integrates with existing attributive strategies documented in the grammar (adjectives in prenominal position, relative clauses).",
+              "priority": 1
+            },
+            {
+              "issue": "Gender agreement rule states 'o- prefix triggered by agreement with the head noun pɹɑn˥' but does not explain triggering mechanism or when this nominalized modifier construction applies versus standard adjective agreement",
+              "type": "grammatical_violation",
+              "correction": "The rule correctly identifies that o- marks inanimate agreement, but does not explain: (1) whether this construction is obligatory or optional for property attribution, (2) whether it coexists with standard prenominal adjectives (e.g., could both 'o-kɑ̃.ɹɑ̃ŋ pɹæ˥ pɹɑn˥' and 'o-kɑ̃.ɹɑ̃ŋ˩ pɹɑn˥' occur?), (3) semantic or pragmatic conditions favoring one strategy over the other. Add explicit guidance on when nominalized modifier construction is used versus standard adjectival modification.",
+              "priority": 1
+            },
+            {
+              "issue": "New nominalization rule 'noun.root → noun.root.NMLZ via obligatory nasal vowel marking' contradicts grammar specification stating nominalization applies to verb stems",
+              "type": "consistency_error",
+              "correction": "The new grammar rule generalizes nominalization to 'noun roots' but the documented grammar (entry 2 in lexicon) specifies nominalization applies to 'verbal stems' for deriving nominals. If nominalization productively applies to noun roots for attributive modification, this represents a significant extension of the documented nominalization system. Either: (1) explicitly document this as a new productive process distinct from verb nominalization, (2) show that darkness/shadow nouns are deverbalized (from a verb 'to darken'/'to shadow'), or (3) revise the rule to apply only to verbs, using standard adjectives for 'dark mountain.'",
+              "priority": 1
+            },
+            {
+              "issue": "Phonotactic check: 'kɑ.ɹɑŋ' violates documented phonotactic constraints for medial position",
+              "type": "phonological_violation",
+              "correction": "According to medial position constraints, 'ɹ' (approximant) may not precede a stop medially. In 'kɑ.ɹɑŋ', the medial onset cluster 'ɹɑ' is permissible, but the form shows no violation. However, if 'kɑ.ɹɑŋ' is meant to be a monosyllabic form [kɑɹɑŋ] with coda cluster, 'ɹɑŋ' violates coda constraints (fricatives/approximants cannot precede nasal+stop clusters in coda position). Clarify whether 'kɑ.ɹɑŋ' is bisyllabic [kɑ.ɹɑŋ] or monosyllabic [kɑɹɑŋ], and verify against phonotactic constraints.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule notation uses inconsistent glossing conventions (e.g., 'NMLZ˩' combines grammatical category with tone marking in gloss)",
+              "type": "glossing_error",
+              "correction": "Standard glossing conventions separate grammatical information (NMLZ) from suprasegmental features (tone). In the gloss 'o-dark.NMLZ˩ mountain.INAN-NOM˥', the tone marking should appear on the phonological form (IPA), not in the gloss. Revise to: 'o-kɑ̃.ɹɑ̃ŋ pɹɑn / o-dark-NMLZ mountain-INAN-NOM' (tone marking on IPA forms only, not in gloss abbreviations).",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rules use term 'property attribution' but do not define how this differs from standard predicate adjectives or relative clauses in this language",
+              "type": "semantic_error",
+              "correction": "The language already documents multiple strategies for expressing properties: (1) prenominal adjectives with gender/number agreement (e.g., 'pɹæ˥ pis' big person), (2) relative clauses with nominalized heads (e.g., '[i-θɑŋ-nt˥] pis' person who kicks). The new 'property attribution' construction appears to serve the same semantic function. Clarify the semantic or pragmatic distinction between nominalized modifiers and existing attributive strategies, or justify why this new construction is necessary.",
+              "priority": 1
+            },
+            {
+              "issue": "Optional nominalizer suffix (-ɑ˥/-ɑ˩) introduced in new rule is documented in lexicon (entry 2) but new rule does not specify whether suffixes apply to attributive nominalized modifiers",
+              "type": "consistency_error",
+              "correction": "Entry 2 documents the nominalizer suffix as optional and supplementing obligatory nasal vowel marking. The example in the new rule shows only nasal vowel marking without suffix ('o-kɑ̃.ɹɑ̃ŋ˩'). Clarify whether: (1) suffix is optional in all nominalization contexts including attributive modifiers, (2) suffix carries different grammatical weight in attributive vs. predicate nominalization, or (3) suffix is restricted to specific contexts (e.g., verbal nominalization but not noun-to-modifier nominalization).",
+              "priority": 2
+            },
+            {
+              "issue": "Tone marking on nominalized stem not explained: does 'kɑ̃.ɹɑ̃ŋ˩' retain a base tone from 'kɑ.ɹɑŋ', or is tone assigned during nominalization?",
+              "type": "grammatical_violation",
+              "correction": "The phonological specification states: 'Tone is obligatory on the final syllable of all words.' If 'kɑ.ɹɑŋ' is an existing lexeme, its inherent tone should be specified in a lexical entry. The new rule does not explain how tone is preserved or assigned during nominalization. Add explicit rule: (1) if base word has tone, preserve it in nominalized form, or (2) if nominalization assigns tone, specify the assignment rule (e.g., obligatory low for attributive modifiers).",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 3491,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'dark.ADJ˥ mountain.INAN˥' does not explicitly mark the gender agreement markers on the adjective. According to the grammar, prenominal adjectives must carry gender markers matching the head noun. The adjective should be glossed as 'dark.ADJ-INAN˥' or similar to indicate inanimate gender agreement.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'dark.ADJ˥ mountain.INAN˥' to 'dark.ADJ-INAN˥ mountain.INAN˥' to explicitly show gender agreement on the adjective stem.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word 'pɹæ' is listed as 'dark; shadowy (adjective; prenominal attributive modifier)' but according to the lexicon entry for 'pɹæ˥' (entry 36), this word means 'big; large; great'. The translation appears to introduce a new word 'pɹæ' (without tone marking in the entry) with a different meaning than the existing lexical item 'pɹæ˥'.",
+              "type": "lexical_error",
+              "correction": "Either use an existing adjective from the lexicon (such as 'sænt˥' for aged/old qualities, or create a genuinely new word with a distinct phonological form from 'pɹæ˥' if 'dark' is intended as a new semantic field). The current approach conflates a new meaning with an existing lexeme.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification states that 'pɹæ˥ pɹɑn˥' exemplifies a form 'pɹæ˥ pis˥' (big person) from existing grammar, but the actual translation is 'dark mountain', which introduces new semantic content. The citation of 'pɹæ˥ pis˥' as an example is accurate for documenting prenominal adjective agreement patterns, but it does not justify the introduction of 'dark' as a new meaning for the phonological form 'pɹæ'.",
+              "type": "consistency_error",
+              "correction": "Either clarify that a new word with distinct form is being introduced for 'dark', or use existing lexical items. The grammar rule itself (prenominal adjective agreement with inanimate nouns) is correctly applied, but the lexical choice needs justification.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule description correctly identifies the grammatical pattern but does not explicitly note that both elements carry obligatory high tone marking (˥) on their final syllables as individual lexical items. The description could be clearer about whether this tonal marking is automatic (obligatory on all words' final syllables per the phonology) or specific to this construction.",
+              "type": "glossing_error",
+              "correction": "Clarify in the rule justification that the high tone (˥) on both adjective and noun reflects obligatory tonal word-level marking on all word-final syllables (per phonological specification), not specific gender/case agreement marking.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1420,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss notation uses 'ADJ-INAN˥' and 'INAN˥' which are non-standard abbreviations. Standard glossing conventions would use 'ADJ' with gender agreement markers separate, or use the specific gender marker prefix notation (e.g., 'o-' for inanimate).",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'big-INAN˥ mountain-INAN˥' or use more explicit notation: 'o-pɹæ˥ o-pɹɑn˥' with gloss 'INAN-big INAN-mountain' to show the actual morphological structure with gender prefixes.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification states that 'both elements carry the obligatory high tone (˥) marking on word-final syllables per phonological specification, not as gender-specific agreement markers.' However, the grammar specification indicates that tone IS phonologically contrastive and lexically determined on final syllables. The statement that tone is 'not as gender-specific agreement markers' is correct but the phrasing is misleading, as it suggests tone has no linguistic significance beyond phonology, when it is in fact lexically contrastive.",
+              "type": "consistency_error",
+              "correction": "Clarify that tone marking is obligatory on final syllables as a lexically contrastive phonological feature, independent of gender agreement. Gender agreement is marked through vowel quality (æ for animate, ɑ for inanimate) in prenominal adjectives, not through tone. The example correctly shows this but the justification wording is imprecise.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammar specification describes 'pɹæ˥' as carrying animate gender agreement through the vowel quality 'æ', but the provided sentence shows 'pɹæ˥' (with æ vowel) modifying 'pɹɑn˥' (inanimate mountain with ɑ vowel). According to the grammar, inanimate gender adjectives should use vowel quality 'o' (e.g., 'o-pɹæ˥' or the adjective stem would have 'o' vowel). The example appears to violate the gender agreement rule.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) Change the example to use animate nouns (e.g., 'pɹæ˥ pis˥' big person, which appears as a comparison example in the grammar), OR (2) If the intent is to show inanimate agreement, the adjective should be marked for inanimate gender (possibly 'o-pɹæ˥' or with inanimate vowel marking). The current form 'pɹæ˥ pɹɑn˥' shows animate-marked adjective with inanimate noun, which violates the stated agreement rule.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule states 'pɹæ˥ pis˥' (big person) is a cited existing pattern, but the actual sentence provided is 'pɹæ˥ pɹɑn˥' (big mountain). The justification references the wrong example for comparison, creating internal inconsistency.",
+              "type": "consistency_error",
+              "correction": "Either update the justification to reference 'pɹæ˥ pɹɑn˥' as the primary example, or change the sentence to 'pɹæ˥ pis˥' to match the existing documented pattern cited in the justification. If retaining 'pɹæ˥ pɹɑn˥', verify that the gender agreement is correct for inanimate nouns.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule states that gender agreement on adjectives is 'obligatory and automatically triggered by the head noun's inherent gender.' However, the actual adjective form shown (pɹæ˥) does not visibly display the gender marking prefix (like 'i-' for animate or 'o-' for inanimate). The grammar indicates gender markers should appear as prefixes on adjectives (e.g., 'i-pɹæ˥' for animate agreement), but the example shows only the base form without prefix. This suggests either: (1) the example is incomplete, or (2) the rule description is inaccurate.",
+              "type": "grammatical_violation",
+              "correction": "If gender agreement requires prefixes on adjectives, the example should show: 'i-pɹæ˥ i-pis˥' (animate-big animate-person) or 'o-pɹæ˥ o-pɹɑn˥' (inanimate-big inanimate-mountain). If the base forms shown are correct and gender agreement is marked through vowel quality alone (not prefixes), the grammar rule description needs revision to clarify this distinction.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1193,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Gloss notation inconsistency: 'o-big-INAN' and 'o-mountain-INAN' use hyphens to separate morphemes and grammatical categories, but the gloss should distinguish between morpheme boundaries (hyphens within words) and grammatical annotations. Standard glossing convention would be 'o-big' with INAN as a separate annotation or 'o.big-INAN' or similar.",
+              "type": "glossing_error",
+              "correction": "Revise gloss to follow standard morpheme-by-morpheme notation more precisely. Consider: 'o-big INAN' or restructure as 'o-big[INAN] o-mountain[INAN]' or use more explicit notation like 'o-big(INAN) o-mountain(INAN)' to distinguish morpheme divisions from grammatical category labels.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'o-big-INAN o-mountain-INAN' presents a slight ambiguity regarding whether INAN modifies 'big' and 'mountain' individually or is a property of the construction. While the grammar rule clarifies this, the gloss could be more explicit about the scope of the inanimate gender marking.",
+              "type": "glossing_error",
+              "correction": "Consider restructuring the gloss to clarify that 'o-' is the gender prefix appearing on both the adjective and noun, and INAN is the gender feature. Options: '(o-big)(INAN) (o-mountain)(INAN)' or 'o-[big-INAN] o-[mountain-INAN]' or separate annotation: 'o-big o-mountain / INAN.ADJECTIVE INAN.NOUN'",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states that the high tone (˥) marking is 'independent of gender agreement,' yet the gloss does not explicitly show tonal marking on the glossed forms. The IPA transcription shows 'oʃæ˥' and 'pɹɑn˥' with tones, but the gloss line omits this information.",
+              "type": "glossing_error",
+              "correction": "Add tonal marking to the gloss line or create a separate line for suprasegmental features, e.g., 'oʃæ pɹɑn / o-big o-mountain / ˥ ˥' or incorporate tone into the word-by-word gloss: 'o-big(˥) o-mountain(˥) / INAN INAN'",
+              "priority": 2
+            },
+            {
+              "issue": "The rule justification correctly identifies the morphophonological pattern (prefix 'o-' and vowel quality æ for inanimate adjective marking), but the gloss does not distinguish the vowel quality change as a distinct morphological feature. The gloss treats 'oʃæ' as a unit rather than showing 'o-' + 'ʃæ' where the æ vowel is part of the inanimate gender agreement marking.",
+              "type": "glossing_error",
+              "correction": "Restructure the gloss to show the vowel quality as an integral part of the gender marking: 'o-big[æ-quality] o-mountain[ɑ-quality]' or use a more detailed morphological breakdown showing both the prefix and the vowel ablaut/quality change as components of gender agreement.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states that gender agreement on adjectives is 'obligatory and automatically triggered by the head noun's inherent gender,' which is correct. However, the sentence construction provided ('oʃæ˥ pɹɑn˥') does not explicitly show which element is the adjective and which is the noun in the gloss. While the rule makes this clear, the gloss alone is ambiguous without additional context.",
+              "type": "glossing_error",
+              "correction": "Add part-of-speech labels to the gloss or provide explicit grammatical role notation: 'o-big(ADJ) o-mountain(NOUN) / INAN INAN' or restructure as 'ADJ(o-big) NOUN(o-mountain)' to make syntactic roles transparent.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules section references 'inanimate vowel quality (æ)' for the adjective and 'inanimate vowel quality (ɑ)' for the noun. While the grammar specification documents these as features of inanimate gender marking, the gloss does not explicitly show this vowel quality alternation as a morphological component in the glossing line.",
+              "type": "consistency_error",
+              "correction": "Ensure the gloss explicitly represents vowel quality as a gender-marking feature, either through notation like 'o(æ)-big o(ɑ)-mountain' or through a separate line indicating vowel ablaut/quality alternations in gender agreement.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1495,
+        "amended": false
+      }
+    ]
+  }
+}

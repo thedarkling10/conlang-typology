@@ -1,0 +1,588 @@
+{
+  "input_sentence": "Are you hungry?",
+  "lexicon_available": true,
+  "sentence_index": 5,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The gloss notation separates prosodic boundary marking (H%) from morphosyntactic elements with a forward slash (/), but the conlang sentence structure could be more explicit about where this boundary applies relative to the aspect marker wen˩.",
+          "type": "glossing_error",
+          "correction": "The forward slash notation is correct per rule entry 60, but the glossing could clarify that H% applies to the intonational phrase boundary following wen˩, not to individual lexical elements. Current glossing is acceptable but could benefit from explicit note that H% is phrase-level, not word-level.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule description states 'prosodically neutral at word level' for wen˩ (aspect marker), which is accurate. However, the new grammar rule #2 could be clearer about whether wen˩ participates in any suprasegmental marking beyond clause-level intonation.",
+          "type": "consistency_error",
+          "correction": "The description is internally consistent: wen˩ is marked as prosodically neutral at the word level (carrying no independent lexical prosodic marking) while participating in clause-level intonational boundaries. This is stated clearly and correctly. No correction needed, but interpretation is subtle.",
+          "priority": 3
+        },
+        {
+          "issue": "The nominalization rule (#1) states that obligatory nasal vowel marking occurs with 'tone preserved at syllable level as independent suprasegmental feature.' However, the phonology section states tones are 'lexically contrastive on the final syllable of each word,' potentially creating ambiguity about whether tone preservation applies to non-final syllables in nominalization.",
+          "type": "consistency_error",
+          "correction": "Clarify that in the nominalization example (ɡɑ˩ → ɡɑ̃˩), the tone ˩ is preserved on the final syllable of the word, consistent with phonological rules requiring obligatory tone on the final syllable. The rule description is correct but could note this explicitly: 'base form ɡɑ˩ [low tone on oral vowel, final syllable] → ɡɑ̃˩ [nominalized: low tone preserved on nasalized vowel, final syllable].'",
+          "priority": 2
+        },
+        {
+          "issue": "The example sentence ne˥ ɡɑ̃˩ wen˩ should mark wen˩ as an aspect marker distinct from the nominal wen˩ 'night,' but the lexicon entries (entry for wen˩ as noun, entry in grammar rule #5 for homophony) don't explicitly address whether the predicative use eliminates certain nominal properties (like case marking availability).",
+          "type": "consistency_error",
+          "correction": "The grammar rule #5 addresses this via syntactic distribution: the aspect marker wen˩ appears in predicate position (post-nominally) while the nominal wen˩ appears in argument position. This is sufficiently clear. The distinction is valid and well-explained.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss 'STAT.PERF' abbreviates 'stative perfect,' but the grammar rule describes wen˩ as marking 'stative perfect aspect,' which could be ambiguous. Some languages distinguish 'stative aspect' (marking states) from 'perfect aspect' (marking completed actions), but this language appears to combine both meanings into a single aspectual marker.",
+          "type": "glossing_error",
+          "correction": "The gloss 'STAT.PERF' correctly represents the morphosyntactic function: wen˩ marks a combined stative-perfective aspect. The description 'indicating perfective stative aspect' in grammar rule #2 clarifies this combination. The gloss is appropriate; no change needed.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "New word θɑŋk.wen˩ lacks phonological justification for the bisyllabic structure with medial cluster",
+              "type": "phonological_violation",
+              "correction": "The form θɑŋk.wen˩ creates a medial syllable boundary after -ŋk. According to phonotactics, medial clusters can occur at syllable boundaries (onset-coda splits), but the form shown (θɑŋk.wen˩) suggests θɑŋk occupies coda position of first syllable and w- initiates second syllable. However, the stem 'wen' (night) already exists as an independent noun (entry 79). If this is a derivation combining θɑŋk + wen, it should follow derivational morphology patterns (compounding or nominalization). The form is phonologically possible but semantically and morphologically unclear.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing '2SG hungry-PERF.DECL' is inconsistent with grammatical analysis",
+              "type": "glossing_error",
+              "correction": "The subject ne (2SG) should be glossed in conjunction with the predicate. The gloss should clarify whether this is a yes-no question (as indicated by the 'Interrogative formation' rule) or a declarative. If interrogative, it should be marked with question morphology. The gloss 'hungry-PERF.DECL' doesn't clearly indicate interrogative status. A more accurate gloss would be '2SG hungry-PERF[.Q]' or '2SG-SUBJ hungry-PERF.INTERROG' to reflect subject-initial word order and intonational interrogative marking.",
+              "priority": 2
+            },
+            {
+              "issue": "New word θɑŋk.wen˩ derivation path is not clearly specified",
+              "type": "semantic_error",
+              "correction": "The lexical entry states the form is 'derived: sharp/acute + internal state' but does not explain the morphological structure. If this is a compound of θɑŋk (kick) + wen (night), that semantic composition doesn't yield 'hungry'. If instead this combines different morpheme (e.g., θɑ- + internal state marker + nominalization), the derivation should be explicit. The semantic connection between the stated components and 'hungry' is opaque.",
+              "priority": 1
+            },
+            {
+              "issue": "No subject agreement marking appears on the stative predicate verb",
+              "type": "grammatical_violation",
+              "correction": "According to the grammar section on stative predicates, 'The adjective can nominalize (ɡɑ̃ goodness) and can function in predicate position. This pattern extends to other state-expressing adjectives like hunger. The language treats stative predicates as verbal stems rather than requiring copular constructions, consistent with the broader verbal morphology system. Subject agreement obligatorily appears on verbal predicates.' The form should include subject agreement marking on the predicate: ne-θɑŋk.wen˩ or similar (2SG-hungry) to mark subject agreement. Currently, ne˥ θɑŋk.wen˩ shows only the subject pronoun without agreement on the predicate.",
+              "priority": 1
+            },
+            {
+              "issue": "The example sentence structure does not align with the grammar rule provided",
+              "type": "grammatical_violation",
+              "correction": "The grammar rule 'Interrogative formation via intonation and subject inversion' states that yes-no questions use 'subject-initial word order (fronting the subject pronoun) combined with interrogative intonational contours.' The current form ne˥ θɑŋk.wen˩ shows subject-initial word order but provides no explicit marking of interrogative status beyond intonation (which is not marked in orthography). The rule correctly notes this is prosodic marking only. However, the subject ne should bear agreement marking if it's functioning as an emphatic subject (see grammar on emphatic/focused contexts). The form is grammatically possible but potentially underspecified for interrogative marking.",
+              "priority": 2
+            },
+            {
+              "issue": "Tone marking on new word θɑŋk.wen˩ is not justified relative to component morphemes",
+              "type": "consistency_error",
+              "correction": "The word takes low tone final marking (˩). If this is a compound of θɑŋk˥ (kick; high tone) + wen˩ (night; low tone), the final syllable's low tone matches the second component. However, without clear morphological decomposition and without specification of compounding rules for tone assignment, this is inconsistent. The grammar does not specify whether compounds take the tone of the first or last component, or whether new derived forms receive tone based on semantic category (e.g., 'hunger' as state noun might receive default low tone). The choice should be justified.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word definition may not be semantically justified by the stated derivation",
+              "type": "semantic_error",
+              "correction": "The entry states the form is derived from 'sharp/acute + internal state' but the phonological form θɑŋk.wen˩ does not transparently represent these components. θɑŋk means 'kick' (verb) and wen means 'night' (noun). Neither component semantically means 'sharp' or 'acute'. If this is intended as a true derivation, the components should be identified accurately. If the semantics 'sharp/acute + internal state' are intended to explain hunger as 'sharp internal sensation', that metaphorical meaning should be explicit.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 3241,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss '2SG hunger-STAT.PERF[.Q]' uses bracket notation [.Q] to indicate interrogative marking, but the grammar rules state that interrogative formation is marked purely through intonation and word order, not morphologically. The bracket notation suggests morphological marking that doesn't exist in the language.",
+              "type": "glossing_error",
+              "correction": "The gloss should be '2SG hunger-STAT.PERF' without the [.Q] notation, or the glossing convention should explicitly note that interrogative status is marked prosodically/intonationally rather than morphologically. If indicating interrogative reading, this should be done through comment or notation separate from the morphological gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The word θɑ̃˩ 'hunger' is glossed as derived from 'sharp/pointed sensation + nominalization suffix -̃', but the grammar section on nominalization (entry 2) states that the nominalizer suffix is -ɑ˥/-ɑ˩ (tonal variants), not -̃ (nasalization). The nasalization is described as an obligatory phonological feature of the stem vowel, not a separate suffix.",
+              "type": "glossing_error",
+              "correction": "The derivation should be described as: θɑ (sharp/pointed sensation) + obligatory nasal vowel marking = θɑ̃ (nominalized form 'hunger'). The nasalization is a phonological property of nominalized forms, not a separate suffix. The glossing should reflect this: 'θɑ̃ ← θɑ + nominalization (nasal vowel)'",
+              "priority": 1
+            },
+            {
+              "issue": "The grammatical rule for stative predicate formation states that 'No copula is required; the nominalized adjective directly functions as verbal predicate.' However, the sentence 'ne˥ θɑ̃˩-wen˩' shows an apparent compound or multi-morpheme construction. The gloss should clarify whether θɑ̃˩-wen˩ is a single nominalized form, two separate nominals, or whether there is any internal structure.",
+              "type": "glossing_error",
+              "correction": "The structure 'θɑ̃˩-wen˩' needs clarification: is this a nominal compound, or are these two separate forms? If compound, the morpheme boundary marking should be clearer. If two separate nominals, the gloss should show them as separate items with internal structure indicated.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states 'subject pronoun fronting' creates interrogative meaning, but the example shows 'ne˥ θɑ̃˩-wen˩' where 'ne˥' (2SG pronoun) appears first. However, the grammar section on word order states that the basic clause structure is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. This means the subject would normally appear first regardless of whether the clause is interrogative or declarative. The rule needs to explain what structural difference marks interrogative vs. declarative if both have subject-initial order.",
+              "type": "grammatical_violation",
+              "correction": "The interrogative formation rule should be revised to specify: (1) which intonational features distinguish interrogative from declarative (rising terminal pitch? specific pitch patterns?), or (2) if word order is involved, what the specific word order difference is between interrogative and declarative sentences. The current description conflates subject-initial word order (normal SOV pattern) with interrogative formation.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule states that subject agreement marking is 'obligatory on verbal predicates' but describes nominalized adjectives as functioning without copulas. The example 'ne˥ θɑ̃˩-wen˩' does not show explicit subject agreement marking (such as ne- prefix on a verbal form). If θɑ̃˩-wen˩ is a pure nominalized form with no verbal morphology, then subject agreement would not be expected. The rule description conflates agreement requirements for verbal predicates with agreement for stative predicates using nominalized adjectives.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the distinction: (1) Are stative predicates marked by subject agreement like verbs? (2) If θɑ̃˩-wen˩ is purely nominal, explain how subject identification occurs without agreement marking. (3) If this is a 'nominal predicate', specify how the clause achieves subject agreement or if agreement is handled differently in nominal predication.",
+              "priority": 1
+            },
+            {
+              "issue": "The new word θɑ̃˩ is provided, but the grammar already includes extensive documentation of a nominalized adjective system using nasal vowels. The derivation 'sharp/pointed sensation + nominalization' suggests this is a derived nominal, but no source verbal/adjectival root is provided in the lexicon. While this is acceptable (roots can be added), the grammatical justification would be stronger if it traced back to an existing or plausible root form.",
+              "type": "lexical_error",
+              "correction": "Either: (1) provide a root form in the lexicon (e.g., 'θɑ˩' or 'θɑ-' as a predicate/adjective meaning sharp/pointed sensation), or (2) explicitly mark θɑ̃˩ as a monomorphemic root noun that happens to have a nasal vowel (not derived via nominalization). The current presentation is ambiguous.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'ne˥ θɑ̃˩-wen˩' contains what appears to be a hyphenated form, but the morphological structure is unclear. Is this: (1) ne˥ + θɑ̃˩-wen˩ (subject pronoun + nominalized predicate), or (2) a compound, or (3) something else? Standard grammatical notation would separate these clearly.",
+              "type": "glossing_error",
+              "correction": "Provide clear morpheme boundaries and hierarchical structure: 'ne˥ [θɑ̃˩-wen˩]' with clarification of internal structure of the bracketed unit. If this is a nominal compound, show it as 'θɑ̃˩=wen˩' or 'θɑ̃˩+wen˩' rather than hyphenation.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammar section documents extensive prosodic intonational distinctions (tonal system with high/low contrasts, stress absence, prominence through tone). However, the example sentence glossing does not include any intonational or prosodic notation beyond the tone marking on individual morphemes. If interrogative formation relies on intonational contours, those should be notated in the example.",
+              "type": "glossing_error",
+              "correction": "Add prosodic notation to the example sentence to show the intonational pattern that marks it as interrogative (e.g., using % notation for boundary tones, L* for low pitch accents, H% for rising terminal boundary, etc.). Without this, the claim that intonation marks interrogative meaning cannot be verified.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3055,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'H%' is not explained or defined. It appears to represent a prosodic boundary marker (rising terminal pitch) but lacks clarification in the new_grammar_rules section.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'H%' to 'INTERR' or similar, and ensure the pitch rise marking is explicitly explained in the grammatical justification.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalization rule description states that θɑ˩ 'be sharp/pointed' nominalizes to θɑ̃˩ 'sharpness; pointed sensation', but the conlang sentence uses θɑ̃˩ marked as 'hunger'. This creates an inconsistency: either θɑ̃˩ is a lexical entry meaning 'hunger' (not derived from θɑ˩), or the rule needs to be clarified that the same nasal vowel marking can apply to unrelated stems.",
+              "type": "consistency_error",
+              "correction": "Either: (1) add θɑ˩ as a lexical entry meaning 'be sharp/hungry' and explain the relationship clearly, or (2) clarify in the new_grammar_rules that multiple stems can undergo the same nominalization process independently.",
+              "priority": 1
+            },
+            {
+              "issue": "The stative perfect predicate formation rule states that 'The nominalized adjective (marked by obligatory nasal vowel) provides the predicate content' and 'No copula is required; the nominalized adjective with aspectual marking functions as a verbal predicate.' However, wen˩ is glossed as 'state; condition (stative aspectual marker)' and described as STAT.PERF, suggesting it is a marker rather than a main predicate element. The rule should clarify whether wen˩ is an obligatory stative aspect marker or an optional modifier.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the grammatical rule whether wen˩ is: (a) obligatory on all stative perfect predicates, or (b) optional and pragmatically determined. Current explanation is ambiguous about the structural role of wen˩.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure 'ne˥ θɑ̃˩ wen˩' follows SOV order, but the gloss suggests: 2SG (subject) - hunger.NMLZ (nominalized predicate) - STAT.PERF (aspect marker). This ordering (Nominalized Adjective then Aspect Marker) conflicts with the verb complex prefix ordering template documented in the grammar, where aspect markers typically precede the stem, not follow it.",
+              "type": "grammatical_violation",
+              "correction": "Either reorder to 'ne˥ wen˩ θɑ̃˩' (if wen˩ is an aspect prefix) or clarify that nominalized predicates follow different ordering rules than verbal predicates, with aspect markers appearing post-nominally.",
+              "priority": 1
+            },
+            {
+              "issue": "The lexicon entry for 'wen˩' lists it as a noun meaning 'night; darkness' (entry 78), but in the grammatical rule it is described as 'stative aspectual marker'. This creates a homonymy or polysemy that is not explained: is wen˩ the same morpheme used in two different functions, or two different entries?",
+              "type": "consistency_error",
+              "correction": "Clarify whether wen˩ (night) and wen˩ (STAT.PERF marker) are homophonous distinct morphemes (like fɑ˥ negation vs. fɑ˩ evidential) or if they represent a single polymorphous entry with multiple functions.",
+              "priority": 1
+            },
+            {
+              "issue": "The interrogative formation rule states that 'rising terminal pitch (H%) marks interrogative reading, while falling or level terminal pitch marks declarative reading.' However, the conlang sentence ends with 'H%', which is marked as rising pitch. If this is the interrogative marker, the gloss should indicate 'INTERR' or similar, not leave it unmarked as a question placeholder.",
+              "type": "glossing_error",
+              "correction": "Replace 'H%' in the gloss with a standard grammatical abbreviation (e.g., 'INTERR') and ensure the prosodic notation is clearly distinguished from morphological glossing.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule 'Nominalization via obligatory nasal vowel marking' states that nasalization 'is not a separate morpheme (-̃) but rather a phonological property of nominalized forms.' However, the lexicon entry 2 describes '-ɑ˥/-ɑ˩' as an optional nominalizer suffix. This suggests that nominalization has two layers: obligatory nasal vowel marking plus optional suffixal marking. The rule should clarify the interaction between these two components.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether: (1) nasal vowel marking alone is sufficient for nominalization (and the suffix is purely optional/emphatic), or (2) both elements are required in certain contexts. The rule should reference entry 2 and explain the relationship.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject pronoun 'ne˥' is glossed as '2SG' in the sentence, but according to the lexicon, 'ne' (entry 29) is the 2SG pronoun form. The tone marking 'ne˥' (high tone) is not explained in the lexicon entry for 'ne', which lists it without tone specification in the head entry.",
+              "type": "consistency_error",
+              "correction": "Confirm the tonal specification for the 2SG pronoun 'ne'. If 'ne' is inherently toneless as a pronoun base, explain why it appears with high tone marking in the sentence.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules section introduces three grammatical rules, but the third rule (interrogative formation via terminal pitch rise) does not explicitly address the interaction with the clause-initial particle ordering documented in the grammar (future mo˩, negation/evidentials). An interrogative question might also carry future marking or evidential marking; the rule should clarify whether H% (rising pitch) is compatible with these elements.",
+              "type": "grammatical_violation",
+              "correction": "Extend the interrogative formation rule to address: (1) whether future/negation/evidential particles can co-occur with interrogative pitch rise, (2) if so, what is the ordering ([particles] [subject] [predicate] H%), and (3) whether the pitch rise still functions as the primary interrogative marker.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalization rule describes 'θɑ̃˩' as the nominalized form 'sharpness; pointed sensation', but the lexicon does not include an entry for θɑ˩ (the base verb/predicate adjective) or θɑ̃˩. These entries should be added to the lexicon if they are core vocabulary, or the rule should clarify that these are example forms and not actual lexicon entries.",
+              "type": "lexical_error",
+              "correction": "Either add θɑ˩ and θɑ̃˩ to the lexicon with appropriate definitions and grammatical information, or rewrite the rule using an existing lexicon entry (e.g., 'ɡɑ˩ be.good → ɡɑ̃ goodness') as the example.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 4299,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Gloss notation inconsistency: 'STAT.PERF' in the gloss for 'wen' doesn't appear in the grammar documentation. The grammar describes 'wen˩' as a 'stative perfect aspect marker' but this specific abbreviation convention is not established in the lexicon or grammar sections.",
+              "type": "glossing_error",
+              "correction": "Either expand the abbreviation to match documented conventions (e.g., 'STAT-PERF' or define 'STAT.PERF' explicitly in the grammar section), or use an established abbreviation pattern from the lexicon entries (e.g., '3SG.ANIM-PERF' or similar).",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'ne ɡɑ̃ wen' is translated as '2SG good-NMLZ STAT.PERF INTERR'. However, the grammar rule states that stative perfect predicates require the structure [Subject Pronoun] [Nominalized Adjective] [Stative Aspect Marker]. The word 'ne' (2SG pronoun) appears correct as the subject, 'ɡɑ̃' is the nominalized adjective, and 'wen' is the stative aspect marker. The interrogative marking is noted as 'INTERR' (rising terminal pitch), but the gloss should explicitly indicate that 'INTERR' represents prosodic marking (H%), not a separate morpheme.",
+              "type": "glossing_error",
+              "correction": "Consider adding a prosodic notation in the gloss or clarifying in a note that 'INTERR' represents rising intonation (H%) rather than a bound morpheme. Example: 'ne ɡɑ̃ wen' → '2SG good-NMLZ STAT.PERF(H%)' or add prosodic brackets [ɡɑ̃ wen]H%.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalized form 'ɡɑ̃' appears in the sentence but is not explicitly marked with a tone in the phonetic representation. The lexicon entry for 'ɡɑ˩' (be good) indicates low tone, so the nominalized form should theoretically carry tone marking inherited from the base verb. The gloss shows 'good-NMLZ' but doesn't indicate tonal specification of the nominalized form.",
+              "type": "phonological_violation",
+              "correction": "The nominalized form should be explicitly represented with tone: 'ɡɑ̃˩' (maintaining the low tone of the base verb 'ɡɑ˩'). Verify that tone marking is preserved in nominalized forms according to the phonological rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule for nominalization states that the nasal vowel is 'obligatory' and that an optional nominalizer suffix may appear. However, the gloss for the sentence shows only 'good-NMLZ' without indicating whether the optional suffix '-ɑ˥/-ɑ˩' is present or absent. This creates ambiguity in the gloss representation.",
+              "type": "glossing_error",
+              "correction": "Clarify in the gloss whether the nominalized form includes the optional suffix or not. If only the nasal vowel is present (no suffix), the gloss could be 'good-NMLZ.NAV' (nasal vowel only) or simply maintain 'good-NMLZ'. If a suffix is present, specify which one: 'good-NMLZ-HAB' or 'good-NMLZ-DEF'.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammar rule on stative perfect predicate formation states that 'No copula is required; the nominalized adjective with aspectual marking functions as a verbal predicate.' This is correct for the sentence structure, but the gloss could be more explicit about the absence of a copula. Currently, it doesn't indicate this absence.",
+              "type": "glossing_error",
+              "correction": "Consider adding a note or adjusting the gloss format to explicitly indicate the absence of a copula (e.g., '2SG good-NMLZ.∅COP STAT.PERF' or similar) if this would improve clarity, though the current gloss is acceptable.",
+              "priority": 3
+            },
+            {
+              "issue": "The interrogative marking is represented as 'INTERR' in the gloss, but the grammar rule clearly states this represents a prosodic feature (rising terminal pitch H%), not a morphological marker. While the gloss notation is acceptable as a shorthand, the new grammar rule should clarify that 'INTERR' in glosses refers to prosodic marking, not a separate morpheme or particle.",
+              "type": "consistency_error",
+              "correction": "Ensure consistency in notational conventions: either use prosodic notation (H%) in the gloss or explicitly define 'INTERR' as representing prosodic marking (H%) rather than morphological marking. Add a note to the grammar section clarifying this convention.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule on 'Homophony in aspect and locative marking' correctly identifies that 'wen˩' as an aspect marker is grammaticalized from a locative origin and is distinct from the noun 'wen˩' (night). However, the lexicon entry for 'wen˩' (entry 65) lists it only as a noun (night; darkness), without explicitly noting that the same form functions as an aspect marker in predicates. This could cause learner confusion.",
+              "type": "consistency_error",
+              "correction": "Add a note to the lexicon entry for 'wen˩' (entry 65) or create a separate entry for the aspect marker 'wen˩' (STAT.PERF) explicitly noting: 'Homophonous with noun wen˩ (night); distinguished by syntactic distribution (predicate position for aspect marker vs. argument position for noun).'",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'ne ɡɑ̃ wen' follows SOV order as described in the grammar (subject 'ne', nominalized predicate 'ɡɑ̃', aspect marker 'wen'). However, the grammar states the stative perfect predicate formation rule as '[Subject Pronoun] [Nominalized Adjective] [Stative Aspect Marker]', which the sentence follows correctly. No issue here, but the ordering is slightly unusual compared to standard verbal predicates where aspect prefixes appear on the verb stem.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the structure is correct per the grammar rule. However, adding a cross-reference in the sentence analysis to the specific grammar rule would improve pedagogical clarity.",
+              "priority": 3
+            },
+            {
+              "issue": "The nominalized form 'ɡɑ̃' should undergo the full case marking system described in the grammar if it functions as a nominal in predicate position. The grammar rule states 'Nominalized adjectives functioning as state nouns must combine with an aspectual marker to create a complete verbal predicate.' However, it's unclear whether the nominalized form itself can receive case marking or whether the aspectual marker wen˩ is what creates the predicate without case marking applied to the nominalized form.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the grammar rule whether: (1) the nominalized form can receive case marking when functioning as a predicate (e.g., 'ne tæ-ɡɑ̃ wen' for a locative reading), or (2) nominalized predicates are restricted to unmarked (nominative) form. If nominalized predicates cannot receive case marking, state this explicitly to avoid learner confusion.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule justification states 'This clarifies the interaction between the two nominalization mechanisms and uses an attested lexicon entry (ɡɑ˩ 'be good') as the example rather than unattested forms.' However, the form 'ɡɑ̃' (nominalized goodness) is itself not an independent lexicon entry but rather a derived form. The justification should clarify that 'ɡɑ˩' is attested in the lexicon and that 'ɡɑ̃' is derived via productive nominalization rules.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to: 'Uses an attested lexicon entry (ɡɑ˩ 'be good') as the base for nominalization; the nominalized form 'ɡɑ̃' is derived via obligatory nasal vowel marking as described in the grammar rule.'",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 6513,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Gloss notation inconsistency: 'H%' is used to represent interrogative pitch boundary, but the gloss line shows 'STAT.PERF H%' treating H% as a separate glossed element rather than a prosodic notation",
+              "type": "glossing_error",
+              "correction": "Either (1) separate the prosodic marking from the morphosyntactic gloss with a clear notation like '/ H%' to indicate prosodic overlay, or (2) incorporate H% notation outside the standard gloss line to maintain clear distinction between morphosyntactic glossing and prosodic notation. The current format could mislead learners about the morphological structure.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss '2SG good-NMLZ STAT.PERF' positions the subject pronoun 'ne' as first element but the grammatical rule clearly states subject-initial word order (SOV). The gloss should clarify that 'ne' is the subject pronoun 'you' (2SG), not a marker or particle",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'you good-NMLZ STAT.PERF' or use '2SG.NOM good-NMLZ STAT.PERF' to clarify that 'ne' is the subject pronoun functioning in nominative case. The notation '2SG' could be misread as a prefix rather than the pronominal subject itself.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalized form 'ɡɑ̃˩' is listed as a 'new word' in the translation output, but according to the grammar rules, nominalized forms derived through obligatory nasal vowel marking are productive grammatical derivations, not lexicon entries. This nominalization should be shown as a grammatically derived form from the base 'ɡɑ˩' (lexicon entry), not as a new lexicon entry",
+              "type": "consistency_error",
+              "correction": "Remove 'ɡɑ̃˩' from the new_words list. Instead, show the derivational process explicitly: base form ɡɑ˩ 'be good' → nominalized form ɡɑ̃˩ 'goodness; wellness' through obligatory nasal vowel marking (not a separate lexicon entry). The comment correctly notes this, but the structural placement of 'ɡɑ̃˩' as a new_word contradicts the grammar.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule description for nominalization states 'maintains low tone ˩ of base form' which is correct, but the phonological notation could be clearer. The base ɡɑ˩ has low tone on the final syllable; the nominalized form ɡɑ̃˩ preserves this low tone specification despite the vowel nasalization",
+              "type": "glossing_error",
+              "correction": "Clarify in the rule that tone preservation operates at the syllable level: 'The low tone ˩ of the base form's final syllable is preserved in the nominalized form, appearing on the nasalized vowel ɡɑ̃˩'",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'ne ɡɑ̃˩ wen˩' follows SOV word order with subject-initial positioning, but the grammatical context is ambiguous. The rule states that nominalized adjectives must combine with an aspectual marker to create a complete verbal predicate. However, without explicit subject agreement marking on the predicate (which should appear on 'wen˩' as the aspectual marker), the predicate structure could be misread as incomplete",
+              "type": "grammatical_violation",
+              "correction": "The structure is grammatically correct (subject 'ne' + nominalized predicate 'ɡɑ̃˩' + aspectual marker 'wen˩'), but a note should clarify that subject agreement is typically omitted in neutral discourse when a pronominal subject is present. If emphasis or focus is intended, the form would become 'ne ɡɑ̃˩ ne-wen˩' (with explicit subject agreement on the aspectual marker). The given sentence is correct for neutral discourse but could confuse learners about optional subject agreement patterns.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule states 'The subject pronoun establishes subject identification' but doesn't explicitly address whether 'ne' carries accusative case marking in this context. According to the grammar, pronouns undergo full case inflection. The nominative form 'ne' is unmarked (correct here), but the rule should clarify that the unmarked form signals nominative case",
+              "type": "grammatical_violation",
+              "correction": "Add explicit note: 'The subject pronoun 'ne' appears in unmarked nominative form (not in accusative ɑ-ne, genitive vɑ-ne, etc.), establishing nominative subject position and subject identification'",
+              "priority": 2
+            },
+            {
+              "issue": "Phonotactic check: 'wen˩' as the stative perfect aspectual marker ends in /n/, which is a permitted word-final nasal consonant. This is correct. However, the homophony rule notes that the aspectual 'wen˩' is distinct from the nominal 'wen˩' (night) through syntactic distribution (predicate position vs. argument position). In this sentence, 'wen˩' appears in predicate position following the nominalized adjective, correctly marking the aspectual use. This is accurate.",
+              "type": "consistency_error",
+              "correction": "The analysis is correct; no correction needed. This example appropriately demonstrates the aspectual 'wen˩' in predicate position, distinguishing it from the nominal use through syntactic position.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 7306,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Gloss notation inconsistency: 'STAT.PERF' is used but the grammar rules refer to 'stative perfective aspect' or 'stative perfect aspect'. The abbreviated form in the gloss should match terminology used consistently in the grammar documentation.",
+              "type": "glossing_error",
+              "correction": "Either standardize the abbreviation across all documentation (use 'STAT.PERF' consistently, or spell out 'stative perfect') or ensure that 'STAT.PERF' is defined in a glossing abbreviations key provided to learners.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss separates prosodic marking (H%) from morphosyntactic glossing using a forward slash, which is correctly explained in the fourth new_grammar_rule. However, the lexicon entries do not indicate whether 'wen˩' (the stative perfect marker) carries any prosodic marking or is prosodically neutral. This could create ambiguity about whether the H% marking applies to the aspect marker or to the predicate as a whole.",
+              "type": "consistency_error",
+              "correction": "Clarify in the lexicon entry for 'wen˩' (entry 61 in provided lexicon, though not explicitly listed) whether the stative perfect marker itself carries prosodic prominence or whether the H% interrogative marking applies to the clause boundary after the aspect marker.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'ne ɡɑ̃˩ wen˩' glossed as '2SG.NOM good-NMLZ STAT.PERF' appears to lack a subject agreement marker on the aspect marker or predicate, which contradicts the grammar rule stating that nominalized adjectives must combine with an aspectual marker to create a complete verbal predicate. The stative perfect marker 'wen˩' should potentially carry subject agreement marking (at minimum obligatory when the subject is nominal).",
+              "type": "grammatical_violation",
+              "correction": "Verify whether the stative perfect predicate construction requires subject agreement marking on the aspect marker or the nominalized adjective. If subject agreement is obligatory, the sentence should be 'ne ɡɑ̃˩ ne-wen˩' or similar (with a subject agreement prefix). If not required in this construction, the grammar rules should explicitly state that subject agreement is suppressed in stative perfect predicates.",
+              "priority": 1
+            },
+            {
+              "issue": "The nominalization rule states that 'tonal specification is preserved from the base verb during nominalization; the nominalized form inherits the tone of its base at the syllable level (e.g., ɡɑ˩ [low tone ˩ on final syllable] → ɡɑ̃˩ [low tone ˩ preserved on nasalized vowel]).' This is correctly applied in the sentence (ɡɑ˩ becomes ɡɑ̃˩), confirming proper tonal preservation.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the tonal preservation is correctly applied.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss includes '/ H%' to mark interrogative pitch, which is explained as a prosodic boundary marking. However, the phonology section does not explicitly document whether H% (high boundary tone) is distinct from the lexical high tone marking (˥). The notation could be misinterpreted as a tonal marker identical to lexical tone.",
+              "type": "glossing_error",
+              "correction": "In glossing abbreviations or documentation provided to learners, explicitly distinguish between lexical tone marking (˥, ˩) appearing on individual words and prosodic boundary tone marking (H%, L%, etc.) appearing at intonational phrase boundaries. Consider using different notation systems (e.g., tone numbers for lexical tones, special symbols for boundary tones).",
+              "priority": 2
+            },
+            {
+              "issue": "The first new_words entry defines 'ɡɑ˩' as 'be good; be well (predicate adjective)' but the sentence uses the nominalized form 'ɡɑ̃˩' meaning 'goodness; wellness'. The lexicon entry for the base form should reference the nominalization process, and ideally a separate entry should clarify that 'ɡɑ̃˩' is the grammatically derived nominalized form (not a separate lexical item).",
+              "type": "lexical_error",
+              "correction": "In the lexicon entry for 'ɡɑ˩', add a cross-reference noting that this verb can be nominalized to 'ɡɑ̃˩' via obligatory nasal vowel marking (see entry 2 nominalizer suffix documentation and grammar rules on nominalization). Optionally add 'ɡɑ̃˩' as a derived entry if the lexicon tracks all commonly-used derived forms.",
+              "priority": 2
+            },
+            {
+              "issue": "The second new_grammar_rule on stative perfect predicate formation states 'The subject pronoun appears in unmarked nominative form (without accusative ɑ-, genitive vɑ-, or other case marking).' The sentence correctly uses 'ne' (2SG pronoun in nominative), but does not explicitly show how this nominative marking is realized phonologically or morphologically (i.e., the absence of case prefixes is the marking). This could be clearer.",
+              "type": "glossing_error",
+              "correction": "In the gloss, consider adding clarification that '2SG.NOM' indicates nominative case explicitly (or note that nominative is unmarked/zero-marked). Alternatively, ensure learners understand from the grammar that the pronoun 'ne' appears without affixes in the nominative, and affixes (ɑ-, vɑ-, tæ-, etc.) mark non-nominative cases.",
+              "priority": 3
+            },
+            {
+              "issue": "The interrogative formation rule (fourth new_grammar_rule) explains that yes-no questions use 'subject-initial word order (identical to declaratives) combined with interrogative intonational contours marked by rising terminal pitch boundary (H%)'. The example sentence 'ne ɡɑ̃˩ wen˩' with the H% marking correctly implements this rule. However, no example declarative version of the same sentence is provided to demonstrate the difference (absence of H% would signal declarative mood).",
+              "type": "consistency_error",
+              "correction": "Optionally provide a parallel declarative version: 'ne ɡɑ̃˩ wen˩' (you are well [declarative, neutral or falling pitch]) versus 'ne ɡɑ̃˩ wen˩ / H%' (Are you well? [interrogative, rising pitch]). This would reinforce that the only difference is prosodic.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 7531,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss includes 'H%' prosodic boundary tone notation in the morphosyntactic gloss, separated by a forward slash. While the grammar rules (entry for interrogative formation) justify this notation as a way to distinguish prosodic marking from morphological structure, the gloss presentation mixes two distinct levels of representation (morphosyntactic and prosodic) without entirely clear visual separation or explanation in the gloss line itself.",
+              "type": "glossing_error",
+              "correction": "The forward slash separation is grammatically justified per the grammar rules, but the gloss could benefit from more explicit documentation that H% is a prosodic boundary tone (not a morpheme). The current presentation is correct per the stated grammar rules but represents a complex multi-level annotation that readers must interpret carefully.",
+              "priority": 3
+            },
+            {
+              "issue": "The nominalized form 'ɡɑ̃' uses obligatory nasal vowel marking with tone preservation (ɡɑ˩ → ɡɑ̃˩). However, the sentence gloss shows 'ɡɑ̃˩' but the phonological form in the sentence shows 'ɡɑ̃' without explicit tone marking in the transcription. This is a minor inconsistency in how tone is represented in the sentence example versus how it is documented in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Ensure consistent tone marking throughout: either mark tone on all syllables consistently (ɡɑ̃˩ in both sentence and gloss) or establish a convention for when tone marking is optional in examples. The grammar rules state tone is obligatory on final syllables, so tone should appear on the nominalized form.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line uses 'STAT.PERF' to indicate 'stative perfect aspect marker' but does not explicitly clarify in the gloss itself that the subject pronoun 'ne' (2SG) triggers nominative case marking (zero-marked) on the pronoun. The gloss '2SG.NOM' correctly indicates nominative case, but the interaction between pronominal subject agreement and the stative perfect construction could be more transparently represented.",
+              "type": "glossing_error",
+              "correction": "The gloss is accurate as written ('2SG.NOM' correctly indicates nominative case on the pronoun). This is a minor clarity issue rather than an error. The gloss adequately represents the grammatical structure.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule stating that subject agreement marking is 'not employed' in stative perfect predicate constructions appears to contradict the general principle that subject agreement is 'obligatory on all finite verbs when the subject is expressed nominally.' The pronoun 'ne' (2SG) is a pronominal subject, and according to the grammar, subject agreement is optional in neutral discourse when a pronominal subject is present. The rule correctly specifies this, but the phrasing 'subject agreement marking is not employed' could be misinterpreted as a broader prohibition.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the rule to state: 'Subject agreement marking is typically omitted in stative perfect predicate constructions with pronominal subjects in neutral discourse contexts, following the general pattern for pronominal subjects.' The current rule statement is correct but could be more precisely worded to align with the broader subject agreement principles documented in the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalization rule entry states that nominalizations 'must combine with an aspectual marker to create a complete verbal predicate,' specifically requiring the stative aspect marker 'wen˩'. However, the grammar entry for 'wen˩' lists it as both a noun ('night') and an aspect marker, with perfect homonymy. The rule correctly specifies that the nominalized form 'ɡɑ̃˩' combines with 'wen˩' (the aspect marker, not the noun), but the homophony creates potential ambiguity in parsing. The rule correctly disambiguates through 'predicate position' vs. 'argument position'.",
+              "type": "consistency_error",
+              "correction": "The grammar rules correctly address this through the homophony rule (entry for 'wen˩'). The rule correctly specifies predicate position for the aspect marker versus argument position for the noun. No correction needed; the system is adequately specified.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 9164,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'H%' notation in 'ne ɡɑ̃˩ wen˩ / H%' mixes prosodic boundary tone notation with morphosyntactic glossing in the same field without clear separation or explanation in the gloss line itself, potentially confusing learners about whether H% is part of the phonological structure vs. a separate annotation layer.",
+              "type": "glossing_error",
+              "correction": "The forward slash already separates prosodic marking from morphosyntactic structure, which is correct per the grammar rules, but the gloss could benefit from explicit notation like 'H% (rising boundary tone)' to make the prosodic function clearer, though the current approach is grammatically defensible.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description states that 'wen˩ (STAT.PERF)' is 'prosodically neutral' and 'carries no additional prosodic marking', yet the sentence ends with 'H%' (rising prosodic boundary tone) which appears to apply to the entire intonational phrase including wen˩. The description could be clearer about whether H% is associated with the final element (wen˩) or specifically marks the clause-final boundary position after all morphosyntactic elements.",
+              "type": "consistency_error",
+              "correction": "Clarify in the rule that wen˩ itself is prosodically neutral (carries no special intonation markings on the word itself) but appears within an intonational phrase marked by H% at the boundary. The H% marks the intonational phrase boundary position, not individual words. This distinction is stated in the rule but could be emphasized more clearly.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalization rule (grammar entry 92) describes obligatory nasal vowel marking on ɡɑ˩ to produce ɡɑ̃˩, with 'tone preservation from the base verb.' The example shows ɡɑ˩ [low tone ˩ on final syllable] → ɡɑ̃˩ [low tone ˩ preserved on nasalized vowel], which is correct. However, the rule could be clearer about the mechanism: nasalization is a vowel feature that does not itself carry tone; tone is preserved on the vowel nucleus that undergoes nasalization. The current description is accurate but could benefit from clarifying that tone is a suprasegmental feature independent from nasalization.",
+              "type": "glossing_error",
+              "correction": "No correction needed to the translation itself, but the rule explanation could note that tone is a suprasegmental feature independent from the segmental feature of nasalization, allowing them to be applied to the same vowel without conflict.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation glosses 'wen˩' as 'STAT.PERF' (stative perfect aspect marker), but the lexicon entry 62 (wen˩) lists 'wen˩' as a noun meaning 'night; darkness' (animate; common noun). The gloss correctly identifies the aspectual function in this context, but learners must rely on context and syntactic position to disambiguate between the noun 'night' and the aspect marker 'wen˩' (perfect homonymy documented in grammar entry on homophony). The translation handles this correctly through glossing, which is appropriate given the homonymy.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the translation correctly employs contextual disambiguation (syntactic position in predicate position after nominalized adjective indicates aspectual function). The homonymy is correctly documented in both the new_grammar_rules section and lexicon entry 62. This is handled appropriately.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'ne ɡɑ̃˩ wen˩' uses 'ne' as the subject pronoun, glossed as '2SG.NOM' (second person singular nominative). However, examination of the pronoun system (grammar section and lexicon entries 29, 37-39) shows that the second person singular form is 'ne˥' (high tone) for the basic pronoun, not 'ne˩' (low tone). The translation uses 'ne˩' without tone marking in the conlang_sentence, which appears to be a transcription error or toneless representation where tone should be specified.",
+              "type": "phonological_violation",
+              "correction": "The pronoun should be 'ne˥' (second person singular with obligatory high tone) based on the pronoun inventory documented in the grammar. If the gloss '2SG.NOM' is intended, the tone marking should be 'ne˥' not 'ne˩'. Verify whether 'ne˩' has an independent function (not documented in the lexicon or grammar) or whether this represents a transcription error. Most likely correction: change 'ne˩' to 'ne˥' to match the documented second person singular pronoun.",
+              "priority": 1
+            },
+            {
+              "issue": "The nominalized adjective 'ɡɑ̃˩' in predicate position is glossed as 'good-NMLZ' (nominalization marker). The gloss correctly indicates nominalization, but the new_grammar_rules clarifies that nominalization is marked by obligatory nasal vowel (ɑ̃) with tone preservation (˩), not by a separate morpheme. The gloss 'good-NMLZ' could be misread as implying a separate 'NMLZ' morpheme rather than a phonological process (nasalization) on the stem. The gloss is accurate but potentially misleading.",
+              "type": "glossing_error",
+              "correction": "Consider clarifying the gloss as 'good.NMLZ' or using a notation that makes clear the nasalization is a phonological feature of the stem itself, not an additional morpheme. Alternatively, retain 'good-NMLZ' but add a note in the lexicon or grammar that NMLZ refers to obligatory nasal vowel marking on the stem, not a separate affix. The current gloss is grammatically defensible but could better reflect the morphophonological nature of nominalization.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule on stative perfect predicate formation states: 'The subject pronoun establishes subject identification and appears in unmarked nominative form (zero-marked; without accusative ɑ-, genitive vɑ-, or other case marking).' The example 'ne ɡɑ̃˩ wen˩' shows 'ne' in nominative form, which is correct. However, the rule also states that 'subject agreement marking is typically omitted in stative perfect predicate constructions with pronominal subjects in neutral discourse contexts' and attributes this to 'the general pattern for pronominal subjects.' The example shows only the base pronoun 'ne' without any visible subject agreement marker on the predicate. This is consistent with the stated rule (agreement omitted in neutral context), but the sentence contains no verb with potential agreement marking to verify this claim. The rule application is correct but cannot be fully verified from this single example.",
+              "type": "consistency_error",
+              "correction": "The rule application is correct for this sentence. No correction needed to the translation, but a more complex example with an overt verb showing optional agreement marking would better demonstrate the rule. The current example correctly omits agreement marking in neutral context, which aligns with the stated rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The interrogative formation rule states that rising terminal pitch boundary 'H%' marks yes-no questions and 'applies to the intonational phrase boundary, not to individual lexical tone-bearing units.' The example correctly separates the morphosyntactic gloss from the prosodic marking with '/' notation. However, the rule notes that 'The lexical tones (˥, ˩, etc.) on individual words remain phonologically distinct from prosodic boundary tones (H%, L%, etc.), representing separate phonological levels.' This distinction is correctly stated and demonstrated, but the interaction between lexical tone ˩ on 'wen˩' and the clause-final boundary tone 'H%' could potentially be ambiguous in some phonological systems. The grammar clarifies this correctly (they are separate levels), and the transcription is accurate.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The rule and example correctly demonstrate the separation of lexical tones from prosodic boundary tones. The notation '/' clearly marks this distinction in the transcription.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 9258,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Minor redundancy in gloss notation: The gloss includes both morphological breakdown (2SG.NOM good-NMLZ STAT.PERF) and prosodic marking (/ H%), which is correct and explicitly justified in grammar rules, but the slash separator could be clearer in distinguishing morphosyntactic from suprasegmental features",
+              "type": "glossing_error",
+              "correction": "The glossing is actually correct per the grammar specifications (which explicitly state to separate prosodic notation with '/'), so this is not an error but rather a notational convention that may need clarification for learners",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'good-NMLZ' for ɡɑ̃˩ is somewhat imprecise. According to grammar entry 2, the nominalization is marked by obligatory nasal vowel (ɡɑ→ɡɑ̃), not by an overt nominalizer morpheme. The gloss should clarify that NMLZ is marked prosodically/segmentally rather than through an affixed morpheme",
+              "type": "glossing_error",
+              "correction": "Better gloss would be 'good-NMLZ[nasal-marking]' or simply 'goodness' to reflect that nominalization is marked through nasal vowel feature, not an overt suffix. The current gloss may mislead learners into thinking there is a separate nominalizer morpheme",
+              "priority": 2
+            },
+            {
+              "issue": "Potential ambiguity in the stative perfect rule (grammar entry 2, new_grammar_rules[1]): The rule states that nominalized adjectives 'must combine with an aspectual marker to create a complete verbal predicate,' but the rule also notes 'Nominalized predicates appear in unmarked (nominative) form without case marking when functioning as verbal predicates.' This creates potential confusion about whether the nominalized form itself carries any grammatical marking beyond nasalization",
+              "type": "consistency_error",
+              "correction": "Clarify whether nominalized adjectives functioning as verbal predicates receive any special verbal marking (such as subject agreement markers). The current rule suggests subject agreement is omitted in neutral discourse with pronominal subjects, but the interaction between nominalization morphology and agreement marking should be more explicit",
+              "priority": 2
+            },
+            {
+              "issue": "The rule stating 'subject agreement marking is typically omitted in stative perfect predicate constructions with pronominal subjects in neutral discourse contexts' needs clarification regarding which agreement markers would be omitted. The subject pronoun 'ne˥' appears explicitly as a separate word, so the omission must refer to verbal subject agreement prefixes (which would not appear on the nominalized adjective anyway)",
+              "type": "consistency_error",
+              "correction": "Clarify that subject agreement marking typically refers to any verbal subject agreement prefixes that would otherwise appear on the predicate. For stative perfects with nominalizations, the verb position is occupied by the nominalized form + aspect marker, which may not receive agreement marking in neutral discourse",
+              "priority": 2
+            },
+            {
+              "issue": "The interrogative formation rule correctly identifies rising terminal pitch (H%) as the distinguishing feature, but the interaction between this prosodic marking and the subject pronoun's obligatory high tone (ne˥) needs clarification. It is unclear whether the high tone on the pronoun itself participates in or conflicts with the interrogative H% boundary tone",
+              "type": "consistency_error",
+              "correction": "Explicitly state whether obligatory lexical tones on pronouns (like ne˥) are independent of the interrogative boundary tone H%, and confirm that the boundary tone applies to the entire intonational phrase after all morphosyntactic elements are complete, not to individual lexical elements",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalization rule (grammar entry 2, new_grammar_rules[0]) states that optional suffixal nominalization (e.g., -ɑ˥/-ɑ˩) 'may further emphasize nominality but is not required when nasal vowel marking is present.' This is correct per lexicon entry 2, but the rule does not clearly explain that these suffixes add aspectual nuance (definite vs. habitual/iterative) rather than emphasizing nominality per se",
+              "type": "glossing_error",
+              "correction": "Revise the rule to state that optional nominalizer suffixes add aspectual specification (definite/punctual vs. habitual/iterative/durative) to the nominalization, not merely emphasis of nominality. This aligns better with lexicon entry 2's documentation",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 10603,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss notation separates prosodic boundary marking (H%) from morphosyntactic elements with a forward slash (/), but the conlang sentence structure could be more explicit about where this boundary applies relative to the aspect marker wen˩.",
+              "type": "glossing_error",
+              "correction": "The forward slash notation is correct per rule entry 60, but the glossing could clarify that H% applies to the intonational phrase boundary following wen˩, not to individual lexical elements. Current glossing is acceptable but could benefit from explicit note that H% is phrase-level, not word-level.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description states 'prosodically neutral at word level' for wen˩ (aspect marker), which is accurate. However, the new grammar rule #2 could be clearer about whether wen˩ participates in any suprasegmental marking beyond clause-level intonation.",
+              "type": "consistency_error",
+              "correction": "The description is internally consistent: wen˩ is marked as prosodically neutral at the word level (carrying no independent lexical prosodic marking) while participating in clause-level intonational boundaries. This is stated clearly and correctly. No correction needed, but interpretation is subtle.",
+              "priority": 3
+            },
+            {
+              "issue": "The nominalization rule (#1) states that obligatory nasal vowel marking occurs with 'tone preserved at syllable level as independent suprasegmental feature.' However, the phonology section states tones are 'lexically contrastive on the final syllable of each word,' potentially creating ambiguity about whether tone preservation applies to non-final syllables in nominalization.",
+              "type": "consistency_error",
+              "correction": "Clarify that in the nominalization example (ɡɑ˩ → ɡɑ̃˩), the tone ˩ is preserved on the final syllable of the word, consistent with phonological rules requiring obligatory tone on the final syllable. The rule description is correct but could note this explicitly: 'base form ɡɑ˩ [low tone on oral vowel, final syllable] → ɡɑ̃˩ [nominalized: low tone preserved on nasalized vowel, final syllable].'",
+              "priority": 2
+            },
+            {
+              "issue": "The example sentence ne˥ ɡɑ̃˩ wen˩ should mark wen˩ as an aspect marker distinct from the nominal wen˩ 'night,' but the lexicon entries (entry for wen˩ as noun, entry in grammar rule #5 for homophony) don't explicitly address whether the predicative use eliminates certain nominal properties (like case marking availability).",
+              "type": "consistency_error",
+              "correction": "The grammar rule #5 addresses this via syntactic distribution: the aspect marker wen˩ appears in predicate position (post-nominally) while the nominal wen˩ appears in argument position. This is sufficiently clear. The distinction is valid and well-explained.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'STAT.PERF' abbreviates 'stative perfect,' but the grammar rule describes wen˩ as marking 'stative perfect aspect,' which could be ambiguous. Some languages distinguish 'stative aspect' (marking states) from 'perfect aspect' (marking completed actions), but this language appears to combine both meanings into a single aspectual marker.",
+              "type": "glossing_error",
+              "correction": "The gloss 'STAT.PERF' correctly represents the morphosyntactic function: wen˩ marks a combined stative-perfective aspect. The description 'indicating perfective stative aspect' in grammar rule #2 clarifies this combination. The gloss is appropriate; no change needed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 9326,
+        "amended": false
+      }
+    ]
+  }
+}

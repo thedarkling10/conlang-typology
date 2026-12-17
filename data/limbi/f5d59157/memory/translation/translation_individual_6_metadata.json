@@ -1,0 +1,714 @@
+{
+  "input_sentence": "Give me the red bird!",
+  "lexicon_available": true,
+  "sentence_index": 6,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The dative prefix kɑ- introduces /k/ as a bound morpheme initial, but the justification relies on /k/ appearing in existing word-initial lexical items (kɑp, kæp, kep). While the morphological status distinction (bound vs. free) is noted as sufficient disambiguation, this represents a significant extension of the phonological system to bound morphology that hasn't previously employed /k/ as an initial element. The vowel harmony with accusative ɑ- is well-motivated, but the introduction of /k/ in bound position should be explicitly flagged as a productive extension rather than simply an extension of existing phonotactic patterns.",
+          "type": "phonological_violation",
+          "correction": "Explicitly state in the justification that the dative prefix kɑ- represents the first bound morphological element employing /k/ as an initial, extending the phonotactic system's productive elements. This is acceptable given the morphological status distinction, but should be clearly marked as a system extension rather than a reuse of existing phonotactics.",
+          "priority": 2
+        },
+        {
+          "issue": "The specificity marker i- and animate gender marker i- are described as homophonous distinct morphemes, but the grammar section states that 'gender agreement markers (such as inanimate o-) do not appear' when specificity marking is present. The entry for i-ʃen˥ notes that 'gender marking does not co-occur with the specificity prefix i-; specificity marking supersedes gender agreement in nominal structure.' This is consistent with the new grammar rule, but could be clearer: when i- appears on an inanimate noun like ʃen˥, the underlying inanimate gender is suppressed. The gloss should perhaps indicate this more explicitly.",
+          "type": "glossing_error",
+          "correction": "The gloss [SPEC-colored.entity.INAN] correctly indicates both the specificity marking and the suppressed inanimate gender. This is actually accurate and transparent. No correction needed; this is well-glossed.",
+          "priority": 3
+        },
+        {
+          "issue": "The sentence 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' is marked as imperative with obligatory high tone on the verb (vop˥), but the documentation states that 'When the verb's lexical tone is high (as with vop˥), the imperative high tone reinforces and overlaps with the existing lexical tone, maintaining surface high tone marking.' The example correctly shows this overlap. However, the documentation should clarify whether the high tone marking on vop˥ in the imperative is phonologically indistinguishable from non-imperative high-tone verbs, or if there is a prosodic distinction beyond segmental tone. The current presentation suggests they are indistinguishable when the base lexical tone is high.",
+          "type": "consistency_error",
+          "correction": "Clarify that when a high-tone imperative verb has the same lexical tone as its base form (vop˥ in both imperative and other contexts), the surface form is phonologically identical, and imperative mood is marked through word order (absence of subject NP) and clause-level pragmatics rather than through prosodic distinction. This is implied but should be explicitly stated to prevent confusion about imperative marking strategy.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule stating 'Word order maintains [DAT recipient] [DO] [V] in both declarative and imperative contexts' is stated without an example in a declarative ditransitive construction. The example provided is only imperative. While the rule may be correct, the lack of a declarative example means the word order claim cannot be fully verified against the grammar documentation.",
+          "type": "consistency_error",
+          "correction": "Provide a declarative example with a ditransitive verb taking a dative-marked recipient, subject, and direct object (e.g., 'ɑ̃˥ kɑ-i-o˥ i-ʃen˥ vop˥' = 'I give a certain colored thing to him [declarative]'). This would confirm the [Subject] [DAT recipient] [DO] [V] pattern stated in the declarative rule.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss for kɑ-ɑ̃˥ states '[DAT-1SG: to me (newly productive dative case)]'. The phrase 'newly productive' is somewhat informal for a grammatical description. More precisely, the dative case is being introduced as a productive case (new to this documentation), but 'newly productive' could be misinterpreted as suggesting recent historical emergence. The description should clarify that this is a productive case newly documented or added to the system, not a diachronically emergent case.",
+          "type": "glossing_error",
+          "correction": "Revise the gloss to '[DAT-1SG: to me (productive dative case)]' or '[DAT-1SG: to me (dative case marking)]' to avoid the diachronic implication. The 'newly' qualifier appears to refer to the fact that this is newly introduced to the documented case system, not that it is historically recent.",
+          "priority": 3
+        },
+        {
+          "issue": "The entry for ʃen˥ states it is an 'Inanimate gender' noun, but in the sentence i-ʃen˥, the inanimate gender marking is suppressed by specificity. However, the lexicon entry for ʃen˥ does not explicitly list it as inanimate in the standard lexicon format (compare to entries like kɑs˥ which explicitly state 'inanimate'). The new word entry for ʃen˥ in the translation should include explicit gender marking for consistency with lexicon entries.",
+          "type": "lexical_error",
+          "correction": "Ensure the ʃen˥ entry in the lexicon explicitly states 'inanimate gender' in the gender field to match the description in the new words section and maintain consistency with other noun entries.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule for imperative tone marking states 'Obligatory imperative high tone marking applies only to the verb's final syllable, not to preceding case-marked oblique arguments or direct objects.' The example 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' shows vop˥ with high tone, but kɑ-ɑ̃˥ and i-ʃen˥ retain their own tone marking (high and high respectively). This is correctly described, but the rule should clarify that tone marking on oblique arguments and objects is determined by their lexical and morphological tones, not by imperative mood. This is implied but could be more explicit.",
+          "type": "consistency_error",
+          "correction": "Add a clarification that tone marking on oblique arguments (kɑ-ɑ̃˥ preserves the stem's high tone ˥) and direct objects (i-ʃen˥ preserves its high tone) is independent of imperative marking; imperative high tone marking applies only to the verb stem, not to preceding arguments.",
+          "priority": 3
+        },
+        {
+          "issue": "The specificity marker i- entry states that gender agreement markers do not appear when specificity marking is present. The example i-pis (a certain person) shows an inanimate noun receiving the specificity marker. However, the example in the new grammar rule states i-pis i-pɹæ (a certain big person). Here, the adjective i-pɹæ carries the animate gender marker i-. The grammar entry notes 'When adjectives modify this noun, they carry full gender agreement marking (including the animate gender marker i-)'—but wait, pis is animate, not inanimate. Let me re-read: the entry for pis states 'animate' in the lexicon, and pæŋ (color/shade) is also animate. So i-pis is an animate noun with specificity marker, and i-pɹæ is the animate gender agreement on the adjective. This is correct and consistent, but could cause confusion because the new words entry describes ʃen˥ as inanimate, yet i-ʃen˥ appears in the example. This highlights that specificity markers apply to all genders (animate, inanimate, abstract), not just one.",
+          "type": "consistency_error",
+          "correction": "Clarify in the specificity marker entry that specificity marking i- applies to nouns of all genders (animate, inanimate, abstract), and that when specificity marking is applied, gender agreement markers on the noun itself are suppressed, but gender agreement on modifying adjectives and verbs continues normally. The example should include both animate (i-pis i-pɹæ) and inanimate (i-ʃen˥) examples to demonstrate the pattern across genders.",
+          "priority": 2
+        },
+        {
+          "issue": "The new word ʃen˥ 'colored entity; color; hue' is introduced as inanimate according to the new words entry ('Inanimate gender'). However, the form pæŋ˩ 'color; shade; appearance' is listed in the lexicon as animate ('animate; forms pæŋ˩ (low tone); root noun'). These two words seem to have overlapping semantic fields (both relate to color/appearance). The distinction should be clarified: is ʃen˥ a more general or abstract color term (inanimate) while pæŋ˩ refers to specific shades or appearances (animate)? Or is there a redundancy?",
+          "type": "lexical_error",
+          "correction": "Clarify the semantic distinction between ʃen˥ and pæŋ˩. The existing lexicon entry for pæŋ˩ notes 'marks particular shade or specific appearance (tint/variation within hue)' as distinct from general color terms. ʃen˥ should be positioned as a more general or abstract color/hue term (inanimate) while pæŋ˩ remains a specific shade (animate). Alternatively, if these are truly synonymous, consider whether introducing ʃen˥ creates unnecessary redundancy.",
+          "priority": 2
+        },
+        {
+          "issue": "The dative prefix kɑ- has vowel quality ɑ, described as reflecting 'phonological harmony with the accusative prefix ɑ-'. However, examining the other case prefixes (accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-), there is no consistent vowel harmony pattern. The accusative uses ɑ, genitive uses ɑ, locative uses æ, instrumental uses i, ablative uses u. The dative's choice of ɑ appears to align specifically with accusative rather than representing a broader harmony pattern. The justification should be more precise: the dative uses ɑ to align with the accusative case marking, creating a visual/phonological link between recipient (dative) and direct object (accusative) arguments.",
+          "type": "consistency_error",
+          "correction": "Revise the justification to state that the dative prefix kɑ- employs vowel ɑ to align specifically with the accusative prefix ɑ-, creating a phonological link between these two object-marking cases (recipient and theme). This is more accurate than describing it as a broader 'harmony' pattern across all oblique cases.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new word 'i-ʃen˥' is claimed to represent 'red bird' but the breakdown is problematic. The gloss states 'i-ʃen˥' means 'red bird (animate; compound or derived form combining animate gender marker i- with ʃen for color-related concept; high tone)'. However, according to the lexicon (entry 102, ʃen˥), ʃen refers to general color/shade semantics, not specifically 'red'. The entry describes ʃen˥ as 'general color term'. The specific red meaning is not established in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Either establish a specific red color term in the lexicon (e.g., ʃen.pæŋ˩ for a red-related compound, which exists in entry 103 as color-shade combination), or clarify that i-ʃen˥ is a general 'colored bird' or 'bird of [some] color' rather than specifically 'red bird'. The translation should use an established or properly justified color term.",
+              "priority": 1
+            },
+            {
+              "issue": "The morphological analysis claims 'i-ʃen˥' combines 'animate gender marker i-' with 'ʃen for color-related concept', but this analysis treats i- as a gender marker when according to entry 12, i- on nouns marks SPECIFICITY (indefinite specific reference), not gender. The animate gender agreement should appear on modifying adjectives/verbs, not on the noun itself in this position.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the morphological structure: 'i-ʃen˥' should be analyzed as [specificity marker i-] + [color noun ʃen˥] = 'a specific/particular colored entity'. If the intent is to mark animate gender agreement, it should appear on modifying adjectives or verbs, not on the color noun itself. The noun carries the specificity marker; gender agreement appears elsewhere.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure 'ɑ-ɑ̃˥ i-ʃen˥ vop˥!' places the accusative-marked pronoun (ɑ-ɑ̃˥ 'me') before the direct object (i-ʃen˥ 'red bird'), which violates the stated SOV word order rule. According to the grammar (Syntax section), the basic clause structure is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. The accusative pronoun should be treated as an indirect object or oblique argument, and the direct object (the bird) should precede the verb.",
+              "type": "grammatical_violation",
+              "correction": "Reorder the sentence to conform to SOV word order with proper case marking. The sentence should be structured as: [i-ʃen˥ ɑ-ɑ̃˥ vop˥!] or similar, placing the direct object (red bird) before any oblique objects and before the verb. If ɑ-ɑ̃˥ is functioning as a beneficiary or indirect object, it may precede the direct object, but the current gloss and semantic interpretation ('Give me the red bird') suggests the bird is the direct object.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss indicates this is an imperative ('Give me the red bird!'), which should use a bare verb stem with high tone marking and suppressed subject agreement. The verb 'vop˥' appears to follow this pattern correctly. However, the analysis in the new_grammar_rules section states that 'The sentence structure follows [Direct.Object] [Verb˥] word order characteristic of imperative mood in SOV languages.' But the actual word order in the sentence is [ɑ-ɑ̃˥ i-ʃen˥ vop˥!], which doesn't match [Direct.Object] [Verb˥].",
+              "type": "consistency_error",
+              "correction": "Either reorder the sentence to match the stated imperative word order pattern [Direct.Object] [Verb˥], or revise the grammatical rule description to accurately reflect the actual word order pattern used in the example. The stated rule and the example sentence do not align.",
+              "priority": 1
+            },
+            {
+              "issue": "The accusative marking 'ɑ-ɑ̃˥' on the pronoun 'I' is semantically odd. The accusative case marks direct objects, but 'me' (ɑ-ɑ̃˥) in the context of 'Give me the red bird!' is functioning as an indirect object (recipient), not a direct object. According to standard argument structure for 'give' verbs (ditransitive), the direct object is the thing being given (the bird), and the indirect object/recipient is the person receiving it (me). The proper case marking for a recipient in this language is unclear from the grammar section provided.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the case marking for the recipient/beneficiary argument. If ɑ-ɑ̃˥ is correct for recipients, the grammar should explicitly state this. If a different case (such as comitative or dative, if the language has one) should be used, employ that case instead. As written, using accusative for a recipient is confusing and potentially violates argument structure rules.",
+              "priority": 1
+            },
+            {
+              "issue": "The new_grammar_rules section introduces a rule about 'Color + animate noun coordination in direct object position' that is overly complex and not clearly justified by the example. The rule describes a structure '[ACC-pronoun] [i-color.noun] [verb]' and discusses gender agreement on 'the color-noun complex'. However, the lexicon and grammar sections do not establish a productive pattern of color terms taking animate gender agreement or functioning as 'color-noun complexes'. The rule appears to be invented specifically to justify the i-ʃen˥ form rather than documented as a productive grammatical pattern.",
+              "type": "grammatical_violation",
+              "correction": "Provide evidence that this rule is productive in the language. If color adjectives or color-related nouns do consistently show gender agreement in direct object position, provide multiple examples. If this is a one-off construction, acknowledge it as a specific usage rather than a general grammatical rule. The rule as stated is not grounded in the documented grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The word ʃen˥ for 'color-related concept' is established in the lexicon as a general color term (entry 102), but the specific derivation of 'red' from this root is not documented. The lexicon entry states that ʃen˥ marks 'particular shade or specific appearance (tint/variation within hue)' but does not establish ʃen specifically as 'red'. To translate 'red bird', a speaker would need a specific red color term. The entry ʃen.pæŋ˩ (entry 103) is described as a 'color-shade/hue variation specification' compound, suggesting that if 'red' were needed, it might be expressed through a compound with ʃen, not simply ʃen alone.",
+              "type": "lexical_error",
+              "correction": "Either (1) add a specific red color term to the lexicon (e.g., 'ʃen.pæŋ-ɑ˥' or similar), (2) use an existing compound that includes ʃen and can express red (if one exists in the lexicon), or (3) acknowledge that the specific color red may not be directly expressible with just i-ʃen˥ and requires a more complex construction. The translation as currently justified does not properly establish what 'red' means in this language's lexicon.",
+              "priority": 1
+            },
+            {
+              "issue": "The notation 'ɑ-ɑ̃˥' shows two separate morphemes (ɑ- accusative prefix + ɑ̃ first person singular pronoun), but this creates a surface form that begins with the same vowel (ɑ-ɑ̃). According to the phonotactic constraints, the language typically does not permit vowel-initial words, and word-initial clusters are strictly regulated. The form ɑ-ɑ̃˥ as written violates phonotactic expectations. While the notation represents the morphological structure correctly, the actual phonological realization is unclear. This may be a notational issue rather than a true error, but it requires clarification.",
+              "type": "phonological_violation",
+              "correction": "Clarify the phonological realization of prefix + vowel-initial stem combinations. If ɑ-ɑ̃˥ is phonologically realized as [ɑ.ɑ̃˥] or undergoes vowel coalescence to [ɑ̃˥], this should be explicitly noted. If there are allomorphic rules for accusative prefix before vowel-initial pronouns (e.g., ɑ- → Ø or ɑ- → [ɑN] where N is an epenthetic consonant), these should be documented.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2909,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Phonological violation: 'vop˥' as a ditransitive verb is correctly formed, but the analysis lacks explicit marking of object agreement in the clause. The sentence shows only subject agreement 'ɑ̃-' but should display object agreement infix for the indirect object 'ɑ̃˩' (recipient).",
+              "type": "grammatical_violation",
+              "correction": "According to the grammar, transitive verbs with null/pronominal objects should carry object agreement infixes. The form should potentially show object agreement marking for the recipient, though the grammar notes object agreement is 'suppressed when the object is expressed as a full nominal.' Since the recipient here is pronominal (ɑ̃˩), object agreement marking may be warranted but is not shown in the provided sentence.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing inconsistency: The gloss provided includes 'specific-color give to-me high.tone' which mixes morphological breakdown with English translations inconsistently. The phrase 'DAT-1SG give˥' in the alternative gloss is clearer but the primary gloss conflates multiple translation registers.",
+              "type": "glossing_error",
+              "correction": "Standardize glossing format. Use either consistent morpheme-by-morpheme breakdown (e.g., 'specific-color DAT-1SG give˥') or consistent English translation (e.g., 'the colored one to me give'), not a mixture.",
+              "priority": 2
+            },
+            {
+              "issue": "New word validation: 'i-ʃen˥' (colored thing) combines the specificity marker 'i-' with 'ʃen˥' (color term). The gloss states this means 'specific colored entity' but the lexicon includes 'ʃen˥' as a general color term and 'pæŋ˩' as a specific shade. The relationship between these terms and whether 'ʃen' + specificity marker equals 'colored thing' needs clarification.",
+              "type": "lexical_error",
+              "correction": "Verify that 'ʃen˥' (color) + specificity marker 'i-' correctly produces 'a specific color/the colored one.' If 'ʃen' refers to color in general, 'i-ʃen' should mean 'a specific color/colored entity,' which appears accurate. However, the gloss in the new_words entry states 'combining specificity marker i- with ʃen, general color term' which is correct but could be clearer about whether the result means 'the colored one' or 'a colored thing.'",
+              "priority": 2
+            },
+            {
+              "issue": "Grammar rule formulation: The first new_grammar_rule about dative case marking states that the dative pronoun appears 'in the oblique/indirect object position, preceding the verb.' However, the SOV word order documented in the grammar shows [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. The statement is technically correct but could be more precise about oblique positioning relative to direct objects.",
+              "type": "grammatical_violation",
+              "correction": "Clarify that in SOV word order, the indirect object (marked with dative case) appears before the direct object and before the verb. The current statement 'oblique arguments appear before the verb stem' is correct but incomplete regarding internal ordering with direct objects.",
+              "priority": 2
+            },
+            {
+              "issue": "Consistency check: The grammar rule correctly identifies 'vop' as ditransitive requiring both direct object and recipient. However, the sentence order 'i-ʃen˥ ɑ̃˩ vop˥' places the direct object first, then the recipient (dative-marked). According to the documented SOV pattern [Subject] [Indirect Object/Obliques] [Direct Object] [Verb], the recipient should precede the direct object. The example violates documented word order.",
+              "type": "grammatical_violation",
+              "correction": "Reorder to 'ɑ̃˩ i-ʃen˥ vop˥' to place the indirect object (recipient) before the direct object, matching the SOV pattern: [IO] [DO] [V]. Alternatively, verify if this language permits alternative ordering for obliques and objects.",
+              "priority": 1
+            },
+            {
+              "issue": "Tone marking on dative pronoun: The dative pronoun is marked 'ɑ̃˩' with low tone. According to the grammar, dative case marking is a distinct morpheme from accusative (ɑ-ɑ̃˥ with high tone). The low tone on the dative is correctly differentiated, but the grammar does not explicitly state whether dative tone marking is an inherent property of the pronoun or a case-marking feature. This should be clarified in the glossing.",
+              "type": "glossing_error",
+              "correction": "Explicitly mark in glosses that 'ɑ̃˩' represents DAT-1SG with the low tone as an inherent feature of dative marking. Add tonal specification to the gloss entry for ɑ̃˩ if creating a new lexical entry, or note in the grammar rule that dative marking includes low-tone specification.",
+              "priority": 3
+            },
+            {
+              "issue": "Tonal marking on imperative verb: The imperative verb 'vop˥' carries high tone marked as obligatory in the grammar rule 'The verb carries obligatory high tone marking (˥).' However, the grammar also documents that tone is lexically contrastive on the final syllable of words. It is unclear whether the high tone on the imperative is: (a) the lexical tone of the verb 'vop'; (b) an imperative mood marker; or (c) both. The rule states imperatives carry 'obligatory high tone' but this may overlap with the verb's inherent lexical tone.",
+              "type": "consistency_error",
+              "correction": "Clarify whether imperative high tone marking is distinct from lexical tone or is the verb's inherent lexical tone. If the verb 'vop' is lexically high-tone, the apparent imperative marking may simply reflect the verb's inherent tone. If imperative mood adds high tone regardless of lexical tone, provide an example with a lexically low-tone verb in imperative to demonstrate the distinction.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement suppression in imperatives: The grammar rule states 'subject agreement markers are suppressed in imperative contexts because the subject (addressee 'you') is pragmatically recoverable from context.' The example 'i-ʃen˥ ɑ̃˩ vop˥!' correctly shows no overt second-person subject marker. This is consistent with the documented rule but should be noted more explicitly in the glossing.",
+              "type": "glossing_error",
+              "correction": "In the gloss, explicitly note that the absence of a second-person subject agreement prefix (ne- or du-ne/pɹu-ne) reflects imperative subject suppression. Add a note such as '[2SG subject suppressed; understood from imperative context]' to make this explicit.",
+              "priority": 3
+            },
+            {
+              "issue": "Dative case morphology: The grammar documents seven productive cases including genitive (vɑ-), accusative (ɑ-), locative (tæ-), instrumental (χi-), comitative (particle tə̃nt˥), and ablative (vu-). However, 'dative' is not listed as a productive case marker in the Case System section. The dative marking in this example (ɑ̃˩ with low tone) is introduced as a new morpheme but its relationship to the documented case system is unclear. Is dative a distinct case or a variant of another case?",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether dative is an eighth productive case (not documented in the Case System section of the grammar) or whether it is a variant/subset of another case. If dative is productive, it should be formally added to the case system documentation. The new_grammar_rules section should reference how dative relates to the documented seven-case system.",
+              "priority": 1
+            },
+            {
+              "issue": "New morpheme ɑ̃˩: The dative pronoun 'ɑ̃˩' is marked as a new word in the translation, but the base pronoun 'ɑ̃˥' (nominative 1SG) is documented in the lexicon and grammar. The dative form should be presented as a case-inflected variant of the base pronoun (ɑ̃) rather than as a wholly new word. The low tone (˩) distinguishes it from the nominative high tone (˥), but this is case marking applied to an existing pronoun, not a new lexical item.",
+              "type": "consistency_error",
+              "correction": "Reframe 'ɑ̃˩' in the new_words section as a case-inflected variant of the pronoun ɑ̃, explicitly noting that it represents DAT.1SG (dative first person singular) with low-tone case marking. Alternatively, document the dative case marker separately as a tonal feature or morphological rule applying to pronouns.",
+              "priority": 2
+            },
+            {
+              "issue": "Phonological well-formedness of 'ɑ̃˩': The nominative form 'ɑ̃˥' is a monosyllabic nasal vowel, well-formed per the phonology (nasal vowels are lexically contrastive). The dative 'ɑ̃˩' maintains the same phonological form, distinguishing itself only through tone. This is phonologically consistent with the two-tone system but should be noted in the entry that tone alone distinguishes these forms.",
+              "type": "consistency_error",
+              "correction": "In the new_words entry for 'ɑ̃˩', explicitly note that it is phonologically identical to 'ɑ̃˥' (nominative 1SG) except for the tone marking (low vs. high), making these tonal variants of a single pronoun with different cases.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3093,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The dative case marker ɑ̃˩ uses low tone to distinguish from nominative ɑ̃˥, but the phonological system section states tone is 'lexically contrastive on the final syllable of each word' and tone distinction is well-established. However, introducing a NEW tonal distinction specifically for a NEW case (dative) on pronouns appears to extend the tonal system beyond its previously documented scope. The nominative/accusative/dative system now relies on three distinct tonal/morphological variants (ɑ̃˥ nom, ɑ-ɑ̃˥ acc, ɑ̃˩ dat), but only one prior example of such systematic tonal case marking on pronouns exists in the documented grammar.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) Provide explicit justification for why dative case uses tonal marking while other cases use prefixes, or (2) Consider whether dative should use a prefixal marker (like other oblique cases: tæ-, χi-, vu-, vɑ-) for consistency with the existing case system, e.g., *kɑ-ɑ̃* (hypothetical dative prefix + 1SG) instead of relying on tone alone.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss provided states 'DAT-1SG specific-color.thing DO vop˥ | 1SG-DAT colored.thing give-IMP | Give the colored one to me!' but the second gloss line uses '1SG-DAT' which suggests the dative marking applies to the pronoun itself (ɑ̃˩), not a separate prefix. The glossing is inconsistent with whether dative is a prefix-based or tonal-based system. The first gloss shows 'DAT-1SG' (prefix notation) while the second shows '1SG-DAT' (suffix/tone notation).",
+              "type": "glossing_error",
+              "correction": "Standardize glossing notation. If dative is marked through low tone on the pronoun, gloss as: ɑ̃˩=1SG.DAT or 1SG-DAT where the tonal marking is explicit. If treating as a prefix, gloss consistently as DAT-1SG throughout. The current gloss switches between notational conventions.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules section states 'dative case is realized as a low-tone variant (˩) of the base pronoun, contrasting with nominative high-tone marking (˥).' However, the existing case system (genitive vɑ-, accusative ɑ-, locative tæ-, instrumental χi-, ablative vu-) all use prefixal marking. The comitative particle tə̃nt˥ is a particle. No prior case in this language system relies solely on tonal distinctions on pronouns. This represents a significant deviation from the established case-marking paradigm without sufficient justification for why dative should differ from all other cases.",
+              "type": "grammatical_violation",
+              "correction": "Provide explicit cross-linguistic or system-internal justification for why dative uses pure tonal marking while all other cases (nominative, accusative, genitive, locative, instrumental, ablative) use prefixes. Alternatively, restructure dative to use a consistent prefixal marker (e.g., adopt a dative prefix like *kɑ-* or *ri-*) to maintain paradigmatic consistency.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure 'ɑ̃˩ i-ʃen˥ vop˥!' follows [IO] [DO] [V] structure, which correctly implements SOV with oblique-before-object ordering. However, the documentation for the specificty prefix *i-* (entry 12) states it marks 'indefinite specific reference' and distinguishes itself from animate gender *i-* on pronouns/verbs. In 'i-ʃen˥' (the colored one), the *i-* prefix marks indefinite specific reference, NOT animate gender. The form ʃen˥ (color term) is not explicitly listed in the lexicon, but the entry references 'ʃen, the color term' in the gloss. No lexicon entry exists for ʃen˥.",
+              "type": "lexical_error",
+              "correction": "Add ʃen˥ to the lexicon with entry defining it as: 'ʃen˥, noun, color; hue, inanimate or abstract noun, root form.' Alternatively, clarify whether this is a base noun or a semantic extension of an existing color-related term. The gloss uses 'specific-color.thing' (i-ʃen˥) but ʃen is not documented as a standalone lexeme.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule documentation states the verb 'vop' (give) is 'ditransitive, requiring both a direct object (the thing given) and an indirect object/recipient (the beneficiary).' The sentence 'ɑ̃˩ i-ʃen˥ vop˥!' provides only a dative-marked recipient (ɑ̃˩) and a direct object (i-ʃen˥), correctly instantiating the ditransitive pattern. However, the grammar section on 'Dative case marking for recipients in ditransitive constructions' does not explicitly state whether the SUBJECT is omitted in imperative context (as stated in the second grammar rule about imperatives) or whether there is a third argument. The imperative rule correctly states 'Subject agreement markers are suppressed in imperative contexts because the subject (addressee '2SG you') is pragmatically recoverable from context.' This is consistent, but the first grammar rule should explicitly mention subject suppression in imperatives.",
+              "type": "consistency_error",
+              "correction": "In the first grammar rule on dative case marking, explicitly add: 'In imperative contexts, the subject (second person addressee) is pragmatically suppressed and does not appear as an overt NP, though the verb encodes second-person addressee semantics through imperative mood marking.' This clarifies that the ditransitive structure [IO] [DO] [V] in imperatives omits the subject deliberately.",
+              "priority": 2
+            },
+            {
+              "issue": "The documented SOV baseline word order is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. In imperative context, the rule states the structure is [Indirect Object] [Direct Object] [Verb˥]. However, the first grammar rule uses the term 'Dative case marking for recipients in ditransitive constructions: When a verb like 'give' (vop) takes both a direct object and a recipient...' The rule correctly identifies the dative-marked recipient as the 'indirect object' but does not explicitly clarify whether this is the same as 'oblique' argument in SOV ordering, or whether dative recipients occupy a distinct structural position. The grammar documentation on clause structure (Syntax section, Word Order) lists [Indirect Object/Obliques] as a single category, suggesting dative recipients pattern with other obliques in preverbal position.",
+              "type": "consistency_error",
+              "correction": "Explicitly clarify in the dative case rule: 'Dative-marked recipients are oblique arguments and appear in the oblique position of the SOV template: [Subject] [Oblique Dative Recipient] [Direct Object] [Verb]. In imperatives, subject is suppressed: [Oblique Dative Recipient] [Direct Object] [Verb].' Cross-reference the SOV word order section.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss provided includes 'specific-color.thing' as a translation of 'i-ʃen˥' but the form 'ʃen˥' (color term) is not explicitly defined in the new_words section. The gloss defines 'i-ʃen˥' as 'the colored one; a specific colored entity (combining specificity marker i- with ʃen, the color term; high tone marking on final syllable)' but provides no lexical entry explaining what ʃen means or how it functions. The notation 'specific-color.thing' is a descriptive gloss, not a translation of the morpheme ʃen itself.",
+              "type": "lexical_error",
+              "correction": "Add ʃen˥ to the new_words list with explicit definition: 'ʃen˥: color; hue; colored quality (noun or attributive). Root term for color reference. When marked with specificity prefix i-, yields i-ʃen˥ (a specific color / the colored one). High tone marking on final syllable indicates lexical tone.'",
+              "priority": 2
+            },
+            {
+              "issue": "The imperative mood formation rule (second grammar rule) states 'Imperative sentences follow strict SOV word order with the structure [Indirect.Object] [Direct.Object] [Verb˥].' This correctly identifies the high-tone marking (˥) obligatory on the verb in imperative contexts. However, in the sentence 'ɑ̃˩ i-ʃen˥ vop˥!' the verb 'vop˥' carries high tone, which is consistent with the rule. However, the documented lexical entry for 'vop˥' lists it as 'transitive ditransitive; forms vop˥ (high tone); subject/object agreement.' The lexical entry does not distinguish between the HIGH TONE used as imperative marking versus the LEXICAL HIGH TONE of the base verb stem. If vop˥ is the base form, then adding imperative high tone (˥) would create ambiguity: is the high tone lexical or grammatical? The rule should clarify whether imperative high tone REINFORCES or OVERLAPS with lexical tone.",
+              "type": "consistency_error",
+              "correction": "The rule correctly notes 'The verb carries obligatory high tone marking (˥) in imperative contexts, which may overlap with or reinforce the verb's lexical tone.' Since vop˥ is listed with HIGH tone in the lexicon, the imperative high tone marking overlaps with the lexical tone. This is consistent, but examples should clarify cases where the verb's lexical tone differs from imperative tone (e.g., a verb with lexical low tone *mo˩* would carry obligatory imperative high tone *mo˥* in imperative contexts). The sentence 'ɑ̃˩ i-ʃen˥ vop˥!' exemplifies overlap, not contrast.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule on dative case as an eighth productive case states 'Dative case is introduced as a productive case marking recipients in ditransitive constructions. Dative case is realized through low-tone marking (˩) on pronouns, contrasting with nominative high-tone (˥) and accusative high-tone prefixal marking (ɑ-).' This describes dative as applied to pronouns. However, the rule title references 'Dative case as an eighth productive case' but does not explain whether dative marking extends to NOMINALS (full NP recipients) or only to PRONOUNS. The existing case system (nominative, accusative, genitive, locative, instrumental, comitative, ablative) all apply to both pronouns and nominals. If dative applies only to pronouns, it represents a fundamentally different category from the other cases, which would warrant explicit justification.",
+              "type": "grammatical_violation",
+              "correction": "Clarify explicitly: 'Dative case applies to pronominal recipients. When a ditransitive verb takes a nominal recipient (full NP rather than pronoun), the recipient appears in preverbal position with [specify case marking or lack thereof]. Examples: [pronominal dative] vs. [nominal recipient]. This specification determines whether dative is truly a full case (applying to both pronouns and nominals) or a limited tonal distinction on pronouns only.",
+              "priority": 1
+            },
+            {
+              "issue": "The documented case system in the Grammar section lists seven productive cases (nominative, accusative, genitive, locative, instrumental, comitative, ablative) with explicit examples and morphological markings. The new rule introduces dative as an 'eighth productive case.' However, the existing grammar section on 'Case System' (in the provided Grammar documentation) does not mention dative at all, and the documented examples of ditransitive verbs and recipient marking are absent from the original grammar. This suggests the dative case system is being introduced entirely NEW in this translation, not as an extension of existing documentation.",
+              "type": "consistency_error",
+              "correction": "Clarify whether dative case is: (1) A previously undocumented but productive case that should have been included in the original grammar, or (2) A new productive case being introduced through this example sentence. If (1), the original grammar documentation is incomplete. If (2), this represents a significant expansion of the case system and should be explicitly marked as a NEW addition to the language's grammar, with clear justification for why dative was not previously documented.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence 'ɑ̃˩ i-ʃen˥ vop˥!' ('Give the colored one to me!') uses the low-tone form ɑ̃˩ for dative. However, the documented phonological system states 'The language employs a two-tone system (high and low) that is lexically contrastive on the final syllable of each word, distinguishing minimal pairs across both nouns and verbs.' Tone is described as LEXICALLY contrastive, implying tone marks LEXICAL meaning, not primarily GRAMMATICAL meaning. By using low tone to mark DATIVE CASE (a grammatical function), this violates the stated principle that tone marks lexical contrasts. The accusative case, by contrast, uses a PREFIX (ɑ-), not tone, for grammatical marking. This inconsistency undermines the distinction between lexical and grammatical tone.",
+              "type": "grammatical_violation",
+              "correction": "Reconsider the dative marking system. The existing grammar uses prefixes for all grammatical cases (ɑ- accusative, vɑ- genitive, tæ- locative, χi- instrumental, vu- ablative). To maintain consistency: either (1) introduce a dative PREFIX (e.g., kɑ-, ri-, or other) and use it for all dative-marked pronouns and nominals, or (2) explicitly argue that tone-marking for grammatical case is acceptable in this language and explain why dative is an exception to the prefix-marking pattern used for all other cases.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 5556,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss annotation shows 'DAT-1SG specific-color.thing give-IMP' but 'specific-color.thing' is misleading. The form i-ʃen˥ should be glossed more precisely as 'specific-colored.one' or 'the.colored.one' to reflect that i- marks specificity on the noun and ʃen˥ is the head noun meaning 'color/colored thing.'",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'specific-color.thing' to 'specific-colored.one' or separate it as 'specific colored.one' to more accurately reflect morpheme boundaries and the fact that i-ʃen˥ is a noun phrase with specificity marker + noun, not a compound.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules section states that the dative prefix kɑ- is 'chosen to represent an underlying proto-form *ka- (recipient/goal marker)' but this proto-form justification is not grounded in any documented language history or comparative evidence. The statement appears speculative.",
+              "type": "consistency_error",
+              "correction": "Either remove the proto-form justification or frame it more cautiously (e.g., 'conceptually related to a proto-form' or 'phonologically consistent with a potential recipient marker pattern'). The justification should focus on phonological integration with the existing case system rather than unattested historical forms.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' places the dative recipient before the direct object, which correctly follows the documented SOV pattern. However, the gloss annotation should explicitly clarify that this is [OBL.DAT] [DO] [V˥] to match the description in the new_grammar_rules.",
+              "type": "glossing_error",
+              "correction": "Revise the gloss to show explicit bracketing: '[DAT-1SG] [specific-colored.one] [give-IMP]' or add 'OBL' marker to clarify oblique position.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules section on imperative mood states 'imperative high tone marking (˥) in imperative contexts' and that this overlaps with lexical tone. However, the existing case system documentation shows that case prefixes like kɑ- are described as toneless bound morphemes. The interaction between case prefix marking and imperative tone marking on the verb is not explicitly clarified—specifically, whether the imperative high tone applies only to the verb stem or to the entire word including prefixes.",
+              "type": "consistency_error",
+              "correction": "Clarify the scope of imperative tone marking: does it apply only to the verb stem's final syllable or to the entire word? The rule should state explicitly: 'The obligatory high tone marking (˥) in imperative contexts applies to the final syllable of the verb complex (including any aspect markers and the stem), not to preceding case prefixes on oblique arguments.'",
+              "priority": 2
+            },
+            {
+              "issue": "The dative case prefix kɑ- is not explicitly listed in the phonotactic constraints or word-shape statistics. While the grammar specifies it follows the CV(C) pattern like other case prefixes, the lexicon entry for kɑ-ɑ̃˥ relies on the reader inferring that kɑ- is a valid morpheme rather than explicitly documenting it as a case marker in the case system section or lexicon.",
+              "type": "consistency_error",
+              "correction": "Add a lexicon entry for kɑ- as a case prefix prefix (consistent with entries for other case prefixes such as ɑ-, vɑ-, tæ-, χi-, vu-). This ensures systematic documentation of all case markers in the lexicon and maintains parallelism with existing case system documentation.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry for 'kɑ-ɑ̃˥' describes it as 'dative first person singular pronoun' but the case system documentation generally treats case marking as a morphosyntactic overlay applied to nominals and pronouns, not as intrinsic properties of pronouns themselves. The phrasing should be more precise about whether this is a casemarked pronoun or a dative-marked argument.",
+              "type": "glossing_error",
+              "correction": "Revise the description to: 'dative case-marked first person singular pronoun; formed by attaching the dative case prefix kɑ- to the nominative pronoun ɑ̃˥.' This clarifies the morphological structure and maintains consistency with how other case-marked pronouns are described in the grammar.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 8214,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss for 'kɑ-ɑ̃˥' shows '[OBL.DAT-1SG]' but should more precisely indicate the dative case marking with the standard gloss abbreviation format. The notation is somewhat non-standard.",
+              "type": "glossing_error",
+              "correction": "Change '[OBL.DAT-1SG]' to 'DAT-1SG' or 'OBL.DAT.1SG' to follow standard Leipzig Glossing Rules conventions consistently with other case markings in the grammar (e.g., 'ACC.1SG', 'GEN.1SG').",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules section introduces dative case as an 'eighth productive case' but the case system description in the GRAMMAR section only explicitly documents seven cases (nominative, accusative, genitive, locative, instrumental, comitative, ablative). The comitative is noted as a particle rather than a prefixal case. While the new rule is technically consistent with treating comitative as a separate category, the phrasing could be clearer.",
+              "type": "consistency_error",
+              "correction": "Clarify in the new_grammar_rules that dative is being added as an eighth case distinct from the previously documented seven, or adjust the phrasing to reflect that it is the eighth productive case with prefixal marking (the first seven being nominative unmarked, accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-, plus comitative as a particle).",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' follows the structure [DAT.1SG] [SPEC-colored] [give-IMP], which is correct SOV word order. However, the gloss notation shows the specificity marker and color noun as a single unit 'i-ʃen˥' (the colored one), which is accurate but could be more explicit in separating the specificity prefix morpheme from the noun stem in the morpheme-by-morpheme gloss.",
+              "type": "glossing_error",
+              "correction": "Consider adding a more detailed morpheme-by-morpheme gloss showing 'i-ʃen˥' as 'SPEC-color' or 'INDEF.SPEC-color' to make the morphological breakdown more transparent, though the current gloss as 'specific-colored.one' is semantically accurate.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'ʃen˥' is introduced as a new lexical item in the translation with the definition 'color; hue; colored thing (noun)'. However, checking the provided lexicon, there is an entry for 'ʃen' in compound forms (entry 103: ʃen.pæŋ˩ for color-shade compounds) but no standalone entry for 'ʃen˥' as an independent color noun. This creates a gap between the new word introduced in the translation and the lexicon provided.",
+              "type": "lexical_error",
+              "correction": "Add 'ʃen˥' as an independent lexical entry in the lexicon with appropriate phonological and grammatical information (animate/inanimate status, frequency, etc.), or verify that this word should reference an existing lexical item. The compound ʃen.pæŋ˩ suggests ʃen is a productive root, so a main entry for ʃen˥ would be appropriate.",
+              "priority": 2
+            },
+            {
+              "issue": "The dative prefix 'kɑ-' is described as a 'toneless bound morpheme' in the new_words section, which is consistent with other case prefixes documented in the grammar (accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-). However, the choice of the specific form 'kɑ' is not well-motivated phonologically. While it maintains a CV(C) structure consistent with other case prefixes, the phonological choice (kɑ vs. alternatives like tɑ-, sɑ-, etc.) should ideally be justified in terms of either phonological contrast with existing prefixes or semantic motivation.",
+              "type": "phonological_violation",
+              "correction": "In the justification section, add explicit explanation for why 'kɑ-' was chosen: (1) it contrasts phonologically with all existing case prefixes (no existing prefix starts with /k/), (2) it follows the CV(C) pattern of other case prefixes, and (3) /k/ is a frequent word-initial consonant in the language's phonotactics, making it phonologically natural for bound morpheme formation.",
+              "priority": 2
+            },
+            {
+              "issue": "The imperative high tone marking rule states that 'obligatory high tone marking applies only to the verb's final syllable'. The example shows 'vop˥' carrying the high tone obligatorily. However, the rule description should clarify whether this represents a tonal override (replacing any existing tone) or a tonal reinforcement (when lexical tone is already high). The current description mentions this for the case of lexical high tone (vop˥) but should be explicit about all cases.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the imperative tone marking rule: 'Imperative mood is marked through obligatory high tone (˥) on the verb's final syllable. When the verb's lexical tone is high (as with vop˥), the imperative tone reinforces the existing lexical tone. When the verb's lexical tone is low (e.g., mo˩), the imperative tone overrides the lexical tone, shifting it to high (mo˥ in imperative contexts). This tonal override ensures that all imperative verbs carry consistent high-tone marking regardless of their base lexical tone.'",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure analysis in the gloss shows 'i-ʃen˥ vop˥!' but the full morphological breakdown in the gloss indicates '[specific-colored.one] [give-IMP]'. The subject (second person addressee) is pragmatically understood and not overtly expressed, which is correct for imperatives. However, the gloss could be more explicit about subject suppression by noting '[you] [DAT-1SG object] [specific-colored.one] [give-IMP]' to show the full underlying structure.",
+              "type": "glossing_error",
+              "correction": "Consider adding an implicit/understood element notation in the gloss: 'Give the colored one to me!' with an optional note indicating the understood subject (you, 2SG.IMP) is morphosyntactically suppressed in the surface form. Standard glossing conventions often use ∅ or braces to indicate elided elements, though the current gloss is semantically accurate.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules describe dative case marking as appearing 'in preverbal oblique position preceding direct objects' following SOV word order. The example sentence 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' correctly shows this order: [DAT recipient] [DO] [V]. However, the rule should explicitly note that in imperative contexts with subject suppression, the word order remains [OBL.DAT] [DO] [V] rather than varying based on mood, ensuring the rule is unambiguous.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state in the dative case marking rule: 'The dative-marked recipient appears in preverbal oblique position preceding the direct object in both declarative and imperative contexts. Word order is [DAT recipient] [DO] [V] in declarative sentences and [DAT recipient] [DO] [V˥] in imperatives, maintaining consistency across moods.' This clarification ensures the rule applies uniformly.",
+              "priority": 2
+            },
+            {
+              "issue": "In the new_grammar_rules section, the second rule on 'Imperative mood formation' states 'Subject agreement markers are suppressed in imperative contexts because the subject (addressee '2SG you') is pragmatically recoverable from the imperative mood itself.' This is correct, but the rule should cross-reference the documented case where pronominal subjects can optionally retain subject agreement in emphatic/focused contexts (from the GRAMMAR section on agreement morphology), to ensure consistency. The imperative rule should clarify whether this emphatic option applies to imperatives as well.",
+              "type": "consistency_error",
+              "correction": "Add a note to the imperative rule clarifying the interaction with emphatic focus: 'While subject agreement is pragmatically suppressed in neutral imperative contexts due to the understood second person addressee, subject agreement markers may optionally appear in emphatic or focused imperative contexts (marked through enhanced prosodic prominence or structural focus) for emphasis. This follows the documented pattern for pronominal subjects in the language's general agreement system.'",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 9112,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The dative prefix kɑ- is introduced as a new morpheme, but the phonological specification states that /k/ appears as an initial in velar stops and in existing morphology (e.g., kɑp 'sit', kæp 'head', kep 'know'). While the justification claims /k/ is 'otherwise absent from case prefix inventory,' this needs verification against the full phonological system to ensure no conflicting uses exist.",
+              "type": "phonological_violation",
+              "correction": "Verify that /k/ does not appear in conflicting positions or morphological roles. The claim that /k/ is absent from the case prefix inventory appears correct (nominative unmarked, accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-), but the lexicon shows many /k/-initial words, so ensure the new dative prefix doesn't create homophony or morphological ambiguity with lexical items.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' is marked as imperative with obligatory high tone on vop˥. However, the lexicon entry for vop˥ lists it as 'give; provide; transfer' with 'transitive ditransitive' valence and high tone (vop˥). The marking should clarify whether the high tone is lexical (vop˥) or imperative marking, though the grammar states that when imperative high tone overlaps with lexical high tone, it reinforces the marking. This is handled correctly in the gloss but could be more explicitly noted.",
+              "type": "glossing_error",
+              "correction": "In the gloss or new_words section for vop˥, explicitly note that the high tone marking in imperative contexts (vop˥) overlaps with the lexical high tone, creating reinforced high tone marking as per the imperative mood rule. The current explanation is correct but could benefit from explicit cross-reference.",
+              "priority": 3
+            },
+            {
+              "issue": "The specificity prefix i- on nouns (marking indefinite specific reference) is homophonous with the animate gender marker i- used on pronouns and verbs. The grammar acknowledges this but notes that listeners must rely on syntactic position to disambiguate. The gloss for 'i-ʃen˥' states it means 'the specific colored one' (definite), but the grammar entry for i- on nouns describes it as marking 'indefinite specific reference' (e.g., 'a certain person'). This creates a semantic inconsistency: should i-ʃen˥ be 'a specific colored one' (indefinite specific) or 'the specific colored one' (definite)?",
+              "type": "semantic_error",
+              "correction": "Clarify whether i- marks indefinite specific ('a certain X') or definite specific ('the X'). The grammar section on specificity marking states: 'The specificity marker i- is a prefix on common nouns marking indefinite specific reference (\"a certain person\", \"some specific X\").' However, the gloss for i-ʃen˥ gives 'the specific colored one' (definite). The grammar appears to treat it as indefinite specific. Revise the gloss to align with grammatical specification: 'a specific colored one' or 'a certain colored one' rather than 'the specific colored one.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules state that the dative-marked recipient 'appears in oblique position preceding direct objects according to strict SOV word order: [Subject] [OBL.DAT Recipient] [Direct Object] [Adverbials] [Verb].' However, in imperative contexts, the subject is suppressed, yielding '[OBL.DAT Recipient] [Direct Object] [Verb˥]'. The grammar also states: 'In imperative contexts, subject agreement markers are suppressed in imperative contexts because the subject (addressee, second person singular) is pragmatically recoverable from the imperative mood itself and from context.' The example sentence follows this pattern correctly, but the rule description could be clearer about whether subject suppression is obligatory or optional in imperatives.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether subject suppression in imperatives is obligatory or pragmatically determined. The grammar rule states subject agreement is 'pragmatically suppressed' and may optionally appear in emphatic/focused contexts, but it does not explicitly state whether an overt subject NP can appear in imperative sentences. Standard cross-linguistic patterns suggest imperative subjects are typically suppressed (optional appearance in emphatic contexts), but this should be explicitly confirmed.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'ʃen˥' (color; colored entity; hue) is introduced as a new lexical entry in the new_words section, but the grammar specification does not include an entry for this word. The lexicon provided at the end does not include 'ʃen˥' as an entry, suggesting it may be a newly invented word for this translation or may have been omitted from the main lexicon. The entry for 'ʃen.pæŋ˩' (color-shade) is in the lexicon, indicating the compound exists, but the base word ʃen˥ is not explicitly listed.",
+              "type": "lexical_error",
+              "correction": "Either add ʃen˥ as a new entry to the full lexicon with appropriate phonological and grammatical information, or verify that it already exists in a version of the lexicon not provided. The entry should specify: animate/inanimate gender, root noun status, valence (N/A for noun), and example uses.",
+              "priority": 2
+            },
+            {
+              "issue": "The phonological form 'kɑ-ɑ̃˥' follows CV-V structure for the dative prefix + pronoun. The pronoun ɑ̃˥ begins with a nasal vowel, creating a sequence kɑ-ɑ̃˥. The phonotactics section does not explicitly address sequences where a bound prefix (toneless) attaches to a nasal vowel stem. While this should be phonotactically licit (CV-bound + nasal vowel is not prohibited), the interaction between toneless bound morphemes and nasal vowels could be more explicitly verified.",
+              "type": "phonological_violation",
+              "correction": "Verify that the sequence kɑ-ɑ̃ is phonotactically well-formed by confirming that bound morpheme prefixes can attach to nasal vowel stems without violation. This is likely permitted (similar to other case prefixes like ɑ-ɑ̃ accusative), but the phonotactics specification could be more explicit about nasal vowel interaction at morpheme boundaries.",
+              "priority": 3
+            },
+            {
+              "issue": "The grammar rule for dative case states: 'The dative prefix kɑ- maintains morphological consistency with the existing case system where all oblique cases employ prefixal marking (accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-).' This correctly identifies six case prefixes plus nominative unmarked. However, the lexicon and grammar also describe comitative as employing a particle (tə̃nt˥) rather than a prefix, which is correctly noted. The statement should acknowledge that dative joins six prefixal cases (plus nominative unmarked), making eight total cases, as confirmed in the new_grammar_rules.",
+              "type": "consistency_error",
+              "correction": "Ensure consistent enumeration: the system now has eight productive cases (nominative unmarked, accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-, dative kɑ-, plus comitative particle tə̃nt˥). The rule correctly identifies dative as an eighth case, but the phrasing in earlier sections could be more explicit about the total case count.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for 'kɑ-ɑ̃˥' is given as '[DAT-1SG]' which correctly identifies the dative case and first person singular. However, the glossing convention used elsewhere in the grammar (e.g., '1SG.NOM', 'ACC.1SG', 'GEN.1SG') is inconsistent with the bracket notation used here. The gloss should follow the established glossing convention for consistency.",
+              "type": "glossing_error",
+              "correction": "Use consistent glossing notation. Either use 'DAT-1SG' or 'DAT.1SG' to match established conventions for case-person combinations (e.g., 'ACC.1SG', 'GEN.1SG'). The brackets '[DAT-1SG]' are appropriate for constituency marking but should use the same morpheme ordering as other cases.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules describe three rules: (1) Dative case marking for recipients in ditransitive constructions, (2) Imperative mood formation with SOV word order and obligatory high-tone verb marking, and (3) Dative case as a productive eighth prefixal case. However, rule (2) about imperative formation appears to be duplicating information already covered in the existing grammar (grammar section on 'Imperative mood formation with SOV word order and obligatory high-tone verb marking'). While it is appropriate to reiterate imperative rules when introducing a new construction (ditransitive imperatives), this rule focuses on imperative formation generally rather than specifically on how imperatives interact with dative marking.",
+              "type": "consistency_error",
+              "correction": "Consider whether rule (2) should be more narrowly scoped to 'Imperative mood formation in ditransitive constructions with dative-marked recipients' rather than a general imperative formation rule. Alternatively, clarify that this rule confirms imperative formation applies uniformly to ditransitive constructions as well as other verb types.",
+              "priority": 3
+            },
+            {
+              "issue": "The grammar specification includes entries for three lexicalized locative exceptions (tʃoŋ.kɑ house, pʃiʃ ground, θɑu water) that use nasal vowel marking instead of the productive tæ- prefix. The entry for pʃiʃ states it is 'animate,' but the entry for tʃoŋ.kɑ states it is 'animate,' and the entry for θɑu (not fully shown in the lexicon provided) should also be animate. These animate location nouns follow a convention documented in the grammar. However, the new translation does not involve any of these exceptions, so there is no interaction issue in this specific sentence.",
+              "type": "consistency_error",
+              "correction": "No correction needed for this translation, but future translations should ensure consistent handling of the three locative exceptions. This is noted for reference.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 12094,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The dative prefix kɑ- phonologically violates the stated constraint that 'the initial consonant /k/ does not appear as an initial in any existing case prefix in the system.' However, /k/ does appear word-initially in existing lexical items (kɑp 'sit', kæp 'head', kep 'know', kɑs 'stone', kəp 'container'). The justification acknowledges this but claims bound morpheme attachment is 'unambiguous'—this is not necessarily true for all contexts and may create phonotactic ambiguity.",
+              "type": "phonological_violation",
+              "correction": "Either: (1) accept kɑ- as contrastively distinct from /k/-initial words through morphological status alone, clearly documenting this strategy, or (2) select an alternative prefix not found word-initially (e.g., χɑ-, though χi- is already used for instrumental). The current justification is weak; the issue should be addressed more rigorously.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule states that the dative prefix kɑ- maintains 'phonological pattern of other case prefixes in the language.' However, the vowel content of case prefixes varies (ɑ-, vɑ-, tæ-, χi-, vu-). The kɑ- prefix breaks the pattern by using /k/ as an initial, which genuinely does not appear in any other case prefix. The justification emphasizes /k/ absence but does not adequately address whether this creates a coherent morphological pattern for case prefixes.",
+              "type": "consistency_error",
+              "correction": "Clarify in the grammatical rule that while kɑ- breaks the pattern of initial consonants in existing case prefixes, it maintains the CV structure and tonelessness. Explicitly acknowledge this as an extension of the case prefix system rather than claiming it maintains existing patterns.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' is marked as [DAT.1SG] [SPEC-color] [give-IMP]. The gloss '[SPEC-color]' is misleading: 'i-ʃen˥' contains specificity marker i- on a noun ʃen˥, but the gloss should more precisely read '[SPEC-COLOR] (a certain colored one)' to show this is an indefinite-specific reference to a colored entity, not merely a color description.",
+              "type": "glossing_error",
+              "correction": "Revise gloss from '[SPEC-color]' to '[SPEC-colored.entity]' or '[INDEF.SPEC-colored.one]' to clarify that i-ʃen˥ refers to 'a certain colored thing/entity' rather than the abstract concept 'color.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new word entry for 'ʃen˥' states it is 'used independently and in compounds (e.g., ʃen.pæŋ˩ 'color-shade').' However, the lexicon entry 'ʃen.pæŋ˩' (entry 103) does not appear in the lexicon provided. This represents an internal consistency gap: the ʃen˥ entry references a compound that is not independently documented.",
+              "type": "consistency_error",
+              "correction": "Either: (1) add ʃen.pæŋ˩ as a separate lexicon entry with full documentation, or (2) remove the reference to this specific compound and use a different example, or (3) acknowledge that ʃen.pæŋ˩ is a productive compound formation rule (ʃen + pæŋ) rather than a fixed lexical entry.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for the sentence notes 'Give a certain colored one to me!' but the word order analysis states the dative recipient should precede the direct object in SOV order: [DAT recipient] [DO] [V]. The sentence follows this order (kɑ-ɑ̃˥ i-ʃen˥ vop˥), which is correct. However, the gloss should explicitly show the recipient-object-verb ordering to make the grammatical structure transparent.",
+              "type": "glossing_error",
+              "correction": "Provide a word-by-word gloss showing morpheme boundaries and grammatical functions more explicitly, such as: 'kɑ-ɑ̃˥ [DAT-1SG: to me] i-ʃen˥ [SPEC-colored.one: a certain colored entity] vop˥ [give-IMP: give!]'",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule for dative case marking is extensive but contains a minor redundancy: it states 'The dative prefix kɑ- maintains morphological consistency with the existing case system where prefixal marking is used for oblique cases' and then lists all case prefixes. The rule correctly identifies that all oblique cases use prefixes, but the phrasing could be more concise.",
+              "type": "consistency_error",
+              "correction": "Streamline the rule to avoid repetition; note that dative integrates into the prefixal case system without redundantly listing all existing prefixes again.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule on 'Dative case as a productive eighth case' states that dative is 'distinct from...comitative (particle tə̃nt˥)' in its marking strategy. However, the phrasing suggests comitative is a 'case,' when according to the grammar specification, it is marked through a particle rather than a prefix. The rule correctly identifies this distinction but could be clearer about whether comitative should be called a 'case' or a distinct marking strategy.",
+              "type": "consistency_error",
+              "correction": "Clarify language: revise to state that dative is distinct from other oblique cases (LOC, INST, ABL, GEN, ACC) through prefixal marking, and that comitative employs a particle strategy. Consider whether comitative should be called a 'case' or categorized separately.",
+              "priority": 3
+            },
+            {
+              "issue": "The imperative formation rule states that 'subject agreement markers are obligatorily suppressed in imperative contexts; the subject (addressee, second person singular) is pragmatically recoverable.' However, the rule emphasizes obligatory suppression and then states 'no overt subject NP or agreement prefix appears.' This is internally consistent but should clarify that the addressee's identity is recovered through imperative mood marking alone, not through subject agreement.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state: 'In imperative contexts, the subject (second person addressee) is pragmatically determined by the imperative mood and is not marked through agreement prefixes or overt NPs. The addressee is recovered entirely from imperative mood marking and context.'",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 14060,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The dative prefix kɑ- is introduced as a new case marker, but the phonological justification states that /k/ appears in existing lexical items (kɑp 'sit', kæp 'head', kep 'know'). While the grammar correctly notes these are distinct through morphological status (bound vs. free), the initial /k/ does appear word-initially in the existing phonotactic system. The claim that 'the initial /k/ does not appear as an initial in existing case prefixes' is technically true but potentially misleading, as it suggests /k/ is somehow novel to word-initial position when it clearly appears in lexical items.",
+              "type": "consistency_error",
+              "correction": "Clarify that while /k/ appears in existing word-initial lexical items, the dative prefix kɑ- represents the first bound prefixal morpheme using /k/ as its initial consonant. The distinction is morphological (bound prefix vs. free word), not phonological novelty. This is a valid extension of the case prefix system and maintains consistency with the established principle that case prefixes are toneless and follow CV structure.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss provided states 'Give a certain colored one to me!' but the translation structure uses kɑ-ɑ̃˥ (DAT-1SG: to me) with i-ʃen˥ (SPEC-colored.entity: a certain colored one). The object marking is correct, but the gloss for i-ʃen˥ as 'a certain colored one' is semantically accurate. However, ʃen˥ is defined as 'color; colored entity; hue (noun)' - the term 'colored entity' or 'colored one' is an appropriate interpretation but could be more explicitly connected to the lexical definition of ʃen˥ in the gloss itself.",
+              "type": "glossing_error",
+              "correction": "The gloss is acceptable but could be enhanced by noting that i-ʃen˥ literally means 'indefinite-specific colored.entity' where 'colored entity' derives from the noun ʃen˥. Consider: 'i-ʃen˥ [SPEC-colored.entity: a specific colored thing]' to make the morpheme boundary and etymological source clearer.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules section states that 'The direct object (the entity being given) appears immediately preceding the verb without overt morphological case marking when it is a defined/indefinite-specific nominal marked with the specificity prefix i-.' However, the rule does not explicitly address what happens if the direct object is a bare nominal (without i-specificity marking). The grammar should clarify whether bare nominals in direct object position receive accusative case marking (ɑ-) or remain unmarked.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the rule to state: 'The direct object appears immediately preceding the verb. Indefinite-specific nominals marked with i- appear without additional case marking. Bare (non-specific) nominals in object position receive accusative case marking (ɑ-) unless they form part of a genitive case chain (which takes precedence over accusative marking).'",
+              "priority": 2
+            },
+            {
+              "issue": "The rule states that 'The dative prefix kɑ- is a toneless bound morpheme, maintaining the phonological pattern (tonelessness and CV structure) of other case prefixes in the language.' This is accurate, but the rule does not address potential tonal interactions when the dative prefix attaches to a pronominal stem like ɑ̃˥ (which carries high tone). The resulting form kɑ-ɑ̃˥ preserves the stem's tonal marking, which is correct, but this interaction could be explicitly noted.",
+              "type": "consistency_error",
+              "correction": "Add clarification: 'When the dative prefix kɑ- attaches to a toned stem (e.g., kɑ-ɑ̃˥), the stem's lexical tone is preserved. The toneless prefix does not interact with or modify the stem's tone, following the same pattern as other toneless case prefixes in the language.'",
+              "priority": 3
+            },
+            {
+              "issue": "The grammar rule for imperative mood states: 'When a verb's lexical tone is low (e.g., mo˩ 'eat'), the imperative high tone overrides the lexical tone, shifting it to high (yielding mo˥ in imperative contexts).' However, mo˩ is defined in the lexicon as a future particle, not as a verb. This example is misleading or incorrect.",
+              "type": "lexical_error",
+              "correction": "Replace the example with a valid low-tone verb from the lexicon. For instance: 'When a verb's lexical tone is low (e.g., vɑp˩ 'go'), the imperative high tone overrides the lexical tone, shifting it to high (yielding vɑp˥ in imperative contexts).' This uses a genuine intransitive verb with low tone.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' follows the pattern [DAT-1SG] [SPEC-colored.entity] [give-IMP]. According to the grammar, this conforms to [OBL.DAT Recipient] [Direct Object] [Verb˥] word order, which is correct. However, the rule states 'In imperative contexts, the subject (second person addressee) is obligatorily suppressed and does not appear as an overt NP or agreement prefix.' The sentence shows no subject agreement prefix on vop˥, which is correct. No issue here, but this confirms the rule is properly applied.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the sentence correctly applies the imperative suppression rule. This note confirms consistency.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry for ʃen˥ defines it as 'color; colored entity; hue (noun)' and notes it is an 'Inanimate gender' noun. However, the specificity prefix i-ʃen˥ is used in a ditransitive construction as the direct object (theme) being given. The grammar states that the direct object 'appears immediately preceding the verb without overt morphological case marking when it is a defined/indefinite-specific nominal marked with the specificity prefix i-.' Since ʃen˥ is inanimate, the form should theoretically be i-o-ʃen˥ (with inanimate gender marker o-) if full gender agreement were applied. However, the form given is simply i-ʃen˥.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether inanimate gender marking (o-) is omitted when the specificity marker (i-) is present, or whether the full form should include both markers. If only i- is used (as shown), explain that specificity markers supersede or integrate with gender marking in the nominal phrase, or that bare indefinite-specific nominals do not carry gender agreement marking. The current form i-ʃen˥ is used consistently in the example, so this may be intentional design, but it requires explicit justification in the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule for dative case marking states that 'The dative prefix kɑ- extends the existing case system where prefixal marking is used for oblique cases (accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-).' This lists six cases. However, the grammar section on case systems also mentions comitative (marked through particle tə̃nt˥), which makes seven cases before dative is added (nominative unmarked + 6 prefixal cases + comitative particle). The rule correctly identifies dative as an eighth productive case but should be more explicit about the comitative to avoid confusion about the total case count.",
+              "type": "consistency_error",
+              "correction": "Revise the statement to: 'The dative prefix kɑ- extends the existing case system where six prefixal cases are used for oblique arguments (accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-). Including nominative (unmarked) and comitative (particle tə̃nt˥), the language previously had seven productive cases. Dative introduces an eighth productive case as a prefixal marker.'",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence provided is an imperative with a ditransitive verb (vop˥ 'give'). The structure correctly shows [DAT Recipient] [Direct Object] [Verb˥]. However, the grammar states that ditransitive verbs 'take three arguments: subject (agent/giver), direct object/theme (entity being given), and oblique dative recipient (beneficiary).' In the imperative, the subject is suppressed, so the clause has only two overt arguments, which is correct. The glossing and structure are consistent with the stated grammar.",
+              "type": "consistency_error",
+              "correction": "No correction needed; the sentence correctly demonstrates the imperative suppression of the subject argument while maintaining the two overt arguments (recipient and theme). This confirms the rule is properly applied.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 14741,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss for 'kɑ-ɑ̃˥' marks it as '[DAT-1SG: to me]' but according to the grammar documentation, dative case marking is introduced as a new eighth case in this translation. The gloss should explicitly note that this is introducing a new grammatical case rather than using an established case system.",
+              "type": "glossing_error",
+              "correction": "The gloss should be '[DAT-1SG: to me] (newly introduced dative case)' or include a note that dative is a newly productive case being documented for the first time.",
+              "priority": 2
+            },
+            {
+              "issue": "In the sentence 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!', the word 'i-ʃen˥' is glossed as '[SPEC-colored.entity: a certain colored thing]' but according to the new_words entry for 'ʃen˥', the root noun is described as 'colored entity; color; hue'. The gloss uses 'colored.entity' as a single compound, but the documentation describes it as separate concepts (colored entity vs. color vs. hue). This creates a minor inconsistency in how the core meaning is presented.",
+              "type": "glossing_error",
+              "correction": "The gloss should be '[SPEC-colored.thing: a certain colored thing]' or '[SPEC-color.entity: a certain colored entity]' to match the documentation's description of the root noun as 'colored entity; color; hue'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules entry for the dative case states that 'dative represents the seventh prefixal case in the case system, marking recipient/beneficiary arguments' and that it is 'the eighth productive case overall'. However, the original grammar documentation lists 'nominative, accusative, genitive, locative, instrumental, comitative, and ablative' as seven cases before dative is introduced. The count in the justification states 'eight cases before dative is added' which is confusing and contradictory.",
+              "type": "consistency_error",
+              "correction": "Clarify the case counting: The original system has 8 cases (nominative unmarked, 6 prefixal oblique cases [accusative, genitive, locative, instrumental, ablative], and comitative particle), making dative the 7th prefixal case and 8th overall productive case. The documentation should consistently state this.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule for imperative mood states 'Subject agreement markers are obligatorily suppressed in imperative contexts' and 'No overt subject NP or agreement prefix appears in standard imperative sentences.' However, in the example 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' the dative-marked recipient 'kɑ-ɑ̃˥' (which contains the first-person singular marker within its structure as part of the pronominal base) is present. This appears to violate the rule about subject suppression, though technically it's a recipient argument, not a subject. The rule should clarify that only subject arguments are suppressed, not oblique arguments.",
+              "type": "grammatical_violation",
+              "correction": "The rule should explicitly state: 'Subject arguments are obligatorily suppressed in imperative contexts; oblique arguments (such as dative-marked recipients) remain obligatory and appear in preverbal oblique position preceding direct objects.'",
+              "priority": 2
+            },
+            {
+              "issue": "The specificity marker 'i-' on 'i-ʃen˥' creates a potential homophony issue with the animate gender marker 'i-'. The documentation for the specificity marker notes that 'The specificity marker i- appears on all nouns regardless of their gender (animate, inanimate, abstract) when indefinite specific reference is intended.' However, 'ʃen˥' is described as 'Inanimate gender.' The gloss '[SPEC-colored.entity]' does not indicate the inanimate gender, which could be confusing since the gender information is stated to be 'suppressed' by specificity marking according to the new_grammar_rules entry on 'Specificity marking and gender marking interaction in noun phrases.' This is correctly documented in the rules but could be more explicitly reflected in the gloss format.",
+              "type": "glossing_error",
+              "correction": "The gloss could be '[SPEC-colored.entity.INAN: a certain colored thing]' to maintain transparency about the underlying gender, even though it's not marked morphologically. Alternatively, keep the current gloss but add a note in the grammatical explanation.",
+              "priority": 3
+            },
+            {
+              "issue": "The phonological form 'kɑ-' as a dative prefix uses the consonant /k/, which appears in existing lexical words like 'kɑp' (sit), 'kæp' (head), and 'kep' (know). The documentation correctly notes that the dative prefix is 'morphologically distinct from these lexical word-initial items through morphological status alone: kɑ- is a bound morpheme that cannot occur in isolation, while word-initial /k/ lexemes are free morphemes.' However, the phonological form of the dative prefix is stated as 'kɑ-' (with the vowel 'ɑ'). The vowel choice appears motivated by analogy to the accusative prefix 'ɑ-', but this connection is not explicitly stated. The documentation should note why 'kɑ-' (with low-mid back vowel) rather than other vowel qualities was selected.",
+              "type": "consistency_error",
+              "correction": "Add explicit justification for the vowel quality choice in 'kɑ-' (e.g., 'The vowel quality ɑ in kɑ- may reflect phonological harmony with the accusative prefix ɑ-, extending an established vowel pattern into new prefixal territory'). This would strengthen the morphological consistency argument.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry for 'ʃen˥' describes it as 'colored entity; color; hue (noun). Root noun used independently and in compounds.' However, there is no existing lexical entry for 'ʃen˥' in the provided lexicon. This means 'ʃen˥' and 'i-ʃen˥' are being introduced as new words in this translation. The documentation correctly identifies them as new entries, but the lexicon section shows 'No existing entry found', which is appropriate. This is not an error but should be noted as consistent with the structure of the translation.",
+              "type": "consistency_error",
+              "correction": "No correction needed; this is consistent with the translation introducing new vocabulary to support the ditransitive construction.",
+              "priority": 3
+            },
+            {
+              "issue": "The word order rule for imperatives states '[OBL.DAT Recipient] [DO] [V˥]' in the example 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' However, the grammatical rule for SOV word order in the original grammar documentation specifies '[Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb].' The translation correctly shows that in imperatives, the subject is suppressed and oblique arguments (dative recipient) precede direct objects. This is consistent, but the documentation could more explicitly state that obliques precede direct objects in both declarative and imperative SOV contexts.",
+              "type": "consistency_error",
+              "correction": "The rule documentation correctly captures this but could be clearer: 'In both declarative and imperative SOV contexts, oblique arguments (such as dative-marked recipients) obligatorily precede direct objects, maintaining consistent word order across moods.'",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 18989,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The dative prefix kɑ- introduces /k/ as a bound morpheme initial, but the justification relies on /k/ appearing in existing word-initial lexical items (kɑp, kæp, kep). While the morphological status distinction (bound vs. free) is noted as sufficient disambiguation, this represents a significant extension of the phonological system to bound morphology that hasn't previously employed /k/ as an initial element. The vowel harmony with accusative ɑ- is well-motivated, but the introduction of /k/ in bound position should be explicitly flagged as a productive extension rather than simply an extension of existing phonotactic patterns.",
+              "type": "phonological_violation",
+              "correction": "Explicitly state in the justification that the dative prefix kɑ- represents the first bound morphological element employing /k/ as an initial, extending the phonotactic system's productive elements. This is acceptable given the morphological status distinction, but should be clearly marked as a system extension rather than a reuse of existing phonotactics.",
+              "priority": 2
+            },
+            {
+              "issue": "The specificity marker i- and animate gender marker i- are described as homophonous distinct morphemes, but the grammar section states that 'gender agreement markers (such as inanimate o-) do not appear' when specificity marking is present. The entry for i-ʃen˥ notes that 'gender marking does not co-occur with the specificity prefix i-; specificity marking supersedes gender agreement in nominal structure.' This is consistent with the new grammar rule, but could be clearer: when i- appears on an inanimate noun like ʃen˥, the underlying inanimate gender is suppressed. The gloss should perhaps indicate this more explicitly.",
+              "type": "glossing_error",
+              "correction": "The gloss [SPEC-colored.entity.INAN] correctly indicates both the specificity marking and the suppressed inanimate gender. This is actually accurate and transparent. No correction needed; this is well-glossed.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' is marked as imperative with obligatory high tone on the verb (vop˥), but the documentation states that 'When the verb's lexical tone is high (as with vop˥), the imperative high tone reinforces and overlaps with the existing lexical tone, maintaining surface high tone marking.' The example correctly shows this overlap. However, the documentation should clarify whether the high tone marking on vop˥ in the imperative is phonologically indistinguishable from non-imperative high-tone verbs, or if there is a prosodic distinction beyond segmental tone. The current presentation suggests they are indistinguishable when the base lexical tone is high.",
+              "type": "consistency_error",
+              "correction": "Clarify that when a high-tone imperative verb has the same lexical tone as its base form (vop˥ in both imperative and other contexts), the surface form is phonologically identical, and imperative mood is marked through word order (absence of subject NP) and clause-level pragmatics rather than through prosodic distinction. This is implied but should be explicitly stated to prevent confusion about imperative marking strategy.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule stating 'Word order maintains [DAT recipient] [DO] [V] in both declarative and imperative contexts' is stated without an example in a declarative ditransitive construction. The example provided is only imperative. While the rule may be correct, the lack of a declarative example means the word order claim cannot be fully verified against the grammar documentation.",
+              "type": "consistency_error",
+              "correction": "Provide a declarative example with a ditransitive verb taking a dative-marked recipient, subject, and direct object (e.g., 'ɑ̃˥ kɑ-i-o˥ i-ʃen˥ vop˥' = 'I give a certain colored thing to him [declarative]'). This would confirm the [Subject] [DAT recipient] [DO] [V] pattern stated in the declarative rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for kɑ-ɑ̃˥ states '[DAT-1SG: to me (newly productive dative case)]'. The phrase 'newly productive' is somewhat informal for a grammatical description. More precisely, the dative case is being introduced as a productive case (new to this documentation), but 'newly productive' could be misinterpreted as suggesting recent historical emergence. The description should clarify that this is a productive case newly documented or added to the system, not a diachronically emergent case.",
+              "type": "glossing_error",
+              "correction": "Revise the gloss to '[DAT-1SG: to me (productive dative case)]' or '[DAT-1SG: to me (dative case marking)]' to avoid the diachronic implication. The 'newly' qualifier appears to refer to the fact that this is newly introduced to the documented case system, not that it is historically recent.",
+              "priority": 3
+            },
+            {
+              "issue": "The entry for ʃen˥ states it is an 'Inanimate gender' noun, but in the sentence i-ʃen˥, the inanimate gender marking is suppressed by specificity. However, the lexicon entry for ʃen˥ does not explicitly list it as inanimate in the standard lexicon format (compare to entries like kɑs˥ which explicitly state 'inanimate'). The new word entry for ʃen˥ in the translation should include explicit gender marking for consistency with lexicon entries.",
+              "type": "lexical_error",
+              "correction": "Ensure the ʃen˥ entry in the lexicon explicitly states 'inanimate gender' in the gender field to match the description in the new words section and maintain consistency with other noun entries.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule for imperative tone marking states 'Obligatory imperative high tone marking applies only to the verb's final syllable, not to preceding case-marked oblique arguments or direct objects.' The example 'kɑ-ɑ̃˥ i-ʃen˥ vop˥!' shows vop˥ with high tone, but kɑ-ɑ̃˥ and i-ʃen˥ retain their own tone marking (high and high respectively). This is correctly described, but the rule should clarify that tone marking on oblique arguments and objects is determined by their lexical and morphological tones, not by imperative mood. This is implied but could be more explicit.",
+              "type": "consistency_error",
+              "correction": "Add a clarification that tone marking on oblique arguments (kɑ-ɑ̃˥ preserves the stem's high tone ˥) and direct objects (i-ʃen˥ preserves its high tone) is independent of imperative marking; imperative high tone marking applies only to the verb stem, not to preceding arguments.",
+              "priority": 3
+            },
+            {
+              "issue": "The specificity marker i- entry states that gender agreement markers do not appear when specificity marking is present. The example i-pis (a certain person) shows an inanimate noun receiving the specificity marker. However, the example in the new grammar rule states i-pis i-pɹæ (a certain big person). Here, the adjective i-pɹæ carries the animate gender marker i-. The grammar entry notes 'When adjectives modify this noun, they carry full gender agreement marking (including the animate gender marker i-)'—but wait, pis is animate, not inanimate. Let me re-read: the entry for pis states 'animate' in the lexicon, and pæŋ (color/shade) is also animate. So i-pis is an animate noun with specificity marker, and i-pɹæ is the animate gender agreement on the adjective. This is correct and consistent, but could cause confusion because the new words entry describes ʃen˥ as inanimate, yet i-ʃen˥ appears in the example. This highlights that specificity markers apply to all genders (animate, inanimate, abstract), not just one.",
+              "type": "consistency_error",
+              "correction": "Clarify in the specificity marker entry that specificity marking i- applies to nouns of all genders (animate, inanimate, abstract), and that when specificity marking is applied, gender agreement markers on the noun itself are suppressed, but gender agreement on modifying adjectives and verbs continues normally. The example should include both animate (i-pis i-pɹæ) and inanimate (i-ʃen˥) examples to demonstrate the pattern across genders.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word ʃen˥ 'colored entity; color; hue' is introduced as inanimate according to the new words entry ('Inanimate gender'). However, the form pæŋ˩ 'color; shade; appearance' is listed in the lexicon as animate ('animate; forms pæŋ˩ (low tone); root noun'). These two words seem to have overlapping semantic fields (both relate to color/appearance). The distinction should be clarified: is ʃen˥ a more general or abstract color term (inanimate) while pæŋ˩ refers to specific shades or appearances (animate)? Or is there a redundancy?",
+              "type": "lexical_error",
+              "correction": "Clarify the semantic distinction between ʃen˥ and pæŋ˩. The existing lexicon entry for pæŋ˩ notes 'marks particular shade or specific appearance (tint/variation within hue)' as distinct from general color terms. ʃen˥ should be positioned as a more general or abstract color/hue term (inanimate) while pæŋ˩ remains a specific shade (animate). Alternatively, if these are truly synonymous, consider whether introducing ʃen˥ creates unnecessary redundancy.",
+              "priority": 2
+            },
+            {
+              "issue": "The dative prefix kɑ- has vowel quality ɑ, described as reflecting 'phonological harmony with the accusative prefix ɑ-'. However, examining the other case prefixes (accusative ɑ-, genitive vɑ-, locative tæ-, instrumental χi-, ablative vu-), there is no consistent vowel harmony pattern. The accusative uses ɑ, genitive uses ɑ, locative uses æ, instrumental uses i, ablative uses u. The dative's choice of ɑ appears to align specifically with accusative rather than representing a broader harmony pattern. The justification should be more precise: the dative uses ɑ to align with the accusative case marking, creating a visual/phonological link between recipient (dative) and direct object (accusative) arguments.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to state that the dative prefix kɑ- employs vowel ɑ to align specifically with the accusative prefix ɑ-, creating a phonological link between these two object-marking cases (recipient and theme). This is more accurate than describing it as a broader 'harmony' pattern across all oblique cases.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 21848,
+        "amended": false
+      }
+    ]
+  }
+}

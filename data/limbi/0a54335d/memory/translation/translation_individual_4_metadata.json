@@ -1,0 +1,426 @@
+{
+  "input_sentence": "This child walked to that house yesterday.",
+  "lexicon_available": true,
+  "sentence_index": 4,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The verb kàlà is given bare, with no agreement suffix. The grammar describes only transitive agreement (3SG.A.3SG.O, 1SG.A.3SG.O) and gives no intransitive or subject-only verb form.",
+          "type": "grammatical_violation",
+          "correction": "Either describe the intransitive verb form in the grammar, or rewrite the sentence using a documented transitive construction with a suffix (e.g., kàlà-lỳ with an explicit object) or another documented pattern.",
+          "priority": 2
+        },
+        {
+          "issue": "The translation introduces an undocumented intransitive/no-agreement construction, but new_grammar_rules is empty.",
+          "type": "consistency_error",
+          "correction": "Declare the intransitive, no-suffix verb form as a new grammar rule, or remove it in favour of documented forms.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss uses a non-standard parenthetical annotation, 'walk (intransitive, no agreement suffix)', instead of a clean morpheme gloss with grammatical information.",
+          "type": "glossing_error",
+          "correction": "Gloss kàlà as 'walk' and mark the intransitive status in the grammar notes, not inside the gloss line.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss abbreviation 'ALL' for the allative postposition is not defined in the specification's glossing conventions, which list no allative category.",
+              "type": "glossing_error",
+              "correction": "Add ALL (allative) to the glossing conventions in the grammar, or gloss lɛ́ with a label already defined in the specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The new demonstratives are said to be postposed dependents like kà and lɔ́m, but the specification defines only kà and lɔ́m as noun-final dependents. Extending the noun-final dependent class to demonstratives is a new grammatical claim that is not reconciled with the existing typology.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state that demonstratives form an additional noun-final dependent class and update the Postposed dependents section so the typology remains consistent.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that intransitive verbs may appear as a bare root conflicts with the specification's pattern, where verbs in all examples carry an agreement suffix and the agreement marker is said to be how unexpressed arguments are indicated. The justification cites transitive agreement only, which does not establish a bare intransitive form.",
+              "type": "grammatical_violation",
+              "correction": "Either define the intransitive agreement pattern (for example, a dedicated intransitive suffix) or justify the bare root more clearly within the grammar's stated rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word xɛ̀ɾɛ́ 'yesterday' is formed from the same root as the lexicon item ɛ̀ɾɛ́ 'sun' and is not added to the lexicon, which creates a consistency gap in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Add xɛ̀ɾɛ́, ɲì, tɔ́, and lɛ́ to the lexicon with their POS, tone, and harmony notes, and clarify the relationship to ɛ̀ɾɛ́ if it is intended.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence's semantic content cannot be verified against a source, and the gloss 'walk' for an intransitive verb without tense or aspect marking beyond ħà is consistent but leaves the 'to' destination and time adverb relations to newly invented items without corpus support.",
+              "type": "semantic_error",
+              "correction": "Provide the source English sentence so that the meaning of the demonstratives, the time adverb, and the allative can be checked against it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2181,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The intransitive suffix -ɾɔ̀ is back-harmonic, but it attaches to kàlà, an a-only root. The spec requires a-only roots to take front-class suffixes by default, as in kàlà/tàrà -lỳ/-ɲỳ.",
+              "type": "phonological_violation",
+              "correction": "Use a front-class form of the intransitive suffix (e.g., -ɾỳ or -ɾɛ̀) for a-only roots, and define that form consistently in the paradigm.",
+              "priority": 1
+            },
+            {
+              "issue": "The new intransitive suffix -ɾɔ̀ does not match the verb-agreement system, which is fused and harmonizes with the root. The new rule defines it as a separate paradigm but gives no harmonic-class alternants.",
+              "type": "grammatical_violation",
+              "correction": "Specify front and back allomorphs of the intransitive 3SG suffix and state which class is selected by a-only roots such as kàlà.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses abbreviations DEM.PROX, DEM.DIST, and INTR.3SG, which are not in the grammar's gloss list. The rule text also refers to a label 'to (allative)' that the gloss does not use.",
+              "type": "glossing_error",
+              "correction": "Define the new abbreviations in the grammar's gloss conventions, or use the standard forms, and make the allative gloss ('to' vs 'to (allative)') consistent between the gloss line and the new_words entry.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rules add demonstratives, a new allative adposition, and an intransitive agreement paradigm. These go beyond the stated grammar, and the translation presents them as settled by the existing system. The justifications rely on claims not supported by the spec, such as the bare-root conflict.",
+              "type": "consistency_error",
+              "correction": "Present the new demonstratives, allative, and intransitive suffix as proposed extensions, and check that they do not conflict with the existing postposed-dependent and agreement descriptions.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2461,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb kàlà 'walk' is given an intransitive suffix -ɾỳ, but the lexicon lists kàlà as taking the transitive agreement suffixes -lỳ/-ɲỳ. The translation invents a new intransitive paradigm without reconciling it with the existing lexical entry.",
+              "type": "lexical_error",
+              "correction": "Either use the lexicon's listed suffix for kàlà (-lỳ) with the transitive reading the lexicon implies, or explicitly flag that kàlà is being reanalysed as intransitive and update its lexical entry. Do not present -ɾỳ as the standard form for this root.",
+              "priority": 1
+            },
+            {
+              "issue": "The intransitive 3SG suffix -ɾỳ (and its back allomorph -ɾɔ̀) is not described anywhere in the specification. The gloss 'INTR' is also not among the listed glosses. The new paradigm is introduced as a proposal, but it conflicts with the established agreement system, where the only described 3SG suffixes mark object agreement.",
+              "type": "grammatical_violation",
+              "correction": "Mark the suffix clearly as a new proposal in the gloss and grammar notes, add the INTR gloss to the list of conventions, and state how it relates to the existing 3SG.A.3SG.O paradigm.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words ɲì, tɔ́, dɛ́kɛ̀, and lɛ́ are introduced without lexicon entries, and the new grammar rules (noun-final demonstratives, head-initial allative, adjunct placement of time adverbs) extend the grammar beyond what the specification describes. The translation presents these as proposals, but the sentence depends on them.",
+              "type": "consistency_error",
+              "correction": "Add entries for the new items to the lexicon and mark the rules as proposed extensions in the conlang documentation, or avoid these constructions where the specified grammar already has an existing strategy.",
+              "priority": 2
+            },
+            {
+              "issue": "The demonstratives are placed inconsistently with the stated rule that they modify the preceding noun. ɲì follows wɛ́ɲɛ̀ 'child' and tɔ́ follows sɔ́lɔ̀ 'house', so the sentence interleaves the time adverb between the two modified nouns, making the constituent structure hard to parse and the meaning ambiguous.",
+              "type": "semantic_error",
+              "correction": "Reorder so that the time adverb dɛ́kɛ̀ does not split the subject NP from its demonstrative, for example placing the adverb clause-initially or after the object-like PP, and keep each demonstrative adjacent to its noun.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss is not a faithful morpheme-by-morpheme breakdown of the sentence order: it lists 'to house that' without showing the demonstrative as a dependent of house, and it does not indicate which demonstrative modifies which noun.",
+              "type": "glossing_error",
+              "correction": "Gloss the demonstratives as dependents of their nouns (e.g., child-PROX, house-DIST) so the gloss line shows the modification relations.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules state that the time adverb precedes the locative phrase, but the sentence presents the allative phrase lɛ́ sɔ́lɔ̀ as a directional argument rather than a locative adjunct. The rule text and the sentence describe different structures.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether the allative phrase is a clause-level adjunct (as the locative mɔ́ phrase is) and align the stated adjunct-zone rule with the actual sentence order.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2756,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The time adverb dɛ́kɛ̀ is placed before the subject marker ní. The spec defines ní as a clause-initial subject marker that precedes the subject NP, so the adverb should not occupy the clause-initial slot.",
+              "type": "grammatical_violation",
+              "correction": "Place dɛ́kɛ̀ after the subject NP or at another attested adjunct position, keeping ní clause-initial, or justify the adjunct position against the spec's clause-level adjunct rules.",
+              "priority": 1
+            },
+            {
+              "issue": "The intransitive verb kàlà 'walk' is given the transitive 3SG.A.3SG.O agreement suffix -lỳ. The lexicon lists kàlà only as an a-only root taking default front-class suffixes, with no intransitive paradigm. The sentence has no object, so the object-agreement suffix is unmotivated.",
+              "type": "grammatical_violation",
+              "correction": "Either use a documented intransitive form, or gloss the suffix accurately as 3SG.A.3SG.O and avoid presenting an unlisted intransitive reading as established. Flag the verb form as unresolved rather than asserting it.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'walk-3SG' does not match the lexicon's gloss for -lỳ (3SG.A.3SG.O), and the gloss hides the object agreement.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix as 3SG.A.3SG.O, consistent with the lexicon and the other examples, or change the verb form after resolving the transitivity issue.",
+              "priority": 2
+            },
+            {
+              "issue": "Several new lexical items (dɛ́kɛ̀ 'yesterday', ɲì 'this', tɔ́ 'that', lɛ́ 'to') are not in the lexicon, and the demonstratives and allative are presented as established function items. The new_grammar_rules are labelled as proposals, but the new words are used as if they were standard.",
+              "type": "lexical_error",
+              "correction": "Mark all new items as '(new)' in the gloss line and lexicon, and note that the demonstrative and allative paradigms are proposed extensions not in the current spec.",
+              "priority": 2
+            },
+            {
+              "issue": "Demonstratives are proposed as noun-final dependents, but the spec describes only kà and lɔ́m as noun-final dependents. The proposal conflicts with the established postposed-dependent description, and the translation does not justify the placement beyond the proposal itself.",
+              "type": "grammatical_violation",
+              "correction": "Present the demonstrative placement explicitly as a proposed extension, or revise the translation to avoid depending on an unestablished demonstrative class.",
+              "priority": 2
+            },
+            {
+              "issue": "The demonstrative ɲì and the noun wɛ́ɲɛ̀ both appear in the NP, but ɲì is a function item with a fixed front vowel. The spec's rule that function items are free words means ɲì must be treated as a separate phonological word, which the translation does not note.",
+              "type": "consistency_error",
+              "correction": "Note that ɲì and tɔ́ are separate phonological words that keep fixed vowels, consistent with the spec's treatment of function items.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2982,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The time adverb dɛ́kɛ̀ contains the consonant d, which is not in the phoneme inventory. The consonant table has no voiced stops.",
+              "type": "phonological_violation",
+              "correction": "Replace d with a licensed onset, for example tɛ́kɛ̀, and mark it as a new invented item consistent with the inventory.",
+              "priority": 1
+            },
+            {
+              "issue": "The demonstratives ɲì 'this' and tɔ́ 'that', and their post-nominal placement, are not in the specification. The translation relies on an unestablished function class.",
+              "type": "grammatical_violation",
+              "correction": "Omit the demonstratives so the sentence uses only established items, or clearly state that the sentence depends on an unratified extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The allative adposition lɛ́ 'to' is not in the spec. The spec only provides the locative mɔ́ 'in/at' and the comitative ɾí, so the directional meaning rests on an invented category.",
+              "type": "lexical_error",
+              "correction": "Express the goal with the established locative mɔ́ (accepting a change in meaning) or flag the sentence as depending on an unratified allative.",
+              "priority": 2
+            },
+            {
+              "issue": "The time adverb dɛ́kɛ̀ 'yesterday' is an invented word absent from the lexicon, and its clause position after the subject NP is a proposal the spec does not support.",
+              "type": "lexical_error",
+              "correction": "Either remove the adverb or add it to the lexicon with a clear phonological form and a confirmed placement rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb kàlà is given as a bare root with no agreement suffix. The spec does not document an intransitive paradigm, so the verb form is unresolved.",
+              "type": "grammatical_violation",
+              "correction": "Confirm the intransitive form in the lexicon or grammar before finalising the verb; until then, mark the verb form as provisional.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2865,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The temporal reference 'yesterday' is dropped entirely, so the past-tense sentence loses its time adverbial.",
+              "type": "semantic_error",
+              "correction": "Express the temporal meaning with an available lexical item or flag the sentence as untranslatable under the current spec. Do not silently remove the content.",
+              "priority": 1
+            },
+            {
+              "issue": "The allative 'to' is rendered as the locative mɔ́ 'in/at', changing a goal ('to the house') into a location ('in the house'). This alters the meaning of the motion event.",
+              "type": "semantic_error",
+              "correction": "Either find a grammatically supported way to express goal, or clearly mark the sentence as a partial translation. The translation should not present 'in the house' as equivalent to 'to the house'.",
+              "priority": 1
+            },
+            {
+              "issue": "The demonstratives 'this' and 'that' are omitted without substitution, so the noun phrase loses its determination.",
+              "type": "semantic_error",
+              "correction": "Note the omission as a semantic loss in the gloss or sentence-level notes, or express definiteness/deixis with existing grammar if the spec allows it.",
+              "priority": 2
+            },
+            {
+              "issue": "The intransitive verb kàlà appears as a bare root with no agreement suffix. The spec describes verbs as root plus fused verbal suffix and gives no intransitive paradigm, so the form is unsupported by the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the bare form from an explicit grammar rule or mark the verb form as unverified. Avoid presenting it as a fully grammatical verb form.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' field contains a list of omitted lexical items and a provisional verb note rather than grammar rules. The categorisation is inconsistent with the field's purpose.",
+              "type": "consistency_error",
+              "correction": "Move the dropped-item and provisional-form notes into a separate translation-notes or issues field, and keep new_grammar_rules for actual rules used in the sentence.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss has no entries for the postposition or the case-like structure beyond simple labels, and 'LOC' and 'PST' are given without noting that the sentence has no object or agreement. The gloss is accurate but incomplete regarding the verb's missing agreement.",
+              "type": "glossing_error",
+              "correction": "Add a gloss note indicating the verb form lacks agreement, and mark the missing 'yesterday' and 'to' in the gloss line.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1742,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The goal 'to' is rendered with the locative mɔ́ ('in/at'), so 'walked to the house' becomes 'walked in/at the house'. This changes the meaning from motion toward a goal to location.",
+              "type": "semantic_error",
+              "correction": "Do not substitute a locative for a goal. Either mark the goal as untranslatable in the gloss, or express motion toward a goal with ratified material. Do not present mɔ́ as a translation of 'to'.",
+              "priority": 1
+            },
+            {
+              "issue": "The temporal adverb 'yesterday' is omitted from the conlang sentence, so the past reference is only partially conveyed by ħà and the explicit time reference is lost.",
+              "type": "semantic_error",
+              "correction": "Acknowledge the loss in the gloss as is done, but the translation is incomplete. Use a ratified temporal expression if one exists; otherwise flag the sentence as only partially translatable.",
+              "priority": 2
+            },
+            {
+              "issue": "The demonstrative 'this/that' is dropped, so the referent 'the house' is rendered as a bare noun phrase, changing its definiteness and specificity.",
+              "type": "semantic_error",
+              "correction": "Flag the loss clearly, or rephrase the source so that it does not depend on unratified demonstratives. The output should not imply the full source meaning.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb kàlà is given as a bare root. The grammar describes verbs as a root plus a fused agreement suffix, and no intransitive agreement paradigm is specified, so the verbal form is ungrammatical under the given rules.",
+              "type": "grammatical_violation",
+              "correction": "Either leave the verb form explicitly unresolved, or apply the only ratified verbal agreement pattern (for an a-only root, the default front-class suffix). Do not present a bare root as a finished verb form.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' entries mainly restate existing clause-order and lexicon facts rather than proposing new rules, and the justifications offer no new grammatical analysis.",
+              "type": "consistency_error",
+              "correction": "Remove the restatements or replace them with a note of what remains unspecified (intransitive agreement, temporal and demonstrative expression, goal marking).",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses 'SUBJ.MARK' for ní, while the specification glosses it as NOM. The gloss labelling is inconsistent with the grammar's conventions.",
+              "type": "glossing_error",
+              "correction": "Gloss ní as NOM, following the specification's gloss list.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1349,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The source's goal 'to' is rendered with the locative postposition mɔ́ ('in/at'), which changes the meaning from motion toward a goal to static location.",
+              "type": "semantic_error",
+              "correction": "Either find a ratified goal/allative form (none exists in the spec) or restructure the translation to express the intended meaning without misrepresenting it, and flag the lexical gap rather than substituting mɔ́.",
+              "priority": 1
+            },
+            {
+              "issue": "The temporal meaning 'yesterday' is omitted, so the translated clause loses tense/time information the source contains.",
+              "type": "semantic_error",
+              "correction": "Note the gap clearly in the translation itself or use only attested material; the current output drops the meaning without a ratified means of expression, so the translation is incomplete as a rendering.",
+              "priority": 2
+            },
+            {
+              "issue": "The demonstrative 'this' is omitted with no ratified demonstrative in the spec, so a determiner from the source is lost.",
+              "type": "semantic_error",
+              "correction": "Acknowledge the omission as a semantic gap and do not present the output as a complete translation of the source.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb kàlà is left as a bare root. The spec gives no intransitive agreement suffix, so this form is unsupported, and the gloss 'intransitive agreement unresolved' is an unmotivated gap rather than a documented form.",
+              "type": "grammatical_violation",
+              "correction": "Use the bare root as the spec allows (roots alone are valid words) and gloss it simply as 'walk' with no invented agreement category.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules field introduces a meta-rule about flagging unresolved elements and a restated word order, which the spec does not license. This contradicts the instruction to use only established items and not invent rules.",
+              "type": "consistency_error",
+              "correction": "Remove the invented rule about marking unresolved elements from the grammar rules; report gaps in the gloss only.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses non-standard tags such as 'LOC.PLACEHOLDER' and bracketed/UNRENDERED/PARTIAL annotations, which do not match the specification's gloss list.",
+              "type": "glossing_error",
+              "correction": "Gloss mɔ́ as LOC and kàlà as 'walk' using the spec's abbreviations, and keep any notes about gaps separate from the morpheme-by-morpheme gloss.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1521,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The entry gives only a morpheme-by-morpheme gloss and no free English translation, so the intended meaning cannot be checked directly from the output.",
+              "type": "glossing_error",
+              "correction": "Add a free English translation, e.g. 'The child walked in the house.'",
+              "priority": 3
+            },
+            {
+              "issue": "The verb kàlà is glossed as a bare 'walk' with no indication that it is intransitive and bears no agreement suffix. This is acceptable under the grammar, but the gloss does not make the absence of agreement explicit.",
+              "type": "glossing_error",
+              "correction": "Optionally gloss as 'walk (intransitive, no agreement suffix)' or similar to make the bare verb form explicit.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 230,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb kàlà is given bare, with no agreement suffix. The grammar describes only transitive agreement (3SG.A.3SG.O, 1SG.A.3SG.O) and gives no intransitive or subject-only verb form.",
+              "type": "grammatical_violation",
+              "correction": "Either describe the intransitive verb form in the grammar, or rewrite the sentence using a documented transitive construction with a suffix (e.g., kàlà-lỳ with an explicit object) or another documented pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation introduces an undocumented intransitive/no-agreement construction, but new_grammar_rules is empty.",
+              "type": "consistency_error",
+              "correction": "Declare the intransitive, no-suffix verb form as a new grammar rule, or remove it in favour of documented forms.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses a non-standard parenthetical annotation, 'walk (intransitive, no agreement suffix)', instead of a clean morpheme gloss with grammatical information.",
+              "type": "glossing_error",
+              "correction": "Gloss kàlà as 'walk' and mark the intransitive status in the grammar notes, not inside the gloss line.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 320,
+        "amended": false
+      }
+    ]
+  }
+}

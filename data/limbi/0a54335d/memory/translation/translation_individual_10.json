@@ -1,0 +1,26 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ní wɛ́ɲɛ̀ lɔ́m mɔ́ mɛ̀ɾɛ́ ħà cɛ̀lɛ́",
+            "gloss": "NOM child PL LOC garden PST play",
+            "new_words": [
+                {"mɛ̀ɾɛ́": "garden (noun; front-vowel set, matching wɛ́ɲɛ̀; no suffix class assigned, pending spec confirmation)"},
+                {"cɛ̀lɛ́": "to play (intransitive verb; front-vowel set; bare root with no suffix, which the spec permits via 'a root alone'; intransitive agreement pattern not separately listed in the lexicon, pending spec confirmation)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The intransitive verb cɛ̀lɛ́ 'play' appears as a bare root with no agreement suffix, since the clause has no overt object.",
+                    "justification": "The spec's Morphemes per word section states that words contain 'a root plus a single fused verbal suffix, or a root alone.' The bare root is therefore attested. The suffix-free form is used because no object is expressed, and the lexicon does not list a separate intransitive agreement form for cɛ̀lɛ́."
+                },
+                {
+                    "rule": "UNVERIFIED, EXTRAPOLATED: The locative adjunct mɔ́ + NP follows the subject noun phrase, and the past marker ħà precedes the verb, after the adjunct.",
+                    "justification": "This mirrors the attested pattern 'ní wɛ́ɲɛ̀ mɔ́ sɔ́lɔ̀ xɔ́lɔ̀ kà sɔ́ɾɔ̀-lù', in which a preverbal particle follows the locative adjunct and precedes the verb. The placement of ħà with an intransitive, object-less verb has not been confirmed against the spec and remains flagged for review."
+                },
+                {
+                    "rule": "Plurality of the subject is expressed with the existing noun-final plural particle lɔ́m, which follows the noun it marks. The verb carries no subject-plurality agreement.",
+                    "justification": "The spec describes lɔ́m as a noun-final dependent, so 'children' is wɛ́ɲɛ̀ lɔ́m without extending the spec's typology. The spec does not describe verbal marking of subject plurality, so none is added."
+                }
+            ]
+        }
+    ]
+}

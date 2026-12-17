@@ -1,0 +1,10 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "mɔ̀ʂɔ́-lù qɤ́",
+            "gloss": "mɔ̀ʂɔ́ [be.well; stative verb root; back harmonic set] -lù [3SG agreement suffix, back harmonic set; indexes unexpressed third-person subject] qɤ́ [Q: clause-final yes/no question particle]. Free translation: 'Is he/she/it well?'",
+            "new_words": [{"mɔ̀ʂɔ́": "be well (verb root; back harmonic set; takes the standard verbal agreement suffixes; listed as a verb rather than a separate stative class)"}],
+            "new_grammar_rules": []
+        }
+    ]
+}

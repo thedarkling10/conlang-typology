@@ -1,0 +1,360 @@
+{
+  "input_sentence": "I do not see three cats.",
+  "lexicon_available": true,
+  "sentence_index": 8,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The new noun pu˧ɲi˩ 'cat' is used but has no entry in the LEXICON. The translation itself notes that a full lexicon entry is required, and none is supplied.",
+          "type": "lexical_error",
+          "correction": "Add a complete lexicon entry for pu˧ɲi˩ (noun, cat, Class I [ext.], optional plural with suffix chosen by harmony, i.e. front ti˧ by rightmost /i/) to the LEXICON.",
+          "priority": 2
+        },
+        {
+          "issue": "The indefinite pronoun ɲa˧ 'someone' is used without a lexicon entry. The grammar defines no pronouns, and the translation invents a Class I assignment for it that the source grammar does not support.",
+          "type": "lexical_error",
+          "correction": "Add ɲa˧ to the lexicon as a function item (indefinite pronoun, does not pluralize). Mark the class assignment as an explicit [ext.] lexical property rather than a general rule for unclassed pronouns.",
+          "priority": 2
+        },
+        {
+          "issue": "The new grammar rule assigns Class I to all unclassed pronouns and all animate-reference nouns. The grammar states that gender is lexically assigned per noun, so a general default conflicts with that principle.",
+          "type": "grammatical_violation",
+          "correction": "Restrict the rule to the specific lexical items ɲa˧ and pu˧ɲi˩ by listing their class in the lexicon, rather than stating a general default for unclassed animate-reference items.",
+          "priority": 3
+        },
+        {
+          "issue": "The interlinear gloss uses abbreviations (PRON, NUM) that are not defined in the grammar's glossing conventions. The gloss also places the English translation 'three' as a separate item, so the item count does not align with the 7 conlang tokens.",
+          "type": "glossing_error",
+          "correction": "Gloss each conlang token one-to-one using defined abbreviations (e.g. ɲa˧ 'someone.CLI[ext.]', ta˧ SUBJ, θaː˧ɣu˩ 'three', pu˧ɲi˩ 'cat.CLI[ext.]', ʔu˩ OBJ, ɣa˩-ʒa˧mi˩ NEG-see, ŋi˧ NPST.CLI), with the free translation given separately.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The numeral rule is presented as a new grammar rule, but numerals are already defined in the lexicon as uninflected modifiers. The rule also adds a prohibition on pluralizing numeral-modified nouns, which the specification does not state.",
+              "type": "grammatical_violation",
+              "correction": "Cite the existing lexicon entry for θaː˧ɣu˩ as the source of the numeral behavior, and either mark the no-plural prohibition as an [ext.] extension or drop it as unnecessary.",
+              "priority": 3
+            },
+            {
+              "issue": "The first-person pronoun ɲa˧ and the introduction of person distinctions go beyond the specification, which states that person distinctions are not defined. The pronoun is not marked as an [ext.] proposal.",
+              "type": "grammatical_violation",
+              "correction": "Mark the pronoun ɲa˧ and the 1SG gloss as proposed extensions with [ext.] labels, consistent with how other unlisted items are handled.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the object pu˧ɲi˩ 'cat' is not paired with a lexicon entry, and pu˧ɲi˩ is introduced only in new_words. The lexicon is not updated to include it.",
+              "type": "consistency_error",
+              "correction": "Add pu˧ɲi˩ 'cat' (Class I, CVCV, animate) to the lexicon, along with ɲa˧ as a function item, so the new vocabulary is consistent with the existing word list.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss omits the subject-agreement and negation details. It writes NEG-see-NPST.CLI but does not clarify the morpheme boundaries for ɣa˩ʒa˧mi˩ŋi˧, and it does not show the OBJ marker's role for the noun phrase.",
+              "type": "glossing_error",
+              "correction": "Gloss the sentence morpheme by morpheme, with ɣa˩ = NEG, ʒa˧mi˩ = see, and ŋi˧ = NPST.CLI, and align each gloss with its corresponding item.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1554,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The sentence gives no English free translation, so the intended meaning (apparently 'I do not see three cats') is only implied by the gloss and is not stated.",
+              "type": "semantic_error",
+              "correction": "Add an explicit English free translation, such as 'I do not see three cats.', to the sentence entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical item pu˧ɲi˩ 'cat' is added as a content noun but is not given a plural-behaviour or Class I justification in the rules, and the translation does not state that the noun is bare (unmarked for number) in this context.",
+              "type": "lexical_error",
+              "correction": "Note in the new_words entry that 'cat' is bare, and that 'three' with a bare noun is the default for multiple referents under the Plural section.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses the person label '1SG' although the grammar states that person distinctions are not defined. The label depends entirely on the unattested [ext.] pronoun and is not flagged as an extension in the gloss line.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss as an extension, for example '1SG[ext.]', or gloss ɲa˧ as 'I[ext.]' consistently with the new_words entry.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1537,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The noun pu˧ɲi˩ 'cat' is not in the provided lexicon. It is introduced as a new lexicon addition without being flagged as a proposed [ext.] item, unlike the pronoun.",
+              "type": "lexical_error",
+              "correction": "Mark pu˧ɲi˩ as a proposed [ext.] lexicon addition in the new_words entry, consistent with how the grammar flags other extensions.",
+              "priority": 3
+            },
+            {
+              "issue": "The first-person pronoun ɲa˧ is a new invented item. Although it is flagged as [ext.] and fits the function-item shape, the gloss and rule rely on an extension that the grammar explicitly leaves undefined for person.",
+              "type": "lexical_error",
+              "correction": "Keep the [ext.] flag and note in the lexicon entry that it is a proposed addition, since person distinctions are undefined in the source grammar.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries use a format (word as key with a description string) that does not match the lexicon's columns (word, translation, pos, notes), and the 'function item, animate' description is not in the lexicon's pos vocabulary.",
+              "type": "consistency_error",
+              "correction": "Format new lexical entries to match the lexicon table columns (word, translation, pos, notes), using the existing pos labels.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1857,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The first-person pronoun ɲa˧ and the noun pu˧ɲi˩ 'cat' are new forms that are not in the lexicon. They are flagged [ext.], but the lexicon addition is not formally entered, so the entries are only provisional.",
+              "type": "lexical_error",
+              "correction": "Add ɲa˧ (function item, 1SG pronoun) and pu˧ɲi˩ (noun, Class I) to the lexicon as formal entries with their [ext.] status, or mark them as pending in the lexicon table.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses the person category '1SG', but the grammar states that person distinctions are not defined. The gloss therefore imports a category the grammar does not have, and the [ext.] flag does not fully resolve the inconsistency with the grammar's own rules.",
+              "type": "glossing_error",
+              "correction": "Gloss the pronoun as a neutral free pronoun (e.g., '1SG[ext.]' should be replaced with 'PRON[ext.]' or 'I[ext.]') and note that person features are a proposed extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification states that the pronoun triggers Class I agreement because its referent is animate. The grammar assigns gender lexically to nouns, and pronouns are not covered. Deriving agreement from referent animacy for a pronoun is an unstated extension.",
+              "type": "grammatical_violation",
+              "correction": "State explicitly that pronoun gender is a proposed extension, or assign the pronoun a lexical class (Class I) in its lexicon entry so the agreement follows from that rather than from referent animacy.",
+              "priority": 3
+            },
+            {
+              "issue": "The numeral rule says numerals 'follow the existing lexicon entry' and introduce 'no new plural-marking prohibition', but the rule is vague. It does not clearly state that the numeral agrees with or precedes the noun in the subject noun phrase, and it does not address whether a numeral-modified noun can take the optional plural suffix.",
+              "type": "consistency_error",
+              "correction": "Rewrite the numeral rule to state explicitly that the numeral precedes the bare noun, that the noun does not take the plural suffix when counted, and that the numeral is inside the subject noun phrase before the noun.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1787,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The justification for the numeral rule says θaː˧ɣu˩ sits inside the subject noun phrase 'ta˧ θaː˧ɣu˩ pu˧ɲi˩', but in the sentence ta˧ follows the pronoun ɲa˧, so the numeral and noun are part of the object phrase marked by ʔu˩. The rule's example contradicts the sentence's actual structure.",
+              "type": "grammatical_violation",
+              "correction": "Restate the numeral rule so that the numeral phrase 'θaː˧ɣu˩ pu˧ɲi˩' is the object NP marked by ʔu˩, and remove the claim that it is inside the subject phrase.",
+              "priority": 1
+            },
+            {
+              "issue": "The pronoun is glossed as PRON (person undefined), but the new_words entry translates it as 'I', which imports a first-person category the grammar does not define. The gloss and the translation are inconsistent.",
+              "type": "glossing_error",
+              "correction": "Either gloss the pronoun as a first-person form with an [ext.] note, or keep the neutral PRON gloss and translate it as a neutral placeholder such as 'PRON (unspecified person)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The pronoun is assigned Class I lexically, which the grammar does not provide for pronouns. The grammar says pronouns are not listed and person is undefined, so this assignment is an unmotivated extension, and calling it a rule consequence of 'lexically assigned gender' is not sound.",
+              "type": "consistency_error",
+              "correction": "Mark the Class I assignment explicitly as an [ext.] design choice, or justify it from the grammar's stated rule that subject agreement follows the subject's class without inventing animacy for pronouns.",
+              "priority": 3
+            },
+            {
+              "issue": "The noun 'cat' (pu˧ɲi˩) is used in the clause but has no formal lexicon entry; it is only proposed in new_words with a note that the entry is pending.",
+              "type": "lexical_error",
+              "correction": "Add a complete lexicon entry for pu˧ɲi˩ (Class I, animate, optional plural with the correct harmony-based suffix) before using it in translations.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2155,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The numeral θaː˧ɣu˩ is glossed as NUM[ext.] instead of with its attested meaning 'three' from the lexicon, so the gloss hides the lexical content.",
+              "type": "glossing_error",
+              "correction": "Gloss the numeral as NUM 'three' (or 'THREE'), since the lexicon defines θaː˧ɣu˩ as 'three'.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation gives no English rendering, so the semantic content cannot be checked against an intended meaning. The gloss only shows an unspecified-person placeholder subject, three counted cats, and a negated 'see' verb.",
+              "type": "semantic_error",
+              "correction": "Add a free English translation, such as 'Someone does not see three cats', so the intended meaning can be verified.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules assign the pronoun ɲa˧ Class I by design choice, which is not needed. The grammar says pronominal subjects are free function items with no person or gender features, so the Class I assignment is an unjustified extension that also affects verb agreement.",
+              "type": "grammatical_violation",
+              "correction": "Remove the Class I assignment for ɲa˧ or justify it explicitly. Otherwise state that agreement comes from the lexical class of the subject NP, not the placeholder pronoun.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for placing the numeral in the object NP cites 'matches the sentence's word order', which is circular. The numeral is attached to the object because the object noun is counted, and the stated reasoning does not show this.",
+              "type": "consistency_error",
+              "correction": "Restate the justification: the numeral modifies pu˧ɲi˩, which is the object head, so it belongs inside the object NP before ʔu˩.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2206,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The subject pronoun ɲa˧ has no class, but the verb is given the default CLI suffix form. The grammar says the subject suffix encodes the subject's gender class, and it defines no default class for unclassed subjects, so this agreement choice is unsupported.",
+              "type": "grammatical_violation",
+              "correction": "Either assign the pronoun a class with explicit justification, or mark the verb's agreement as undefined and flag it, rather than inventing a default CLI form. Alternatively, add a documented rule for agreement with unclassed subjects.",
+              "priority": 2
+            },
+            {
+              "issue": "The new noun pu˧ɲi˩ 'cat' is assigned Class I (animate) without any grounding in the source lexicon. The gloss relies on this class, so the verb form ŋi˧ depends on an unverified assignment.",
+              "type": "lexical_error",
+              "correction": "Mark the class assignment as a proposed extension in the glossing and lexicon entry, or verify it against the source lexicon before relying on it for agreement.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2240,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The verb suffix ŋi˧ is a CLI (Class I) nonpast form, but the subject is an unclassed pronoun ɲa˧. The translation's own rule says agreement cannot be determined and must be left unresolved, yet it still produces a specific class-marked form.",
+              "type": "grammatical_violation",
+              "correction": "Either assign the subject a class supported by the grammar or leave the agreement suffix undetermined and flag the sentence as incomplete. Do not present ŋi˧ as the final form.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'NPST.AGR[unresolved]' pairs an unresolved label with a concrete surface suffix. 'AGR' is also not a gloss label defined in the grammar, which only uses NPST.CLI and NPST.CLII.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix as NPST with the class left explicitly unknown, or use the grammar's defined labels (NPST.CLI/NPST.CLII) only once the subject class is resolved.",
+              "priority": 2
+            },
+            {
+              "issue": "The new pronoun ɲa˧ and the noun pu˧ɲi˩ 'cat' are invented without a basis in the source lexicon. The 'cat' entry is also tagged as class-unverified, yet it is glossed as animate.",
+              "type": "lexical_error",
+              "correction": "Mark both as provisional and verify the animacy and class of 'cat' against the lexicon. Confirm that the new pronoun is consistent with the grammar's stated absence of pronoun classes.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule that counted nouns cannot take the plural suffix is an invented constraint. It is reasonable but goes beyond the source grammar, which states only that plural is used when plurality must be stressed.",
+              "type": "grammatical_violation",
+              "correction": "Label the rule as a proposed extension, which it already is, and note that it is not attested. Alternatively, remove it since the sentence does not require it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2513,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The verb ɣa˩ʒa˧mi˩ lacks the required tense and gender suffix. The grammar states that a verb in running text must carry its tense and gender suffix, and the bare stem is only a citation form.",
+              "type": "grammatical_violation",
+              "correction": "Add a nonpast suffix matching a class. Since the subject is an unclassed pronoun, the translator should choose a class (for example, a cat is plausibly Class I, giving ɣa˩ʒa˧mi˩ŋi˧) or justify the choice from the grammar, rather than leaving the verb unsuffixed.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule withholds the agreement suffix and invents a bare-NPST convention. This contradicts the source grammar, which defines no unmarked nonpast form and requires a suffix on every finite verb. The output is also flagged as incomplete, so the translation is not delivered.",
+              "type": "grammatical_violation",
+              "correction": "Remove the withholding rule. Provide a complete sentence with a suffix from the existing paradigm, and note any class assignment as an [ext.] decision.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss reads 'NEG-see-NPST' with no class suffix, so the gloss does not match the morphology the grammar requires. It also cites a suffix (NPST) that the sentence does not actually contain.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix explicitly, for example NPST.CLI (ŋi˧), so the gloss matches the corrected verb form.",
+              "priority": 2
+            },
+            {
+              "issue": "The new noun pu˧ɲi˩ 'cat' has no class assigned. Its animacy is marked as unverified, yet the translation relies on it without resolving its class, which blocks correct verb agreement.",
+              "type": "lexical_error",
+              "correction": "Assign a gender class to 'cat' (likely Class I as an animate noun) and add it as a full lexicon entry with a consistent rationale.",
+              "priority": 2
+            },
+            {
+              "issue": "The subject pronoun ɲa˧ 'someone' is an invented unclassed pronoun. The grammar does not define pronouns or any unclassed subject, so the translation creates a category that does not fit the agreement system.",
+              "type": "grammatical_violation",
+              "correction": "Either express the subject as an implicit or existing construction licensed by the grammar, or assign ɲa˧ a class so that the verb can agree with it.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2270,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new noun pu˧ɲi˩ 'cat' is used but has no entry in the LEXICON. The translation itself notes that a full lexicon entry is required, and none is supplied.",
+              "type": "lexical_error",
+              "correction": "Add a complete lexicon entry for pu˧ɲi˩ (noun, cat, Class I [ext.], optional plural with suffix chosen by harmony, i.e. front ti˧ by rightmost /i/) to the LEXICON.",
+              "priority": 2
+            },
+            {
+              "issue": "The indefinite pronoun ɲa˧ 'someone' is used without a lexicon entry. The grammar defines no pronouns, and the translation invents a Class I assignment for it that the source grammar does not support.",
+              "type": "lexical_error",
+              "correction": "Add ɲa˧ to the lexicon as a function item (indefinite pronoun, does not pluralize). Mark the class assignment as an explicit [ext.] lexical property rather than a general rule for unclassed pronouns.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule assigns Class I to all unclassed pronouns and all animate-reference nouns. The grammar states that gender is lexically assigned per noun, so a general default conflicts with that principle.",
+              "type": "grammatical_violation",
+              "correction": "Restrict the rule to the specific lexical items ɲa˧ and pu˧ɲi˩ by listing their class in the lexicon, rather than stating a general default for unclassed animate-reference items.",
+              "priority": 3
+            },
+            {
+              "issue": "The interlinear gloss uses abbreviations (PRON, NUM) that are not defined in the grammar's glossing conventions. The gloss also places the English translation 'three' as a separate item, so the item count does not align with the 7 conlang tokens.",
+              "type": "glossing_error",
+              "correction": "Gloss each conlang token one-to-one using defined abbreviations (e.g. ɲa˧ 'someone.CLI[ext.]', ta˧ SUBJ, θaː˧ɣu˩ 'three', pu˧ɲi˩ 'cat.CLI[ext.]', ʔu˩ OBJ, ɣa˩-ʒa˧mi˩ NEG-see, ŋi˧ NPST.CLI), with the free translation given separately.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2102,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "input_sentence": "Give me the red bird!",
+  "lexicon_available": true,
+  "sentence_index": 6,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The noun-adjective order (bird then red) is not specified in the grammar. The translator acknowledges this but still builds a new rule on it. The grammar's only documented modifier-type ordering is head-initial for adpositions and possessives, and relative clauses follow the head, so the order is unverified.",
+          "type": "grammatical_violation",
+          "correction": "Mark the modifier order as unconfirmed, or find attested adjective-noun examples in the grammar before asserting N-Adj order. Do not present it as a grammar rule.",
+          "priority": 2
+        },
+        {
+          "issue": "The 'Modifier construction' rule is presented as a new grammar rule, but it is not derived from the specification. It is an invented syntactic generalisation extrapolated from a single unverified example.",
+          "type": "grammatical_violation",
+          "correction": "Remove the rule from new_grammar_rules or label it as a tentative hypothesis outside the established grammar.",
+          "priority": 2
+        },
+        {
+          "issue": "The justification claims the modifier avoids 'a disharmonic form', but the phrase cɨ̀ɾɨ́ pɛ́ɾɛ̀ combines a back-class noun with a front-class adjective. Harmony applies within a phonological word, so this is not a violation, but the justification is misleading and contradicts its own point.",
+          "type": "consistency_error",
+          "correction": "Rewrite the justification to state that harmony applies within each content word separately, so the mixed-class phrase is permitted.",
+          "priority": 3
+        },
+        {
+          "issue": "The new_grammar_rules list mostly restates existing rules (NOM marking, ACC placement, agreement suffix). These are not new rules, so the field is used inconsistently.",
+          "type": "consistency_error",
+          "correction": "Move restated existing rules out of new_grammar_rules and keep only genuinely new or inferred rules, flagged as such.",
+          "priority": 3
+        },
+        {
+          "issue": "The translation of 'a red bird' omits any indefinite marking. The grammar does not describe articles, so this is acceptable, but the gloss does not indicate that indefiniteness is left unmarked.",
+          "type": "glossing_error",
+          "correction": "Add a note in the gloss or justification that indefiniteness is unmarked because the grammar has no article.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb pɔ̀ɾɔ́ 'give' is introduced as a new word but is not added to the lexicon, even though the translation depends on it.",
+              "type": "lexical_error",
+              "correction": "Add pɔ̀ɾɔ́ to the lexicon as a disyllabic back-harmonic verb with its citation form, its argument frame, and a note that the imperative is the bare root.",
+              "priority": 2
+            },
+            {
+              "issue": "The dative function item lɛ́ is introduced as a new free word but is not added to the function-item list or lexicon. The spec's function-item inventory has no dative marker, so adding one is an unsupported extension.",
+              "type": "lexical_error",
+              "correction": "Add lɛ́ to the lexicon and function-item list with its tone, position, and gloss, and acknowledge in the rule justification that it is a proposed addition rather than an existing item.",
+              "priority": 2
+            },
+            {
+              "issue": "The imperative rule (bare root, no subject marker, addressee unexpressed) is an invented extension. The spec says second-person forms are undescribed, so the rule is plausible but not grounded in the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Mark the imperative as a tentative extension in the output, and note that the spec does not license unexpressed second-person arguments beyond the general pattern of unexpressed third-person arguments.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that attributive adjectives follow the head noun and are separate phonological words is not supported by the spec. The spec's postposed dependents are kà and lɔ́m, not adjectives. Treating adjectives as independent harmonic words also conflicts with the general principle that harmony spans the phonological word, and the claim that the adjective 'explains' the harmony mismatch is circular.",
+              "type": "grammatical_violation",
+              "correction": "Justify the postnominal adjective order by analogy to relative clauses, which the spec places after the head noun, or note that the spec is silent on adjective placement. Do not present separate phonological status as a consequence of the spec.",
+              "priority": 2
+            },
+            {
+              "issue": "The noun phrase cɨ̀ɾɨ́ pɛ́ɾɛ̀ has no determiner or number specification, so 'a red bird' versus 'the red bird' is not distinguished. The gloss 'bird red' omits this without comment.",
+              "type": "glossing_error",
+              "correction": "Clarify the intended definiteness in the translation, or note that the spec has no article and the noun phrase is indefinite or definite by context.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2344,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The word kɔ̀ɾɔ́ is already in the lexicon as 'goat' (noun). The translation assigns the same form the meaning 'red' (adjective), creating a homophone clash and misusing an existing entry.",
+              "type": "lexical_error",
+              "correction": "Use the existing adjective pɛ́ɾɛ̀ 'red' (front harmonic set), or, if a new back-harmonic adjective is truly needed, coin a non-conflicting form and mark it as new. Do not reuse kɔ̀ɾɔ́.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification for kɔ̀ɾɔ́ says a back-harmonic adjective keeps the noun phrase in one harmony class so no separate phonological-word status is needed. The spec treats content words as separate phonological words with their own harmony, and only function items are explicitly separate. The reasoning is therefore incorrect, and the choice of the back form is not licensed by any rule.",
+              "type": "phonological_violation",
+              "correction": "Remove the claim about harmony-class unification across the noun phrase. Choose the adjective form on lexical grounds (for example pɛ́ɾɛ̀, which is already 'red') and state that each content word is harmonized separately.",
+              "priority": 2
+            },
+            {
+              "issue": "The dative function item lɛ́ is a new function word not in the spec's inventory. The translation introduces a new grammatical category without a licensed basis.",
+              "type": "grammatical_violation",
+              "correction": "Express the recipient using the existing comitative ɾí or locative mɔ́ if they fit, or else clearly flag the new dative as a proposal outside the spec. Do not present it as part of the language's system.",
+              "priority": 2
+            },
+            {
+              "issue": "The imperative is formed as a bare verb root with no agreement suffix and no subject marker. The grammar describes no second-person or imperative forms, and all described verbs take an agreement suffix.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid the imperative by using a declarative or an explicitly marked hypothetical structure, or flag the form as unlicensed. Ideally, express the meaning with existing agreement-suffix patterns (for example, a third-person form) without inventing a new mood.",
+              "priority": 2
+            },
+            {
+              "issue": "The new verb pɔ̀ɾɔ́ 'give' is used bare, but all listed verbs take a verbal agreement suffix (-lù/-lỳ/-ɲù/-ɲỳ). The bare form is inconsistent with the verb paradigm.",
+              "type": "grammatical_violation",
+              "correction": "Add an appropriate agreement suffix (for example -lù for a back-class verb, 3SG.A.3SG.O), or justify the difference explicitly within the spec's framework.",
+              "priority": 2
+            },
+            {
+              "issue": "Postposed attributive adjectives are an analogical extension. The spec gives no adjective placement, and the translation's own justification admits this. Yet the rule is stated as if it were established.",
+              "type": "grammatical_violation",
+              "correction": "Mark the adjective placement as tentative, or place the adjective according to any existing pattern in the spec. The spec's noun-final dependents (kà, lɔ́m) are not adjectives, so the analogy is weak.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for pɔ̀ɾɔ́ 'give' omits the giver/agent, and the gloss for the sentence does not indicate the dative argument structure or the imperative gap in a way that matches the lexicon entries. The 'give.IMP' gloss also relies on the unlicensed imperative.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb with an agreement-compatible form and mark the dative and recipient roles consistently with the lexicon's style. Clarify that the imperative is tentative.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2578,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The verb pɔ̀ɾɔ́ 'give' does not exist in the lexicon, but it is not listed in new_words and is not marked as '(new)'.",
+              "type": "lexical_error",
+              "correction": "Add pɔ̀ɾɔ́ 'to give' to new_words with its POS (verb), harmony class (back), suffix selection (-lù/-ɲù), and tone pattern, and mark it as new in the gloss or notes.",
+              "priority": 1
+            },
+            {
+              "issue": "mɔ́ is glossed and used as 'to' (recipient marker), but the lexicon and grammar define mɔ́ only as a locative postposition meaning 'in; at'. The grammar has no dative or recipient marker, and the translation invents one by repurposing a locative.",
+              "type": "semantic_error",
+              "correction": "Either use a recipient construction supported by the spec, or create a new recipient marker as a new function item with a gloss such as DAT, and document it properly. Do not reuse mɔ́ with a changed meaning.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification states that the spec has a homophone clash between pɛ́ɾɛ̀ and kɔ̀ɾɔ́, but kɔ̀ɾɔ́ means 'goat' and is not a colour term, so there is no clash. The reasoning is inaccurate.",
+              "type": "consistency_error",
+              "correction": "Remove the false homophone rationale. Justify the choice of pɛ́ɾɛ̀ 'red' on its own terms, since it is the existing adjective for 'red'.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that content words are separate phonological words, so each keeps its own harmony class, is not stated in the spec. The spec only says function items are separate phonological words. The translation invents this to justify the mixed harmony class in cɨ̀ɾɨ́ pɛ́ɾɛ̀.",
+              "type": "grammatical_violation",
+              "correction": "Remove the invented claim. Either state that adjectives are separate words with their own harmony as a new rule flagged as provisional, or choose an adjective that matches the noun's harmony class. The spec's note that the first non-neutral vowel governs harmony within a word supports keeping separate words, but this must be stated carefully.",
+              "priority": 2
+            },
+            {
+              "issue": "The adjective placement (postnominal, after cɨ̀ɾɨ́) is not specified in the spec. The translation derives it by analogy to noun-final dependents, which the spec does not license for adjectives.",
+              "type": "grammatical_violation",
+              "correction": "Mark the postnominal adjective as an unverified extension, or use a construction the spec supports. Keep the rule provisional and do not present it as consistent with the existing grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss gives 'AGR' for -lù, which does not match the spec's gloss convention. The verb suffix should be glossed with its person features (here 3SG.A.3SG.O). The rule text admits the features are unknown, so the gloss is inaccurate or unverified.",
+              "type": "glossing_error",
+              "correction": "Gloss pɔ̀ɾɔ́-lù as give-3SG.A.3SG.O if the object is third-person and the agent is third-person, or otherwise state the intended features explicitly. Remove the generic 'AGR' gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation changes the clause to declarative and removes the imperative, so the output no longer clearly carries the original meaning. The result 'to me, a red bird, [someone] gives' is ambiguous and does not show what was intended by the source.",
+              "type": "semantic_error",
+              "correction": "Clarify the intended illocution and the agent. If the agent is unexpressed, the gloss should show this, and the translation should state who gives. Restore the intended mood with a function item from the spec, such as the interrogative qɤ́ or a new mood marker, and gloss it.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2078,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The clause lacks the nominative marker ní, which the spec describes as a very frequent, clause-initial subject marker. The first-person subject ɲɛ́ is therefore unmarked for case.",
+              "type": "grammatical_violation",
+              "correction": "Begin the clause with ní: ní ɲɛ́ ... (or otherwise justify its absence against the spec's subject-marking rules).",
+              "priority": 1
+            },
+            {
+              "issue": "The verb gloss 3SG.A is incomplete. The suffix -lù is the fused 3SG.A.3SG.O form, as shown in the lexicon and grammar, but the gloss omits the object agreement.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as give-3SG.A.3SG.O to match the suffix's fused form.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss labels the object marker as OBJ, but the spec and lexicon consistently gloss kà as ACC.",
+              "type": "glossing_error",
+              "correction": "Change the gloss of kà from OBJ to ACC.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation introduces a new function item kɛ̀ (DAT) even though the spec lists a closed set of function items. The rationale that the spec lacks a recipient marker does not establish that the gap should be filled by a new item in a translation.",
+              "type": "lexical_error",
+              "correction": "Express the recipient with an existing construction, or clearly mark the whole sentence as using unattested grammar rather than presenting kɛ̀ as part of the language.",
+              "priority": 2
+            },
+            {
+              "issue": "The rules section contradicts itself. The agent is described as unexpressed and recovered from -lù, yet the sentence contains an overt first-person pronoun ɲɛ́ that is glossed as the recipient, so the agreement and argument structure are inconsistent with the stated analysis.",
+              "type": "consistency_error",
+              "correction": "Make the argument structure explicit: state whether ɲɛ́ is the recipient (with the verb then agreeing with a third-person agent) and ensure the verbal suffix and rule commentary match that analysis.",
+              "priority": 2
+            },
+            {
+              "issue": "The postnominal placement of the adjective pɛ́ɾɛ̀ 'red' is an unverified extension that the spec does not describe. The translation does not present it as established grammar, but it still relies on it.",
+              "type": "grammatical_violation",
+              "correction": "Mark the adjective order as provisional in the output, or use an alternative that relies only on attested constructions.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb pɔ̀ɾɔ́ 'to give' is a new lexical item with no spec-based justification. It is marked as new, but its semantic relation to existing items is not established.",
+              "type": "lexical_error",
+              "correction": "Mark it clearly as a new item and check that it does not duplicate any existing lexicon entry.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2613,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The verb takes the 3SG.A.3SG.O suffix -lù, but the subject is the 1SG pronoun ɲɛ́. The spec's agreement paradigm gives the 1SG.A.3SG.O form as -ɲù (back root), so the verb agreement contradicts the overt first-person subject.",
+              "type": "grammatical_violation",
+              "correction": "Use pɔ̀ɾɔ́-ɲù and gloss it as 1SG.A.3SG.O. The gloss 'AGR' should be replaced with the specific person features, and the note claiming the paradigm is unverified should be removed because the spec defines -ɲù for 1SG.",
+              "priority": 1
+            },
+            {
+              "issue": "The glossing of the suffix as generic 'AGR' is inaccurate, since the spec gives explicit agreement glosses (e.g., 1SG.A.3SG.O) and the translation's own gloss is therefore incomplete.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as 'give-1SG.A.3SG.O' so the agreement morpheme is fully and correctly broken down.",
+              "priority": 2
+            },
+            {
+              "issue": "The ditransitive verb 'give' is rendered without any recipient, so the sentence 'I give the red bird' is semantically incomplete. The justification that the spec has no dative marker does not license dropping a core argument of the verb, and the new verb is itself unattested.",
+              "type": "semantic_error",
+              "correction": "Express the recipient with a third-person or lexical means within the existing grammar (e.g., a locative or comitative construction with mɔ́ or ɾí), or explicitly flag the translation as only partially rendering the source meaning.",
+              "priority": 2
+            },
+            {
+              "issue": "The placement of the adjective pɛ́ɾɛ̀ after its head noun is an unverified extension that the spec does not license, and it is combined with a postposed object marker, making the noun phrase structure speculative.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid an attributive adjective or mark the construction clearly as unattested. Since the spec only describes noun-final dependents (kà, lɔ́m) and postnominal relative clauses, the adjective order should be treated as provisional rather than presented as a rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2469,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The sentence omits a recipient argument for 'give'. The translation is therefore a partial rendering, and the verb's valency is not fully expressed.",
+              "type": "semantic_error",
+              "correction": "Either add a recipient noun phrase, with a proper marker, or state that the source meaning has no recipient. If the source requires a recipient, the spec provides no dative marker, so the verb should be replaced with an attested transitive verb or the meaning should be expressed through an explicitly flagged construction.",
+              "priority": 1
+            },
+            {
+              "issue": "The postnominal placement of the adjective pɛ́ɾɛ̀ 'red' is an unattested grammatical rule. The spec does not describe adjective order, and the translator modelled it on noun-final dependents (kà, lɔ́m), which are not adjectives.",
+              "type": "grammatical_violation",
+              "correction": "Mark the adjective construction as unverified in the output, or express the attributive meaning with a structure the spec supports. Do not present the adjective order as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb pɔ̀ɾɔ́ is a new item added to the lexicon without support from the spec. Its tone pattern (Low-High) differs from the attested back-harmonic verbs (for example, sɔ́ɾɔ̀, kɔ́ɾɔ̀), and the translation does not check it against the existing inventory.",
+              "type": "lexical_error",
+              "correction": "Check pɔ̀ɾɔ́ against the verb inventory and the tone patterns of existing back-class verbs. If no suitable existing verb exists, keep it as a provisional new item and note its tonal provenance.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2430,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The verb is glossed as 'give', but the lexicon lists sɔ́ɾɔ̀ as 'to see'. No 'give' verb exists in the lexicon, so the gloss and translation invent a meaning for an attested verb.",
+              "type": "lexical_error",
+              "correction": "Either use an attested verb whose meaning matches the source (for example, a verb meaning 'give' if one is added to the lexicon) or retranslate the sentence as 'I see the red bird', using sɔ́ɾɔ̀ with gloss 'see'.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification states that sɔ́ɾɔ́ is an attested back-harmonic verb, but the lexicon entry is sɔ́ɾɔ̀ ('to see'). The gloss 'give' contradicts the justification, so the rule set is internally inconsistent.",
+              "type": "consistency_error",
+              "correction": "Align the gloss, the justification, and the lexicon. Use the lexical entry sɔ́ɾɔ̀ with its meaning 'see', and remove the claim that it means 'give'.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb form is written sɔ́ɾɔ́ with a High final tone, but the lexicon form is sɔ́ɾɔ̀ with a Low final tone.",
+              "type": "lexical_error",
+              "correction": "Write the verb as sɔ́ɾɔ̀ to match the lexicon entry, giving sɔ́ɾɔ̀-ɲù.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence expresses a giving event but has no recipient argument. The spec gives no recipient or dative marker, so the meaning of the source is not fully conveyed.",
+              "type": "semantic_error",
+              "correction": "Express the recipient with an attested construction, or, if none is available, reconsider the verb choice so that no recipient is required. The partial rendering should not be presented as complete.",
+              "priority": 2
+            },
+            {
+              "issue": "The adjective pɛ́ɾɛ̀ 'red' is placed after its head noun. The spec does not describe adjective order. The justification relies on kà and lɔ́m, which are not adjectives, so the postnominal order is unattested.",
+              "type": "grammatical_violation",
+              "correction": "Mark the adjective order as unverified, or cite an attested pattern for modifiers. Do not present postnominal adjectives as established grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2730,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The attributive adjective pɛ́ɾɛ̀ is placed after its head noun cɨ̀ɾɨ́. The spec does not describe adjective-noun order. The translator invented a postnominal adjective rule by analogy with kà and admitted it is unverified.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid an attributive adjective by using an attested construction, or flag the word order as an unattested innovation and mark the sentence as provisional. Do not present the rule as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules contain meta-commentary about the translation process, such as the earlier 'give' gloss being removed and the translation no longer being partial. This is not grammar and has no place in the grammar rules.",
+              "type": "consistency_error",
+              "correction": "Remove the process-history rules and keep only rules that describe the sentence's grammar.",
+              "priority": 3
+            },
+            {
+              "issue": "The adjective pɛ́ɾɛ̀ (front harmonic set) modifies the back-harmonic noun cɨ̀ɾɨ́ within one noun phrase. The spec's harmony domain does not clearly cover this case, so the mismatch is unverified rather than an established violation.",
+              "type": "phonological_violation",
+              "correction": "Note that the adjective and noun belong to different harmonic classes and that this is unverified for attributive phrases, or choose a modifier pattern the spec supports.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2699,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The new noun kɛ́ɾɨ̀ combines front vowel ɛ with back vowel ɨ, violating the backness harmony rule that all non-neutral vowels in a word must share one class.",
+              "type": "phonological_violation",
+              "correction": "Do not coin a harmonically illegal form. Use existing lexicon items, or build a harmonic form (for example, a front-class or back-class word) that is consistent with the spec.",
+              "priority": 1
+            },
+            {
+              "issue": "The translation invents a new word for 'red bird' even though the lexicon already provides pɛ́ɾɛ̀ 'red' (adjective) and cɨ̀ɾɨ́ 'bird' (noun). The justification that the colour term 'is lexicalised in one noun' is not supported by the spec.",
+              "type": "lexical_error",
+              "correction": "Express 'a red bird' with the existing items pɛ́ɾɛ̀ 'red' and cɨ̀ɾɨ́ 'bird', and state the adjective-noun order as an unresolved point rather than inventing a compound.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification for the new word claims it avoids 'an unverified modifier pattern and its harmony mismatch', but the coined word itself contains a harmony mismatch, so the reasoning is self-contradictory.",
+              "type": "consistency_error",
+              "correction": "Remove the self-contradictory justification and rely on the lexicon's existing words and a clearly stated, spec-consistent treatment of the modifier.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for the new word adds 'cardinal', a specific species identification that is not in the source meaning 'red bird'.",
+              "type": "semantic_error",
+              "correction": "Gloss the word simply as 'red bird' or, preferably, remove it and use the existing components pɛ́ɾɛ̀ and cɨ̀ɾɨ́.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1707,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The noun-adjective order (bird then red) is not specified in the grammar. The translator acknowledges this but still builds a new rule on it. The grammar's only documented modifier-type ordering is head-initial for adpositions and possessives, and relative clauses follow the head, so the order is unverified.",
+              "type": "grammatical_violation",
+              "correction": "Mark the modifier order as unconfirmed, or find attested adjective-noun examples in the grammar before asserting N-Adj order. Do not present it as a grammar rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'Modifier construction' rule is presented as a new grammar rule, but it is not derived from the specification. It is an invented syntactic generalisation extrapolated from a single unverified example.",
+              "type": "grammatical_violation",
+              "correction": "Remove the rule from new_grammar_rules or label it as a tentative hypothesis outside the established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification claims the modifier avoids 'a disharmonic form', but the phrase cɨ̀ɾɨ́ pɛ́ɾɛ̀ combines a back-class noun with a front-class adjective. Harmony applies within a phonological word, so this is not a violation, but the justification is misleading and contradicts its own point.",
+              "type": "consistency_error",
+              "correction": "Rewrite the justification to state that harmony applies within each content word separately, so the mixed-class phrase is permitted.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules list mostly restates existing rules (NOM marking, ACC placement, agreement suffix). These are not new rules, so the field is used inconsistently.",
+              "type": "consistency_error",
+              "correction": "Move restated existing rules out of new_grammar_rules and keep only genuinely new or inferred rules, flagged as such.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation of 'a red bird' omits any indefinite marking. The grammar does not describe articles, so this is acceptable, but the gloss does not indicate that indefiniteness is left unmarked.",
+              "type": "glossing_error",
+              "correction": "Add a note in the gloss or justification that indefiniteness is unmarked because the grammar has no article.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1803,
+        "amended": false
+      }
+    ]
+  }
+}

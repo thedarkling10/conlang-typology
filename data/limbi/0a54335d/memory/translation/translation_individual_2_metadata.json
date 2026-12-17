@@ -1,0 +1,384 @@
+{
+  "input_sentence": "Where is my book?",
+  "lexicon_available": true,
+  "sentence_index": 2,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The noun lɛ́ɾɛ̀ 'book' is used but is not in the lexicon and is not listed among new_words, even though the translation otherwise declares its new items.",
+          "type": "lexical_error",
+          "correction": "Add lɛ́ɾɛ̀ 'book' to new_words and to the lexicon with its POS, harmonic class (front), and syllable shape, or replace it with an existing noun.",
+          "priority": 1
+        },
+        {
+          "issue": "The new locative noun mɛ́sɛ̀ 'somewhere' and the new verb dɔ́lɔ̀ 'to be located' are proposed but have no lexicon entries. The dɔ́lɔ̀ entry is explicitly unverified.",
+          "type": "lexical_error",
+          "correction": "Verify dɔ́lɔ̀ against the lexicon and add entries for mɛ́sɛ̀ and dɔ́lɔ̀, including POS, harmonic class, and notes, before adoption.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule leaves the intransitive predicate dɔ́lɔ̀ as a bare root. The grammar gives no intransitive subject-agreement suffix, so this is an undocumented gap. The justification also conflicts with the description that words typically contain a root plus a single fused verbal suffix.",
+          "type": "grammatical_violation",
+          "correction": "Either note explicitly that bare intransitive verb roots are permitted, citing the spec's 'root alone' option, or document an intransitive agreement form and apply it.",
+          "priority": 3
+        },
+        {
+          "issue": "The semantics of 'Is my book somewhere?' combined with a yes/no particle is awkward. The meaning depends on an unverified source gloss and may not match the intended 'Is my book located somewhere?'",
+          "type": "semantic_error",
+          "correction": "Confirm the source sentence and check that the yes/no question with the indefinite locative conveys the intended meaning; adjust the gloss or translation if needed.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The sentence has no predicate. The 'zero copula' rule is invented to license a verbless locative question, even though the specification describes clauses as verb-based and gives no copula or existential construction.",
+              "type": "grammatical_violation",
+              "correction": "Either add a documented existential or locative predicate, or restructure the question using the existing locative postposition mɔ́ (e.g., mɛ́sɛ̀ mɔ́ ... with a verb), or explicitly flag the rule as an extension to the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The wh-word is placed before the subject marker ní, which conflicts with the specification's statement that ní is the clause-initial subject marker preceding the subject NP.",
+              "type": "grammatical_violation",
+              "correction": "Either keep ní clause-initial (ní mɛ́sɛ̀ lɛ́ɾɛ̀ wɨ̀ ɲɛ́) or revise the justification so that the wh-word is explicitly treated as a clause-external fronted element, and state that consistently with the SOV and ní positioning rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The interrogative 'where' is not combined with a locative postposition mɔ́, even though the grammar's only locative expression is mɔ́ 'LOC' preceding its NP. The wh-word is therefore an unexplained locative without the established locative construction.",
+              "type": "grammatical_violation",
+              "correction": "Consider using mɔ́ with the wh-word (e.g., mɔ́ mɛ́sɛ̀) or justify why the locative wh-word functions without mɔ́, and align the gloss accordingly.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses 'WH', which is not listed among the glossing conventions in the specification.",
+              "type": "glossing_error",
+              "correction": "Use Q or define WH in the glossing conventions, and gloss the wh-word consistently with the existing interrogative marker qɤ́ 'Q' where appropriate.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun lɛ́ɾɛ̀ 'book' is not marked as new in the gloss, and the translation's new_words entries use a format that does not state the harmonic class or part of speech consistently with the lexicon format.",
+              "type": "consistency_error",
+              "correction": "Mark new items as '(new)' in the gloss and provide part of speech and harmonic class in the new_words entries, consistent with the lexicon conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence is ambiguous without a predicate: 'ní lɛ́ɾɛ̀ wɨ̀ ɲɛ́' can be read as a topic-comment or identificational clause, and the zero copula rule does not specify which reading is intended, so the semantic content ('Where is my book?') is not fully determined by the grammar.",
+              "type": "semantic_error",
+              "correction": "Specify the predicate type and the interpretive rule for verbless clauses, or add a verb or existential word so that the question's meaning is unambiguous.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2053,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The verb ʃɔ́ uses the consonant ʃ, which is not in the language's consonant inventory. The inventory has ç, ʂ, and s, but no postalveolar fricative.",
+              "type": "phonological_violation",
+              "correction": "Replace ʃ with an inventory consonant, such as ʂ or ç, and update the verb form and its gloss accordingly (e.g., ʂɔ́ or çɔ́).",
+              "priority": 1
+            },
+            {
+              "issue": "The new verb ʃɔ́ 'be located' is introduced as a new word but is not documented in the lexicon, and the phonological form does not match the language's inventory.",
+              "type": "lexical_error",
+              "correction": "Use a phonologically valid form and document it as a new item with its harmonic class, tone, and intransitive status.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss labels the subject marker ní as SUBJ, but the grammar and lexicon define it as NOM (nominative).",
+              "type": "glossing_error",
+              "correction": "Change the gloss from SUBJ to NOM to match the established grammar conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field lists each entry as a separate single-key object, which is inconsistent with a clean dictionary structure, and the new verb is not clearly separated from the existing lexicon.",
+              "type": "consistency_error",
+              "correction": "Format new_words consistently as one entry per item with word, translation, and part of speech fields.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2137,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss uses INT (intensive) for the interrogative 'where'. The specification's abbreviations assign INT to the intensive and Q to the interrogative, so this is a glossing error.",
+              "type": "glossing_error",
+              "correction": "Gloss mɛ́sɛ̀ as WH or where.Q rather than where.INT.",
+              "priority": 2
+            },
+            {
+              "issue": "The new wh-word mɛ́sɛ̀ 'where' is introduced without a lexicon entry, and the wh-in-situ strategy is a new grammatical rule that the specification does not describe. The new_words list gives only the English gloss, not a full lexicon-format entry.",
+              "type": "lexical_error",
+              "correction": "Add mɛ́sɛ̀ and lɛ́ɾɛ̀ and ʂɔ́ to the lexicon with full POS, harmony class and notes. Mark the wh-in-situ rule as a proposed extension rather than an established one.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for ʂɔ́ claims ʂ replaces a non-native ʃ. The specification's consonant inventory has no ʃ, so this reasoning is unnecessary and the rule is invented without basis.",
+              "type": "consistency_error",
+              "correction": "Drop the ʃ justification or state that ʂ is simply an inventory segment.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence introduces a copula-less locative predicate using a bare intransitive verb ʂɔ́ with no agreement suffix. The specification describes agreement only for transitive verbs and gives no intransitive pattern, so this is unverified.",
+              "type": "grammatical_violation",
+              "correction": "Note that intransitive verbs take no agreement suffix in the specification, or justify the bare-root form explicitly.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2184,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The predicate ʂɔ́ 'be located' is used as a bare root with no agreement suffix. The grammar describes verbs with fused agreement suffixes, and it gives no intransitive verb paradigm. The translation itself flags this as an unconfirmed assumption.",
+              "type": "grammatical_violation",
+              "correction": "Either add an attested intransitive/agreement form for ʂɔ́ that follows the described verbal suffix system, or use an existing lexicon verb with a documented form. Do not present the bare-root intransitive as established.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss marks mɛ́sɛ̀ as 'where.Q', but Q is a separate free particle (qɤ́) in the grammar. The gloss attributes a Q morpheme to the wh-word that the grammar does not describe. The wh-word also has no qɤ́ and no other documented question marker, so the question's interrogative force is not represented by any attested morpheme.",
+              "type": "glossing_error",
+              "correction": "Gloss mɛ́sɛ̀ as 'where' (interrogative locative noun) without Q, or explicitly note that the wh-question marking is unattested. Reconsider whether qɤ́ should appear, since the grammar only documents it as a yes/no marker.",
+              "priority": 2
+            },
+            {
+              "issue": "The wh-question strategy (in-situ wh-word inside a locative oblique, with no fronting and no documented wh-marker) is an invented extension of the grammar, not described in the specification.",
+              "type": "grammatical_violation",
+              "correction": "Flag clearly as a proposed rule (already done) and avoid treating it as settled; alternatively, express the question using only documented morphology (e.g., yes/no qɤ́ construction) if the source meaning permits.",
+              "priority": 3
+            },
+            {
+              "issue": "New lexical items (lɛ́ɾɛ̀ 'book', mɛ́sɛ̀ 'where', ʂɔ́ 'be located') are proposed without being added to the lexicon in the translation output, and the output format for new words is inconsistent with the lexicon schema (e.g., POS and notes given in prose).",
+              "type": "consistency_error",
+              "correction": "Provide lexicon entries for the new words in the same format as the existing lexicon (word, translation, pos, notes) with harmonic class and frequency information.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2550,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The wh-question strategy (in-situ wh-word with no question marker) is an invented rule. The specification documents only the yes/no particle qɤ́ and gives no wh-marker or wh-question construction. The translation acknowledges this as a 'proposed extension', but it still builds the core meaning of the sentence on it.",
+              "type": "grammatical_violation",
+              "correction": "Either restrict the translation to a grammatically documented construction, such as a locative statement with a noun-phrase that does not rely on an undocumented wh-strategy, or clearly mark the sentence as relying on an unattested rule and avoid presenting it as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The intransitive verb ʂɔ́ 'be located' is used in a bare root form with no agreement or suffix. The specification gives verbal agreement only for transitive verbs, so the form cannot be checked against the system. The verb is also a new lexical item that does not appear in the lexicon.",
+              "type": "grammatical_violation",
+              "correction": "Add ʂɔ́ to the lexicon with its part of speech and harmonic class. Either document how intransitive verbs take suffixes, or state that the bare root is the complete predicate form and cite the supporting rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for mɛ́sɛ̀ labels it as a noun 'where' and treats mɔ́ + NP as a locative oblique. The gloss does not indicate that the clause is interrogative, so the sentence is ambiguous with a declarative such as 'my book is somewhere'.",
+              "type": "glossing_error",
+              "correction": "Add a gloss or note that marks the clause as interrogative, or use an established interrogative means. Without this, the question reading depends on an undocumented convention.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2552,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The predicate ʂɔ́ 'be located' is used as a bare root with no verbal suffix. The grammar documents verbs only with fused agreement suffixes and gives no intransitive or bare-root form, so this predicate form is unsupported by the specification.",
+              "type": "grammatical_violation",
+              "correction": "Either document an intransitive/agreement form in the specification and apply it here, or express the locative predicate with a documented construction. Flag the bare-root predicate as an unresolved gap rather than presenting it as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for mɛ́sɛ̀ is 'where', which is a wh-word gloss, but the translation and the rule text treat it as the indefinite 'somewhere' and explicitly not as a wh-word. The gloss contradicts the stated reading.",
+              "type": "glossing_error",
+              "correction": "Gloss mɛ́sɛ̀ as 'somewhere' (or 'LOC-somewhere') to match the indefinite interpretation.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words lɛ́ɾɛ̀ 'book', mɛ́sɛ̀ 'somewhere', and ʂɔ́ 'be located' are not added to the lexicon, and the lexicon's ʂɔ́ entry is absent. The 'new_words' list also gives the lexicon-style entries in a non-standard format.",
+              "type": "consistency_error",
+              "correction": "Add lɛ́ɾɛ̀, mɛ́sɛ̀, and ʂɔ́ to the lexicon with their POS, harmonic class, and frequency, and use a consistent entry format.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule claims the question is 'Is my book located somewhere?', but the Q particle qɤ́ is documented as a yes/no question marker after the verb. The sentence structure is consistent with this, but the reading depends on an unrecorded intransitive predicate, so the question's semantics rest on an unverified construction.",
+              "type": "semantic_error",
+              "correction": "Note that the semantic reading depends on the unconfirmed bare-root predicate, or revise the predicate to a documented form.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2461,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The predicate ʂɔ́ 'be.located' is not in the lexicon. The translation invents it and leaves it as an acknowledged 'provisional bare root', so the sentence depends on an undocumented verb form.",
+              "type": "lexical_error",
+              "correction": "Either use an attested verb from the lexicon with a documented form, or add ʂɔ́ to the lexicon with an explicit citation form and note that it is a new item. Do not rely on an unresolved gap for the core predicate.",
+              "priority": 2
+            },
+            {
+              "issue": "The claim that agreement is documented 'only for transitive verbs' and that a bare root is therefore a gap is not supported by the specification. The lexicon lists verbs in bare citation form (e.g., sɔ́ɾɔ̀ 'to see', jɛ́kɛ̀ 'to drink'), so a bare verb root is ordinary citation form, not an unresolved gap.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim about an undocumented intransitive form. Treat the bare verb root as the predicate form, consistent with the lexicon's citation forms, or state clearly that the specification does not define agreement for intransitives.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entries for lɛ́ɾɛ̀ 'book' and mɛ́sɛ̀ 'somewhere' are not added to the lexicon, so the translation introduces several uncatalogued items without marking them as new lexicon proposals.",
+              "type": "consistency_error",
+              "correction": "Mark each new item clearly as a proposed lexicon addition with its POS, harmonic class, and syllable shape, so the output is consistent with the lexicon format.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that mɛ́sɛ̀ 'somewhere' is 'not fronted' and 'indefinite' is a stylistic choice that isn't grounded in the specification, which says nothing about indefinite locatives or word order inside the locative phrase.",
+              "type": "grammatical_violation",
+              "correction": "Justify the placement of mɛ́sɛ̀ from the specified rules (mɔ́ + NP precedes the verb as an oblique) and avoid unsupported claims about indefinite readings.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2596,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The predicate ʂɔ́ is given as a bare root with no fused verbal agreement suffix. Every verb example in the grammar, including the sentence-final forms sɔ́ɾɔ̀-lù and sɔ́ɾɔ̀-ɲù, carries an agreement suffix, and the grammar's word-structure rules describe a root plus a fused suffix or a root alone only as a marginal case.",
+              "type": "grammatical_violation",
+              "correction": "Add an appropriate agreement suffix (e.g., a 3SG-subject form with harmonic class matching ʂɔ́, such as a back-class form) or explicitly justify the bare form against the documented verb paradigm.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification claims that ʂɔ́ uses 'the same bare-root form used for other lexicon verbs such as sɔ́ɾɔ̀ and jɛ́kɛ̀.' The lexicon lists those verbs only in citation form, and the grammar only shows them with agreement suffixes in actual clauses. The claim that bare forms serve as finite predicates is unsupported.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that lexicon citation forms are used as bare finite predicates, or add an explicit grammar rule and example that supports it.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb ʂɔ́ is monosyllabic with a back vowel and a single-syllable shape not typical of the verb lexicon, which is almost entirely disyllabic. It is permissible under the phonotactics but is an unusual, unmotivated lexical choice.",
+              "type": "lexical_error",
+              "correction": "Consider a disyllabic verb shape consistent with the lexicon's verb pattern, or note the monosyllabic shape as a deliberate choice.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses 'be.located' with a dot-separated compound notation that is not defined in the grammar's gloss conventions, and it gives no agreement information for the verb.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as 'be.located' with the agreement information shown, for example '3SG.S', or clearly mark the bare form as uninflected.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2247,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The proposed verb kɔ́ɾɔ̀ 'to be located' duplicates an existing lexicon entry, kɔ́ɾɔ̀ 'to cut' (verb, back harmonic set, takes -lù/-ɲù). The translation presents it as a new item and does not acknowledge the collision.",
+              "type": "lexical_error",
+              "correction": "Coin a new, unused disyllabic root with back harmony (e.g., a form not in the lexicon) for 'to be located', and gloss it accordingly. Do not reuse kɔ́ɾɔ̀, or explicitly note a homonym and resolve it.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb is suffixed with -lù, which the lexicon and grammar define as a fused 3SG.A.3SG.O transitive agreement marker. An intransitive locative predicate with a 3SG book subject has no object to agree with, so the suffix is misapplied. The gloss 'AGR' obscures this and does not match the documented meaning.",
+              "type": "grammatical_violation",
+              "correction": "Either leave the locative verb unsuffixed, or justify a different agreement pattern from the specification. Gloss the suffix precisely (e.g., 3SG.A.3SG.O) if it is retained, or drop it.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule claims that all finite verbs must carry an agreement suffix and that a copula is absent. The specification does not state that verbs must take a suffix in every clause, so the justification is an invented generalization.",
+              "type": "grammatical_violation",
+              "correction": "Remove the unsupported claim that finite predicates are always suffixed, or base the rule on attested examples only.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are written with an unusual structure (a gloss string as the value), and the entry for kɔ́ɾɔ̀ says it takes the same suffixes as sɔ́ɾɔ̀ without noticing the existing lexicon entry.",
+              "type": "consistency_error",
+              "correction": "Reformat the new-word entries consistently and check all proposed roots against the existing lexicon before proposing them.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2407,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The noun lɛ́ɾɛ̀ 'book' is used but is not in the lexicon and is not listed among new_words, even though the translation otherwise declares its new items.",
+              "type": "lexical_error",
+              "correction": "Add lɛ́ɾɛ̀ 'book' to new_words and to the lexicon with its POS, harmonic class (front), and syllable shape, or replace it with an existing noun.",
+              "priority": 1
+            },
+            {
+              "issue": "The new locative noun mɛ́sɛ̀ 'somewhere' and the new verb dɔ́lɔ̀ 'to be located' are proposed but have no lexicon entries. The dɔ́lɔ̀ entry is explicitly unverified.",
+              "type": "lexical_error",
+              "correction": "Verify dɔ́lɔ̀ against the lexicon and add entries for mɛ́sɛ̀ and dɔ́lɔ̀, including POS, harmonic class, and notes, before adoption.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule leaves the intransitive predicate dɔ́lɔ̀ as a bare root. The grammar gives no intransitive subject-agreement suffix, so this is an undocumented gap. The justification also conflicts with the description that words typically contain a root plus a single fused verbal suffix.",
+              "type": "grammatical_violation",
+              "correction": "Either note explicitly that bare intransitive verb roots are permitted, citing the spec's 'root alone' option, or document an intransitive agreement form and apply it.",
+              "priority": 3
+            },
+            {
+              "issue": "The semantics of 'Is my book somewhere?' combined with a yes/no particle is awkward. The meaning depends on an unverified source gloss and may not match the intended 'Is my book located somewhere?'",
+              "type": "semantic_error",
+              "correction": "Confirm the source sentence and check that the yes/no question with the indefinite locative conveys the intended meaning; adjust the gloss or translation if needed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2289,
+        "amended": false
+      }
+    ]
+  }
+}

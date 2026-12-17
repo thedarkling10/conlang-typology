@@ -1,0 +1,324 @@
+{
+  "input_sentence": "This child walked to that house yesterday.",
+  "lexicon_available": true,
+  "sentence_index": 4,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 8,
+      "issues": [
+        {
+          "issue": "The time adverb /ʎaː˧ʃu˩/ 'yesterday' is a new lexical item that is not entered in the LEXICON table. It is only listed in new_words.",
+          "type": "lexical_error",
+          "correction": "Add /ʎaː˧ʃu˩/ 'yesterday' to the LEXICON with its POS (time-adverb subtype), uninflected status, and placement notes so the lexicon stays consistent with the translation.",
+          "priority": 3
+        },
+        {
+          "issue": "The new time-adverb subtype is defined inside the pending adverb class, which the specification flags as not yet defined in the word-class table. The sentence therefore depends on an unratified [ext.] extension.",
+          "type": "grammatical_violation",
+          "correction": "Mark the time-adverb subtype explicitly as a proposed [ext.] rule in the Word Classes table, or define the pending adverb class formally before relying on it, so the dependency is visible.",
+          "priority": 3
+        },
+        {
+          "issue": "The near/far demonstratives /ʃin˩/ and /ʃiːn˥/ are reclassified into a new subtype, but the LEXICON still lists them as plain function words. The word-class table has not been updated to reflect this.",
+          "type": "consistency_error",
+          "correction": "Update the LEXICON POS entries for /ʃin˩/ and /ʃiːn˥/ to show the near/far demonstrative subtype, and add the corresponding row to the Word Classes table.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The time word /ʎaː˧ʃu˩/ 'yesterday' is added to new_words as a bare key-value object, and it has no part of speech, tone-contour note, or word-class entry. It is also not added to the lexicon.",
+              "type": "consistency_error",
+              "correction": "Add /ʎaː˧ʃu˩/ to the LEXICON with its part of speech (e.g., time noun or adverb), class/notes, and frequency, and format new_words entries with explicit fields for form, gloss, and POS.",
+              "priority": 3
+            },
+            {
+              "issue": "The proposed rule placing time adverbials before the verb relies on /ʒu˩ɾa˧/ 'quickly' as precedent, but the lexicon marks that word as an adverb whose word class is not yet defined in the grammar. The justification therefore rests on an unsettled category.",
+              "type": "grammatical_violation",
+              "correction": "Either define adverbs in the word-class table, or justify the time-adverbial slot from the modifier-before-head principle and the existing SOV verb-final order without citing a pending word.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule for time adverbials states that they are uninflected and placed after all case-marked arguments, but the rule is invented with no grammatical basis in the source grammar for a new word class and position.",
+              "type": "grammatical_violation",
+              "correction": "Present the time-adverbial placement as an explicit [ext.] extension, consistent with the existing head-final syntax, and make clear it is a proposed rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2447,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new word /ʎaː˧ʃu˩/ 'yesterday' has a pos of 'time noun', which is not defined in the grammar's Word Classes table. The new rule that time nouns take no case marker therefore introduces an undefined word class.",
+              "type": "consistency_error",
+              "correction": "Either map 'time noun' onto an existing class (for example, content nouns with no case marking) in the Word Classes table, or add a row for time nouns that states their inflection and placement rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'yesterday(TIME.N)' uses a non-standard label 'TIME.N' that is not defined in the grammar's glossing conventions.",
+              "type": "glossing_error",
+              "correction": "Gloss the word simply as 'yesterday' (or 'yesterday-TIME' if a label is needed) and add any new gloss abbreviation to the conventions list.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word /ʎaː˧ʃu˩/ is not entered in the lexicon, although the translation relies on it as a lexical item.",
+              "type": "lexical_error",
+              "correction": "Add /ʎaː˧ʃu˩/ 'yesterday' to the lexicon with its word class, tone, and a note that it is a proposed extension.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2511,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The proposed new word /ʎaː˧ʃu˩/ 'yesterday' is given no lexical gender class, although the rule states it is a content noun and content nouns have lexically assigned gender (Class I or II).",
+              "type": "consistency_error",
+              "correction": "Assign the word a gender class (Class II is the likely default for a time noun, though this should be confirmed), and add a proper lexicon entry in the same format as the other items rather than the ad hoc JSON object used here.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that the past tense of an intransitive verb uses the PFV tone shift plus the past suffix is already stated in the grammar's Tense, Aspect, and Mood section and in the sample clauses. Presenting it as a new rule is redundant and may mislead readers about what is new.",
+              "type": "consistency_error",
+              "correction": "Remove this rule from new_grammar_rules, or mark it as a restatement of an existing rule with no extension.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry is not a valid lexicon entry: it pairs the word with a long explanatory string instead of a translation, part of speech, and notes, and it omits the tone and class fields the lexicon uses.",
+              "type": "lexical_error",
+              "correction": "Restate the entry as a lexicon row: ʎaː˧ʃu˩, noun, yesterday, Class (to be assigned), notes marking it as a proposed extension.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule text states that the goal postposition kin˩ follows motion verbs, but the grammar's own description of kin˩ is limited to 'recipient or goal.' Applying it to a motion goal is an extension, which is acknowledged, but the gloss uses DAT for a locative-type goal without marking it as a goal in the gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss kin˩ as GOAL or DAT.GOAL, or note in the gloss that DAT here marks a motion goal, to distinguish it from the dative recipient use.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2563,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new word /ʎaː˧ʃu˩/ 'yesterday' is introduced in the translation but is not added to the LEXICON. Its gender class is marked as 'proposed; to be confirmed', so the entry is unsettled.",
+              "type": "consistency_error",
+              "correction": "Add /ʎaː˧ʃu˩/ to the lexicon as a Class II content noun (time noun), or mark it clearly as a provisional item. Resolve its gender class so the new rule and the lexicon agree.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule treats time expressions as content nouns that take lexically assigned gender, but the word is not assigned a gender in the lexicon. The rule and the new_words entry depend on an unconfirmed classification.",
+              "type": "consistency_error",
+              "correction": "Either confirm /ʎaː˧ʃu˩/ as Class II in the lexicon or restate the rule so the time-noun class does not rely on an unsettled gender assignment.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'DAT.GOAL' introduces a new gloss label that is not in the grammar's gloss conventions, which list only DAT for kin˩. The extension is flagged as [ext.], but the gloss itself is not defined in the morphology conventions.",
+              "type": "glossing_error",
+              "correction": "Either add DAT.GOAL to the gloss conventions with a note that it is a proposed extension, or gloss kin˩ as DAT consistently and explain the goal use in the rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation extends the dative postposition /kin˩/ to motion goals ('walked to the house'). The grammar defines kin˩ only for recipients and goals of transfer, and the extension rests on a proposed reading of 'recipient or goal'.",
+              "type": "grammatical_violation",
+              "correction": "Keep the extension flagged as proposed, or use the postposition /ɬa˧/ 'toward' (follows its noun phrase) if it better fits directional motion, and gloss accordingly.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2183,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new word /ʎaː˧ʃu˩/ 'yesterday' is assigned no gender class, but the grammar states that every noun belongs to Class I or Class II, assigned lexically. The provisional status does not exempt it from this requirement.",
+              "type": "grammatical_violation",
+              "correction": "Assign /ʎaː˧ʃu˩/ a lexical gender class, or define time expressions as a separate word class with explicit grammatical rules, and update the grammar's word-class table accordingly.",
+              "priority": 2
+            },
+            {
+              "issue": "The new demonstrative rule is presented as a grammar rule but is not labeled [ext.], even though the grammar's conventions say proposed extensions beyond the source material must be marked. The grammar's word-class table also does not list demonstratives as a category.",
+              "type": "consistency_error",
+              "correction": "Mark the demonstrative rule as [ext.] and add demonstratives to the word-class table, or justify them within the existing function-item category.",
+              "priority": 3
+            },
+            {
+              "issue": "The new time-expression rule and the 'yesterday' lexicon entry are not added to the lexicon. The entry is provisional and the grammar's word-class table has no time-expression category.",
+              "type": "lexical_error",
+              "correction": "Add /ʎaː˧ʃu˩/ to the lexicon with a definite part of speech and class, and add a matching word-class entry so the rule and the lexicon agree.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1975,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The yesterday time word ʎaː˧ʃu˩ is introduced only in new_words and new_grammar_rules, with no corresponding lexicon entry in the same format as other items. Its tone-bearing form and class are not recorded in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Add ʎaː˧ʃu˩ 'yesterday' to the LEXICON with pos 'time expression' and note that it is uninflected, not a noun, and takes no gender class.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word class for time expressions and the new demonstrative subtype are not reflected in the grammar's Word Classes table, which lists only four classes. The extensions are marked [ext.], but the table is left inconsistent with the rules.",
+              "type": "consistency_error",
+              "correction": "Add rows for time expressions (uninflected, pre-verbal, no case marker) and demonstratives (uninflected, precede the noun, function-item subtype) to the Word Classes table, marked [ext.].",
+              "priority": 3
+            },
+            {
+              "issue": "The demonstrative rule classifies ʃin˩ and ʃiːn˥ as function items that precede their nouns, but the lexicon's function-item entries (case markers, postpositions, conjunctions) do not describe prenominal placement. The proposed placement therefore departs from the existing function-item description.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the grammar that demonstratives form a prenominal subtype of function items, distinct from the postpositional and case-marking function items, and state this explicitly in the lexicon notes for ʃin˩ and ʃiːn˥.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1952,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new rule restricts /kin˩/ to recipients and goals of transfer, but the lexicon entry and grammar still define /kin˩/ as marking 'recipient or goal' generally. The justification assumes an overlap that the existing definition does not remove.",
+              "type": "consistency_error",
+              "correction": "Revise the lexicon entry and the Case table for /kin˩/ to 'recipient or goal of transfer', or drop the restriction and keep /kin˩/ general, so the new rule and the existing definition agree.",
+              "priority": 2
+            },
+            {
+              "issue": "The new demonstrative and time-expression rules are added as [ext.] extensions, but the lexicon entries for /ʃin˩/ and /ʃiːn˥/ and the new word /ʎaː˧ʃu˩/ are not consistently tied to the Word Classes table. The lexicon for /ʃin˩/ still reads only 'function word' without the prenominal subtype.",
+              "type": "consistency_error",
+              "correction": "Update the lexicon entries for /ʃin˩/ and /ʃiːn˥/ to record the prenominal demonstrative subtype, and add the time-expression class to the Word Classes table with a matching lexicon pos value.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2476,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new_words list presents ʃin˩, ʃiːn˥, and ɬa˧ as new words, but all three already exist in the lexicon with the same glosses and POS. Only ʎaː˧ʃu˩ 'yesterday' is genuinely new.",
+              "type": "lexical_error",
+              "correction": "Remove ʃin˩, ʃiːn˥, and ɬa˧ from new_words. List only ʎaː˧ʃu˩ as a new lexical item, and note that the existing entries are being reused.",
+              "priority": 2
+            },
+            {
+              "issue": "The demonstrative rule declares that the lexicon entries for ʃin˩ and ʃiːn˥ are 'updated to record this subtype', but the existing lexicon entries are not shown as changed. The rule also omits the existing function item hu˥˩ 'this (unmarked)', which is a demonstrative and is left without a prenominal or plural specification, creating an inconsistency with the new demonstrative subtype.",
+              "type": "consistency_error",
+              "correction": "Either state explicitly how hu˥˩ fits the new demonstrative subtype (for example, as a prenominal form or as a non-prenominal variant), or update its lexicon entry. Also revise the claim that the lexicon entries were updated so it matches what is actually changed.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule for ɬa˧ 'toward' adds a spatial-motion function that is already stated in the lexicon entry ('marks spatial goal of motion'). The rule is redundant, and its justification that it 'gives a clear marker for direction' does not reflect a real change. The statement that inanimate goals are not indexed on the verb also repeats the existing object/indirect-object indexing rule.",
+              "type": "consistency_error",
+              "correction": "Remove the redundant ɬa˧ rule, or rewrite it so that it adds information not already present in the lexicon and grammar, and note that the existing kin˩ rule covers inanimate goals.",
+              "priority": 3
+            },
+            {
+              "issue": "The time-expression rule claims the class is recorded in the 'lexicon entry for /ʎaː˧ʃu˩/', but the lexicon entry is provided only in the translation's new_words, not in the actual lexicon. The rule also states placement 'after all case-marked arguments', which is consistent with the example but is not stated in the Syntax section.",
+              "type": "consistency_error",
+              "correction": "Add the time-expression class to the Word Classes table and place the ʎaː˧ʃu˩ entry in the lexicon, and add a syntax note on the placement of time expressions to the Syntax section.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3059,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The proposed 'time expression' word class overlaps with the existing pending 'adverb' class (ʒu˩ɾa˧, flagged as pending in the lexicon). Creating a separate class for time words without reconciling it with the adverb category leaves the word-class system internally inconsistent.",
+              "type": "consistency_error",
+              "correction": "Either classify ʎaː˧ʃu˩ within the pending adverb class (with a time-adverb subtype) or explicitly state how the time-expression class relates to the adverb class and the pending adverb definition.",
+              "priority": 3
+            },
+            {
+              "issue": "The new-word entry for ʎaː˧ʃu˩ is given as a key-value object with an extended pos description, not in the lexicon's word,translation,pos,notes format. The lexicon entry is therefore not directly usable.",
+              "type": "consistency_error",
+              "correction": "Add ʎaː˧ʃu˩ as a row in the LEXICON table using the standard columns (word, translation, pos, notes), with the time-expression constraints placed in the notes field.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for the new time-expression class asserts a conflict with the rule that every noun belongs to Class I or II, but the class is then proposed as an extension without checking whether an existing uninflected category (function items or the pending adverb class) already covers it.",
+              "type": "grammatical_violation",
+              "correction": "Justify the new class against the existing word-class table, or reuse the pending adverb class to avoid adding an unnecessary new category.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2249,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The time adverb /ʎaː˧ʃu˩/ 'yesterday' is a new lexical item that is not entered in the LEXICON table. It is only listed in new_words.",
+              "type": "lexical_error",
+              "correction": "Add /ʎaː˧ʃu˩/ 'yesterday' to the LEXICON with its POS (time-adverb subtype), uninflected status, and placement notes so the lexicon stays consistent with the translation.",
+              "priority": 3
+            },
+            {
+              "issue": "The new time-adverb subtype is defined inside the pending adverb class, which the specification flags as not yet defined in the word-class table. The sentence therefore depends on an unratified [ext.] extension.",
+              "type": "grammatical_violation",
+              "correction": "Mark the time-adverb subtype explicitly as a proposed [ext.] rule in the Word Classes table, or define the pending adverb class formally before relying on it, so the dependency is visible.",
+              "priority": 3
+            },
+            {
+              "issue": "The near/far demonstratives /ʃin˩/ and /ʃiːn˥/ are reclassified into a new subtype, but the LEXICON still lists them as plain function words. The word-class table has not been updated to reflect this.",
+              "type": "consistency_error",
+              "correction": "Update the LEXICON POS entries for /ʃin˩/ and /ʃiːn˥/ to show the near/far demonstrative subtype, and add the corresponding row to the Word Classes table.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2365,
+        "amended": false
+      }
+    ]
+  }
+}

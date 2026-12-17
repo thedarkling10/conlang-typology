@@ -1,0 +1,30 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ʃuː˧ ʔi˧ tɕu˧ma˩ ta˧ ʔaː˩ɾi˩ʃi˧",
+            "gloss": "what.Q at/in book SUBJ be.located-NPST.CLII || Free translation: 'Where is the book?'",
+            "new_words": [
+                {"tɕu˧ma˩": "book (noun; tones ˧ ˩; rightmost harmonizing vowel /u/; proposed lexicon entry; no perfective or plural form specified)"},
+                {"ʔaː˩ɾi˩": "be located (intransitive verb stem; tones ˩ ˩; rightmost harmonizing vowel /i/; proposed lexicon entry; perfective form not yet specified; the stem is segmented from the nonpast suffix -ʃi˧ in the gloss)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "[ext.] Locative existential clauses use the intransitive verb stem ʔaː˩ɾi˩ 'be located' in place of a copula, followed by the nonpast suffix -ʃi˧, which agrees with the subject's noun class (Class II). The subject takes the SUBJ marker ta˧.",
+                    "justification": "The specification defines no copula for locative existentials, so a locative verb stem is proposed to supply 'is'. The stem and suffix are written together in the conlang form, and the boundary is shown only in the gloss line."
+                },
+                {
+                    "rule": "[ext.] The locative interrogative 'where' is formed by the question word ʃuː˧ 'what' followed by the postposition ʔi˧ 'at/in'. The postpositional question phrase is fronted to clause-initial position as a unit. This fronting of a postpositional phrase extends the existing content-question fronting rule, which is stated only for question words with their own case markers.",
+                    "justification": "'Where' is not a lexicon item in the specification, so this construction is a proposed extension. Reusing ʔi˧ avoids duplicating its locative function. ʋi˧ is reserved for the animate question 'who', so ʃuː˧ is used for the non-animate 'book' question."
+                },
+                {
+                    "rule": "Noun class is lexical and is glossed only on the verb. Nouns carry no class morpheme in the gloss.",
+                    "justification": "The base grammar marks class agreement on the verb, not on nouns, so the gloss must not present the noun's class as a separate morpheme."
+                },
+                {
+                    "rule": "The possessor is omitted, so the sentence means 'Where is the book?' rather than 'Where is my book?'.",
+                    "justification": "The base grammar defines no person distinctions, and a first-person pronoun would extend the pronoun system beyond the specification. A possessed phrase can be added once the specification provides a possessor mechanism for the speaker."
+                }
+            ]
+        }
+    ]
+}

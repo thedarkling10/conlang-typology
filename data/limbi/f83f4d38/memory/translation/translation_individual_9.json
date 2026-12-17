@@ -1,0 +1,26 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "mu˧ɾa˩ ʒaːm˧pi˩ ta˧ ʔaɾi˩ʃi˧",
+            "gloss": "black-ADJ mountain SUBJ exist-NPST-CLII",
+            "new_words": [
+                {"word": "mu˧ɾa˩", "translation": "black", "pos": "modifier (ADJ)", "notes": "uninflected; precedes its head noun and takes no agreement"},
+                {"word": "ʔaɾi˩", "translation": "exist", "pos": "intransitive verb stem", "notes": "nonpast/imperfective stem ʔaɾi˩; perfective stem ʔaɾi˥; rightmost harmonizing vowel /i/ selects front-harmony suffix alternants"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "[ext.] Existential clauses are formed without a copula or expletive. The noun phrase asserted to exist is the intransitive subject, marked with the subject particle ta˧ and placed before the verb. The predicate is the intransitive verb ʔaɾi˩ 'exist' with the appropriate tense and class suffix; here NPST-CLII ʃi˧ agrees with a Class II noun. English 'there' has no equivalent word. Free translation: 'there is a black mountain'.",
+                    "justification": "The language has no copula, so existence is expressed by the newly coined intransitive verb stem ʔaɾi˩, which is documented in the lexicon. Its tense and agreement suffixes follow the general intransitive paradigm. The verb is clause-final in SOV order, and the existing case alignment assigns ta˧ to the subject of intransitive clauses, so the existence predicate follows the established intransitive pattern. Class II agreement appears on the verb only, since nouns carry no class marking. The suffix ʃi˧ is the front-harmony alternant because the rightmost harmonizing vowel of ʔaɾi˩ is /i/."
+                },
+                {
+                    "rule": "[ext.] Modifiers (adjectives) are uninflected and precede their head noun. In a noun phrase, the modifier is glossed ADJ (joined to the modifier with a hyphen), and the head noun is glossed without class marking.",
+                    "justification": "The grammar's word-class table places adjectives in the Modifiers class, which is uninflected. The ADJ abbreviation is added to the gloss conventions list in the Morphology section, and glosses use hyphens consistently with the rest of the grammar. The grammar is head-final, so modifiers precede the head noun. Modifiers carry no agreement, so the modifier-head relation is shown by position alone."
+                },
+                {
+                    "rule": "[ext.] Indefinite reference is unmarked. The indefinite reading 'a black mountain' is expressed by the bare noun phrase, since the grammar has no articles and bare nouns are the default for definiteness-neutral reference.",
+                    "justification": "Bare nouns are the default in the grammar, so an indefinite reading in an existential clause follows from bare-noun reference without new morphology. The free translation 'there is a black mountain' is therefore glossed without a separate article."
+                }
+            ]
+        }
+    ]
+}

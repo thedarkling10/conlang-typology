@@ -1,0 +1,511 @@
+# Grammar
+
+## Morphology
+
+### Inflectional Classes and Agreement Patterns
+
+The language employs a heavily agglutinative morphological system where grammatical information is marked primarily through prefixes, with systematic subject-object-verb agreement across nominals and verbal complexes. Nouns are organized into three genders (animate, inanimate, and abstract), which trigger agreement on determiners, adjectives, and verbs. Gender is typically marked through vowel quality in the stem or through dedicated gender prefixes on modifiers.
+
+**Example:**
+- *pis* (animate.noun: person)
+- *i-pis* (animate-person; with animate gender marker)
+- *o-pis* (inanimate-person; with inanimate gender marker)
+
+#### Number System
+
+The language distinguishes singular, dual, and plural number. Number is marked through dedicated prefixes on nouns, determiners, and verbs, and obligatorily agrees with gender markers. The dual number carries special morphological weight, often marking pairs of objects or entities with reciprocal or associative relationships.
+
+**Example:**
+- *pis˥* (SG.ANIM: person)
+- *du-pis˥* (DU.ANIM: two people/people together)
+- *pɹu-pis˥* (PL.ANIM: people/persons)
+
+Number agreement on verbs is obligatory when the subject is expressed nominally. With pronominal subjects, number is marked on the pronoun itself, and subject agreement marking on the verb depends on pragmatic context: in neutral discourse, subject agreement marking is typically omitted when a pronominal subject is present, while in emphatic or focused contexts (marked through enhanced intonational prominence or explicit structural focus constructions), subject agreement appears obligatorily on the verb even with pronominal subjects.
+
+**Example:**
+- *du-pis˥ du-i-θɑŋk˥* (DU-person DU-3DU.ANIM-kick: two people kick [number and gender agreement on both noun and verb])
+- *du-ɑ̃˥ θɑŋk˥* (DU-I kick: we two kick [number marked on pronoun; subject agreement on verb omitted in neutral context])
+- *du-ɑ̃˥ du-ɑ̃-θɑŋk˥* (DU-I DU-1DU-kick: we two [emphatic]; subject agreement obligatorily repeated on verb)
+
+### Case System
+
+The language maintains seven productive grammatical cases: nominative, accusative, genitive, locative, instrumental, comitative, and ablative. Cases are marked through prefixal and infixal modifications, with some cases distinguished by suprasegmental nasal vowel opposition on the stem itself.
+
+**Example:**
+- *ɑ̃˥* (1SG.NOM: I)
+- *ɑ-ɑ̃˥* (1SG.ACC: me)
+- *vɑ-ɑ̃˥* (1SG.GEN: my)
+- *tæ-ɑ̃˥* (1SG.LOC: at/in me)
+
+#### Nominative and Accusative
+
+The nominative case is unmarked on nouns and pronouns. The accusative case is marked through the prefix *ɑ-* attached to nominals. The accusative prefix *ɑ-* remains invariant and attaches before the noun or pronoun stem. For pronouns, the accusative prefix attaches identically to pronominal stems as it does to noun stems (e.g., nominative *ɑ̃˥* "I" vs. accusative *ɑ-ɑ̃˥* "me"; nominative *pis˥* "person" vs. accusative *ɑ-pis˥* "a person [as direct object]").
+
+**Example:**
+- *pis˥* (NOM: person)
+- *ɑ-pis˥* (ACC: a person [as direct object])
+- *ɑ̃˥* (NOM: I)
+- *ɑ-ɑ̃˥* (ACC: me)
+
+#### Genitive
+
+The genitive case is marked through the prefix *vɑ-* and indicates possession or relationship. Genitive modifiers appear postnominally and require genitive case marking on the head noun as well, creating a "case chain" where all elements in the genitive relation carry *vɑ-*.
+
+**Example:**
+- *vɑ-pis˥* (GEN: person's; of a person)
+- *vɑ-pɹæ˥ vɑ-pis˥ vɑ-tʃoŋ.kɑ˩* (GEN-big GEN-person GEN-house: the big person's house)
+
+When a genitive nominal occupies the accusative (object) position in a clause, the genitive case chain takes precedence, and the nominal carries genitive marking (*vɑ-*) rather than accusative marking (*ɑ-*). The genitive case chain structure overrides other case-marking systems.
+
+**Example:**
+- *ɑ̃˥ vɑ-pis˥ vɑ-tʃoŋ.kɑ˩ ɑ̃-θɑŋk˥* (I GEN-person GEN-house 1SG-kick: I kick the big person's house [genitive case chain overrides accusative marking])
+
+#### Locative
+
+The locative case is marked through the prefix *tæ-* as the default productive marking system. For a closed set of three common nouns, the locative may alternatively be marked through nasal vowel alternation of the stem vowel. The three lexically marked nouns are: *tʃoŋ.kɑ˩* (house) → *tʃõŋ.kɑ˩* (in/at house), *pʃiʃ˥* (ground, earth) → *pʃĩʃ˥* (on the ground), and *θɑu˥* (water) → *θɑũ˥* (in the water). These three nouns MUST use nasal vowel marking exclusively for locative case; they do not permit the productive *tæ-* prefix. When these three nouns appear in non-locative cases (nominative, accusative, genitive, instrumental, ablative, comitative), they receive standard case marking. All other nouns use the productive *tæ-* prefix. Lexicalization of these three exceptions is determined through memorization as part of native speaker competence; learners must master these forms as exceptions to the standard *tæ-* rule.
+
+**Example:**
+- *tæ-pis˥* (LOC: at/in the person [productive *tæ-* marking])
+- *tʃoŋ.kɑ˩* (animate.NOM: house)
+- *tʃõŋ.kɑ˩* (animate.LOC: in/at house [lexically marked through nasal vowel; non-productive exception])
+- *tæ-ɡæs˥* (LOC: at/in the fish [productive *tæ-* marking])
+- *ɑ-tʃoŋ.kɑ˩* (ACC-house: a house [standard accusative marking; not a locative context])
+
+#### Instrumental
+
+The instrumental case is marked through the prefix *χi-* and indicates means, manner, or the instrument used for an action. It also marks hypothetical or conditional contexts on embedded verbs.
+
+**Example:**
+- *χi-pis˥* (INST: with/using a person)
+- *χi-ɑ̃-θɑŋk˥* (INST-1SG-kick: [if] I were to kick; with kicking [as means/instrument])
+
+#### Comitative
+
+The comitative case marks "along with" or "together with" relationships. It is marked through the particle *tə̃nt˥*, which appears as an independent word following the noun. The particle *tə̃nt˥* is an uninflected word and appears invariantly in all contexts. The noun may carry number marking: singular nouns carry no number prefix (unmarked), dual nouns carry the *du-* prefix, and plural nouns carry the *pɹu-* prefix. The choice of number affects the semantic interpretation: singular nouns carry no number prefix; dual number emphasizes reciprocal or pair relationships; plural number emphasizes collective togetherness.
+
+**Example:**
+- *pis˥ tə̃nt˥* (SG-person COMIT: along with a person [singular; no number prefix])
+- *du-pis˥ tə̃nt˥* (DU-person COMIT: together with two people / along with people together [dual emphasizes reciprocal/pair])
+- *pɹu-pis˥ tə̃nt˥* (PL-person COMIT: along with people [collectively] [plural emphasizes collective togetherness])
+
+The comitative particle *tə̃nt˥* itself appears invariantly in all contexts, regardless of the number marking on the noun; number is signaled through the noun's inflection alone.
+
+#### Ablative
+
+The ablative case is marked through the prefix *vu-* and indicates origin, source, or separation. It is distinct from the genitive case (*vɑ-*) through the vowel quality of the prefix. The ablative frequently co-occurs with perfective aspect on verbs, creating a semantic alignment between source/completion and perfective action.
+
+**Example:**
+- *vu-tʃoŋ.kɑ˩* (ABL-house: from the house)
+
+### Pronoun System
+
+The language employs a comprehensive pronoun system marking person (1st, 2nd, 3rd), number (singular, dual, plural), and gender (animate, inanimate, abstract). First and second person pronouns are inherently animate; third person pronouns are marked for gender and number.
+
+**Singular Pronouns:**
+- *ɑ̃˥* (1SG: I)
+- *ne˥* (2SG: you)
+- *i-o˥* (3SG.ANIM: he/she)
+- *o-o˥* (3SG.INAN: it)
+- *æ-o˥* (3SG.ABST: it [abstract])
+
+**Dual Pronouns:**
+- *du-ɑ̃˥* (1DU: we two)
+- *du-ne˥* (2DU: you two)
+- *du-i-o˥* (3DU.ANIM: they two [animate])
+
+**Plural Pronouns:**
+- *pɹu-ɑ̃˥* (1PL: we [plural])
+- *pɹu-ne˥* (2PL: you [plural])
+- *pɹu-i-o˥* (3PL.ANIM: they [animate])
+
+First and second person pronouns do not carry overt gender marking in the pronominal form itself. When first or second person pronouns appear in contexts requiring gender agreement (e.g., with adjective modifiers or as verbal subjects/objects), gender agreement appears on the modifying adjectives and verbs according to their inherent animacy (first and second person are always animate). Third person pronouns carry overt gender markers (*i-* for animate, *o-* for inanimate, *æ-* for abstract) and inflect for all cases following the same patterns as nouns.
+
+Pronouns undergo full case inflection following the same patterns as nouns. For first and second person pronouns, case prefixes attach to the pronominal stem without additional gender morphology: *ɑ-ɑ̃˥* (ACC.1SG: me). Third person pronouns carry gender markers that remain stable across cases: *ɑ-i-o˥* (ACC.3SG.ANIM: him/her).
+
+**Example:**
+- *ɑ-ɑ̃˥* (ACC.1SG: me)
+- *vɑ-ɑ̃˥* (GEN.1SG: my)
+- *tæ-ne˥* (LOC.2SG: at/in you)
+- *ɑ-i-o˥* (ACC.3SG.ANIM: him/her)
+
+### Verb Morphology: Aspect and Tense
+
+The verbal system prioritizes aspect over tense, with four primary aspectual markers expressed as prefixes: perfective, imperfective, habitual, and inceptive. These prefixes attach in a fixed order to the left of the verb stem. Tense (past, present, future) is marked secondarily through optional suffixal elements or particles, allowing for considerable flexibility in temporal specification.
+
+**Example:**
+- *vɑ̃nt.mɑ˥* (do.3SG.ANIM: he/she did [perfective; unmarked/zero])
+- *we-vɑ̃nt.mɑ˥* (imperfective-do.3SG.ANIM: he/she was doing)
+- *sa˩-vɑ̃nt.mɑ˥* (habitual-do.3SG.ANIM: he/she habitually does)
+- *ç-vɑ̃nt.mɑ˥* (inceptive-do.3SG.ANIM: he/she is beginning to do)
+
+Perfective aspect is marked through zero (absence of an overt aspect prefix); verbs without an imperfective, habitual, or inceptive prefix receive the default perfective interpretation. When one of these prefixes is present, that aspect marker replaces the unmarked perfective. Tense suffixes attach to the verb stem or aspectual complex and encode past (*-nt˥*), present (unmarked), and future (*mo˩* particle, typically clause-initial).
+
+**Example:**
+- *vɑ̃nt.mɑ-nt˥* (do.3SG.ANIM-PST: he/she did [past tense; note: *-nt˥* as past tense marker on matrix verbs])
+- *mo˩ vɑ̃nt.mɑ˥* (FUT do.3SG.ANIM: he/she will do)
+
+#### Aspect Prefix Ordering
+
+Aspect prefixes follow a strict template: [Inceptive] [Perfective/Habitual] [Imperfective] [Stem]. Only one member of the perfective/habitual pair may appear in a single verb form. When the inceptive appears, it precedes all other aspect markers. The inceptive can appear alone (expressing pure inceptive meaning) or combine with the imperfective prefix to express beginning an ongoing action. When inceptive appears with explicit perfective marking (zero perfective), the resulting form expresses the beginning of a bounded action.
+
+**Example:**
+- *sa˩-vɑ̃nt.mɑ˥* (HAB-do.3SG.ANIM: he/she used to do / does habitually)
+- *we-sa˩-vɑ̃nt.mɑ˥* (IMPF-HAB-do.3SG.ANIM: he/she was doing habitually)
+- *ç-we-vɑ̃nt.mɑ˥* (INCEPT-IMPF-do.3SG.ANIM: he/she is beginning to be doing [inceptive + imperfective = beginning an ongoing action])
+- *ç-vɑ̃nt.mɑ˥* (INCEPT-do.3SG.ANIM: he/she is beginning to do [inceptive with zero perfective])
+
+### Agreement Morphology: Subject and Object
+
+Verbs agree with both subject and object in person, number, and gender through a system of prefixal and infixal markers positioned according to strict template ordering. Subject agreement is obligatory on all finite verbs when the subject is expressed nominally. When the subject is a pronominal in non-emphatic/neutral discourse contexts, subject agreement marking on the verb is typically omitted; however, in emphatic or focused contexts (marked through enhanced intonational prominence, structural focus constructions, or explicit metalinguistic marking), subject agreement appears obligatorily on the verb even with pronominal subjects. These agreement markers represent the grammatical values (person, number, gender) of the subject and are aligned with the nominal marking. Object agreement occurs with transitive verbs and null/pronominal objects, and is marked through object agreement infixes inserted between the aspectual complex and the stem. When the object is expressed as a full nominal, object agreement is typically suppressed to avoid redundancy.
+
+#### Subject Agreement
+
+Subject agreement is obligatory on the verb in contexts with nominal subjects or emphatic/focused pronominal subjects, and is marked through prefixes stacked before or fused with the aspectual complex. The subject agreement system uses fused morphemes encoding both person and number.
+
+**Subject Agreement Prefixes (attached to aspect complex or directly to stem if no aspect is present):**
+- *ɑ̃-* (1SG), *ne-* (2SG), *i-* (3SG.ANIM), *o-* (3SG.INAN)
+- *du-ɑ̃-* (1DU), *du-ne-* (2DU), *du-i-* (3DU.ANIM)
+- *pɹu-ɑ̃-* (1PL), *pɹu-ne-* (2PL), *pɹu-i-* (3PL.ANIM)
+
+First and second person subject agreement markers do not include an intervening gender marker; gender agreement for first and second person pronouns (inherently animate) is implicit and does not receive separate morphological marking in the verbal agreement system. Third person markers (*i-*, *o-*, *æ-*) encode gender through segmental content.
+
+**Example:**
+- *θɑŋk˥* (stem: kick)
+- *i-θɑŋk˥* (3SG.ANIM-kick: he/she kicks [subject agreement overt; animate gender])
+- *ɑ̃-θɑŋk˥* (1SG-kick: I kick [subject agreement overt; no separate gender marking])
+
+When the subject is a full nominal (e.g., *pis˥* "person"), the number and gender agreement from the nominal subject's inflection are reflected in the verb's subject agreement marking. The verb's subject agreement prefix encodes the number and gender of the nominal subject. The number marking on the nominal (e.g., *du-pis˥* for dual) and the subject agreement prefix on the verb (e.g., *du-i-* for 3DU.ANIM) represent aligned grammatical values expressed in two positions within the clause, ensuring agreement throughout the clause.
+
+**Example:**
+- *du-pis˥ du-i-θɑŋk˥* (DU-person DU-3DU.ANIM-kick: two people kick [number and gender agreement on both noun and verb])
+
+#### Object Agreement
+
+Object agreement is marked through infixes inserted into the verb complex after any aspect prefixes and before the stem. Object agreement occurs only with transitive verbs when the object is null or pronominal; it is suppressed when the object is expressed as a full nominal. Intransitive verbs do not carry object agreement infixes regardless of their arguments. A transitive verb is defined as one capable of taking two arguments (subject and object); the presence or absence of object agreement in null/pronominal contexts serves as a diagnostic for identifying transitivity.
+
+**Object Agreement Infixes (inserted post-aspect, pre-stem; zero morpheme when suppressed):**
+- *-o-* (3SG.INAN.OBJ)
+- *-ɑ-* or *-i-* (3SG.ANIM.OBJ; allomorphs determined by phonological context)
+- *-u-* (3PL.OBJ)
+
+**Example:**
+- *ɑ̃-o-θɑŋk˥* (1SG-3INAN-kick: I kick it [subject and object agreement])
+- *ɑ̃-ɑ-θɑŋk˥* (1SG-3ANIM-kick: I kick him/her [subject and object agreement])
+- *i-u-θɑŋk˥* (3SG.ANIM-3PL-kick: he/she kicks them [subject and object agreement])
+
+**Object Agreement Suppression with Nominal Objects:**
+When the object is expressed as a full nominal, object agreement is suppressed on the verb. The object agreement position remains empty (zero morpheme). Subject agreement remains obligatory (or optionally present for pronominal subjects in non-emphatic contexts). The agreement position simply contains no segmental material.
+
+**Example:**
+- *ɑ̃˥ pis˥ ɑ̃-θɑŋk˥* (I person 1SG-kick: I kick a person [subject agreement *ɑ̃-* marks first person singular subject; object agreement position is empty because object is overt nominal])
+- *ɑ̃-ɑ-θɑŋk˥* (1SG-3ANIM-kick: I kick him/her [both subject and object agreement; object is null/pronominal])
+
+**Object Agreement with Pronominal Objects:**
+When the object is a pronominal reference (discourse-established or contextually understood without an overt nominal NP), the person, number, and gender of that pronominal object is marked through the object agreement infix, which encodes the grammatical features of the understood object.
+
+#### Specificity Marking on Nouns
+
+The specificity marker *i-* is a prefix on common nouns marking indefinite specific reference ("a certain person", "some specific X"). This is distinct from the animate gender marker *i-*, which appears on 3rd person singular pronouns (e.g., *i-o˥* "he/she") and in subject/object agreement positions on verbs (e.g., *i-θɑŋk˥* "he/she kicks"). The specificity marker *i-* on nouns and the gender marker *i-* on verbs and pronouns are homophonous distinct morphemes serving different functions, similar to homonymy in English (e.g., "bank" as river bank vs. financial institution). The specificity marker *i-* appears on all nouns regardless of their gender (animate, inanimate, abstract) when indefinite specific reference is intended. The gender marker *i-*, by contrast, appears only when marking animate third person. Thus, in the form *i-pis˥* (indefinite specific person), the prefix *i-* marks specificity. When adjectives modify this noun, they carry full gender agreement marking (including the animate gender marker *i-* if the noun is animate). Both elements appear: the specificity marker on the noun and the gender marker on the adjective. The specificity marker *i-* on the noun and the animate gender marker *i-* on the adjective are homophonous but serve different grammatical functions. Listeners must rely on syntactic position and agreement patterns to distinguish these homophonous markers.
+
+**Example:**
+- *i-pis˥ ɑ̃-θɑŋk˥* (specific-person 1SG-kick: I kick a specific person / someone in particular)
+- *i-pis˥ i-pɹæ˥* (specific-person animate-big: a specific big person [gender agreement appears on the adjective *i-pɹæ˥* as an animate gender marker; specificity marker *i-* also appears on the noun])
+
+### Nominalization and Non-Finite Verb Forms
+
+Nominalizations are formed through vowel nasalization of the stem vowel, which is a productive and obligatory morphological process for deriving nominal forms from verbal stems. The nasal vowel creates a phonologically distinct nominal form. An optional nominalizer suffix *-ɑ˥* (high tone) or *-ɑ˩* (low tone) may additionally be attached to emphasize or clarify nominal status. The nasal vowel is obligatory; the suffix is optional and supplements the nasal vowel marking. The specific tone of the suffix is chosen based on semantic and discourse context: *-ɑ˥* (high tone) is used to emphasize the action, mark definite nominalization, or highlight completed/punctual interpretations; *-ɑ˩* (low tone) is used in certain semantic contexts to mark the action as habitual, iterative, durative, or to integrate the nominalization into larger semantic frames emphasizing repeated or ongoing nature.
+
+**Example:**
+- *θɑŋk˥* (verb: kick [oral vowel; verbal form])
+- *θɑ̃ŋk˥* (noun: a kick [nasal vowel marks nominalization; obligatory phonological marking])
+- *θɑ̃ŋk-ɑ˥* (noun: the action of kicking [with high-tone nominalizer suffix for emphasis/definite marking; nasal vowel obligatory])
+- *θɑ̃ŋk-ɑ˩* (noun: the kicking [with low-tone nominalizer suffix for habitual/iterative reading; nasal vowel obligatory])
+
+Nominalizations are derived nominals and function as nouns in the clause. They inherit the tonal marking of their source verb and may take case prefixes like any other noun. The case prefixes attach before the nominalized stem.
+
+**Example:**
+- *vɑ-θɑ̃ŋk˥* (GEN-kick.NOM: of kicking / the kicking)
+- *tæ-θɑ̃ŋk˥* (LOC-kick.NOM: in/during kicking)
+- *ɑ-θɑ̃ŋk˥* (ACC-kick.NOM: a kick [as direct object])
+
+Nominalizations are used as complements to control verbs, modal verbs, and other embedding contexts where non-finite forms would appear in other languages. They function as derived nominals rather than non-finite verbs, displaying nominal properties such as case marking and nominal agreement.
+
+**Example:**
+- *ɑ̃˥ θɑ̃ŋk˥ ç-vɑ̃nt.mɑ˥* (I kick.NOM INCEPT-do: I begin to kick [nominalization as complement to inceptive verb; nominalization *θɑ̃ŋk˥* functions as a nominal])
+
+### Derivational Morphology
+
+Derivational affixes (primarily prefixes and circumfixes) create agentives, diminutives, augmentatives, and intensives. The nasal vowel system plays a productive role in derivation, with nasal vowel infixes or stem alternations signaling derived status or semantic modification.
+
+#### Agentive Derivation
+
+Agentive forms (agent nouns) are marked through the prefix *m-* combined with nominalization (vowel nasalization).
+
+**Example:**
+- *θɑŋk˥* (verb: kick)
+- *m-θɑ̃ŋk˥* (agent.NOM: kicker; one who kicks [*m-* prefix with nominalized stem])
+- *m-θɑ̃ŋk-ɑ˥* (agent.NOM: the habitual kicker [with nominalizer suffix for emphasis])
+
+#### Diminutive and Augmentative
+
+Diminutives are marked through the prefix *pɹi-* (small, cute), while augmentatives employ *ku-* (large, impressive). These prefixes attach before gender markers and may co-occur with other derivational morphology. The diminutive prefix *pɹi-* has a core literal meaning of marking small or young entities. In discourse contexts marked by specific prosodic or social cues (e.g., marked prosodic patterns, metalinguistic commentary such as speaker irony or sarcasm, or repeated use with family members or close friends in intimate contexts), speakers may pragmatically infer additional affective meanings (intimacy, mockery, exaggeration). These affective meanings are not marked by distinct morphology and depend entirely on context and pragmatic inference; they are not part of the core grammar. Such pragmatic inferences are a standard feature of the language that learners should expect, though they are not predictable from morphology alone. Specific pragmatic triggers include: use with entities normally large or impressive (suggesting irony or mockery); repeated use with family members or close friends in intimate contexts (suggesting affection); or use with depreciatory prosodic marking such as lowered pitch or lengthened segments (suggesting scorn). Without such contextual cues, the diminutive is interpreted literally as marking small size or youth.
+
+**Example:**
+- *pɹi-pis˥* (little person; child [diminutive literal meaning in neutral context])
+- *pɹi-pis˥* (little person; [affectionate or mocking interpretation in pragmatically marked discourse; not marked by distinct morphology])
+- *pɹi-θɑ̃ŋk˥* (little kick / weak kick; also can receive affectionate or mocking interpretation in context)
+
+#### Intensive and Frequentative
+
+Intensives employ gemination or lengthening of the initial consonant of the stem to emphasize intensity or strong quality. Word-initial phonologically long consonants (geminates) are permitted in this language when they result from morphological intensivization. The geminate is realized as a single phonologically long consonant (not a cluster). The colon notation (e.g., *θː*) represents this phonologically long consonant.
+
+**Example:**
+- *θɑŋk˥* (verb: kick [singular initial consonant])
+- *θːɑŋk˥* (kick with intensity: kick very hard, kick intensely [via stem-initial consonant gemination])
+
+The frequentative prefix *pæ-* has distinct uses depending on verbal transitivity and argument structure:
+
+- **On intransitive verbs**: *pæ-* marks iteration or repeated action without introducing a new argument. The verb remains intransitive with the same argument structure as the base verb.
+- **On transitive verbs with one overt nominal object or no overt object**: *pæ-* typically receives the frequentative (iterative) interpretation, marking simple repetition of the transitive action.
+- **On transitive verbs with two overt nominal objects (a rare construction in this language)**: *pæ-* receives the benefactive applicative interpretation, introducing an additional beneficiary argument whose perspective the action benefits. In this context, the first nominal object receives the action, and the second nominal serves as the beneficiary.
+
+**Example:**
+- *pæ-θɑŋk˥* (FREQ-kick: kick repeatedly [frequentative; on intransitive; no new argument])
+- *ɑ̃˥ i-o˥ pæ-θɑŋk˥ pis˥* (I 3SG.ANIM BENEF.APPL-kick person: I kick a person for/on behalf of him [benefactive applicative on transitive; introduces benefactive argument; this is an interpretive extension of the frequentative in the context of two nominal objects])
+
+#### Causative and Applicative Derivations
+
+Causative meanings are expressed through the prefix *kæ-* attached to intransitive verbs, promoting a new agent argument and demoting the original subject to object.
+
+**Example:**
+- *ɑ̃-ɡɑ˩* (be-good; intransitive)
+- *kæ-ɡɑ˩* (CAUS-be-good: make-good / cause to be good; now transitive)
+- *ɑ̃˥ pis˥ ɑ̃-kæ-ɡɑ˩* (I person 1SG-CAUS-be-good: I make a person good)
+
+Applicative derivations introduce additional arguments (typically benefactives or instrumental arguments) through the prefix *pæ-* (benefactive applicative) on transitive verbs with two nominal objects, as described in the frequentative section above. The complete prefix ordering template for all verbs is:
+
+**[Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement Infix (if present)] [Stem] [Suffixes]**
+
+This template ensures that derivational morphology (causative, applicatives) appears leftmost, followed by subject agreement, then all aspect markers, then the stem with inserted object agreement (if applicable), and finally suffixes. Subject agreement and derivational prefixes do not fuse into a single complex; they appear as stacked, ordered elements with potential allomorphic modifications at morpheme boundaries.
+
+**Example:**
+- *θɑŋk˥* (kick; originally transitive)
+- *pæ-θɑŋk˥* (BENEF.APPL-kick: kick for someone / on behalf of someone; adds benefactive)
+- *ɑ̃˥ i-o˥ ɑ̃-pæ-θɑŋk˥ pis˥* (I 3SG.ANIM 1SG-BENEF.APPL-kick person: I kick a person for/on behalf of him)
+
+### Nominal Morphology: Case and Number Ordering
+
+Nouns follow a consistent morpheme ordering template for case, number, and derivational prefixes:
+
+**[Negation] [Specificity] [Derivational] [Number] [Gender/Case] [Stem] [Nominalizer Suffix (if applicable)]**
+
+For nouns in oblique cases with negation and specificity:
+- Negation prefix *fɑ-* appears leftmost
+- Specificity prefix *i-* follows negation
+- Number prefixes (*du-*, *pɹu-*) follow specificity
+- Case prefixes (*tæ-*, *ɑ-*, *vɑ-*, *χi-*, *vu-*) attach before the stem
+- Gender markers (*i-*, *o-*, *æ-*) appear integrated with case marking or as inherent stem properties
+
+**Example:**
+- *fɑ-pis˥* (no-person [negation prefix])
+- *fɑ-i-pis˥* (no specific-person [negation + specificity; gender agreement on adjectives])
+- *tæ-pis˥* (LOC-person: at/in a person)
+- *fɑ-tæ-pis˥* (no-LOC-person: not at/in a person)
+- *i-pis˥ tə̃nt˥* (specific-person COMIT: along with a specific person)
+
+## Syntax
+
+### Word Order and Clause Structure
+
+The language exhibits strict SOV (Subject-Object-Verb) word order with relatively fixed positioning for oblique arguments and adverbials. The basic clause structure is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]. Clause-level particles (future *mo˩*, negation *fɑ˥*, evidentials *tʃe˥* and *fɑ˩*) appear clause-initially, preceding the subject. The ordering of multiple clause-initial particles is fixed: [Future *mo˩*] [Negation *fɑ˥* OR Evidential *tʃe˥*/*fɑ˩*] [Subject]. Negation particles (*fɑ˥*; high tone) and evidential particles (*tʃe˥* for direct evidence with high tone; *fɑ˩* for reported/inferred evidence with low tone) are distinct morphemes distinguished by their tonal marking and their grammatical functions. Negation and evidential marking are mutually exclusive: a single clause must mark either negation or evidential status, but not both. Future particles can co-occur with either negation or evidentials (but not with both simultaneously); when future appears with negation, the order is [*mo˩*] [*fɑ˥*] [Subject]; when future appears with evidentials, the order is [*mo˩*] [*tʃe˥* or *fɑ˩*] [Subject].
+
+**Example:**
+- *ɑ̃˥ pis˥ ɑ̃-θɑŋk˥* (I person 1SG-kick: I kick a person)
+- *mo˩ ɑ̃˥ pis˥ ɑ̃-θɑŋk˥* (FUT I person 1SG-kick: I will kick a person [future particle clause-initial])
+- *tʃe˥ ɑ̃˥ pis˥ ɑ̃-θɑŋk˥* (EVID.DIRECT I person 1SG-kick: I kick a person [I saw/experienced this directly])
+- *i-o˥ tæ-pis˥ pɹæ˥ ɡɑ˩* (he at-person big be.good: He, at the big person, is good / He is good because of the big person)
+
+Complement clauses maintain SOV order and appear immediately before the matrix verb, with the embedded verb taking case marking (typically locative or instrumental) to signal embedding and subordination.
+
+**Example:**
+- *[ɑ̃˥ pis˥ tæ-ɑ̃-θɑŋk˥] i-vɑ̃nt.mɑ˥* (I person LOC-1SG-kick do.3SG.ANIM: When I kick a person, he/she does [something])
+
+### Nominal Phrase Structure and Adjective Placement
+
+Adjectives consistently appear before nouns (prenominal position) and must agree in gender, number, and case. Determiners and quantifiers precede adjectives and other prenominal modifiers. Determiners must precede quantifiers. The canonical order within a nominal phrase is [Determiner] [Quantifier] [Adjective] [Noun] [Genitive Modifier] [Comitative Particle].
+
+**Example:**
+- *pɹæ˥ pis˥* (big person: a big person)
+- *pɹu-pɹæ˥ pɹu-pis˥ vɑ-ɑ̃˥* (PL-big PL-person GEN.1SG: my big people)
+
+Genitive modifiers follow the noun they modify (postnominal position) and take genitive case marking. When a genitive modifier is present, the head noun obligatorily carries a genitive case prefix, creating agreement between the two elements. Adjectives in this construction also carry the genitive prefix, creating a "case chain" where all elements in the genitive relation are marked with *vɑ-*.
+
+**Example:**
+- *vɑ-pis˥ vɑ-ɑ̃˥* (GEN-person GEN.1SG: my person [genitive agreement on both])
+- *vɑ-pɹæ˥ vɑ-pis˥ vɑ-tʃoŋ.kɑ˩* (GEN-big GEN-person GEN-house: the big person's house / the house of the big person [genitive agreement on adjective, noun, and modifier])
+
+#### Demonstrative and Determiners
+
+Demonstratives (*e* "this", *æ* "that") are vowel-only morphemes appearing in determiner position (phrase-initial) as the designated exceptions to phonotactic constraints on vowel-initial words. They function as triggers that require their complement nominals to be fully specified for gender and number through agreement marking on the following adjectives and head noun. Demonstratives trigger gender and number agreement marking on the following adjective and noun. Demonstratives are inherently gender-neutral and do not carry gender prefixes themselves; the gender of the entire noun phrase is determined by the head noun, which is then matched by agreement marking on adjectives and other modifiers. Demonstratives are invariant across all cases and numbers; case marking appears only on the adjectives and head noun following the demonstrative, not on the demonstrative itself.
+
+**Example:**
+- *e pɹæ˥ pis˥* (this.DEM big person: this big person [agreement on adjective and noun])
+- *æ pɹu-pɹæ˥ pɹu-pis˥* (that.DEM PL-big PL-person: those big people [agreement on adjective and noun])
+- *e vɑ-pɹæ˥ vɑ-pis˥ vɑ-tʃoŋ.kɑ˩* (this.DEM GEN-big GEN-person GEN-house: this big person's house [demonstrative governs genitive case chain])
+
+#### Quantifiers
+
+Quantifiers appear after determiners and before adjectives. Common quantifiers include *tʃoŋ* (all), *pæn* (some), *tæ* (one, single), and the quantifier word *du˥* (two; independent word appearing in quantifier position within noun phrases).
+
+The quantifier *du˥* (high tone; independent word appearing in quantifier position within noun phrases) is distinct from the inflectional dual marker *du-* (toneless bound prefix attached directly to nominals and verbs). The quantifier *du˥* appears in the quantifier position within noun phrases, after determiners and before adjectives: [Determiner] *du˥* [Adjective] [Noun]. The quantifier *du˥* carries obligatory high tone on its final syllable as a monosyllabic independent word, distinguishing it from the bound morpheme. The inflectional dual marker *du-* is a bound prefix attached directly to nominals (nouns, pronouns, adjectives) and to verbs (appearing as part of the subject/object agreement system): *du-*[NOUN], *du-*[PRONOUN], *du-*[VERB]. The dual marker *du-* is a toneless bound prefix; when attached to a toned stem, the stem's tonal marking determines the word's phonological prosody. These elements are distinct through tone marking (quantifier *du˥* carries high tone; dual marker *du-* appears toneless as a bound morpheme) and grammatically distinct through their distribution (quantifier as independent word in NP; dual marker as bound prefix on words).
+
+**Example:**
+- *tʃoŋ pɹæ˥ pɹu-pis˥* (all big PL-person: all big people)
+- *pæn o-pɹæ˥ o-pis˥* (some INAN-big INAN-person: some inanimate objects [with big quality])
+- *du˥ pis˥* (two person: two people [quantifier *du˥* in NP; high tone; independent word])
+- *du-pis˥* (DU-person: two people together [inflectional dual marking *du-*; bound prefix])
+- *ɑ̃˥ du˥ pis˥ ɑ̃-θɑŋk˥* (I two person 1SG-kick: I kick two people [quantifier *du˥* in object NP])
+- *du-pis˥ du-ɑ̃-θɑŋk˥* (DU-person DU-1DU-kick: Two people (and I) kick [subject NP with inflectional dual *du-*])
+
+### Relative Clauses and Nominal Modification
+
+Relative clauses are formed without relative pronouns (gap strategy). The gap position is signaled through the definite relative clause marker *-nt˥* on the relative clause verb. Additionally, case marking on the relative clause verb encodes which argument is the gap. The relative clause appears immediately before the head noun in postnominal position, following any adjective modifiers. Relative clauses obligatorily carry *-nt˥* on the verb regardless of the temporal reference (past, present, or future), distinguishing them from temporal subordinate clauses (which carry locative case *tæ-* but no *-nt˥*).
+
+**Relative Clause Morphology and Gap Marking:**
+
+Relative clause verbs must mark both the gap position and subject agreement. The morphological template for relative clauses is:
+
+**[Causative/Applicative] [Gap Case Marking] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement Infix or Zero (if gap is object)] [Stem] *-nt˥* [Suffixes]**
+
+**Gap Marking by Position:**
+
+- **Nominative (Subject) Gap**: Only subject agreement appears without additional case marking; the subject agreement prefix itself signals that the subject position is the gap. No oblique case prefixes appear on the stem. The subject agreement prefix encodes both the grammatical values and signals the nominative gap position through the absence of oblique case prefixes combined with the *-nt˥* suffix.
+
+- **Accusative (Object) Gap**: The accusative prefix *ɑ-* appears before the stem in the gap-marking position, indicating the object is the gap. Object agreement infixes do not appear (since the object is the gap, not a distinct pronominal object). Subject agreement appears as normal. This follows the same pattern as matrix clauses with nominal objects, where object agreement is suppressed and the gap position is marked through accusative case.
+
+- **Oblique Position Gap (Locative, Instrumental, Ablative, Genitive)**: The corresponding case prefix (*tæ-* for locative, *χi-* for instrumental, *vu-* for ablative, *vɑ-* for genitive) appears before the stem in the gap-marking position, signaling which oblique argument is the gap. Subject agreement appears as normal.
+
+- **Comitative Gap**: The comitative particle *tə̃nt˥* appears within the clause structure following the noun it modifies, maintaining its standard postnominal position. The gap position is marked through the subject agreement and the absence of a comitative particle within the relative clause itself, with the head noun then combining with *tə̃nt˥* after the entire relative clause. This is a rare construction: *[i-o˥ i-θɑŋk-nt˥] pis˥ tə̃nt˥* (he 3SG.ANIM-kick-RELDEF person COMIT: together with the person with whom he kicked / the person alongside whom he kicked).
+
+**Distinctions from Other Subordinate Clauses:**
+
+A relative clause with a nominative subject gap (subject of the relative clause is the head noun) shows only subject agreement without additional case prefixes: *[i-o˥ i-θɑŋk-nt˥] pis˥* (he 3SG.ANIM-kick-RELDEF person: the person who kicks). The *-nt˥* suffix and the lack of oblique case marking distinguish this from a matrix clause.
+
+A temporal subordinate clause marking "when" similarly employs the locative case (*tæ-*) on the embedded verb but differs from a locative relative clause ("where") in that the temporal subordinate modifies the matrix verb's time reference, not the head noun. Temporal subordinates appear immediately before the matrix verb and modify temporal relations: *[ɑ̃˥ pis˥ tæ-ɑ̃-θɑŋk˥] i-vɑ̃nt.mɑ˥* (I person LOC-1SG-kick do.3SG.ANIM: When I kick a person, he/she does [X]). The absence of the *-nt˥* suffix on the embedded verb distinguishes temporal subordinates from locative relative clauses. Temporal subordinates do not carry *-nt˥*, whereas locative relative clauses obligatorily carry *-nt˥*.
+
+**Example:**
+- *[i-o˥ i-θɑŋk-nt˥] pɹæ˥ pis˥* (he 3SG.ANIM-kick-RELDEF big person: the big person who kicks)
+  - [Nominative gap; subject agreement *i-* only; no additional case marking; *-nt˥* marks relative clause]
+- *[i-o˥ ɑ-i-θɑŋk-nt˥] pis˥* (he ACC-3SG.ANIM-kick-RELDEF person: the person [whom] he kicked)
+  - [Accusative gap; accusative prefix *ɑ-* marks the object as the gap; subject agreement *i-* marks the subject; *-nt˥* marks relative clause]
+- *[ɑ̃˥ pis˥ tæ-ɑ̃-θɑŋk-nt˥] tʃoŋ.kɑ˩* (I person LOC-1SG-kick-RELDEF house: the house in which I kick a person)
+  - [Locative gap; locative prefix *tæ-* marks the location as the gap; subject agreement *ɑ̃-* marks the subject; *-nt˥* marks relative clause]
+- *[ɑ̃˥ pis˥ χi-ɑ̃-θɑŋk-nt˥] mɑ˩* (I person INST-1SG-kick-RELDEF tool: the tool with which I kick a person)
+  - [Instrumental gap; instrumental prefix *χi-* marks the instrument as the gap; subject agreement *ɑ̃-* marks the subject; *-nt˥* marks relative clause]
+- *[ɑ̃˥ pis˥ vɑ-ɑ̃-θɑŋk-nt˥] tʃoŋ.kɑ˩* (I person GEN-1SG-kick-RELDEF house: the house [whose/of which] I kick a person / the house of which I kick a person)
+  - [Genitive gap; genitive prefix *vɑ-* marks the possessor as the gap; subject agreement *ɑ̃-* marks the subject; *-nt˥* marks relative clause]
+- *[i-o˥ i-θɑŋk-nt˥] pis˥ tə̃nt˥* (he 3SG.ANIM-kick-RELDEF person COMIT: together with the person with whom he kicked)
+  - [Comitative gap; no comitative marker within the relative clause; *tə̃nt˥* appears with the head noun after the entire relative clause]
+
+#### Relative Clause Stacking and Embedding
+
+Multiple relative clauses can modify the same head noun, appearing in sequence before the head. Each relative clause maintains full case marking and subject-verb agreement, and all carry the obligatory *-nt˥* suffix.
+
+**Example:**
+- *[i-o˥ ɑ-i-θɑŋk-nt˥] [i-o˥ i-vɑ̃nt.mɑ-nt˥] pɹæ˥ pis˥* (he ACC-3SG.ANIM-kick-RELDEF he 3SG.ANIM-do.3SG.ANIM-RELDEF big person: the big person [whom] he kicked and [who] he did [something to])
+
+### Coordination and Subordination
+
+#### Coordination
+
+Coordination is marked through the conjunction *ne˩* (and), which appears between coordinate constituents. The conjunction may appear between any constituents (NPs, VPs, clauses) but does not obligatorily license subject ellipsis; subject ellipsis in coordinate structures is pragmatically determined rather than grammatically required by the conjunction. The determination of when ellipsis occurs depends on discourse factors such as: (1) whether the two clauses share the same subject (identity licensing), (2) the degree of emphasis or contrast intended by the speaker, and (3) the information structure and given/new status of elements. Without formalization of these pragmatic factors beyond general principles, ellipsis patterns remain variable across speakers and contexts. When the subject is repeated as an overt NP, subject agreement markers continue to appear on the verb. When the subject is elided in the second conjunct, subject agreement markers may optionally remain on the verb (maintaining the subject agreement) or may be elided along with the subject NP, depending on pragmatic emphasis and discourse factors. This pragmatic variability reflects normal discourse organization in the language.
+
+**Example:**
+- *ɑ̃˥ pis˥ ɑ̃-θɑŋk˥ ne˩ ɑ̃-vɑ̃nt.mɑ˥* (I person 1SG-kick and 1SG-do.3SG.ANIM: I kick a person and [I] do [something else] [subject agreement maintained on second verb])
+  - [Subject NP elided in second conjunct; subject agreement *ɑ̃-* maintained on second verb]
+- *pɹæ˥ pis˥ ne˩ ɡɑ˩ tʃoŋ.kɑ˩* (big person and good house: a big person and a good house)
+  - [NP coordination with no verb]
+
+Coordinate structures may also employ asyndetic coordination (no overt conjunction), particularly in rapid speech or lists, though *ne˩* is the standard marker.
+
+**Example:**
+- *pɹæ˥ pis˥ ɡɑ˩ tʃoŋ.kɑ˩* (big person good house: big person, good house [asyndetic coordination])
+
+#### Subordination and Embedding
+
+Subordination is marked through subordinating case marking on embedded verbs and optional subordinating particles.
+
+**Temporal Subordination:** Temporal subordinates employ the locative case (*tæ-*) on the embedded verb, signaling a temporal or conditional-temporal interpretation. The locative case in this context means "when" or "at the time of." Temporal subordinates do NOT carry the *-nt˥* suffix (which is reserved for relative clauses), distinguishing them from locative relative clauses ("where...").
+
+**Example:**
+- *[ɑ̃˥ pis˥ tæ-ɑ̃-θɑŋk˥] i-vɑ̃nt.mɑ˥* (I person LOC-1SG-kick do.3SG.ANIM: When I kick a person, he/she does [X])
+  - [Temporal subordination with locative case; no *-nt˥* suffix]
+
+**Conditional Subordination:** Conditional subordination is restricted to embedded (subordinate) clauses and cannot appear in matrix positions. It employs the instrumental case (*χi-*) on the embedded verb, optionally accompanied by the conditional particle *si˥*. The instrumental case creates a hypothetical or counterfactual interpretation, shifting the clause from factual to conditional meaning. When *χi-* appears on a verb in an embedded clause immediately preceding a matrix verb (indicating subordination and dependency), the verb receives a conditional interpretation automatically through its structural embedding. The optional conditional particle *si˥* may appear clause-initially to emphasize or clarify the conditional relationship, particularly in formal speech or when the conditional meaning might otherwise be ambiguous. Without *si˥*, the conditional is signaled through the instrumental case marking combined with structural embedding. The *si˥* particle functions as an optional clarifier rather than a mandatory grammatical marker.
+
+**Example:**
+- *si˥ ɑ̃˥ pis˥ χi-ɑ̃-θɑŋk˥ i-vɑ̃nt.mɑ˥* (if I person INST-1SG-kick do.3SG.ANIM: If I were to kick a person, he/she would do [X])
+  - [Conditional subordination with instrumental case and optional particle *si˥*]
+- *ɑ̃˥ pis˥ χi-ɑ̃-θɑŋk˥ i-vɑ̃nt.mɑ˥* (I person INST-1SG-kick do.3SG.ANIM: If I were to kick a person, he/she would do [X])
+  - [Conditional subordination with instrumental case alone, without particle; conditional meaning preserved through morphological marking and structural embedding]
+
+**Causal Subordination:** Causal subordination employs the ablative prefix *vu-* on the embedded verb.
+
+**Example:**
+- *[ɑ̃˥ pis˥ vu-ɑ̃-θɑŋk˥] ɡɑ˩* (I person ABL-1SG-kick be.good: Because I kick a person, [it] is good / [It] is good from my kicking a person)
+
+**Purposive Subordination:** Purposive subordination is marked through the inceptive aspect prefix *ç-* on the embedded clause combined with structural embedding (appearing before a matrix verb). The inceptive aspect (*ç-*) primarily marks the beginning or initiation of an event ("start to do"). When an inceptive-marked clause appears in an embedded, subordinate position immediately before a matrix verb (indicating a cause-effect or goal-action relationship), the inceptive meaning is pragmatically reinterpreted as purposive ("in order to do"). This pragmatic reinterpretation is not a change in the core meaning of the inceptive morpheme but rather a discourse-driven interpretation that occurs due to structural position and semantic relationships encoded through embedding. The core inceptive meaning ("beginning/initiation") remains constant, but the embedding context licenses a purposive reading. Specific structural properties that consistently trigger purposive readings include: (1) embedding immediately before a matrix verb without temporal adverbials suggesting sequence, (2) absence of perfective or past marking on the embedded clause (suggesting inchoative rather than completed action), and (3) semantic compatibility between the embedded and matrix predicates (the embedded event facilitates or enables the matrix event). These pragmatic reinterpretations are a standard feature of the language. In matrix clauses without embedding, inceptive simply means "beginning to" without purposive implications.
+
+**Example:**
+- *[ɑ̃˥ ç-vɑ̃nt.mɑ˥] pis˥ ɑ̃-θɑŋk˥* (I INCEPT-do purpose person 1SG-kick: In order to do [X], I kick a person)
+  - [Inceptive in embedded context creates purposive meaning through pragmatic inference and structural embedding]
+- *ç-vɑ̃nt.mɑ˥* (INCEPT-do.3SG.ANIM: he/she is beginning to do [X])
+  - [Inceptive in matrix context means "begin to" without purposive]
+
+### Negation
+
+Negation is expressed through the particle *fɑ˥* (high tone; distinct from the evidential particle *fɑ˩* with low tone), which is a free word appearing before the verb or the constituent to be negated. The negation particle can appear in the clause-initial position (after future particles if present), immediately before the verb, or immediately before another constituent for constituent negation. Negative scope is typically verb-wide but can extend to other constituents through prosodic phrasing and tonal marking (intonational contours).
+
+#### Morphological Status of Negation
+
+The negation particle *fɑ˥* (high tone; marking negation) and the evidential particle *fɑ˩* (low tone; marking reported/inferred evidence) are distinct morphemes distinguished by tone and cannot co-occur within a single clause. The negation prefix *fɑ-* (appearing on negative indefinites like *fɑ-pis˥* "no person") is distinct from the negation particle *fɑ˥*; both elements are related to negation but represent distinct morphological units. The negation prefix *fɑ-* and the negation particle *fɑ˥* are allomorphs of a single negation morpheme, with the prefix appearing on nominals and the particle appearing in clause-initial position or before the verb. A single clause may employ both the negation prefix (on negative indefinites) and the negation particle simultaneously, creating negative concord effects. The negation prefix *fɑ-* on nominals appears leftmost in the nominal morpheme ordering, before specificity, number, and case prefixes: *fɑ-tæ-pis˥* (no-LOC-person: not at/in a person).
+
+**Example:**
+- *fɑ˥ θɑŋk˥* (NEG kick: [he/she] does not kick)
+- *ɑ̃˥ pis˥ fɑ˥ ɑ̃-θɑŋk˥* (I person NEG 1SG-kick: I do not kick a person)
+
+#### Negative Concord and Double Negation
+
+The language employs a negative concord system where multiple negative elements within a clause are compatible and do not create a positive meaning (unlike English). Instead, the clause simply maintains negative meaning, and multiple negatives intensify or emphasize the negation.
+
+**Example:**
+- *fɑ˥ pis˥ fɑ˥ ɑ̃-θɑŋk˥* (NEG person NEG 1SG-kick: I don't kick any person / I kick nobody)
+  - [Multiple negatives create emphatic negation, not a positive]
+- *fɑ˥ pɹu-pis˥ fɑ˥ ɑ̃-θɑŋk˥* (NEG PL-person NEG 1SG-kick: I don't kick any people [emphatic])
+
+Negative indefinites (*fɑ-pis* "no person", *fɑ-tʃoŋ.kɑ* "no house") formed with the negation prefix can co-occur with the negation particle to create multiple negatives within the clause.
+
+**Example:**
+- *fɑ-pis˥ fɑ˥ ɑ̃-θɑŋk˥* (no-person NEG 1SG-kick: I don't kick anyone)
+- *fɑ˥ fɑ-pis˥ ɑ̃-θɑŋk˥* (NEG no-person 1SG-kick: I do not kick anyone [alternate order])
+
+#### Constituent Negation
+
+Negation can be narrowly scoped to individual constituents through prosodic isolation or tonal marking. When the negation particle immediately precedes a constituent (rather than the verb), the negation scope narrows to that constituent. The negation particle in this position is typically marked with enhanced prosodic prominence and is frequently accompanied by distinct tonal phrasing or intonational contours that distinguish it from clause-wide negation.
+
+**Example:**
+- *ɑ̃˥ fɑ˥ pis˥ ɑ̃-θɑŋk˥* (I NEG person 1SG-kick: I kick a non-person / I kick someone who is not a person)
+  - [Negation scoped to object NP, not the entire clause]
+- *ɑ̃˥ pis˥ ɑ̃-θɑŋk˥ fɑ˥* (I person 1SG-kick NEG: I don't kick a person [with clause-final negation for emphasis])
+
+### Evidentiality System
+
+The language employs a two-category evidentiality system marking whether information is obtained through direct sensory experience (direct evidence) or through non-direct means (reported/inferred). These are marked through optional particles that appear clause-initially (after future particles but before subjects). The evidentiality system interacts with tense and aspect, creating rich pragmatic distinctions. The evidential particles are distinct from the negation particle through tonal and segmental marking. The negation particle *fɑ˥* has high tone and is a distinct segment from evidential particles; negation particle *fɑ˥* and evidential particles are mutually exclusive within a single clause.
+
+#### Direct Evidence
+
+Direct evidence is marked with the particle *tʃe˥* (high tone; direct evidential) and indicates the speaker has direct sensory or personal experience of the event. This is pragmatically compatible with perfective aspect and present/past tense.
+
+**Example:**
+- *vɑ̃nt.mɑ˥* (do.3SG.ANIM: he/she did [neutral, unmarked for evidence; default interpretation: direct])
+- *t

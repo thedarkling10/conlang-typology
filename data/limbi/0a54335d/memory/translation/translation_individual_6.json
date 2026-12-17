@@ -1,0 +1,27 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ní ɲɛ́ cɨ̀ɾɨ́ pɛ́ɾɛ̀ kà sɔ́ɾɔ̀-ɲù",
+            "gloss": "NOM 1SG bird red ACC see-1SG.A.3SG.O",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Subject marking: the clause-initial nominative marker ní precedes the subject pronoun ɲɛ́ (1SG).",
+                    "justification": "The spec describes ní as a frequent clause-initial subject marker, so the subject is case-marked as the spec describes."
+                },
+                {
+                    "rule": "Object marking: kà (ACC) follows the whole object noun phrase cɨ̀ɾɨ́ pɛ́ɾɛ̀.",
+                    "justification": "The lexicon and grammar consistently gloss kà as ACC and it keeps its attested object-marking role after the full object phrase."
+                },
+                {
+                    "rule": "Verb agreement: the suffix -ɲù is glossed 1SG.A.3SG.O, marking a first-person singular agent acting on a third-person singular object.",
+                    "justification": "This follows the spec's agreement paradigm for -ɲù. The verb sɔ́ɾɔ̀ 'to see' keeps its lexical meaning and its back-vowel harmony with the suffix."
+                },
+                {
+                    "rule": "Modifier construction: 'a red bird' is expressed with the existing noun cɨ̀ɾɨ́ 'bird' followed by the existing adjective pɛ́ɾɛ̀ 'red', with no indefinite article.",
+                    "justification": "Using existing lexicon items avoids coining a new word and avoids a disharmonic form. Each word obeys backness harmony internally. Noun-adjective order is not fixed by the spec, so this order is provisional and should be confirmed against the grammar."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,203 @@
+{
+  "input_sentence": "The big dog is sleeping.",
+  "lexicon_available": true,
+  "sentence_index": 1,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The gloss uses the abbreviation 'ADJ', which is not among the conventions defined in the grammar's glossing list. The adjective is also not marked as uninflected or as preceding its noun in the gloss.",
+          "type": "glossing_error",
+          "correction": "Gloss the adjective as 'big' (or 'big-MOD') and optionally note that it is an uninflected modifier preceding the noun, consistent with the grammar's abbreviation conventions.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The progressive meaning 'is sleeping' is not expressed. The plain nonpast suffix on the stem gives a simple present or habitual reading ('sleeps'), so the translation loses the ongoing-action sense of the source.",
+              "type": "semantic_error",
+              "correction": "Either render the sentence with a present-tense reading that is acknowledged as an approximation, or flag in the new-rule justification that the source's progressive aspect cannot be expressed in this grammar and that the translation is a simple present. Do not present the nonpast as an attested progressive.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule claims that nonpast 'already encodes present-time reference' and that a progressive marker would be 'unattested morphology'. This is a translation strategy, not a grammar rule of the language, and it is stated as if it were part of the grammar.",
+              "type": "consistency_error",
+              "correction": "Reclassify the entry as a translation note or gloss-level choice rather than a new grammatical rule, or state clearly that it is an interpretive convention for rendering English progressive forms.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'sleep-NPST.CLI' is correct for the form, but the English gloss does not reflect the translation's own progressive claim, so the gloss and the stated rule do not match.",
+              "type": "glossing_error",
+              "correction": "Keep the gloss as 'sleep-NPST.CLI' and note in the translation rule that the English progressive is rendered by the nonpast form, so the gloss and the English free translation are reconciled.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1120,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The output gives no free English translation, only the gloss. The lexicon entries for the words are consistent with the gloss, but the sentence is not rendered as a readable English sentence (e.g., 'The big dog sleeps.').",
+              "type": "glossing_error",
+              "correction": "Add a free translation field such as \"The big dog sleeps.\" alongside the gloss.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 229,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": []
+        },
+        "content_length": 284,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss uses category labels (ADJ, N, V) that are not part of the grammar's gloss conventions, which define only grammatical markers such as SUBJ, NPST.CLI, and the other listed abbreviations.",
+              "type": "glossing_error",
+              "correction": "Gloss the lexical items by their meaning only (e.g., big, dog, SUBJ, sleep, NPST.CLI), or use the spec's modifier and noun terminology without the extra category labels.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 292,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss does not mark the modifier or the noun's class. 'big' is glossed as a bare word, and 'dog' does not indicate that it is Class I, although the CLI agreement on the verb depends on it.",
+              "type": "glossing_error",
+              "correction": "Optionally gloss the modifier as ADJ and the noun with its class, e.g. 'big(ADJ) dog(CLI) SUBJ sleep-NPST.CLI', to make the agreement basis explicit.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 284,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new grammar rule presents a glossing convention as a grammatical rule. It also labels nouns with their gender class (dog(CLI)), which the specification does not define. The specification says nouns take no gender marking, and gender surfaces only on the verb.",
+              "type": "glossing_error",
+              "correction": "Remove the rule from new_grammar_rules, or restate it as a gloss note. Gloss the noun simply as 'dog' (optionally with a Class I note in a separate annotation) and keep CLI only on the verb suffix, where it marks subject agreement.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 813,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'big(ADJ)' uses an ad hoc category label, and the glosses are not in the upper-case small-caps convention used elsewhere in the specification (for example, SUBJ and NPST.CLI are upper case, but 'dog', 'big', 'sleep' are not marked as stems or roots).",
+              "type": "glossing_error",
+              "correction": "Gloss as 'big dog SUBJ sleep-NPST.CLI' or mark the modifier as 'big (MOD)', keeping the convention consistent with the rest of the glossing system.",
+              "priority": 3
+            },
+            {
+              "issue": "The English translation (source meaning) is not provided, so the semantic fidelity of 'the big dog sleeps' cannot be verified against the intended sentence; the gloss also omits tense/aspect rendering of 'sleeps' versus 'is sleeping'.",
+              "type": "semantic_error",
+              "correction": "Provide an explicit free translation alongside the gloss so the intended meaning can be confirmed, and clarify whether the nonpast form is habitual or present progressive.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 234,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss uses 'MOD', which is not defined in the grammar's list of glossing conventions. Modifiers are described as uninflected adjectives, so the gloss should use a plain lexical gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss ʕuː˧ɡi˩ as 'big' (adjective), without a MOD tag, e.g. 'big dog SUBJ sleep-NPST.CLI'.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line is written in lowercase, while the grammar's conventions specify upper-case glosses for grammatical morphemes (SUBJ, NPST.CLI).",
+              "type": "glossing_error",
+              "correction": "Use upper-case grammatical glosses consistently, e.g. 'big dog SUBJ sleep-NPST.CLI'. Lexical items may remain lower case.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 274,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss renders the nonpast suffix as 'present/habitual', but the grammar defines -ŋu˧ only as NPST (nonpast), which also covers future. 'Habitual' is not an attested category in the specification.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'sleep-NPST.CLI' with the translation 'The big dog sleeps (nonpast).' or 'The big dog sleeps.' without asserting habitual aspect.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss omits the adjective category for ʕuː˧ɡi˩, and the stem 'sleep' is not glossed with its verb class in a way that matches the grammar's notation for uninflected modifiers.",
+              "type": "glossing_error",
+              "correction": "Gloss ʕuː˧ɡi˩ as 'big (ADJ)' or 'big' consistently with the modifier convention, and gloss the verb as 'sleep-NPST.CLI'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 270,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss uses the abbreviation 'ADJ', which is not among the conventions defined in the grammar's glossing list. The adjective is also not marked as uninflected or as preceding its noun in the gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss the adjective as 'big' (or 'big-MOD') and optionally note that it is an uninflected modifier preceding the noun, consistent with the grammar's abbreviation conventions.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 267,
+        "amended": false
+      }
+    ]
+  }
+}
