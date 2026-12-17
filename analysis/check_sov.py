@@ -19,7 +19,7 @@ subiect sau obiect (ex. "The big dog is sleeping.", "Give me the red bird!"),
 deci verb-final nu arata si ordinea S-O.
 
 Rulare (din radacina repo-ului):
-    python src/our_scripts/check_sov.py
+    python analysis/check_sov.py
 """
 
 import argparse
@@ -30,7 +30,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[2]
+REPO = Path(__file__).resolve().parents[1]
 
 # Verbul cautat pentru fiecare propozitie din configs/sentences_default.txt
 # (dupa index, 1-10). Se accepta lema si cateva sinonime evidente; orice alt
