@@ -1,0 +1,98 @@
+feature,value,count_sov,share_sov,count_all
+consonants,Average,53,0.319,201
+consonants,Large,19,0.114,57
+consonants,Moderately large,26,0.157,94
+consonants,Moderately small,35,0.211,122
+consonants,Small,33,0.199,89
+vowels,Average (5-6),94,0.563,287
+vowels,Large (7-14),48,0.287,184
+vowels,Small (2-4),25,0.15,93
+tone,Complex tone system,14,0.093,88
+tone,No tones,101,0.669,307
+tone,Simple tone system,36,0.238,132
+fusion,Ablaut/concatenative,1,0.016,5
+fusion,Exclusively concatenative,56,0.889,125
+fusion,Exclusively isolating,3,0.048,16
+fusion,Exclusively tonal,0,0.0,3
+fusion,Isolating/concatenative,3,0.048,13
+fusion,Tonal/concatenative,0,0.0,2
+fusion,Tonal/isolating,0,0.0,1
+affixation,Equal prefixing and suffixing,42,0.115,147
+affixation,Little affixation,29,0.079,141
+affixation,Strong prefixing,4,0.011,58
+affixation,Strongly suffixing,220,0.601,406
+affixation,Weakly prefixing,15,0.041,94
+affixation,Weakly suffixing,56,0.153,123
+genders,Five or more,2,0.022,24
+genders,Four,5,0.054,12
+genders,None,63,0.677,145
+genders,Three,8,0.086,26
+genders,Two,15,0.161,50
+cases,10 or more cases,9,0.089,24
+cases,2 cases,11,0.109,23
+cases,3 cases,5,0.05,9
+cases,4 cases,3,0.03,9
+cases,5 cases,4,0.04,12
+cases,6-7 cases,22,0.218,37
+cases,8-9 cases,16,0.158,23
+cases,Exclusively borderline case-marking,13,0.129,24
+cases,No morphological case-marking,18,0.178,100
+numeral_classifiers,Absent,87,0.777,260
+numeral_classifiers,Obligatory,17,0.152,78
+numeral_classifiers,Optional,8,0.071,62
+adposition,Inpositions,2,0.005,8
+adposition,No adpositions,7,0.017,30
+adposition,No dominant order,14,0.034,58
+adposition,Postpositions,374,0.917,577
+adposition,Prepositions,11,0.027,511
+genitive,Genitive-Noun,398,0.902,685
+genitive,No dominant order,17,0.039,96
+genitive,Noun-Genitive,26,0.059,468
+adjective,Adjective-Noun,182,0.382,373
+adjective,No dominant order,22,0.046,110
+adjective,Noun-Adjective,268,0.563,879
+adjective,Only internally-headed relative clauses,4,0.008,5
+relative_clause,Adjoined,4,0.015,8
+relative_clause,Correlative,7,0.026,7
+relative_clause,Doubly headed,1,0.004,1
+relative_clause,Internally headed,19,0.071,24
+relative_clause,Mixed,35,0.132,64
+relative_clause,Noun-Relative clause,87,0.327,579
+relative_clause,Relative clause-Noun,113,0.425,141
+alignment,Active-inactive,2,0.026,4
+alignment,Ergative - absolutive,16,0.205,32
+alignment,Neutral,29,0.372,98
+alignment,Nominative - accusative (marked nominative),3,0.038,6
+alignment,Nominative - accusative (standard),26,0.333,46
+alignment,Tripartite,2,0.026,4
+polar_questions,Absence of declarative morphemes,2,0.006,4
+polar_questions,Interrogative intonation only,43,0.123,173
+polar_questions,Interrogative verb morphology,114,0.326,164
+polar_questions,Interrogative word order,1,0.003,13
+polar_questions,Mixture of previous two types,10,0.029,15
+polar_questions,No interrogative-declarative distinction,0,0.0,1
+polar_questions,Question particle,180,0.514,585
+valence,passive=? applicative=? causative=no,3,0.019,7
+valence,passive=? applicative=? causative=yes,25,0.155,81
+valence,passive=? applicative=no causative=?,3,0.019,10
+valence,passive=? applicative=no causative=yes,4,0.025,5
+valence,passive=? applicative=yes causative=?,3,0.019,13
+valence,passive=? applicative=yes causative=yes,1,0.006,3
+valence,passive=no applicative=? causative=?,29,0.18,93
+valence,passive=no applicative=? causative=no,0,0.0,1
+valence,passive=no applicative=? causative=yes,16,0.099,39
+valence,passive=no applicative=no causative=?,3,0.019,6
+valence,passive=no applicative=no causative=no,0,0.0,8
+valence,passive=no applicative=no causative=yes,12,0.075,28
+valence,passive=no applicative=yes causative=?,1,0.006,6
+valence,passive=no applicative=yes causative=no,0,0.0,1
+valence,passive=no applicative=yes causative=yes,14,0.087,29
+valence,passive=yes applicative=? causative=?,9,0.056,51
+valence,passive=yes applicative=? causative=no,1,0.006,2
+valence,passive=yes applicative=? causative=yes,12,0.075,35
+valence,passive=yes applicative=no causative=?,0,0.0,1
+valence,passive=yes applicative=no causative=no,0,0.0,3
+valence,passive=yes applicative=no causative=yes,14,0.087,39
+valence,passive=yes applicative=yes causative=?,0,0.0,2
+valence,passive=yes applicative=yes causative=no,0,0.0,1
+valence,passive=yes applicative=yes causative=yes,11,0.068,28
