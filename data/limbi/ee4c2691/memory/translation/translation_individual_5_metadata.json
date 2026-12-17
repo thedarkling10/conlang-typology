@@ -1,0 +1,226 @@
+{
+  "input_sentence": "Are you hungry?",
+  "lexicon_available": true,
+  "sentence_index": 5,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": []
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The word 'lap' is incorrectly labeled as a 'new_word' in the translation result, although it is explicitly listed in the provided lexicon as an existing root.",
+              "type": "consistency_error",
+              "correction": "Move 'lap' to a 'lexical_usage' category or acknowledge it as an existing root with a derived meaning rather than a new word.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1145,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Incorrect glossing for interrogative marker",
+              "type": "glossing_error",
+              "correction": "The gloss 'INT' in 'hunger-INT-PRS.OBS' suggests a separate interrogative morpheme, but the grammar specifies that the interrogative is formed by replacing the root vowel (a morphophonological change, not an affix). The gloss should reflect the interrogative status of the verb root directly, or be formatted as 'hunger-PRS.OBS' with a note that the root modification signifies the question.",
+              "priority": 2
+            },
+            {
+              "issue": "Grammatical inconsistency regarding the interrogative marker",
+              "type": "grammatical_violation",
+              "correction": "The translation example 'tu lyp-si' suggests the interrogative is marked, but the grammar states that the suffix '-si' is for 'Direct Observation'. If the sentence is a question, it is usually marked by the vowel change, but the prompt's own example combines the interrogative vowel change with the evidential suffix '-si'. While allowed by the user's specific interpretation, it creates ambiguity between a declarative observation and a question if the glossing doesn't clearly separate the evidential from the interrogative status.",
+              "priority": 3
+            },
+            {
+              "issue": "Lack of allophonic shift verification for the root 'lap'",
+              "type": "phonological_violation",
+              "correction": "The root 'lap' starts with 'l' (a coronal consonant). Per the rules, when a suffix is added, 'lap' should undergo allophonic shift. The surface form should be [lep-si]. The translation uses 'lyp', which is correct for the interrogative, but doesn't clarify the base form expectation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1056,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "Incorrect application of Interrogative Inflection to a pronoun",
+              "type": "grammatical_violation",
+              "correction": "The interrogative rule only applies to the verb root. The interrogative form should be 'tu lyp-si', maintaining the pronoun 'tu' as is.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1090,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The 'new_words' section defines the underlying root as 'lep', which contradicts the grammar specification that all verbal roots must be underlyingly stored with the vowel /a/.",
+              "type": "grammatical_violation",
+              "correction": "The underlying root should be defined as 'lap'. The form 'lep' is the correct surface realization due to the allophonic shift, and 'lyp' is the correct surface realization for the interrogative.",
+              "priority": 2
+            },
+            {
+              "issue": "The explanation for the allophonic shift in the 'new_words' definition is redundant. The shift from 'lap' to 'lep' is already covered by the global grammatical rule regarding coronal consonants.",
+              "type": "consistency_error",
+              "correction": "Simplify the definition to 'hunger (root)', as the phonological behavior is already governed by the language's established phonology rules.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1213,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Redundant grammar rules defined as 'new'.",
+              "type": "consistency_error",
+              "correction": "The rules concerning 'Interrogative Inflection' and 'State-of-being Predication' are already established in the provided specification and should not be labeled as 'new' grammar rules.",
+              "priority": 3
+            },
+            {
+              "issue": "Semantic derivation of lexical item 'lap'.",
+              "type": "lexical_error",
+              "correction": "The lexicon defines 'lap' as 'to taste'. While the translation uses it to mean 'hunger', this represents a derived meaning not present in the original dictionary. It is acceptable for language expansion, but should be noted as a derivation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1045,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Phonological vowel shift not applied to the root 'lap'.",
+              "type": "phonological_violation",
+              "correction": "The root 'lap' starts with 'l' (coronal). Therefore, the /a/ in the root must shift to [e]. The correct form is 'lep'.",
+              "priority": 1
+            },
+            {
+              "issue": "The derived root 'lap' conflicts with the existing lexical item 'lap' (verb, to taste).",
+              "type": "consistency_error",
+              "correction": "The lexicon already defines 'lap' as 'to taste'. If the user intends for 'hunger' to be a distinct word, they should choose a different phonological form or derive it as a noun from 'lap' via morphology if rules allowed, rather than reusing the exact string.",
+              "priority": 2
+            },
+            {
+              "issue": "The root 'lap' (to taste) is listed as a verb, but the gloss treats it as a noun ('hunger').",
+              "type": "grammatical_violation",
+              "correction": "Either re-categorize the root as a noun or use verbal morphology to turn the verb 'to taste' into a state or noun if possible, though the prompt implies creating a new word 'lap' for 'hunger' which overlaps with an existing word.",
+              "priority": 2
+            },
+            {
+              "issue": "No evidence that 'tu' (2SG) is dropped when the subject is human, despite the Grammar section stating 'if the subject is a human agent, the pronoun is typically dropped'.",
+              "type": "grammatical_violation",
+              "correction": "If the translation represents a typical statement where the subject is a human agent, the pronoun 'tu' should be omitted: 'lep-si'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 330,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The lexical entry 'lep' violates the rule that roots are underlyingly stored with the vowel /a/.",
+              "type": "consistency_error",
+              "correction": "The root should be entered as 'lap'. The surface realization 'lep' (and its shift to [e] via coronal 'l') should be handled by the phonological rule during inflection.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 604,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The root 'lap' is already defined in the provided lexicon as 'to taste'. Defining it as 'hunger' creates lexical ambiguity/conflicts.",
+              "type": "lexical_error",
+              "correction": "Use an unused root or clarify if this is a polysemous usage. If defining a new word, ensure it does not clash with the provided lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The phonological justification for vowel raising is incorrect. According to the specification, /a/ shifts to [e] after a coronal consonant and [o] after a peripheral consonant. The root 'lap' starts with 'l' (a coronal). Therefore, 'lap' already surfaces as 'lep' even without the suffix. Adding the suffix '-si' (which also starts with a coronal) does not trigger 'vowel raising' as a unique rule; it is simply the standard allophonic realization.",
+              "type": "phonological_violation",
+              "correction": "Remove the claim of a 'new_grammar_rule' called 'Phonological Vowel Raising' and note that the vowel shift is a standard automatic process defined in the language specification.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'lap-OBS' is slightly inaccurate based on the provided grammatical rules. 'si' is the suffix for 'direct observation', but the gloss should reflect the surface form 'lep-si' alongside the underlying 'lap-si'.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'lap-si' (underlying) or 'lep-si' (surface) with the grammatical function correctly labeled as 'DIR' (Direct Observation).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 679,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The vowel allophonic shift was applied incorrectly. 'map' begins with /m/, which is a peripheral consonant. Therefore, /a/ should shift to [o], not [e].",
+              "type": "phonological_violation",
+              "correction": "The surface realization of 'map-si' should be 'mop-si', not 'mep-si'.",
+              "priority": 1
+            },
+            {
+              "issue": "The conlang_sentence field contains a hyphen which, while often used in glossing for morpheme boundaries, isn't standard in the provided representation for the final conlang sentence itself (though it helps readability, the core issue is the phonetic realization). More importantly, the root /map/ is not listed in the provided Lexicon.",
+              "type": "lexical_error",
+              "correction": "Ensure that new roots are added to the lexicon or use existing roots. If 'map' is a new root, it is well-formed phonotactically, but needs to be acknowledged as such.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 291,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": []
+        },
+        "content_length": 746,
+        "amended": false
+      }
+    ]
+  }
+}

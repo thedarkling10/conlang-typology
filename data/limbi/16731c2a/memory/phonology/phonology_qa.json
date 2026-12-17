@@ -1,0 +1,502 @@
+{
+  "final_qa": {
+    "overall_score": 7,
+    "issues": [
+      {
+        "issue": "The phonological description states: 'There is no cross-syllabic spreading of tone or phonation within a word.' However, the lexical items include 'mṵ̀.mṵ̀' and 'kæ̰̀.kæ̰̀'. These represent bisyllabic roots where the tone and phonation type are identical across both syllables. While this is not an explicit contradiction of a rule forbidding identity, the statement 'no cross-syllabic spreading' usually implies independence, whereas the provided lexicon exhibits a strong pattern of morphological reduplication/echoing that forces identical suprasegmentals.",
+        "type": "ambiguity",
+        "correction": "Clarify that while suprasegmentals are phonologically independent per syllable, the morphology often employs reduplication, which copies these suprasegmental features.",
+        "priority": 3
+      },
+      {
+        "issue": "The table of Lexical Items includes 'qɑ̰̀ː'. This notation suggests a syllable with a long vowel (/ɑː/), a low tone, and creaky phonation. The Phonotactics section states the structure is (C)V(:)(C). However, the phonation diacritics are applied to the Vowel. If phonation type is a syllable property, it should be defined how it applies to long vowels. 'qɑ̰̀ː' implies the diacritic applies to the first part or the whole long vowel unit, but the Phonology says 'every syllable is realized with either modal, breathy, or creaky voice'. This is acceptable, but the placement of diacritics in the lexicon is inconsistent (e.g., 'mṵ̀.mṵ̀' vs 'qɑ̰̀ː').",
+        "type": "inconsistency",
+        "correction": "Standardize the diacritic placement (e.g., always on the vowel or the syllable) and clarify if creaky voice covers the entire length of the long vowel.",
+        "priority": 2
+      },
+      {
+        "issue": "The Consonants section states: 'The velar nasal /ŋ/ and the uvular nasal /ɴ/ are distinct phonemes in all positions... The distinction is saliently preserved in coda position.' However, in the lexical table, 'ŋɑ̤́ɴ' is listed as a function word. If this word is 'ŋɑ̤́ɴ', it starts with a velar nasal onset and ends with a uvular nasal coda. This complies with the rules, but phonetically, /ɴ/ is a uvular nasal. Having a uvular nasal as an onset/coda is fine, but checking the phonotactics, the language does not explicitly list nasal onset constraints, so this is valid. However, the tone notation 'ŋɑ̤́ɴ' puts the breathy diacritic on the first vowel, implying the syllable structure is ŋV.ɴ. But the Phonology says 'Tone and phonation type are properties of the individual syllable'. If 'ŋɑ̤́ɴ' is one syllable, the phonation applies to the whole. The notation implies two syllables or a complex coda.",
+        "type": "ambiguity",
+        "correction": "Clarify the syllable boundaries of words like 'ŋɑ̤́ɴ'. If it is one syllable, the diacritic placement should be consistent (e.g., 'ŋɑ̤́ɴ').",
+        "priority": 3
+      },
+      {
+        "issue": "The [-ATR] word set is listed as {ɪ, ʊ, æ, ɑ, ɪː, ʊː, æː, ɑː}. The lexical item 'xæ̀χ' contains the vowel 'æ', which is in the [-ATR] set. However, the lexical item 'qʊ̀χ' contains 'ʊ'. This is consistent. The lexical item 'pæ̂.pæ̀' contains 'æ'. Everything seems consistent, but I must check all entries. Wait: 'qɪ̀ŋ' contains 'ɪ' ([-ATR]). This is consistent.",
+        "type": "ambiguity",
+        "correction": "None required, purely a verification check. The phonology is actually more consistent than it appears at first glance.",
+        "priority": 3
+      },
+      {
+        "issue": "The Phonotactics section states '(C)V(:)(C) syllable structure'. This implies the vowel is mandatory. There are no syllabic consonants listed. Yet, the lexical item 'ŋɑ̤́ɴ' ends in a uvular nasal. In (C)V(:)(C), this is a valid coda. This is consistent. However, looking at 'qɑ̰̀ː', it is a monosyllabic word. It fits. The issue is that the description says 'Polysyllabic words are formed by the concatenation of these syllables'. It does not explicitly state that (C)V(:) is a valid word (open syllable). But the lexicon provides examples like 'mùː', which is (C)V(:).",
+        "type": "ambiguity",
+        "correction": "Explicitly state that open syllables (C)V(:) are permitted as independent words.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 4,
+        "issues": [
+          {
+            "issue": "The phonotactic description specifies a (C)V(N) structure (open syllables with optional word-final nasals), but the lexicon contains words with internal codas that are not word-final (e.g., 'qúm.pɑ̀', 'pìŋ.χù', 'qǽ.qæŋ').",
+            "type": "inconsistency",
+            "correction": "Revise the phonotactics to allow for (C)V(C) syllable structures or permit clusters, specifically (C)V(C)(C)V(C) for disyllabic words.",
+            "priority": 1
+          },
+          {
+            "issue": "The lexical item 'xæ̀χ' contains a 'χ' coda, which violates the stated phonotactic constraint that word-final consonants can only be nasals (m, ŋ, ɴ).",
+            "type": "inconsistency",
+            "correction": "Restrict word-final consonants to nasals or update the phonotactic rule to allow fricative codas.",
+            "priority": 1
+          },
+          {
+            "issue": "The phonology table for vowels lists only four vowels (i, u, æ, ɑ), but the lexicon includes words with long vowels (e.g., 'qɑ̀ː', 'mùː', 'χɑ̂ː', 'pæ̂ː'). Length is not mentioned in the vowel inventory.",
+            "type": "inconsistency",
+            "correction": "Add long vowels (iː, uː, æː, ɑː) to the vowel inventory table.",
+            "priority": 2
+          },
+          {
+            "issue": "The text states 'no coronal or dental articulation', yet the consonant inventory is perfectly consistent with this. However, the vowel 'æ' is typically realized with tongue blade/body advancement often associated with coronal-adjacent environments in linguistic typology. While not a strict violation, it contradicts the stated 'hollow/resonant' acoustic goal.",
+            "type": "ambiguity",
+            "correction": "Clarify that the exclusion of coronals refers specifically to consonants, or replace 'æ' with a non-coronal vowel if the acoustic quality is paramount.",
+            "priority": 3
+          },
+          {
+            "issue": "The text states 'all vowels within a word must share the same ATR setting' but does not define the ATR values for the four vowels (i, u, æ, ɑ).",
+            "type": "ambiguity",
+            "correction": "Explicitly define which vowels are [+ATR] and [-ATR] (e.g., i/u are +ATR, æ/ɑ are -ATR, or similar).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4043,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The table of consonants lists 'ɴ' (Uvular Nasal), but in the provided lexical items, the character 'ɴ' is used, which is an uppercase small capital N. Standard IPA for uvular nasal is 'ɴ' (U+0274). This appears to be a transcription error in the table vs the usage or a font rendering issue, but needs clarification.",
+            "type": "error",
+            "correction": "Ensure the symbol in the table (presumably ɴ) matches the IPA standard and the symbols used in the lexicon.",
+            "priority": 3
+          },
+          {
+            "issue": "The vowel table classifies [+ATR] vowels as (i, u) and [-ATR] vowels as (æ, ɑ). However, in the lexical item 'qúm.pɑ̀', the first syllable uses 'ú' ([+ATR]) and the second uses 'ɑ' ([-ATR]). This violates the stated vowel harmony constraint: 'all vowels within a word must share the same ATR setting' and 'mixed-ATR words are non-existent'.",
+            "type": "inconsistency",
+            "correction": "Change the vowel in one of the syllables of 'qúm.pɑ̀' to match the ATR status of the other (e.g., 'qúm.pù' or 'qɑ́m.pɑ̀').",
+            "priority": 1
+          },
+          {
+            "issue": "The lexical item 'pì.qú' exhibits mixed-ATR (i = [+ATR], u = [+ATR]—this is fine, wait. Let me re-check). Actually, i/u are [+ATR], æ/ɑ are [-ATR]. 'pì.qú' is [+ATR] and [+ATR]. This is consistent. Let me check 'qìŋ.χù'. i/u are both [+ATR]. This is consistent.",
+            "type": "ambiguity",
+            "correction": "No correction needed; re-evaluating the harmony check shows 'pì.qú' and 'qìŋ.χù' are actually consistent. I must check other words.",
+            "priority": 3
+          },
+          {
+            "issue": "The lexical item 'pɑ̀.kɑ́' uses 'ɑ' ([-ATR]). This is consistent. 'xǽ.pæ' uses 'æ' ([-ATR]). This is consistent.",
+            "type": "ambiguity",
+            "correction": "None.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics state the syllable structure is (C)V(C). However, the word 'qúm.pɑ̀' is listed. While this is disyllabic (CVC.CV), the prompt states: 'The language employs a (C)V(C) syllable structure'. This is acceptable, but the phonotactic rule is slightly ambiguous regarding whether (C)V(C) applies to the *entire word* or *per syllable*. If per syllable, it is correct.",
+            "type": "ambiguity",
+            "correction": "Clarify that the syllable structure is (C)V(C) per syllable.",
+            "priority": 3
+          },
+          {
+            "issue": "The lexicon contains 'qǽ.qæŋ'. The first syllable 'qǽ' is CV, the second 'qæŋ' is CVC. This fits (C)V(C). However, standard syllabification usually creates a cluster if codas are present. With 'qæŋ', this is fine. But 'qúm.pɑ̀' is also fine.",
+            "type": "ambiguity",
+            "correction": "The phonotactics are consistent with the examples provided, though 'mæ̂ŋ' has a coda, making it CVC.",
+            "priority": 3
+          },
+          {
+            "issue": "The vowel table lists (i, u) as [+ATR] and (æ, ɑ) as [-ATR]. The lexical item 'pæ̂.pæ' uses 'æ' ([-ATR]). This is consistent. 'xæ̀χ' uses 'æ' ([-ATR]). This is consistent. Wait, is there a word mixing them? Let's check 'qìŋ.χù'. i (plus), u (plus). That is consistent. I do not see other mixed words.",
+            "type": "ambiguity",
+            "correction": "The earlier claim about 'qúm.pɑ̀' remains the only definitive vowel harmony violation.",
+            "priority": 2
+          },
+          {
+            "issue": "The consonant inventory lacks alveolars entirely, but the lexical item 'ŋɑ́ɴ' (Function) uses ɴ. While ɴ is a uvular nasal, it is phonologically distinct from the nasal 'ŋ'. This is consistent.",
+            "type": "ambiguity",
+            "correction": "None.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4181,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The vowel table shows [+ATR] having 'i, u' and [-ATR] having 'æ, ɑ'. However, the close vowels (i, u) are generally considered [+ATR], but the [-ATR] counterparts (often ɪ, ʊ or similar) are missing from the table. The [-ATR] row for Close is empty, implying the language lacks close [-ATR] vowels, but if all vowels must participate in harmony, [-ATR] words would be restricted to open vowels only.",
+            "type": "inconsistency",
+            "correction": "Clarify that [-ATR] words are restricted to the set {æ, ɑ} while [+ATR] words allow {i, u, æ (as a variant of a distinct mid-vowel set if applicable) or acknowledge an asymmetric system}, or provide the [-ATR] counterparts for the close vowels (e.g., ɪ, ʊ).",
+            "priority": 2
+          },
+          {
+            "issue": "The lexicon lists 'qúm.pù' as a disyllabic word. The phonotactics state the language employs a (C)V(C) syllable structure per syllable, and the examples list it as qúm.pù. While this fits (C)V(C).(C)V, the description of phonotactics says 'The language employs a (C)V(C) syllable structure per syllable', which implies syllables are CVC or CV. qúm.pù is valid, but the description is slightly underspecified regarding syllable concatenation.",
+            "type": "ambiguity",
+            "correction": "Explicitly state that words are formed by the concatenation of (C)V(C) syllables.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics claim 'all vowels within a word must share the same ATR setting' and that 'mixed-ATR words are non-existent'. However, looking at the Lexical Items table, 'qúm.pù' contains /u/ (a [+ATR] vowel). This is consistent. However, there are no examples of vowels from the [-ATR] category (æ, ɑ) appearing in the same word as [+ATR] vowels. The constraint holds, but the lack of [-ATR] close vowels makes the harmony system highly asymmetric.",
+            "type": "ambiguity",
+            "correction": "Explicitly define the inventory of [-ATR] close vowels if they exist, or confirm that [-ATR] harmony strictly limits vocabulary to only open vowels.",
+            "priority": 3
+          },
+          {
+            "issue": "The suprasegmentals description states 'Every syllable is realized with either modal, breathy, or creaky voice'. However, the Lexical Items table uses tone diacritics (à, á, â, etc.) alongside the description in parentheses. It is unclear if these diacritics represent the tone or if the phonation is distinct. The description says 'a single syllable like pà (breathy, low) is distinct from pà (creaky, low)', implying the diacritic only represents the tone, and the phonation is a separate feature. This is notationally ambiguous because the standard IPA cannot represent breathy/creaky voice on a plain letter without modifiers (like subscripts or superscripts).",
+            "type": "error",
+            "correction": "Update the lexical table to use standard IPA modifiers for phonation (e.g., U+0324 for breathy, U+0330 for creaky) or clarify that the parentheticals are meta-labels, not IPA.",
+            "priority": 2
+          },
+          {
+            "issue": "In the Lexical Items, 'qǽ.qæŋ' is listed. It contains a nasal 'ŋ' in the coda of the second syllable, which is fine. But 'qǽ.qæŋ' implies the sequence 'æ-q-æ-ŋ'. This is fine. However, 'qìŋ.χù' is also listed. The combination of /ŋ/ (velar) and /χ/ (uvular) is fine, but the transcription 'qìŋ.χù' contains a nasal consonant. The phonotactics state 'Any consonant from the inventory may appear in the coda position'. The inventory includes {m, ŋ, ɴ}. 'qìŋ.χù' works, but the table entries generally reflect the inventory well, though 'ŋɑ́ɴ' (a monosyllable) is listed as 'Function' type but has a closed syllable structure.",
+            "type": "ambiguity",
+            "correction": "Ensure the classification of monosyllables vs disyllables is consistent with the phonotactic description.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4193,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phonotactics description states that 'Any consonant from the inventory may appear in the coda position', but the inventory includes the voiceless bilabial fricative [ɸ]. However, the lexical items contain [p] in the coda (e.g., in qúm.pù, though syllabified as m.p, or qǽ̤.qæŋ), but no instances of [ɸ] in the coda are found, and typically, fricatives are restricted in codas cross-linguistically. While not a strict contradiction, it is a significant phonotactic claim that often requires validation.",
+            "type": "ambiguity",
+            "correction": "Clarify if all consonants, including fricatives, truly appear in the coda position, or specify if there are restrictions.",
+            "priority": 3
+          },
+          {
+            "issue": "The word 'qúm.pù' contains the consonant [m] in the coda of the first syllable. The phonotactics say 'C)V(C) syllable structure'. The word 'qúm.pù' has 'm' as the coda of the first syllable, which is acceptable. However, looking at the Lexical Items table, 'qúm.pù' is listed. 'm' is a nasal, so it is a consonant. This is consistent. Wait, checking the consonant table again: 'p, k, q', 'ɸ, x, χ', 'm, ŋ, ɴ'. All good.",
+            "type": "ambiguity",
+            "correction": "No correction needed; re-evaluating, this was a false positive.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology table for vowels lists {æ, ɑ} as [-ATR]. The lexical example 'pɑ̀.kɑ́' uses 'ɑ', which is [-ATR]. This is consistent. However, the lexical item 'qɑ̰̀ː' uses 'ɑ' ([-ATR]), which is consistent. But look at the list again. 'pæ̂.pæ' ([-ATR]), 'pæ̰̂ː' ([-ATR]), 'xǽ̰.pæ̰' ([-ATR]). The system seems consistent. Wait, I found an inconsistency: 'qúm.pù' uses [u] ([+ATR]). 'qúm' is +ATR. 'pù' is +ATR. Wait, 'qúm.pù' is listed. Let's check 'qì̤ŋ.χṳ̀'. 'qì̤ŋ' is [-ATR]? No, 'i' is [+ATR]. 'χṳ̀' is [+ATR]. This is consistent. Let's look for a violation. 'qɑ̰̀ː' ([-ATR]) ... everything seems fine. Actually, checking the list again: 'qúm.pù'. 'u' is [+ATR]. 'm' is a nasal. 'p' is a plosive. 'u' is [+ATR]. Wait, are there any mixed vowels? 'pì.qú' (+ATR). 'xḭ̀ː' (+ATR). 'pæ̂.pæ' (-ATR). The harmony seems perfectly applied.",
+            "type": "ambiguity",
+            "correction": "N/A - the system appears self-consistent.",
+            "priority": 3
+          },
+          {
+            "issue": "The consonant inventory lacks a glottal stop [ʔ] or any approximants, yet the vowel harmony and syllable structure are defined. The phonology table includes [ɴ], a uvular nasal. In the lexical items, 'ŋɑ̂ɴ' appears. While the phonology says [ɴ] is a nasal, the lexical item 'ŋɑ̂ɴ' is used. In many languages, [ɴ] is phonotactically restricted. It is acceptable here.",
+            "type": "ambiguity",
+            "correction": "The inventory is fine, but the lack of glottal stop in a language relying on phonation types (breathy/creaky) is highly unusual for that phonation to be carried by vowels alone without glottalization.",
+            "priority": 3
+          },
+          {
+            "issue": "The list of lexical items includes 'qǽ̤.qæŋ'. The first syllable is 'qǽ̤'. The second syllable is 'qæŋ'. 'qæŋ' contains a nasal coda 'ŋ'. This is consistent with the (C)V(C) structure. However, the first syllable is 'qǽ̤'. This is a CV syllable. This is allowed.",
+            "type": "ambiguity",
+            "correction": "No correction needed.",
+            "priority": 3
+          },
+          {
+            "issue": "The language claims 'any consonant from the inventory may appear in the coda position'. However, there are no examples of 'ɸ' or 'x' in the coda in the provided lexical list. While not a hard contradiction, it contradicts the 'high density' claim if the actual realization in the lexicon never utilizes the full inventory in that position.",
+            "type": "ambiguity",
+            "correction": "Include a lexical example containing a fricative in the coda (e.g., 'pɑx') to demonstrate compliance with the phonotactic rule.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology defines [ɪ, ʊ] as [-ATR]. The lexical item 'qì̤ŋ.χṳ̀' uses 'i' and 'u', which are listed as [+ATR]. This is consistent. However, there are no lexical items in the provided table that actually utilize the [-ATR] close vowels [ɪ, ʊ]. This makes the phonology incomplete relative to the lexicon provided.",
+            "type": "ambiguity",
+            "correction": "Include lexical examples utilizing the [-ATR] close vowels [ɪ] or [ʊ].",
+            "priority": 2
+          },
+          {
+            "issue": "The phonology states: 'Vowel length is phonemic, with long vowels (e.g., iː, ɪː) contrasting with their short counterparts.' However, in the lexical table, there are no examples of [-ATR] long vowels (e.g., ɪː, ʊː, æː, ɑː), only long [+ATR] vowels (e.g., 'mùː', 'kùː', 'xḭ̀ː', 'pæ̰̂ː'). Wait, 'pæ̰̂ː' is listed, but 'æ' is -ATR. That is a long -ATR vowel. Okay, that exists. What about ɪː or ʊː? None exist.",
+            "type": "ambiguity",
+            "correction": "Include examples of the full range of long vowels or clarify if certain long vowels are systematically absent.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3316,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phonotactics state 'Any consonant from the inventory may appear in the coda position', but the lexical item 'qúm.pù' contains an internal coda 'm'. The rule allows this, but the syllable structure is described as '(C)V(C)'. This is acceptable, but the example 'qúm.pù' has an explicit internal '.' (syllable boundary) after the coda, which implies syllabification rules that aren't fully defined. More importantly, 'qǽ̤.qæŋ' contains a nasal 'ŋ' in the second syllable coda. This fits the description.",
+            "type": "ambiguity",
+            "correction": "Clarify that internal syllable boundaries are determined by sonority or morphological concatenation (e.g., C.C clusters where the first is a coda).",
+            "priority": 3
+          },
+          {
+            "issue": "The list of lexical items includes 'qǽ̤.qæŋ', which contains an ATR mismatch. 'qǽ' uses [-ATR] 'æ', while 'qæŋ' uses [-ATR] 'æ'. This is correct. However, some items seem to violate the vowel harmony rules in appearance. Let's check them carefully.",
+            "type": "inconsistency",
+            "correction": "Review all items. Actually, checking the list: 'pì.qú' -> i (ATR), u (ATR). Good. 'qǽ̤.qæŋ' -> æ (ATR), æ (ATR). Good. All seem to follow the harmony rule. Wait, the rule says 'All vowels within a word must belong to the same ATR set.' The set is: [+ATR] {i, u, e, o} and [-ATR] {ɪ, ʊ, æ, ɑ}. Let's re-verify: 'pì.qú' (i/u = +ATR), 'qǽ̤.qæŋ' (æ/æ = -ATR). It seems consistent.",
+            "priority": 3
+          },
+          {
+            "issue": "Phonotactics state 'Any consonant from the inventory may appear in the coda position'. The inventory includes 'ɸ'. However, there are no examples in the lexical table containing 'ɸ' in the coda (or at all).",
+            "type": "ambiguity",
+            "correction": "Provide a lexical example utilizing the bilabial fricative to ensure the phoneme is actually active in the lexicon.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology table lists 'm' as a nasal consonant. The lexical list contains 'mùː', 'mṵ̀.mṵ̀', 'mæ̂ŋ', 'mɑ́.ŋɑ', 'mɪ̤̀ː'. The inventory of nasals is {m, ŋ, ɴ}. The lexical item 'pì̤ŋ' and 'mæ̂ŋ' and 'qæŋ' use 'ŋ'. 'mɑ́.ŋɑ' uses 'ŋ'. 'kɑ̰̀ɴ' uses 'ɴ'. The inventory is supported by the data. No contradiction here.",
+            "type": "ambiguity",
+            "correction": "No correction needed.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology states 'The language utilizes a high-density tone system consisting of four distinct phonemic tones—High (á), Low (à), Rising (ǎ), and Falling (â)'. It then states 'Every syllable is realized with either modal, breathy (subscript diacritic ◌̤), or creaky (subscript diacritic ◌̰) voice'. The example 'qɑ̰̀ː' shows a Low tone (à) combined with creaky voice (̰) and length (:). However, the tone notation in the lexicon shows 'qɑ̰̀ː', 'mṵ̀.mṵ̀', etc. The prompt implies phonation and tone are separate. The issue is 'qǽ̤.qæŋ' - 'qæŋ' has no tone mark, nor does 'qæ' in some other items (wait, check table again). Looking at 'pæ̂.pæ', the second syllable 'pæ' lacks a tone mark. The phonology says 'Every syllable is realized with ... tone'. Unmarked syllables contradict the 'four distinct phonemic tones' rule.",
+            "type": "inconsistency",
+            "correction": "Ensure all syllables in the lexical table are explicitly marked for tone, or define the unmarked tone as the default/toneless state.",
+            "priority": 1
+          },
+          {
+            "issue": "The inventory lists 'ɴ' as a Uvular nasal. 'kɑ̰̀ɴ' uses this. However, 'kɑ̰̀ɴ' is categorized as a Function word. Function words are predominantly monosyllabic. 'kɑ̰̀ɴ' is monosyllabic. This is fine. But is 'ɴ' a valid coda? Yes, 'Any consonant ... may appear in the coda'.",
+            "type": "ambiguity",
+            "correction": "None.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology states 'The language utilizes a strict binary [±ATR] vowel harmony system. ... mixed-ATR words are non-existent.' Several words are missing tone marks on specific syllables (e.g., 'pæ̂.pæ', 'qǽ̤.qæŋ', 'pɑ̀.kɑ́' has both, 'pì.qú' has both). In 'pæ̂.pæ', the second syllable 'pæ' has no tone. In 'qǽ̤.qæŋ', the second syllable 'qæŋ' has no tone. If tone is 'high-density' and phonemic, omission is a major error.",
+            "type": "error",
+            "correction": "Correct the lexicon table to include tone markings on every syllable for consistency with the phonology description.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 3482,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phonotactics rule states 'syllable boundaries occur between the coda of the first syllable and the onset of the second (CVC.CV)', which contradicts the (C)V(C) syllable structure and the definition of a coda.",
+            "type": "inconsistency",
+            "correction": "Revise the syllable boundary rule to reflect standard (C)V(C).(C)V(C) boundary parsing, likely (C)VC.C(V)(C) to account for clusters across boundaries, or clarify that the language is CV(C).CV(C).",
+            "priority": 1
+          },
+          {
+            "issue": "The text states 'the consonant inventory... lacks alveolars entirely', but the provided consonant table is internally consistent with this. However, the phonotactics description claims 'The language employs a (C)V(C) syllable structure, allowing both word-final and word-internal codas', yet many listed lexical items use polysyllabic structures that would violate strict CVC.CVC sequencing if the coda is not clearly defined for every cluster.",
+            "type": "ambiguity",
+            "correction": "Clarify if complex onsets are allowed or if all inter-syllabic consonants function strictly as codas followed by onsets.",
+            "priority": 2
+          },
+          {
+            "issue": "The table of Lexical Items includes 'kæ̰̀.kæ̰̀' (Rare), but the vowel 'æ' is [-ATR] and the syllable contains a creaky voice marker on both syllables. The phonology states 'All vowels within a word must belong to the same ATR set.' The example 'kæ̰̀.kæ̰̀' is [-ATR] and consistent, but the lexical table contains many items with mixed tone/phonation which are not explicitly barred by the rules, though the rules only specify Vowel Harmony (ATR).",
+            "type": "ambiguity",
+            "correction": "Clarify if tone and phonation harmony is required or if they can vary freely within a word despite the rigid ATR harmony.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology states 'the glottal stop [ʔ] is not a phoneme, emerging only as an allophonic boundary marker or a feature of creaky phonation'. However, 'qɑ̰̀ː' contains a creaky vowel with a long marker. It is unclear if the glottal stop allophone is represented in the phonemic transcription or if it interferes with vowel length/phonation notation.",
+            "type": "ambiguity",
+            "correction": "Specify if the creaky phonation diacritic implies the presence of the [ʔ] allophone in the phonetic realization.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexical item 'qṳ̀.pì̤' is listed as 'Common'. 'qù' contains 'u' (Close, +ATR) and 'pì' contains 'i' (Close, +ATR). This is consistent. However, the consonant inventory lists 'm' (Labial, nasal). In 'mù.mù', this is fine. In 'ŋɑ̂ɴ', the coda is ɴ (Uvular nasal). The inventory lists ɴ as an Uvular nasal. 'ŋɑ̂ɴ' has 'ɑ' ([-ATR]) and 'ɴ' (Uvular). This is consistent. However, 'kʊ̀χ' contains 'ʊ' ([-ATR]) and 'χ' (Uvular fricative). This is consistent. Most items seem to follow the rules, but the phonotactics regarding coda constraints are not fully defined regarding whether *any* consonant can be in the coda.",
+            "type": "ambiguity",
+            "correction": "Explicitly state if there are restrictions on which consonants can appear in coda position, as the prompt says 'Any consonant from the inventory may appear in the coda position'.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3650,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phoneme ɴ (uvular nasal) is categorized as a labial nasal in the provided table.",
+            "type": "error",
+            "correction": "Move ɴ to the Uvular column in the Consonant inventory table.",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactics description states that (C)VC.C(V)(C) is the pattern, but the lexicon contains monosyllabic words like 'qɑ̰̀ː' and 'χɑ̂ː' (CVː), which are not explicitly permitted by the (C)V(C) syllable structure rule.",
+            "type": "inconsistency",
+            "correction": "Revise the syllable structure rule to explicitly allow long vowels (CVː, CVCː) or explicitly define long vowels as a sequence of two identical vowels within the same syllable (CVV).",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactics state 'Any consonant from the inventory may appear in either the onset or coda position,' but the lexicon contains 'mṵ̀.mṵ̀' (m- onset) and 'ŋɑ̤́ɴ' (ɴ coda). While this is valid per the rule, the phoneme ɸ is absent from the lexicon entirely, and some combinations might be statistically improbable given the inventory.",
+            "type": "ambiguity",
+            "correction": "Clarify if ɸ is intended to be excluded from the lexicon or if its absence is merely a byproduct of the small sample size.",
+            "priority": 3
+          },
+          {
+            "issue": "Vowel length is stated to be phonemic (e.g., iː), but the ATR harmony rules list the sets as {i, u, e, o} and {ɪ, ʊ, æ, ɑ} without explicitly mentioning whether length affects set membership or if long vowels also have short counterparts that must match in ATR.",
+            "type": "ambiguity",
+            "correction": "Add a statement clarifying that vowel length does not affect ATR status, and that long vowels must align with the ATR set of their short counterparts.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexeme 'qɪ̀ŋ' contains a high front lax vowel [ɪ], which is assigned to the [-ATR] set, but it is combined with a velar nasal [ŋ]. This is consistent, but several other lexemes appear to have mixed ATR based on the table provided, though the prompt claims 'mixed-ATR words are non-existent'. For example, the status of 'pʊ̂ː' (o-class/u-class variant) vs others.",
+            "type": "ambiguity",
+            "correction": "Review the lexicon against the ATR rules to ensure all words strictly adhere to the defined sets (e.g., ensure no i-class vowels appear with u-class in a way that violates the specific set definitions).",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics rule says 'Any consonant from the inventory may appear in either the onset or coda position.' However, the inventory includes ɸ. There are no examples of ɸ in the provided lexicon. This is not a contradiction, but a lack of evidence for the phoneme.",
+            "type": "ambiguity",
+            "correction": "Include an example lexeme containing ɸ to demonstrate its phonemic status.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3393,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phonotactics description '(C)V(:)(C)' implies monosyllables are the building block, but the syllabification rule '(C)V(:)C.C(V)(:)(C)' restricts the possible syllable structure for polysyllabic words, specifically implying that word-internal syllables must be closed (CVC). However, the lexicon contains open syllables (e.g., 'pì.qú', 'mɑ́.ŋɑ̀').",
+            "type": "inconsistency",
+            "correction": "Revise the syllabification rule to allow open syllables: '(C)V(:)(C).(C)V(:)(C)'.",
+            "priority": 1
+          },
+          {
+            "issue": "The table of consonants lists 'ɴ' (Small Capital N, a uvular nasal). However, some lexical items (e.g., 'ŋɑ̤́ɴ', 'kɑ̰̀ɴ') place this in the coda position. The phonotactics allow all consonants in the coda, but 'ɴ' is phonetically/phonologically problematic as a coda in many languages (often merging or vocalizing), and it is not specified if 'ŋ' and 'ɴ' contrast in coda position.",
+            "type": "ambiguity",
+            "correction": "Clarify the realization of the uvular nasal in coda position or confirm if 'ŋ' and 'ɴ' contrast word-finally.",
+            "priority": 3
+          },
+          {
+            "issue": "The lexicon includes the item 'qɪ̀ŋ'. This contains the vowel 'ɪ', which is a [-ATR] vowel. However, it also contains 'ŋ'. While there is no restriction on which consonants can appear with which ATR set, this is fine. Wait, check the lexicon again: 'qɪ̀ŋ' contains 'ɪ' ([-ATR]) and 'ŋ' (velar). Looking at 'pì.qú', 'i' and 'u' are [+ATR]. This is consistent. However, 'xæ̀χ' contains 'æ' ([-ATR]) and 'χ' (uvular). This is consistent. Looking closer at the table, all seems consistent with ATR rules.",
+            "type": "none",
+            "correction": "N/A",
+            "priority": 3
+          },
+          {
+            "issue": "The definition of 'word-internal consonant clusters' via concatenation implies that only V.C or C.C clusters exist. However, the rule 'syllabification follows the pattern (C)V(:)C.C(V)(:)(C)' explicitly forces all word-internal transitions to be CC. This precludes V.V hiatus (unless glottal stop breaks it) or V.C transitions. This conflicts with the lexicon, which contains 'pɑ̀.kɑ́' (V.C) and 'qṳ̀.pì̤' (V.C).",
+            "type": "inconsistency",
+            "correction": "Relax the syllable concatenation rule to allow for V.V and V.C boundaries, not just C.C boundaries.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexicon item 'qɪ̀ŋ' uses 'ɪ'. The phonology states the [-ATR] set is {ɪ, ʊ, æ, ɑ, ɪː, ʊː, æː, ɑː}. This is consistent. However, the lexicon item 'qɪ̀ŋ' appears to have a velar nasal 'ŋ'. Is 'ŋ' permitted in [-ATR] words? The rules say yes. Are there any constraints? No. The description is technically consistent but the phonotactic rule concerning syllable boundaries is significantly contradictory to the provided lexicon examples.",
+            "type": "ambiguity",
+            "correction": "Specify if there are any co-occurrence restrictions between consonants and ATR sets, as none were mentioned.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics rule mentions a 'strict binary [±ATR] vowel harmony system' where 'All vowels within a word must belong to the same ATR set.' However, it does not specify how this applies to the lexicon. While the lexicon seems to follow this, the rule is underspecified regarding whether morphological processes (like affixation) trigger harmony changes.",
+            "type": "ambiguity",
+            "correction": "Clarify if the harmony is static (lexical constraint) or dynamic (affixation triggers).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3572,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Phonotactics allow for V.V syllable transitions, but the Vowel Harmony rule states that all vowels in a word must belong to the same ATR set and defines specific sets. While it mentions V.V transitions are mediated by allophonic glottal stops, it does not explicitly clarify if these sequences violate the binary vowel harmony constraint or how they interact with syllable boundaries.",
+            "type": "ambiguity",
+            "correction": "Clarify that the V.V boundary does not override the word-wide [±ATR] harmony constraint.",
+            "priority": 3
+          },
+          {
+            "issue": "The table lists /ŋ/ (velar nasal) and /ɴ/ (uvular nasal). However, the phonotactics section explicitly mentions: 'The uvular nasal /ɴ/ is phonemic. In coda position, /ɴ/ maintains its distinct uvular place of articulation and does not neutralize with the velar nasal /ŋ]'. This contradicts the initial consonant table which lists /ŋ/ and /ɴ/ as separate phonemes, implying they are distinct in all positions, not just codas. The specific focus on coda neutralization implies they might neutralize elsewhere, which is not stated in the phonology.",
+            "type": "inconsistency",
+            "correction": "Clarify if /ŋ/ and /ɴ/ are distinct in onsets as well, or if neutralization occurs in non-coda positions.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexical item list contains 'qɪ̀ŋ'. This word uses the vowel /ɪ/, which is listed under the [-ATR] set. However, the coda is 'ŋ', which is a velar nasal. In the lexical list, 'kʊ̀χ' also uses 'ʊ' ([-ATR]) and 'χ' (uvular fricative). The phonology claims: 'There are no co-occurrence restrictions between specific consonants and ATR sets.' However, the consonant inventory lists 'χ' (uvular) and 'ɴ' (uvular nasal). In many languages, uvulars are associated with [-ATR] (specifically lowering effects). While the text explicitly says there are no restrictions, this is a very strong typological claim that contradicts standard phonetic tendencies, though it is not a logical contradiction within the provided rules.",
+            "type": "ambiguity",
+            "correction": "Keep as is, but acknowledge that this is a non-typological feature.",
+            "priority": 3
+          },
+          {
+            "issue": "The lexical item 'pæ̰̂ː' is marked as 'Function' and 'Very common', but it is a monosyllable ending in a long vowel. The phonotactics state the language uses a (C)V(:)(C) structure. 'pæ̰̂ː' fits, but the 'mæ̂ŋ' and 'pæ̂.pæ̀' examples show that mixed-length vowels or complex tones are frequent. There is an inconsistency between the definition of 'Function words are predominantly monosyllabic' and the existence of complex, rare, or disyllabic function words without clear criteria.",
+            "type": "ambiguity",
+            "correction": "Clarify the criteria for distinguishing content vs. function words, as the length and structure distributions overlap significantly.",
+            "priority": 3
+          },
+          {
+            "issue": "The lexical list contains 'qǽ̤.qæ̀ŋ'. This word contains 'æ' ([-ATR]) and 'æ' ([-ATR]). This is consistent with harmony. However, the item 'pì.qú' is listed as 'Content' and 'Common'. 'pì' uses 'i' ([+ATR]) and 'qú' uses 'u' ([+ATR]). This is consistent. However, the item 'qì̤ŋ.χṳ̀' contains 'ì' ([+ATR]) and 'ù' ([+ATR]), but includes a nasal coda and fricative. This is consistent. The potential issue is that 'pì.qú' is bisyllabic, but the text states: 'The language utilizes a strict binary [±ATR] vowel harmony system. All vowels within a word must belong to the same ATR set.' The listed items consistently follow this, but the complexity of phonation types (creaky, breathy) is stated to operate independently of ATR, which is consistent. The error lies in the lack of clear rules for how syllable boundaries affect phonation or tone spread.",
+            "type": "ambiguity",
+            "correction": "Specify if phonation types are syllable-linked or word-linked.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3932,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The phonological description states: 'There is no cross-syllabic spreading of tone or phonation within a word.' However, the lexical items include 'mṵ̀.mṵ̀' and 'kæ̰̀.kæ̰̀'. These represent bisyllabic roots where the tone and phonation type are identical across both syllables. While this is not an explicit contradiction of a rule forbidding identity, the statement 'no cross-syllabic spreading' usually implies independence, whereas the provided lexicon exhibits a strong pattern of morphological reduplication/echoing that forces identical suprasegmentals.",
+            "type": "ambiguity",
+            "correction": "Clarify that while suprasegmentals are phonologically independent per syllable, the morphology often employs reduplication, which copies these suprasegmental features.",
+            "priority": 3
+          },
+          {
+            "issue": "The table of Lexical Items includes 'qɑ̰̀ː'. This notation suggests a syllable with a long vowel (/ɑː/), a low tone, and creaky phonation. The Phonotactics section states the structure is (C)V(:)(C). However, the phonation diacritics are applied to the Vowel. If phonation type is a syllable property, it should be defined how it applies to long vowels. 'qɑ̰̀ː' implies the diacritic applies to the first part or the whole long vowel unit, but the Phonology says 'every syllable is realized with either modal, breathy, or creaky voice'. This is acceptable, but the placement of diacritics in the lexicon is inconsistent (e.g., 'mṵ̀.mṵ̀' vs 'qɑ̰̀ː').",
+            "type": "inconsistency",
+            "correction": "Standardize the diacritic placement (e.g., always on the vowel or the syllable) and clarify if creaky voice covers the entire length of the long vowel.",
+            "priority": 2
+          },
+          {
+            "issue": "The Consonants section states: 'The velar nasal /ŋ/ and the uvular nasal /ɴ/ are distinct phonemes in all positions... The distinction is saliently preserved in coda position.' However, in the lexical table, 'ŋɑ̤́ɴ' is listed as a function word. If this word is 'ŋɑ̤́ɴ', it starts with a velar nasal onset and ends with a uvular nasal coda. This complies with the rules, but phonetically, /ɴ/ is a uvular nasal. Having a uvular nasal as an onset/coda is fine, but checking the phonotactics, the language does not explicitly list nasal onset constraints, so this is valid. However, the tone notation 'ŋɑ̤́ɴ' puts the breathy diacritic on the first vowel, implying the syllable structure is ŋV.ɴ. But the Phonology says 'Tone and phonation type are properties of the individual syllable'. If 'ŋɑ̤́ɴ' is one syllable, the phonation applies to the whole. The notation implies two syllables or a complex coda.",
+            "type": "ambiguity",
+            "correction": "Clarify the syllable boundaries of words like 'ŋɑ̤́ɴ'. If it is one syllable, the diacritic placement should be consistent (e.g., 'ŋɑ̤́ɴ').",
+            "priority": 3
+          },
+          {
+            "issue": "The [-ATR] word set is listed as {ɪ, ʊ, æ, ɑ, ɪː, ʊː, æː, ɑː}. The lexical item 'xæ̀χ' contains the vowel 'æ', which is in the [-ATR] set. However, the lexical item 'qʊ̀χ' contains 'ʊ'. This is consistent. The lexical item 'pæ̂.pæ̀' contains 'æ'. Everything seems consistent, but I must check all entries. Wait: 'qɪ̀ŋ' contains 'ɪ' ([-ATR]). This is consistent.",
+            "type": "ambiguity",
+            "correction": "None required, purely a verification check. The phonology is actually more consistent than it appears at first glance.",
+            "priority": 3
+          },
+          {
+            "issue": "The Phonotactics section states '(C)V(:)(C) syllable structure'. This implies the vowel is mandatory. There are no syllabic consonants listed. Yet, the lexical item 'ŋɑ̤́ɴ' ends in a uvular nasal. In (C)V(:)(C), this is a valid coda. This is consistent. However, looking at 'qɑ̰̀ː', it is a monosyllabic word. It fits. The issue is that the description says 'Polysyllabic words are formed by the concatenation of these syllables'. It does not explicitly state that (C)V(:) is a valid word (open syllable). But the lexicon provides examples like 'mùː', which is (C)V(:).",
+            "type": "ambiguity",
+            "correction": "Explicitly state that open syllables (C)V(:) are permitted as independent words.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4433,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Velar | Uvular |\n| :--- | :---: | :---: | :---: |\n| **Plosive** | p | k | q |\n| **Fricative** | ɸ | x | χ |\n| **Nasal** | m | ŋ | ɴ |\n\n## Vowels\n\n| | Front | Back |\n| :--- | :---: | :---: |\n| **Close** | i | u |\n| **Open** | æ | ɑ |\n\n## Phonotactics\n\nThe language employs an open syllable structure (CV) with a secondary allowance for word-final nasals, creating a (C)V(N) profile. While the inventory is tiny, the phonotactics are heavily influenced by the vowel harmony system, which operates on a binary [±ATR] feature; all vowels within a word must share the same ATR setting. Because the consonant inventory is back-heavy and lacks alveolars entirely, word shapes are sonorous and guttural, lacking any coronal or dental articulation, which lends the language a distinct \"hollow\" or \"resonant\" acoustic quality.\n\n## Suprasegmentals\n\nThe language utilizes a high-density tone system consisting of four distinct phonemic tones—High, Low, Rising, and Falling—which interact with extensive phonation types. Every syllable is realized with either modal, breathy, or creaky voice, effectively tripling the contrastive potential of the limited segmental inventory. Consequently, a single syllable like *pà* (breathy, low) is distinct from *pà* (creaky, low) and *pà* (modal, low). This dense suprasegmental layer compensates for the small number of segments, making pitch and glottal stricture the primary carriers of grammatical and lexical meaning within the SOV word order.\n\n## Word Shapes and Lexical Statistics\n\nThe lexicon of this language is characterized by a high degree of morphological economy, favoring mono- and bisyllabic structures. Most content words are disyllabic, providing the necessary space for the complex interaction of tone and phonation, while function words are predominantly monosyllabic, often reduced or simplified in their tonal realizations. Given the strict (C)V(N) phonotactic constraint and the absence of coronal consonants, the overall shape of the language is extremely uniform. There is a strong preference for \"echo\" structures in disyllabic roots, where the vowel quality is harmonically consistent and consonant clusters are entirely absent. Longer words are rare, typically arising only from compounding, which is infrequent and reserved for highly specific semantic domains. The distribution of vowels follows the [±ATR] harmony constraint rigorously; mixed-ATR words are non-existent.\n\nFunction items, which include postpositions and various particles marking SOV relationships, are almost exclusively monosyllabic. These are highly frequent in the speech stream. In contrast, content items—nouns, verbs, and adjectives—tend to be longer, with bisyllabic forms being the most common, though monosyllabic roots are also numerous. Tricyllabic words are statistically rare and usually indicate borrowed or compound lexical items.\n\n### Lexical Items\n\n| IPA | Type | Frequency |\n| :--- | :--- | :--- |\n| **qɑ̀ː** (creaky) | Content | Very common |\n| **mùː** (modal) | Function | Very common |\n| **pìŋ** (breathy) | Content | Common |\n| **xæ̀χ** (modal) | Function | Common |\n| **qúm.pɑ̀** (modal) | Content | Common |\n| **kæ̀.kæ̀** (creaky) | Content | Rare |\n| **ŋɑ́ɴ** (breathy) | Function | Very common |\n| **pì.qú** (modal) | Content | Common |\n| **χɑ̂ː** (modal) | Content | Common |\n| **mù.mù** (creaky) | Function | Rare |\n| **kùː** (modal) | Function | Very common |\n| **qǽ.qæŋ** (breathy) | Content | Common |\n| **xìː** (creaky) | Content | Common |\n| **mæ̂ŋ** (modal) | Function | Common |\n| **pɑ̀.kɑ́** (modal) | Content | Common |\n| **qìŋ.χù** (breathy) | Content | Rare |\n| **ŋɑ̂** (modal) | Content | Common |\n| **xǽ.pæ** (creaky) | Content | Common |\n| **ɴùː** (modal) | Function | Common |\n| **qù.pì** (breathy) | Content | Common |\n| **kɑ̀ɴ** (creaky) | Function | Common |\n| **pæ̂.pæ** (modal) | Content | Rare |\n| **χì.qù** (breathy) | Content | Common |\n| **mɑ́.ŋɑ** (modal) | Content | Common |\n| **pæ̂ː** (creaky) | Function | Very common |",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Velar | Uvular |\n| :--- | :---: | :---: | :---: |\n| **Plosive** | p | k | q |\n| **Fricative** | ɸ | x | χ |\n| **Nasal** | m | ŋ | ɴ |\n\nThe velar nasal /ŋ/ and the uvular nasal /ɴ/ are distinct phonemes in all positions, including onsets and codas. The distinction is saliently preserved in coda position, ensuring they do not neutralize word-finally.\n\n## Vowels\n\n| | [+ATR] | [-ATR] |\n| :--- | :---: | :---: |\n| **Close** | i, u | ɪ, ʊ |\n| **Open** | e, o | æ, ɑ |\n\nVowel length is phonemic, with long vowels (e.g., iː, ɪː) contrasting with their short counterparts. Vowel length does not affect ATR status; long vowels belong to the same ATR set as their short counterparts. The language utilizes a strict binary [±ATR] vowel harmony system. All vowels within a word must belong to the same ATR set. This harmony is a static lexical constraint; all roots and derived forms must maintain internal ATR consistency. There are no co-occurrence restrictions between specific consonants and ATR sets; unlike many natural languages where uvulars might exhibit a preference for [-ATR] environments, this language allows any consonant to appear with any vowel set.\n\n*   [+ATR] word set: {i, u, e, o, iː, uː, eː, oː}\n*   [-ATR] word set: {ɪ, ʊ, æ, ɑ, ɪː, ʊː, æː, ɑː}\n\n## Phonotactics\n\nThe language employs a (C)V(:)(C) syllable structure. Polysyllabic words are formed by the concatenation of these syllables. Syllabification follows the general pattern (C)V(:)(C).(C)V(:)(C), allowing both open and closed syllables. Word-internal transitions may occur between any permissible coda and onset combination, including V.V and V.C. In V.V sequences, an allophonic glottal stop may occur to mediate the transition, but this does not override the word-wide [±ATR] harmony constraint; all vowels within the word must belong to the same ATR set, regardless of syllable boundaries.\n\n## Suprasegmentals\n\nThe language utilizes a high-density tone system consisting of four distinct phonemic tones—High (á), Low (à), Rising (ǎ), and Falling (â)—which interact with phonation types. Every syllable is realized with either modal, breathy (subscript diacritic ◌̤), or creaky (subscript diacritic ◌̰) voice. Suprasegmentals operate independently of the [±ATR] vowel harmony system. Importantly, tone and phonation type are properties of the individual syllable; there is no cross-syllabic spreading of tone or phonation within a word. While glottal phonation is phonemic, the glottal stop [ʔ] is not a phoneme. It occurs only as an allophonic component of creaky phonation or as an allophonic boundary marker between vowels; its presence does not interfere with vowel length.\n\n## Word Shapes and Lexical Statistics\n\nThe lexicon is characterized by a high degree of morphological economy, favoring mono- and bisyllabic structures. Most content words are disyllabic, while function words are predominantly monosyllabic. There is a strong preference for \"echo\" structures in disyllabic roots, where the vowel quality is harmonically consistent. While function words tend to be structurally simpler (monosyllabic) and content words more complex (disyllabic), there is no rigid structural rule separating the two classes; word class is determined by lexical entry rather than phonological shape.\n\n### Lexical Items\n\n| IPA | Type | Frequency |\n| :--- | :--- | :--- |\n| **qɑ̰̀ː** | Content | Very common |\n| **mùː** | Function | Very common |\n| **pì̤ŋ** | Content | Common |\n| **xæ̀χ** | Function | Common |\n| **qúm.pù** | Content | Common |\n| **kæ̰̀.kæ̰̀** | Content | Rare |\n| **ŋɑ̤́ɴ** | Function | Very common |\n| **pì.qú** | Content | Common |\n| **χɑ̂ː** | Content | Common |\n| **mṵ̀.mṵ̀** | Function | Rare |\n| **kùː** | Function | Very common |\n| **qǽ̤.qæ̀ŋ** | Content | Common |\n| **xḭ̀ː** | Content | Common |\n| **mæ̂ŋ** | Function | Common |\n| **pɑ̀.kɑ́** | Content | Common |\n| **qì̤ŋ.χṳ̀** | Content | Rare |\n| **ŋɑ̂** | Content | Common |\n| **xǽ̰.pæ̰̀** | Content | Common |\n| **ɴùː** | Function | Common |\n| **qṳ̀.pì̤** | Content | Common |\n| **kɑ̰̀ɴ** | Function | Common |\n| **pæ̂.pæ̀** | Content | Rare |\n| **χì̤.qṳ̀** | Content | Common |\n| **mɑ́.ŋɑ̀** | Content | Common |\n| **pæ̰̂ː** | Function | Very common |\n| **qɪ̀ŋ** | Content | Common |\n| **kʊ̀χ** | Content | Common |\n| **pʊ̂ː** | Function | Common |\n| **mɪ̤̀ː** | Content | Rare |\n| **ɸæ̀.qæ̀** | Content | Rare |\n| **ɸìː** | Content | Rare |",
+  "content_changed": true
+}

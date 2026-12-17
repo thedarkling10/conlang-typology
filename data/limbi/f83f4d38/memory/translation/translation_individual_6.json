@@ -1,0 +1,22 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "mu˩ ʃuː˧ni˩ kin˩ ʁaː˧ɲi˩ ʋar˥ti˥˩ ʔu˩ sa˧ɾa˩ɣi˧ŋi˧",
+            "gloss": "IMP person(CL.I) DAT red bird OBJ IO.ANIM-give-NPST-CL.I",
+            "new_words": [
+                {"mu˩": "imperative function word (IMP); clause-initial; non-inflecting; marks imperative mood"},
+                {"ʃuː˧ni˩": "person (animate common noun, gender class I; recipient NP; lexicon entry added with class I, consistent with animate indexing via IO.ANIM)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "[ext.] Imperative mood is marked by the clause-initial, non-inflecting function word /mu˩/ (IMP). The verb takes the standard non-past agreement suffix. When the subject is unexpressed, as in imperatives, the agreement slot takes the default Class I suffix /-ŋi˧/ (CL.I).",
+                    "justification": "The base grammar ties the subject suffix to the subject's gender class. With no overt subject, a default class is needed so the template's agreement slot is filled. Class I is chosen as the default because it is the class of the animate nouns in this lexicon, and the form is consistent across the verb template."
+                },
+                {
+                    "rule": "[ext.] Ditransitive verbs with an overt recipient NP place the recipient NP plus the dative postposition /kin˩/ (DAT) before the direct object NP, and the verb stays clause-final (SOV). Postpositions follow their noun phrase. Animate recipients may be indexed on the verb with the IO.ANIM prefix /sa˧-/ under the base grammar's optional-indexing rule.",
+                    "justification": "The recipient is an animate noun with its own gloss and class, and /kin˩/ is glossed only as DAT. The verb stays clause-final, and indexing is an optional choice consistent with the base rule for overt NPs."
+                }
+            ]
+        }
+    ]
+}

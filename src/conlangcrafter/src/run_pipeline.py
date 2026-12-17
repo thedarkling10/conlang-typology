@@ -18,7 +18,7 @@ from dotenv import load_dotenv
 # Load environment variables from .env file
 load_dotenv()
 
-from llm_client import LLMClientGemini, LLMClientDeepseek, LLMClientOpenAI
+from llm_client import LLMClientGemini, LLMClientDeepseek, LLMClientOpenAI, LLMClientAnthropic
 from pipeline_steps import run_phonology_step, run_grammar_step, run_lexicon_step, run_translation_step, run_translation_individual_step
 
 logger = logging.getLogger(__name__)
@@ -262,6 +262,15 @@ def main():
             reasoning_effort=args.reasoning_effort,
             temperature=args.temperature,
             top_p=args.top_p,
+            sleep_between_calls=args.sleep_between_calls,
+            debug=args.debug,
+            request_timeout=args.request_timeout
+        )
+    # [conlang-typology / Irina] Rutare adaugata pentru modelele Claude (vezi logs/decizii_generare.md)
+    elif args.model.startswith('claude'):
+        llm_client = LLMClientAnthropic(
+            model_checkpoint=args.model,
+            max_tokens=args.max_tokens,
             sleep_between_calls=args.sleep_between_calls,
             debug=args.debug,
             request_timeout=args.request_timeout

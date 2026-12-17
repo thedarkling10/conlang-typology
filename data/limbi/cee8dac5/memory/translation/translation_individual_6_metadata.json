@@ -1,0 +1,72 @@
+{
+  "input_sentence": "Give me the red bird!",
+  "lexicon_available": true,
+  "sentence_index": 6,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "comments": "The translation correctly follows the SOV word order, uses the appropriate lexical items for 'bird' (ʔaʃa) and 'red' (neka), and correctly forms the imperative suffix -ma on the verb 'lupa' (harmonizing with the central vowel 'a'). The gloss is accurate."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "Adjective precedes the noun ('neka ʔaʃa'), violating the strict Noun-Adjective modifier order (head-final N-Adj sequence).",
+              "type": "grammatical_violation",
+              "correction": "Change 'neka ʔaʃa' to 'ʔaʃa neka' (bird red).",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 397,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The suffix '-ma' for imperative was newly introduced. While it follows suffixal head-marking, let's check vowel harmony. The verb is 'lupa' (ends in 'a', which is transparent/neutral, usually triggering Front harmonic set, so '-me' or '-ma'? Wait, the grammar says: 'Central vowels (a, ə) act as transparent or neutral triggers, universally conditioning the Front harmonic set for suffixes across all occurrences.' Front harmonic set includes i, e, æ. Thus, a front-harmonizing suffix for a central-ending root like 'lupa' should take a front vowel like '-me' or '-mæ', not '-ma' (which contains a back/central low vowel 'a').",
+              "type": "phonological_violation",
+              "correction": "Change the imperative suffix to its front alternant due to vowel harmony triggered by the neutral 'a' in 'lupa', e.g., 'lupa-me'.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 397,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Imperative suffix '-me' uses a front vowel 'e', but vowel harmony states that central vowels like 'a' trigger the Front harmonic set, so '-me' is technically correct, but the justification mentions 'lupa' has a neutral/central vowel 'a'. Wait, 'lupa' ends in 'a', which triggers front harmonizing suffixes, so '-me' matches the front harmonic set correctly. However, does the imperative suffix exist in the lexicon or grammar? The grammar doesn't explicitly list an imperative suffix, though it's a reasonable deduction.",
+              "type": "grammatical_violation",
+              "correction": "Ensure suffixes strictly follow documented grammar, though productive derivation of an imperative suffix fitting vowel harmony is well-executed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 467,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "comments": "The translation correctly follows the SOV word order, uses the appropriate lexical items for 'bird' (ʔaʃa) and 'red' (neka), and correctly forms the imperative suffix -ma on the verb 'lupa' (harmonizing with the central vowel 'a'). The gloss is accurate."
+        },
+        "content_length": 413,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "oʃæ˥ pɹɑn˥",
+            "gloss": "o-big-INAN o-mountain-INAN",
+            "new_words": [
+                {"oʃæ˥": "big (inanimate gender form)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Prenominal adjective agreement with inanimate head nouns: [o-ADJ] [o-INAN.NOUN] expresses property attribution through gender-marked adjectives in prenominal position with obligatory inanimate prefix 'o-' and inanimate vowel quality (æ).",
+                    "justification": "The language expresses property attribution through prenominal adjectives that obligatorily agree with the head noun's inherent gender through prefix marking and vowel quality. The form oʃæ˥ 'big-INAN' carries the inanimate gender prefix o- and inanimate vowel quality (æ), positioned attributively before the head noun pɹɑn˥ 'mountain' (also marked with inanimate gender through vowel quality ɑ). Both elements carry the obligatory high tone (˥) marking on word-final syllables as a lexically contrastive phonological feature, independent of gender agreement. Gender agreement on adjectives is obligatory and automatically triggered by the head noun's inherent gender. This pattern is consistent with animate-marked examples such as iʃi˥ pis˥ (big-ANIM person-ANIM), demonstrating the productive nature of gender-marked prenominal adjectives across genders."
+                }
+            ]
+        }
+    ]
+}

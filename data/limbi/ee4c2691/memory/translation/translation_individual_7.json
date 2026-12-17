@@ -1,0 +1,36 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ba net li t'ep kok-si",
+            "gloss": "DET woman CONJ man speak-OBS",
+            "new_words": [
+                {
+                    "net": "woman (neologism derived from root /nat/, realized as /net/ due to coronal harmony with /n/)"
+                },
+                {
+                    "t'ep": "man (neologism derived from root /t'ap/, realized as /t'ep/ due to coronal harmony with /t'/)"
+                },
+                {
+                    "li": "conjunction particle (standard function word used to connect nouns)"
+                },
+                {
+                    "kok": "speak (realization of root /kak/ shifting to /kok/ due to peripheral consonant /k/)"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Coronal-triggered Vowel Shift",
+                    "justification": "Roots containing the phoneme /a/ shift to [e] when appearing with coronal consonants (like /n/ or /t'/) to maintain phonotactic constraints."
+                },
+                {
+                    "rule": "Peripheral-triggered Vowel Shift",
+                    "justification": "Verbal roots containing the underlying phoneme /a/ shift to [o] when followed by peripheral consonants (like /k/) to maintain phonotactic constraints."
+                },
+                {
+                    "rule": "Noun Coordination via Particle",
+                    "justification": "To maintain SOV structure while adhering to established grammatical standards, noun conjunction is handled by the particle 'li' rather than suffixation."
+                }
+            ]
+        }
+    ]
+}

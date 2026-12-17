@@ -1,0 +1,191 @@
+{
+  "sentences": [
+    {
+      "conlang_sentence": "ní kùlɔ́",
+      "gloss": "NOM dog",
+      "new_words": [],
+      "new_grammar_rules": [],
+      "english_sentence": "The big dog is sleeping.",
+      "sentence_index": 1
+    },
+    {
+      "conlang_sentence": "ní lɛ́ɾɛ̀ wɨ̀ ɲɛ́ mɔ́ mɛ́sɛ̀ dɔ́lɔ̀ qɤ́",
+      "gloss": "NOM book GEN 1SG LOC somewhere be.located Q",
+      "new_words": [
+        {
+          "mɛ́sɛ̀": "somewhere (locative noun; complement of mɔ́ 'LOC')"
+        },
+        {
+          "dɔ́lɔ̀": "to be located (intransitive verb root, disyllabic, back harmonic set; proposed as a root not in the existing lexicon, to be verified against the lexicon before adoption)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Locative predicates use an intransitive lexical verb in clause-final position, following SOV order. The locative phrase mɔ́ + NP precedes the verb as an oblique. The verb is left unsuffixed because it is intransitive and has no object for the fused 3SG.A.3SG.O marker to agree with.",
+          "justification": "The specification gives no copula and describes verb-final clauses, so a lexical verb fills the predicate slot. The -lù suffix is documented as a fused 3SG.A.3SG.O transitive marker, so it is not applied to an intransitive predicate with a 3SG subject. A new disyllabic root with back harmony matches the verb lexicon shape and avoids the existing kɔ́ɾɔ̀ 'to cut'."
+        },
+        {
+          "rule": "The question is marked by the documented yes/no particle qɤ́, placed clause-finally. The sentence is a yes/no question asking whether the speaker's book is located somewhere.",
+          "justification": "Using only the attested qɤ́ particle keeps question marking within the specification and avoids an undocumented wh-question strategy."
+        },
+        {
+          "rule": "Genitive possession with a pronominal possessor: the possessed noun comes first, then the genitive particle wɨ̀, then the possessor pronoun ɲɛ́ '1SG'. The pronoun harmonizes as a content word, while the function item wɨ̀ keeps its fixed vowel.",
+          "justification": "This follows the existing possessive construction (sɔ́lɔ̀ wɨ̀ wɛ́ɲɛ̀ 'the child's house') and the specification's treatment of pronouns as harmonizing content words and function items as non-harmonizing."
+        }
+      ],
+      "english_sentence": "Where is my book?",
+      "sentence_index": 2
+    },
+    {
+      "conlang_sentence": "mɔ́ tɔ́lɔ̀ xɔ́lɔ̀ kà ħà pɔ́ɾɔ̀-lù",
+      "gloss": "LOC person(NEW) water ACC PST give(NEW)-3SG.A.3SG.O [recipient 'person' is marked only by the locative mɔ́ 'at' in its attested sense; the specification does not describe a ditransitive or recipient construction, so this rendering is provisional; giver unexpressed, recovered from 3SG.A of -lù]",
+      "new_words": [
+        {
+          "tɔ́lɔ̀": "person (noun, back harmonic set; new lexicon entry required)"
+        },
+        {
+          "xɔ́lɔ̀": "water (noun, back harmonic set; new lexicon entry required)"
+        },
+        {
+          "pɔ́ɾɔ̀": "to give (verb, back harmonic set; new lexicon entry required; takes agreement suffix -lù, where 3SG.A indexes the giver and 3SG.O indexes the theme)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "She will give him water.",
+      "sentence_index": 3
+    },
+    {
+      "conlang_sentence": "ní wɛ́ɲɛ̀ mɔ́ sɔ́lɔ̀ ħà kàlà",
+      "gloss": "NOM child LOC house PST walk (intransitive, no agreement suffix) || Free translation: 'The child walked in the house.'",
+      "new_words": [],
+      "new_grammar_rules": [],
+      "english_sentence": "This child walked to that house yesterday.",
+      "sentence_index": 4
+    },
+    {
+      "conlang_sentence": "mɔ̀ʂɔ́-lù qɤ́",
+      "gloss": "mɔ̀ʂɔ́ [be.well; stative verb root; back harmonic set] -lù [3SG agreement suffix, back harmonic set; indexes unexpressed third-person subject] qɤ́ [Q: clause-final yes/no question particle]. Free translation: 'Is he/she/it well?'",
+      "new_words": [
+        {
+          "mɔ̀ʂɔ́": "be well (verb root; back harmonic set; takes the standard verbal agreement suffixes; listed as a verb rather than a separate stative class)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "Are you hungry?",
+      "sentence_index": 5
+    },
+    {
+      "conlang_sentence": "ní ɲɛ́ cɨ̀ɾɨ́ pɛ́ɾɛ̀ kà sɔ́ɾɔ̀-ɲù",
+      "gloss": "NOM 1SG bird red ACC see-1SG.A.3SG.O",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Subject marking: the clause-initial nominative marker ní precedes the subject pronoun ɲɛ́ (1SG).",
+          "justification": "The spec describes ní as a frequent clause-initial subject marker, so the subject is case-marked as the spec describes."
+        },
+        {
+          "rule": "Object marking: kà (ACC) follows the whole object noun phrase cɨ̀ɾɨ́ pɛ́ɾɛ̀.",
+          "justification": "The lexicon and grammar consistently gloss kà as ACC and it keeps its attested object-marking role after the full object phrase."
+        },
+        {
+          "rule": "Verb agreement: the suffix -ɲù is glossed 1SG.A.3SG.O, marking a first-person singular agent acting on a third-person singular object.",
+          "justification": "This follows the spec's agreement paradigm for -ɲù. The verb sɔ́ɾɔ̀ 'to see' keeps its lexical meaning and its back-vowel harmony with the suffix."
+        },
+        {
+          "rule": "Modifier construction: 'a red bird' is expressed with the existing noun cɨ̀ɾɨ́ 'bird' followed by the existing adjective pɛ́ɾɛ̀ 'red', with no indefinite article.",
+          "justification": "Using existing lexicon items avoids coining a new word and avoids a disharmonic form. Each word obeys backness harmony internally. Noun-adjective order is not fixed by the spec, so this order is provisional and should be confirmed against the grammar."
+        }
+      ],
+      "english_sentence": "Give me the red bird!",
+      "sentence_index": 6
+    },
+    {
+      "conlang_sentence": "ní ɾɛ́mɛ̀ ʂɛ̀n pɛ́lɛ̀ wɛ́kɛ̀lỳ",
+      "gloss": "NOM woman CONJ man talk-3SG(front)",
+      "new_words": [
+        {
+          "ɾɛ́mɛ̀": "woman (noun, front-class disyllable, high-low tone)"
+        },
+        {
+          "pɛ́lɛ̀": "man (noun, front-class disyllable, high-low tone)"
+        },
+        {
+          "wɛ́kɛ̀": "to talk (verb root, front-class disyllable, high-low tone)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The coordinator ʂɛ̀n joins two nouns as 'X and Y'. The plural particle lɔ́m is not used in this coordinated phrase, so no plurality is marked.",
+          "justification": "The specification attests lɔ́m only as a postposed particle after a noun and gives no coordination-scope rule. Omitting it avoids inventing an asymmetric plural pattern. ʂɛ̀n is provisional and should be confirmed against the full grammar."
+        },
+        {
+          "rule": "The verb wɛ́kɛ̀ takes the documented 3SG front-class agreement suffix -lỳ, forming wɛ́kɛ̀lỳ.",
+          "justification": "Every verb documented with a morphological frame in the specification takes an agreement suffix, so the bare root is unsupported. The -lỳ form is taken from the documented agreement suffixes (-lù/-lỳ) and matches the front harmonic class of the sentence. Its use with an intransitive verb is an extension that should be verified against the full grammar."
+        },
+        {
+          "rule": "Content words ɾɛ́mɛ̀, pɛ́lɛ̀ and wɛ́kɛ̀lỳ share the front-class harmonic pattern, and no aspect marker is added.",
+          "justification": "Shared harmonic class keeps the sentence internally consistent. No aspect form is specified for this construction, so none is invented. The translation's source meaning remains provisional until verified."
+        }
+      ],
+      "english_sentence": "The woman and the man are talking.",
+      "sentence_index": 7
+    },
+    {
+      "conlang_sentence": "ní ɲɛ́ kɛ́ʈɛ̀ lɔ́m kà jɛ́ʔ sɔ́ɾɔ̀-ɲù",
+      "gloss": "NOM 1SG cat PL ACC NEG see-1SG.A.3SG.O 'I do not see cats.'",
+      "new_words": [
+        {
+          "kɛ́ʈɛ̀": "cat (noun; disyllabic; front harmonic set, ɛ vowels; provisional lexical entry, no frequency attested)"
+        }
+      ],
+      "new_grammar_rules": [],
+      "english_sentence": "I do not see three cats.",
+      "sentence_index": 8
+    },
+    {
+      "conlang_sentence": "ʈɾɤ̀ɲ ʂɨ́lɨ̀",
+      "gloss": "ʈɾɤ̀ɲ mountain.N ʂɨ́lɨ̀ dark.ADJ (NOUN ADJ → 'dark mountain')",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Provisional: an attributive adjective follows the noun it modifies, so NOUN ADJ is glossed as 'ADJ NOUN' in English (e.g., ʈɾɤ̀ɲ ʂɨ́lɨ̀ = 'dark mountain'). This applies to attributive use only.",
+          "justification": "The source grammar does not specify adjective order. This rule is a provisional extension by analogy with the postposed noun-final dependent lɔ́m, and it should be reviewed before adoption. Predicative adjective use is unspecified and is not covered by this rule."
+        }
+      ],
+      "english_sentence": "There is a black mountain.",
+      "sentence_index": 9
+    },
+    {
+      "conlang_sentence": "ní wɛ́ɲɛ̀ lɔ́m mɔ́ mɛ̀ɾɛ́ ħà cɛ̀lɛ́",
+      "gloss": "NOM child PL LOC garden PST play",
+      "new_words": [
+        {
+          "mɛ̀ɾɛ́": "garden (noun; front-vowel set, matching wɛ́ɲɛ̀; no suffix class assigned, pending spec confirmation)"
+        },
+        {
+          "cɛ̀lɛ́": "to play (intransitive verb; front-vowel set; bare root with no suffix, which the spec permits via 'a root alone'; intransitive agreement pattern not separately listed in the lexicon, pending spec confirmation)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "The intransitive verb cɛ̀lɛ́ 'play' appears as a bare root with no agreement suffix, since the clause has no overt object.",
+          "justification": "The spec's Morphemes per word section states that words contain 'a root plus a single fused verbal suffix, or a root alone.' The bare root is therefore attested. The suffix-free form is used because no object is expressed, and the lexicon does not list a separate intransitive agreement form for cɛ̀lɛ́."
+        },
+        {
+          "rule": "UNVERIFIED, EXTRAPOLATED: The locative adjunct mɔ́ + NP follows the subject noun phrase, and the past marker ħà precedes the verb, after the adjunct.",
+          "justification": "This mirrors the attested pattern 'ní wɛ́ɲɛ̀ mɔ́ sɔ́lɔ̀ xɔ́lɔ̀ kà sɔ́ɾɔ̀-lù', in which a preverbal particle follows the locative adjunct and precedes the verb. The placement of ħà with an intransitive, object-less verb has not been confirmed against the spec and remains flagged for review."
+        },
+        {
+          "rule": "Plurality of the subject is expressed with the existing noun-final plural particle lɔ́m, which follows the noun it marks. The verb carries no subject-plurality agreement.",
+          "justification": "The spec describes lɔ́m as a noun-final dependent, so 'children' is wɛ́ɲɛ̀ lɔ́m without extending the spec's typology. The spec does not describe verbal marking of subject plurality, so none is added."
+        }
+      ],
+      "english_sentence": "Two children played in the garden.",
+      "sentence_index": 10
+    }
+  ],
+  "progress": {
+    "completed": 10,
+    "total": 10
+  }
+}

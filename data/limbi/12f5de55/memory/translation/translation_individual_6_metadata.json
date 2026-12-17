@@ -1,0 +1,360 @@
+{
+  "input_sentence": "Give me the red bird!",
+  "lexicon_available": true,
+  "sentence_index": 6,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The new_words entries are malformed. The provisional marker is placed inside the JSON key (e.g., \"tsɬàɾu (provisional)\") instead of being a separate field, so each entry is not a clean word/gloss pair.",
+          "type": "consistency_error",
+          "correction": "Restructure new_words as objects with separate fields, e.g., {\"form\": \"tsɬàɾu\", \"gloss\": \"red\", \"class\": \"adjective\", \"status\": \"provisional\"}.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss omits the English translation of the indefinite article 'a' and does not mark the object or the lack of an object index, so the gloss is not a complete morpheme-by-morpheme breakdown.",
+          "type": "glossing_error",
+          "correction": "Gloss the sentence fully, e.g., 'red bird 2SG-hold' with a note that the object is unindexed and the indefinite 'a' has no overt conlang counterpart, or add a clarifying gloss line for the object.",
+          "priority": 3
+        },
+        {
+          "issue": "The new_grammar_rules field is empty, but the translation implicitly relies on the rule that the unindexed object is an animate or inanimate argument with no suffix, and that 'red' precedes its noun. These are established rules, so the empty field is acceptable, but the translator should note that no new rules were introduced.",
+          "type": "consistency_error",
+          "correction": "Keep new_grammar_rules empty only if no new rules are introduced, and state explicitly that the sentence uses existing rules (prenominal adjective, SOV, subject prefix ku-, unindexed object).",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new adjective pʃàru ('red') and verb tsɬàwa ('give') are introduced without being flagged as new lexicon entries in a form consistent with the existing lexicon format (no word class or tone/valency details beyond the gloss string).",
+              "type": "lexical_error",
+              "correction": "Add complete lexicon-style entries for pʃàru and tsɬàwa, including class, tone pattern, valency and any stem notes, in the same format as the existing lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses '1.O' for the object suffix, whereas the specification glosses the suffix as '1' (e.g., 3ANIM.O, with 1SG.S/A for the prefix). The gloss notation is inconsistent with the source's conventions.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix as 1.O or 1 consistently with the specification's notation, e.g., '2SG.S/A-give-1.O' should be aligned with the style used in the spec examples (3ANIM.O, 1SG.S/A).",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for ì is given as 'DEF' although the lexicon marks ì as an unverified inferred definite marker with unspecified syntactic position. Using it in the translation and gloss presents an unverified meaning as established.",
+              "type": "consistency_error",
+              "correction": "Either flag the definite-marker gloss as provisional in the translation output or avoid relying on the unverified meaning of ì.",
+              "priority": 2
+            },
+            {
+              "issue": "The new imperative rule asserts an unexpressed 2SG subject with the ku- prefix as the imperative form. This extends the grammar with a mood strategy the specification does not describe. It is not contradictory, but the justification relies on analogy rather than attested data, and the rule does not address whether imperatives can take a subject NP.",
+              "type": "grammatical_violation",
+              "correction": "Present the imperative rule as a tentative extension and state explicitly that it is an inferred pattern, not an attested one, or limit it to contexts already supported by the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "The ditransitive rule restricts the object suffix to the recipient but does not state the status of the theme in relation to the animacy-based indexation rule. The example's theme 'hjàmí' is animate yet unindexed, which the new rule permits only implicitly, creating potential ambiguity with the existing optional animate indexation rule.",
+              "type": "consistency_error",
+              "correction": "Explicitly state that an animate theme in a ditransitive clause may remain unindexed, consistent with the optional indexation rule, and note how the recipient is distinguished from the theme when both are animate.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure places the adjective pʃàru between ì and hjàmí, which is consistent with prenominal modifiers, but the translation provides no grounds for the definite marker's position relative to the adjective, which is unspecified in the source.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the position of ì relative to the adjective or note that its placement is an assumption.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1648,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The determiner 'ì' is glossed as a definite marker (DEF.PROV), but the lexicon explicitly says its meaning is inferred and unverified and should not be used as an established fact.",
+              "type": "glossing_error",
+              "correction": "Gloss 'ì' with a neutral or unresolved label (e.g., FW or UNK), or flag the provisional status in the new_words or justification, rather than presenting it as a definite marker.",
+              "priority": 2
+            },
+            {
+              "issue": "The new verb 'tsɬàwa' is analysed as ditransitive, but no ditransitive verb is attested in the specification. The grammar describes verbs taking a single object suffix and does not establish ditransitive valency. Introducing a ditransitive frame is a substantial extension.",
+              "type": "grammatical_violation",
+              "correction": "Mark the ditransitive valency as a tentative extension in the justification, or restructure the clause so the recipient and theme are expressed within the attested transitive pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The new imperative rule (ku- with no overt subject) is inferred from a 'tentative' extension. The specification states that mood is not marked on the verb, so the claimed imperative reading is not supported by any attested pattern. The translation's mood reading depends on this unsupported rule.",
+              "type": "grammatical_violation",
+              "correction": "Do not assign imperative force through a new rule. Gloss the clause with its attested reading (e.g., 2SG subject, 1SG object) and let context determine the mood, or clearly mark the imperative as unverified.",
+              "priority": 2
+            },
+            {
+              "issue": "The output provides no free English translation, so the intended meaning of the conlang sentence (e.g., whether it is a request, statement, or other speech act) cannot be verified against the gloss.",
+              "type": "semantic_error",
+              "correction": "Add an explicit English free translation that matches the gloss and states the intended mood, with any mood inference marked as provisional.",
+              "priority": 3
+            },
+            {
+              "issue": "The new adjective 'pʃàru' ('red') and new verb 'tsɬàwa' ('give') are introduced without an explicit note that they are new coinages. The new_words entry gives no phonological check of their shape against the template, though both are phonotactically permissible (clusters in onset, low tones, initial stress).",
+              "type": "lexical_error",
+              "correction": "Add a note confirming that the new forms are consistent with the phonotactics (onset clusters allowed, initial stress, low tone) and that the meanings are provisional coinages.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2075,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The object suffix -mi is used to index the recipient ('me'), but the spec defines object suffixes as indexing the object. The theme 'red bird' is the object, so the -mi suffix misidentifies the argument it agrees with and conflicts with the attested single-object pattern.",
+              "type": "grammatical_violation",
+              "correction": "Index the theme (the animate bird, which may be left unindexed) as the object, and express the recipient with a grammatically licensed construction, such as a postposition or an alternative periphrastic form, or avoid the ditransitive by rephrasing so that -mi indexes the object. Alternatively, present the translation as untranslatable under the current grammar and flag the gap rather than inventing a valency extension.",
+              "priority": 1
+            },
+            {
+              "issue": "The new_grammar_rule invents a ditransitive extension that the specification does not provide. Claiming it is 'tentative' does not make it consistent with the grammar, and it contradicts the stated rule that the object suffix indexes the object.",
+              "type": "grammatical_violation",
+              "correction": "Remove the invented rule. Either flag the sentence as unsupported by the current grammar or provide a rule that is consistent with the specification's indexation and argument-marking rules.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss labels the determiner ì as 'UNK', but the lexicon gives ì as 'the (inferred definite marker)'. The translation also leaves the meaning as unresolved, creating an inconsistency with the lexicon entry.",
+              "type": "glossing_error",
+              "correction": "Gloss ì as 'DEF' or 'the (provisional)', matching the lexicon, and mark the inference as unverified.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words list includes 'ì' as a new word even though it already exists in the lexicon with a provisional meaning. This is redundant and inconsistent with the lexicon.",
+              "type": "consistency_error",
+              "correction": "Remove ì from new_words and cite the existing lexicon entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The coinages pʃàru 'red' and tsɬàwa 'to give' are not checked against the lexicon for existing items or for a clear basis in the spec. The adjective is also described as having 'initial stress' with no heavy syllable, which is consistent, but the justification is thin.",
+              "type": "lexical_error",
+              "correction": "Confirm that both forms are phonotactically valid and not already in use, and provide clear provisional status in the entry. Note that 'give' is not a verb that the lexicon documents as ditransitive.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1602,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The new grammar rule claims that 'no suffix is used to index a recipient' and that the verb takes no object suffix because the recipient cannot be indexed. The specification never mentions recipients, ditransitive verbs, or a restriction on indexing them. This is a new rule presented as a restatement of attested patterns.",
+              "type": "grammatical_violation",
+              "correction": "Remove the invented recipient-indexing rule. Either avoid a ditransitive verb, or state that the recipient is simply omitted without claiming a grammatical restriction the specification does not support.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification states that the rule 'restates the attested single-object-suffix pattern without extension,' but the specification has no attested pattern for recipients. The justification is therefore inaccurate.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim that the rule is attested, or support it from the specification. The specification only says that object indexation of animate objects is optional.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss gives the sentence as 'You give the red bird,' which is incomplete because 'give' requires a recipient. The translation silently drops a required argument of the source meaning, and the gloss's parenthetical reasoning is presented as grammatical fact.",
+              "type": "semantic_error",
+              "correction": "Either mark the omitted recipient explicitly as an unexpressed argument without invented grammar, or rephrase the source sentence using only verbs and arguments supported by the lexicon, with the translation's meaning intact.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss describes the verb as taking no object suffix because of a recipient restriction, but the bird is animate and the object suffix is optional under the specification. The omission of the suffix is thus permitted for a different reason (optional indexation), and the stated reason is wrong.",
+              "type": "glossing_error",
+              "correction": "Gloss the omission of -là as optional object indexation (animate object, overt NP present) rather than as a recipient restriction.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word tsɬàwa is coined as a verb of giving, which is a ditransitive concept. The lexicon has no ditransitive verbs, so its valency is unsupported, and the coinage is not justified by the specification.",
+              "type": "lexical_error",
+              "correction": "Mark the valency of tsɬàwa as unverified, or choose an existing verb or a monotransitive coinage whose argument structure matches the specification.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1211,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The definite marker 'ì' is glossed as DEF and used as an established function word, but the lexicon marks its meaning as inferred and unverified, and the grammar does not document a definite article.",
+              "type": "lexical_error",
+              "correction": "Avoid relying on 'ì' as a confirmed definite article. Either omit it (the spec does not require an article) or gloss it as an unverified/provisional particle and flag it in the output.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' entry claims a new rule for optional object suffixes with animate objects, but the specification already states that indexation of animate objects is optional. The entry is not a new rule.",
+              "type": "consistency_error",
+              "correction": "Remove the entry from new_grammar_rules or cite the existing spec rule instead of presenting it as new. No new grammar rule was needed for this sentence.",
+              "priority": 3
+            },
+            {
+              "issue": "The new adjective 'pʃàru' is phonotactically well-formed, but it differs from the existing rabbit noun 'pʃàlu' by a single segment, which creates a risk of confusion in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Consider a more distinct coinage for 'red' to avoid near-minimal pairs with existing lexemes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1099,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new adjective 'tsɬàru' contains /r/, which is not in the language's consonant inventory. The inventory has the tap /ɾ/ and no /r/.",
+              "type": "phonological_violation",
+              "correction": "Replace the /r/ with the tap /ɾ/ (e.g., 'tsɬàɾu') or another inventory segment.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'red bird 2SG.S-hold' does not distinguish the new lexical items' parts of speech or morphemes in the standard format used by the grammar's examples (e.g., 'ku-tsɬàwa' is not separated into prefix and stem, and 'ku' is not glossed as 2SG.S/A).",
+              "type": "glossing_error",
+              "correction": "Gloss the prefix with the grammar's convention, e.g., '2SG.S/A-hold', and gloss adjectives and nouns consistently with the grammar's abbreviations.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are formatted as single-key objects with the word as key and a description as value, rather than a consistent structure with separate fields for form, gloss, and class.",
+              "type": "consistency_error",
+              "correction": "Use a uniform structure such as {\"form\": ..., \"gloss\": ..., \"class\": ..., \"notes\": ...} for each new word.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 748,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss parenthetical mixes a grammatical explanation with the morpheme-by-morpheme gloss, making the gloss line harder to parse. 'Optional object indexation with an overt object NP' does not describe a morpheme.",
+              "type": "glossing_error",
+              "correction": "Keep the morpheme gloss line strictly to morphemes (e.g., 'red bird 2SG.S/A-hold') and move the note about the unindexed animate object into a separate annotation field.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb 'tsɬàwa' has its valency asserted in the notes ('takes subject prefix; object suffix optional') without being cross-checked against the lexicon's convention for transitive verbs, and the stem is not written with the stem-marking convention used in the lexicon (e.g., 'tsɬàw-').",
+              "type": "consistency_error",
+              "correction": "Mark the stem consistently with the lexicon convention and state its valency in the same format used for existing verbs such as 'tsktʃà'.",
+              "priority": 3
+            },
+            {
+              "issue": "The notes on 'tsɬàɾu' justify the coinage by avoiding 'near-minimal overlap with pʃàlu', which is not a grammatical or phonological requirement and adds unverifiable rationale.",
+              "type": "lexical_error",
+              "correction": "Remove the rationale or reword it as a neutral note; the coinage itself conforms to the phonotactics and does not need justification on overlap grounds.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1071,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The final vowel 'FV' is treated as a separate morpheme of the verb, but the specification defines no such final-vowel affix. Bound affixes are only CV prefixes/suffixes or bare consonants, and verb roots in the lexicon are unsegmented (e.g., 'tsktʃà', 'pʃìta').",
+              "type": "grammatical_violation",
+              "correction": "Either present 'tsɬàwa' as the unsegmented citation form of the verb (as in the lexicon) and remove the 'FV' gloss, or formally document the final vowel as part of the stem's form without treating it as an affix.",
+              "priority": 2
+            },
+            {
+              "issue": "The new verb is written with a hyphenated stem 'tsɬàw-' while its gloss and form are 'tsɬàwa'. This segmentation conflicts with the lexicon convention, where verbs are listed as whole unsegmented forms.",
+              "type": "consistency_error",
+              "correction": "List the verb as 'tsɬàwa' (low tone, 'hold') in the new_words entry, consistent with how other verbs such as 'kwà' and 'tsktʃà' are listed, and gloss it without a separate stem/suffix analysis.",
+              "priority": 3
+            },
+            {
+              "issue": "new_grammar_rules is empty even though the translation introduces a new grammatical element (the final-vowel 'FV' morpheme) and relies on an object-indexation note. This leaves the new morphology undocumented.",
+              "type": "consistency_error",
+              "correction": "Either remove the FV analysis entirely or add a new_grammar_rules entry documenting the final-vowel morpheme and its function, so the grammar and glossing are internally consistent.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 564,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The English free translation adds the definite article 'the' to 'red bird', but the gloss gives 'red bird' with no definiteness marking, and the grammar specifies no definite article in the language.",
+              "type": "glossing_error",
+              "correction": "Render the free translation as 'You hold a red bird' or 'You hold red bird', or gloss the article explicitly only if the source supports it.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries for 'tsɬàɾu' and 'tsɬàwa' are presented as established lexicon without being marked as provisional or inferred, unlike other inferred entries in the source lexicon.",
+              "type": "consistency_error",
+              "correction": "Flag both new words as provisional translator coinages, consistent with how the lexicon marks inferred meanings.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 419,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new_words entries are malformed. The provisional marker is placed inside the JSON key (e.g., \"tsɬàɾu (provisional)\") instead of being a separate field, so each entry is not a clean word/gloss pair.",
+              "type": "consistency_error",
+              "correction": "Restructure new_words as objects with separate fields, e.g., {\"form\": \"tsɬàɾu\", \"gloss\": \"red\", \"class\": \"adjective\", \"status\": \"provisional\"}.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss omits the English translation of the indefinite article 'a' and does not mark the object or the lack of an object index, so the gloss is not a complete morpheme-by-morpheme breakdown.",
+              "type": "glossing_error",
+              "correction": "Gloss the sentence fully, e.g., 'red bird 2SG-hold' with a note that the object is unindexed and the indefinite 'a' has no overt conlang counterpart, or add a clarifying gloss line for the object.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules field is empty, but the translation implicitly relies on the rule that the unindexed object is an animate or inanimate argument with no suffix, and that 'red' precedes its noun. These are established rules, so the empty field is acceptable, but the translator should note that no new rules were introduced.",
+              "type": "consistency_error",
+              "correction": "Keep new_grammar_rules empty only if no new rules are introduced, and state explicitly that the sentence uses existing rules (prenominal adjective, SOV, subject prefix ku-, unindexed object).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 509,
+        "amended": false
+      }
+    ]
+  }
+}

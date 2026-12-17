@@ -1,0 +1,422 @@
+{
+  "input_sentence": "Give me the red bird!",
+  "lexicon_available": true,
+  "sentence_index": 6,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 4,
+      "issues": [
+        {
+          "issue": "The compound ʁamirbwisi uses the bare stative root ʁamir directly as a modifier of bwisi. The grammar states that stative verbs cannot modify nouns directly and must be nominalized with /-Vr/ (cf. hulirir pluma 'cold feather'). The translation's claim that a lexicalized compound avoids this rule does not hold, because the stative root is still used as a noun modifier.",
+          "type": "grammatical_violation",
+          "correction": "Nominalize the stative root before compounding, e.g., ʁamirir bwisi (or a compound ʁamirirbwisi with the nominalizer retained), so that the modifier is a noun formed by /-Vr/ and word-class separation is preserved.",
+          "priority": 1
+        },
+        {
+          "issue": "The justification that the compound avoids the relative-clause criterion is unsound. The rigid class-separation rule, not only the relative-clause criterion, is violated by using a stative root as a noun modifier.",
+          "type": "grammatical_violation",
+          "correction": "Remove the claim that the compound is exempt from the modifier rules and apply the /-Vr/ nominalization rule instead.",
+          "priority": 2
+        },
+        {
+          "issue": "The new stative root ʁamir ('be red') and the compound ʁamirbwisi are not entered in the lexicon, and the compound is not analysed against the lexicon's existing stative verbs.",
+          "type": "consistency_error",
+          "correction": "Add ʁamir (stative, 'be red') to the lexicon and list ʁamirbwisi or its nominalized form as a derived noun, marked (ext.) where appropriate.",
+          "priority": 3
+        },
+        {
+          "issue": "The translation states that the imperative particle ʁu is 'not attested in the spec', but the spec lists /ʁu/ as the imperative particle (ext.) and gives an example with it.",
+          "type": "consistency_error",
+          "correction": "Remove the claim that ʁu is unattested. Describe it as the spec's imperative particle (ext.), and note only that the ditransitive imperative frame is new.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss line uses hyphens to segment the compound ʁamir-bwisi, but the spec reserves hyphens for suffixes and uses spaces for clitics and particles. Since ʁamir and bwisi are roots in a compound, the segmentation convention is misapplied.",
+          "type": "glossing_error",
+          "correction": "Gloss the compound with a clearly marked compound notation (e.g., ʁamir+bwisi or ʁamirir bwisi with spaces) consistent with the spec's conventions, and use the nominalizer gloss NMLZ if nominalized.",
+          "priority": 3
+        },
+        {
+          "issue": "The free pronoun ma and the recipient particle ʃu are introduced as new classes that the spec does not define. The spec's pronominal system is only agreement suffixes, and the proposed recipient particle is a new postnominal marker that is not justified by the spec's alignment system.",
+          "type": "grammatical_violation",
+          "correction": "Flag the free pronoun class and recipient particle as proposed extensions consistently in the paradigm table and lexicon, or express the recipient using an existing mechanism (e.g., the possessor-juxtaposition or the /ɡa/ comitative) if the spec's framework is to be respected.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The newly proposed items (/ma/ 1SG pronoun, /ʃu/ DAT particle, /ʁamir/ 'be red', /ʒumar/ 'give') are not marked as extensions in the gloss line, although the grammar requires every example using an extension item to carry '(ext.)' there.",
+              "type": "glossing_error",
+              "correction": "Add '(ext.)' to the gloss line for the example, or to each new item, e.g., 'ma(ext.) ʃu(ext.) ...', so that the proposed extensions are identified as the specification requires.",
+              "priority": 2
+            },
+            {
+              "issue": "The modifier 'ʁamirir bwisi' uses juxtaposition with the modifier preceding the head, which is identical in form to possession by juxtaposition (possessor precedes possessum). The sentence is therefore ambiguous between 'red bird' and 'the red one's bird'. The translation does not address this, and the existing 'hulirir pluma' precedent shares the problem.",
+              "type": "grammatical_violation",
+              "correction": "Note the ambiguity in the rules, or mark the modifier relation distinctly (for example, a linking or a different modifier construction), so that the attributive reading is not confused with possession.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical items /ʁamir/ 'be red' and /ʒumar/ 'give' and the pronoun /ma/ and particle /ʃu/ are not added to the lexicon, and the new_words list uses malformed single-key objects. This leaves the proposals inconsistent with the lexicon format.",
+              "type": "consistency_error",
+              "correction": "Add entries for /ma/, /ʃu/, /ʁamir/, and /ʒumar/ to the lexicon with pos, translation, and notes, marked as proposed extensions, and format new_words as consistent key-value records.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2339,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The attributive suffix /-Vr/ is glossed as MOD, but /-Vr/ is already defined in the grammar as the harmonizing nominalizer (NMLZ), and the same suffix is used for 'cold feather' (hulirir). MOD is also absent from the abbreviation list.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix as NMLZ, consistent with the existing nominalizer, or explicitly state that the nominalizer doubles as a modifier marker and update the abbreviation list and glossing conventions accordingly.",
+              "priority": 2
+            },
+            {
+              "issue": "The proposed rule says /X-Vr N/ is read as an attributive modifier and that this removes ambiguity. This conflicts with the existing rule that a nominalized verb followed by a noun is a relative clause with a gapped agent. For stative predicates such as ʁamir, which have no agent, 'ʁamirir bwisi' is therefore ambiguous between 'red bird' and a relative clause.",
+              "type": "grammatical_violation",
+              "correction": "Revise the rule to state explicitly that stative-derived /-Vr/ forms followed by a noun are attributive modifiers, and restrict the relative-clause rule to active verbs with agent gaps. Alternatively, use a distinct marker for stative modifiers.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexical items (ma, ʃu, ʁamir, ʒumar) are not added to the lexicon table and are presented only in new_words. The translation's justification also relies on the claim that stative roots 'cannot modify nouns directly' while introducing a modifier construction for them without a lexicon entry for the new suffix function.",
+              "type": "consistency_error",
+              "correction": "Add entries for ma, ʃu, ʁamir, and ʒumar to the lexicon, and add an entry or note for the modifier use of -Vr so that the lexicon matches the grammar rules.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation does not provide a free translation, so the intended meaning ('give me a red bird' or similar) must be inferred and is not stated. The imperative with a first-person recipient is plausible but unverified.",
+              "type": "semantic_error",
+              "correction": "Provide a free English translation alongside the gloss, for example 'Give me a red bird!', so the semantic mapping can be checked.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2747,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The attributive suffix /-ti/ is a new, non-harmonizing suffix. Its vowel /i/ is fixed rather than selected by the root's final vowel, which violates the vowel harmony rule that applies to all suffixes.",
+              "type": "phonological_violation",
+              "correction": "Remove /-ti/. If a suffix is needed, it must harmonize with the root's final vowel. Ideally, use the existing system instead (see the next issue).",
+              "priority": 1
+            },
+            {
+              "issue": "The spec already states that stative verbs modify nouns through the harmonizing nominalizer /-Vr/ (e.g., /hulirir pluma/ 'cold feather'). The translation invents a separate attributive suffix and states that /-Vr/ must not be used for stative modifiers. This contradicts the established grammar and introduces a second modifier strategy without justification.",
+              "type": "grammatical_violation",
+              "correction": "Form the modifier as /ʁamirir bwisi/ using the nominalizer /-ir/ (final /i/ → /i/), consistent with 'hulirir pluma'. Update the gloss and the rule accordingly.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss line for the imperative particle /ʁu/ lacks the required '(ext.)' marker, even though the lexicon and spec both list /ʁu/ as an extension item and the rule requires every example using an extension item to carry '(ext.)' in the gloss line.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'ʁu(ext.)' and 'IMP(ext.)' in the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words /ma/, /ʃu/, /ʁamir/, and /ʒumar/ (and the suffix /-ti/) are listed under new_words but have no corresponding entries in the lexicon, which the consistency requirements call for. The new 'ma' pronoun also lacks a lexicon entry for its case and particle behavior.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for /ma/, /ʃu/, /ʁamir/, and /ʒumar/ with '(ext.)' status and proper POS, and add entries for any suffixes introduced (or remove /-ti/ as recommended above).",
+              "priority": 2
+            },
+            {
+              "issue": "The dative rule states that the stative modifier 'precedes the head noun' while placing the recipient particle in the slot before the theme. The rule also does not specify how /ʃu/ interacts with the existing SOV order and the /in/ and /na/ alignment markers, leaving the ditransitive frame under-specified.",
+              "type": "grammatical_violation",
+              "correction": "Specify the full ditransitive frame (e.g., recipient + /ʃu/ precedes theme phrase, theme phrase precedes verb) and clarify that /ʃu/ is a postnominal particle attached to the recipient, consistent with /ɡa/.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2941,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The nominalized stative 'ʁamirir' directly precedes the noun 'bwisi'. Under the spec's relative-clause rule (a nominalized verb followed by a noun is a relative clause), this reads as 'bird that is red'. The rule text claims that stative modifiers 'read only as attributive adjectives, not as a relative clause.' The spec contains no such distinction, and its own 'hulirir pluma' example is the only precedent.",
+              "type": "grammatical_violation",
+              "correction": "Either state explicitly that stative nominalizations with no gap or object are attributive (and add this as a formal exception to the relative-clause rule), or reword the justification so it acknowledges that the construction is ambiguous under the existing rule and resolves it through the stative-modifier precedent."
+            },
+            {
+              "issue": "The nominalizer is glossed as '-ir(ext.)'. The nominalizer /-Vr/ is an existing, non-extension affix listed in the lexicon and grammar.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix as '-ir' (NMLZ) without '(ext.)', and mark only the stative root 'ʁamir(ext.)' as an extension item."
+            },
+            {
+              "issue": "The rule that ditransitive imperatives have 'no agent proclitic' is presented as a new rule, but the spec's imperative examples show the same bare pattern only for a monotransitive verb. The ditransitive extension is therefore an extrapolation, and the new rule does not explicitly state that it generalizes the existing pattern.",
+              "type": "consistency_error",
+              "correction": "Note that the bare-imperative pattern is extended from monotransitive verbs to ditransitive verbs, and confirm that 'ʒumar' as a volitional verb is not expected to take /in/ in imperatives."
+            },
+            {
+              "issue": "The new words 'ma', 'ʃu', 'ʁamir', and 'ʒumar' are not added to the lexicon table, even though the rules rely on them and the glossing marks them as extensions.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'ma', 'ʃu', 'ʁamir', and 'ʒumar' to the lexicon with their POS, stem class, and harmony or locative information, as was done for the other proposed items."
+            }
+          ]
+        },
+        "content_length": 2916,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new exemption for nominalized stative roots ('formally exempt from the relative-clause rule') is an ad hoc patch. Under the established rule, a nominalized verb followed by a noun is a relative clause, so 'ʁamirir bwisi' should be read as a relative clause. The exemption contradicts the spec's stated criterion rather than extending it.",
+              "type": "grammatical_violation",
+              "correction": "Reformulate the modifier strategy as a general rule for nominalized stative predicates (no agent, no gap) that precede the head as attributive modifiers, and revise the relative-clause criterion to exclude them. Or derive the attributive use from the existing 'hulirir pluma' pattern without a special exemption, and note the inconsistency with the relative-clause rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The ditransitive verb 'ʒumar' is classed as volitional, yet the new rule states that volitional verbs do not take /in/ in imperatives. The spec's imperative example only shows the bare verb omitting the agent, so generalizing the restriction to a whole verb class goes beyond the given data.",
+              "type": "consistency_error",
+              "correction": "Restrict the rule to the imperative construction as a whole (agent omitted in all imperatives, as in 'kati taːlis ʁu') rather than singling out volitional verbs, or state it as a general imperative rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses the abbreviation 'DAT', which is not among the abbreviations defined in the grammar. The rule also describes the particle as 'dative/recipient' even though the language is stated to have no dative case.",
+              "type": "glossing_error",
+              "correction": "Use a gloss consistent with the case-free system, such as RCP (recipient) or a newly defined abbreviation added to the abbreviation list. Align the rule description with the claim that the system is case-free.",
+              "priority": 3
+            },
+            {
+              "issue": "The new pronoun 'ma' is introduced as an independent first-person pronoun, although the spec states that the lexicon has no independent pronouns and that first-person agreement is carried only by the verbal suffix. The sentence also omits the verbal agreement suffix, which is expected for a volitional verb with an agent.",
+              "type": "grammatical_violation",
+              "correction": "Acknowledge the extension explicitly as proposed and justify why the recipient-based first person cannot be indexed by the verb. Alternatively, index the recipient through a suitable suffix or mark the pronoun as a recipient-only form to stay within the existing system.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line for the sentence labels 'ʒumar' as 'give(ext.)' and 'ʁu' as IMP(ext.), but the translation's free rendering treats 'ma' as the recipient without any stated agent. Because the imperative has no overt agent, the sentence does not index an agent, consistent with the spec, but the new rule's claim that the recipient precedes the theme is not supported by any attested ditransitive example.",
+              "type": "grammatical_violation",
+              "correction": "Note that the recipient-theme-verb order for ditransitive clauses is a new proposal, and check it against the SOV rule (object precedes verb). Consider adding an attested example or an explicit justification in the rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3535,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The proposed attributive rule for stative roots (/ʁamirir bwisi/) conflicts with the established relative-clause criterion in the spec, which says any nominalized verb followed by a noun is a relative clause and that the following-noun position is the sole criterion. The revision narrows that criterion instead of working within it, and the spec does not sanction this change.",
+              "type": "grammatical_violation",
+              "correction": "Reconcile the attributive stative construction with the existing rule. Either state that stative nominalizations are a separate, explicitly defined construction that the relative-clause criterion does not cover, or restrict the sentence to a form the existing rule already licenses, and flag the change as a deliberate revision of the spec's criterion.",
+              "priority": 1
+            },
+            {
+              "issue": "The free pronoun /ma/ is a new lexical class (independent pronouns) that the spec does not contain. The spec states that the existing lexicon has no independent pronouns and that word classes are rigidly separated. Its justification also rests on an exception that the spec did not establish for recipients.",
+              "type": "lexical_error",
+              "correction": "Either express the first-person recipient through an existing mechanism, or add /ma/ to the lexicon as a clearly flagged proposed extension with a full entry. Note that the verbal suffix is restricted to agents, so the reason it cannot index a recipient should be stated against the spec's agent-only indexing rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The new content words /ʁamir/ 'be red' and /ʒumar/ 'give' are used in the sentence but are absent from the lexicon table. The new recipient particle /ʃu/ and imperative form are also not recorded there, so the lexicon and the translation are inconsistent.",
+              "type": "consistency_error",
+              "correction": "Add entries for ʁamir (stative verb, be red), ʒumar (ditransitive verb, give), and the particle ʃu (recipient, ext.) to the lexicon, with their stems, suffix harmony, and status flags.",
+              "priority": 2
+            },
+            {
+              "issue": "The recipient-first, theme-second order in ditransitive clauses is a new syntactic rule. It departs from the spec's basic clause structure without a precedent in the sample data, even though the rule notes it is a proposal.",
+              "type": "grammatical_violation",
+              "correction": "Mark the ditransitive word order as a proposed extension in the glossed example as well as in the rules, or justify it from an existing pattern. Confirm that the object-before-verb rule still holds for both phrases.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for /ʒumar/ 'give' does not indicate its volitional class, even though the spec requires volitional verbs to take /in/ as agent and the imperative omits the agent. The gloss leaves this unexplained.",
+              "type": "glossing_error",
+              "correction": "Note in the gloss or lexicon entry that give is a volitional ditransitive verb, and explain that the agent is omitted in the imperative, following the spec's imperative pattern.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3540,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new stative-derived phrase 'ʁamirir bwisi' is labelled a relative clause, but the specification treats a nominalized stative preceding a noun as a modifier ('hulirir pluma' = 'cold feather'). The specification's relative-clause criterion is also applied inconsistently to these examples.",
+              "type": "consistency_error",
+              "correction": "Either classify 'ʁamirir bwisi' as a stative modifier ('red bird') consistent with the 'hulirir pluma' example, or explicitly reconcile the modifier and relative-clause criteria in the rules before applying them.",
+              "priority": 2
+            },
+            {
+              "issue": "The free pronoun /ma/ introduces a new pronominal word class that takes postnominal particles, which blurs the spec's rule that word classes are rigidly separated by morphology and that nouns are the only items taking nominal clitics.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the pronoun as a distinct class with its own morphology, or express the first-person recipient through an existing mechanism. Flag the pronoun's morphological class explicitly as a new class.",
+              "priority": 2
+            },
+            {
+              "issue": "The recipient particle /ʃu/ is a new postnominal case-like marker added alongside the spec's alignment clitics. The rule states it is 'not a case,' but it functions as a grammatical role marker, creating tension with the spec's statement that the language has no case-based marking beyond locative and alignment clitics.",
+              "type": "grammatical_violation",
+              "correction": "Clarify how /ʃu/ differs from case and from the comitative /ɡa/, or reframe it as an explicitly flagged extension of the nominal marking system with its scope defined.",
+              "priority": 2
+            },
+            {
+              "issue": "Gloss-line extension marking is inconsistent with the specification. The spec requires '(ext.)' in the gloss line, but the translation uses invented abbreviated forms such as '1SG.ext.', 'RCP.ext.', 'IMP.ext.', and 'give.ditr.volitional.ext.' that are not in the abbreviation list.",
+              "type": "glossing_error",
+              "correction": "Gloss each extension item as '1SG (ext.)', 'RCP (ext.)', 'IMP (ext.)', and use the standard '(ext.)' marker in the gloss line, adding any new abbreviations (e.g., DITR) to the abbreviation list.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical items (ʁamir, ʒumar, ma, ʃu, ʁu) are not added to the lexicon with the required '(ext.)' marking. The translation's new_words entries use descriptions that do not follow the lexicon's format or the spec's extension-status convention.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for ʁamir, ʒumar, ma, and ʃu with the same format as existing entries, marking each as an extension item with its class, final-vowel harmony consequences, and phonotactic check.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb 'ʒumar' is described as a 'volitional ditransitive' verb whose agent is omitted in the imperative, but the translation's imperative rule is asserted rather than derived from the spec. The spec's imperative examples only show monotransitive verbs, so extending the imperative frame to ditransitives is an unflagged grammatical extension.",
+              "type": "grammatical_violation",
+              "correction": "Flag the ditransitive imperative frame as a proposed extension, and state that the spec's imperative pattern is extended to ditransitives rather than attested.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3304,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The translation's rule that 'ʁamirir bwisi' is a modifier, not a relative clause, contradicts the spec's stated criterion that a nominalized verb followed by a noun is a relative clause. The spec's own 'hulirir pluma' example does not resolve this, so the justification relies on an unstated exception.",
+              "type": "grammatical_violation",
+              "correction": "Either cite the spec's modifier-versus-relative distinction explicitly and explain why stative-derived nominalizations differ, or mark the modifier analysis as a proposed extension and note the conflict with the stated relative-clause rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The imperative rule describes the monotransitive pattern /kati taːlis ʁu/ as 'attested', but the spec explicitly labels the imperative particle /ʁu/ as '(ext.)' and the imperative as a proposed extension.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that the imperative frame is attested. Describe the monotransitive and ditransitive imperative frames as proposed extensions, consistent with the spec's labelling of /ʁu/.",
+              "priority": 3
+            },
+            {
+              "issue": "The new stative root /ʁamir/ ('red') and the verb /ʒumar/ ('give') are not in the lexicon, and the lexicon entries and extension notes for them are missing. The stative /ʁamir/ also lacks a flagged note on its distinct class in the lexicon, though it is marked (ext.) in the gloss.",
+              "type": "lexical_error",
+              "correction": "Add lexicon entries for /ʁamir/ (stative, 'be red', subject /na/) and /ʒumar/ (volitional ditransitive, 'give'), with their harmony behaviour and (ext.) status, so the new items are documented consistently.",
+              "priority": 3
+            },
+            {
+              "issue": "The free pronoun /ma/ and the recipient particle /ʃu/ introduce a new word class and a new function-item marker. The spec states that word classes are rigidly separated and that function items form a small restricted set, so these additions are a substantial grammatical extension and their interaction with the 'postnominal' clitic system is not fully specified.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state how /ʃu/ relates to the existing /in/ and /na/ alignment clitics and whether the recipient phrase in ditransitives is otherwise unmarked, to avoid implying a new case-like system within the attested framework.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3816,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The modifier analysis 'ʁamirir bwisi' (nominalized stative followed by a noun) conflicts with the spec's stated criterion that a nominalized verb followed by a noun is a relative clause. The translation flags this but still relies on it.",
+              "type": "grammatical_violation",
+              "correction": "Either adopt a relative-clause analysis that fits the spec's criterion, or revise the spec's criterion to match its own modifier example 'hulirir pluma'. Resolve the internal contradiction explicitly rather than leaving the construction flagged as proposed.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses abbreviations not defined in the spec's list: 'VOL.DITR', 'RCP', and '1SG.FREE'. The 'STAT' label is applied to a modifier use, whereas the spec defines STAT as the stative subject marker.",
+              "type": "glossing_error",
+              "correction": "Add these abbreviations to the spec's list, marked as (ext.), or gloss them with the spec's existing conventions. Relabel the stative modifier so that it does not imply a stative subject.",
+              "priority": 3
+            },
+            {
+              "issue": "The second gloss line (morpheme-by-morpheme English) omits '(ext.)' markers for the extension items ma, ʃu, ʒumar, and ʁu, although the spec requires '(ext.)' on the gloss line for every example using an extension item.",
+              "type": "glossing_error",
+              "correction": "Add '(ext.)' to each extension item in the gloss line, or state that the convention is satisfied only on the first gloss line.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb 'ʒumar' is glossed as a volitional verb, but the spec's volitional verbs take /in/ as agent. The imperative omits the agent, and no /in/ appears, so the volitional status is not visible in the clause. The spec also gives no basis for a ditransitive 'give' class.",
+              "type": "grammatical_violation",
+              "correction": "Document the ditransitive verb class in the spec or note that the volitional class does not require /in/ in imperatives. Clarify how the agent-omission rule relates to the volitional marking.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3869,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The compound ʁamirbwisi uses the bare stative root ʁamir directly as a modifier of bwisi. The grammar states that stative verbs cannot modify nouns directly and must be nominalized with /-Vr/ (cf. hulirir pluma 'cold feather'). The translation's claim that a lexicalized compound avoids this rule does not hold, because the stative root is still used as a noun modifier.",
+              "type": "grammatical_violation",
+              "correction": "Nominalize the stative root before compounding, e.g., ʁamirir bwisi (or a compound ʁamirirbwisi with the nominalizer retained), so that the modifier is a noun formed by /-Vr/ and word-class separation is preserved.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification that the compound avoids the relative-clause criterion is unsound. The rigid class-separation rule, not only the relative-clause criterion, is violated by using a stative root as a noun modifier.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim that the compound is exempt from the modifier rules and apply the /-Vr/ nominalization rule instead.",
+              "priority": 2
+            },
+            {
+              "issue": "The new stative root ʁamir ('be red') and the compound ʁamirbwisi are not entered in the lexicon, and the compound is not analysed against the lexicon's existing stative verbs.",
+              "type": "consistency_error",
+              "correction": "Add ʁamir (stative, 'be red') to the lexicon and list ʁamirbwisi or its nominalized form as a derived noun, marked (ext.) where appropriate.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation states that the imperative particle ʁu is 'not attested in the spec', but the spec lists /ʁu/ as the imperative particle (ext.) and gives an example with it.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that ʁu is unattested. Describe it as the spec's imperative particle (ext.), and note only that the ditransitive imperative frame is new.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line uses hyphens to segment the compound ʁamir-bwisi, but the spec reserves hyphens for suffixes and uses spaces for clitics and particles. Since ʁamir and bwisi are roots in a compound, the segmentation convention is misapplied.",
+              "type": "glossing_error",
+              "correction": "Gloss the compound with a clearly marked compound notation (e.g., ʁamir+bwisi or ʁamirir bwisi with spaces) consistent with the spec's conventions, and use the nominalizer gloss NMLZ if nominalized.",
+              "priority": 3
+            },
+            {
+              "issue": "The free pronoun ma and the recipient particle ʃu are introduced as new classes that the spec does not define. The spec's pronominal system is only agreement suffixes, and the proposed recipient particle is a new postnominal marker that is not justified by the spec's alignment system.",
+              "type": "grammatical_violation",
+              "correction": "Flag the free pronoun class and recipient particle as proposed extensions consistently in the paradigm table and lexicon, or express the recipient using an existing mechanism (e.g., the possessor-juxtaposition or the /ɡa/ comitative) if the spec's framework is to be respected.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3812,
+        "amended": false
+      }
+    ]
+  }
+}

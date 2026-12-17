@@ -1,0 +1,22 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "na ɡaltu sulim",
+            "gloss": "na ɡaltu sulim\nSTAT dog sleep-STAT\nFree translation: The dog is asleep.",
+            "new_words": [
+                {"ɡaltu": "dog (noun, newly proposed; full lexicon record needed: POS noun, final vowel -u, back harmony, locative form to be specified)"},
+                {"sulim": "sleep (stative root, newly proposed; full lexicon record needed: POS stative, final vowel -im, non-volitional, fails imperative and 'deliberately' tests)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Stative subject marking, attested form only: the proclitic /na/ (STAT) attaches at the left edge of a bare-noun subject in a clause with a stative predicate. The clause takes no copula and no TAM marker, so tense and aspect are left to context. This sentence uses no modified noun phrase, so /na/ scopes only over the attested bare-noun pattern.",
+                    "justification": "The language has no copula, and verbs carry no tense or aspect inflection. The only attested TAM markers are /ta/ (past) and /mu/ (irrealis), so an unmarked clause is unspecified for tense. Restricting /na/ to a bare-noun subject keeps the sentence within the attested pattern and avoids the unverified scope extension."
+                },
+                {
+                    "rule": "Interpretation of the attested -Vr nominalization: stative verbs modify nouns only through -Vr nominalization. Stative verbs such as hulir may still be used directly as predicates. This is an interpretation of the existing rule, not a new constraint. The modifier 'big' is omitted here because no attested structure places a -Vr modifier under /na/.",
+                    "justification": "This keeps the modifier restriction as a consequence of the attested -Vr mechanism and avoids adding a rule that conflicts with direct stative predication in the existing lexicon."
+                }
+            ]
+        }
+    ]
+}

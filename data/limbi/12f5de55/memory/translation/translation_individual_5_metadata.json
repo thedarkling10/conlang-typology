@@ -1,0 +1,300 @@
+{
+  "input_sentence": "Are you hungry?",
+  "lexicon_available": true,
+  "sentence_index": 5,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The new verb ɲìkwà has no documented derivational basis. It appears to contain the root kwà 'eat' plus an unexplained ɲì- element, but the grammar documents no such prefix. The coinage is presented as an unanalysed root without justification.",
+          "type": "lexical_error",
+          "correction": "Either coin an unanalysed root with a note that it is a new lexical item, or explicitly document a productive derivation (for example a new prefix or tone-based derivation) in new_grammar_rules if the morpheme is meant to be segmented.",
+          "priority": 2
+        },
+        {
+          "issue": "The entry states that ɲìkwà is 'intransitive-like' and takes no object suffix. The grammar says all low-toned verbs take an optional object suffix, so this restriction is an undocumented exception to the verb paradigm.",
+          "type": "grammatical_violation",
+          "correction": "Remove the claim that the verb is intransitive-like, or document the restriction as a new grammar rule. Otherwise, classify ɲìkwà as an ordinary low-toned verb with optional object suffix.",
+          "priority": 3
+        },
+        {
+          "issue": "The new_grammar_rules field is empty, yet the coined verb's behaviour (obligatory subject prefix, no object suffix) is presented as a rule, creating an internal inconsistency between the word entry and the stated rules.",
+          "type": "consistency_error",
+          "correction": "Either move the behavioural note into new_grammar_rules as a documented rule or drop the behavioural claims from the word entry.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss '2SG.S-be.hungry' treats the verb stem as 'be.hungry' with no indication that it is a new coinage. The source-language meaning and the basis of the translation are not recorded, so the gloss cannot be verified against the source text.",
+          "type": "glossing_error",
+          "correction": "Mark the stem as a new coinage in the gloss (for example with an asterisk) and state the source sentence or intended meaning in the output so the rendering can be checked.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new grammar rule licenses predicate adjectives directly after the subject. The specification only describes predicate noun phrases and postpositional phrases in non-verbal predication, and it states that modifiers precede the nouns they modify. The rule extends the system without clear support in the spec.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the predicate-adjective pattern more carefully as an extension of the documented non-verbal predication, or express 'hungry' in a way that uses only documented constructions, such as a noun phrase or postpositional phrase.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification cites 'ú kwá ká' as evidence for predicate adjectives. That example has a noun (kwá 'food') plus a locative postposition, not an adjective, so it does not support the new rule.",
+              "type": "consistency_error",
+              "correction": "Remove the misleading citation or replace it with a relevant example, such as the documented predicate noun phrase pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word ɲìkwa is listed as an adjective but is not added to the lexicon. Its part of speech is also not reflected in the gloss, which does not indicate that it is an adjective.",
+              "type": "glossing_error",
+              "correction": "Gloss the word with its category if needed (for example 'hungry.ADJ') and record it in the lexicon with its class, tone, and any restriction on predicative use.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1006,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new word ɲìkwa is introduced without any grammatical or lexical justification for its word class. The translation gives it as a noun, but the spec gives no basis for a noun 'hunger', and the predicate use would normally call for a verb or stative form.",
+              "type": "lexical_error",
+              "correction": "Justify the word class in new_words, or use an existing verb or derivation. If 'hunger' is intended as a state, consider a verb form such as 'be hungry' with the subject prefix ku- (e.g., ku-ɲìkwa lìn), or note the non-verbal predication rule explicitly.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'hunger.N' uses a non-standard notation that is not established in the specification. Glosses should use consistent grammatical labels and should not mix word-class markers into the gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss the content word as 'HUNGER' (or 'hunger') without the '.N' suffix, and state the word class separately in the new_words entry.",
+              "priority": 3
+            },
+            {
+              "issue": "new_grammar_rules is empty even though the sentence uses non-verbal predication of a noun (subject pronoun followed directly by a noun predicate). The translation relies on an existing rule, but it does not document how the predicate is interpreted, which leaves the sentence's meaning unclear.",
+              "type": "consistency_error",
+              "correction": "Either add a note confirming that non-verbal predication follows the existing rule (subject followed by predicate, no copula), or rephrase the sentence to use a verb with agreement.",
+              "priority": 3
+            },
+            {
+              "issue": "The subject pronoun kú is used without agreement on a predicate. Since the spec states that agreement is obligatory for verbal subjects, the translation is acceptable only if the predicate is treated as a noun. This is not clearly established, and the sentence depends on that unverified interpretation.",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the translation that the predicate is a nominal predicate. If the intended meaning is 'you are hungry', a verbal construction with ku- would be more consistent with the verb-based system.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 256,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new grammar rule restates existing spec rules (obligatory subject-agreement prefixes on verbs, and ku- as the 2SG prefix) rather than introducing anything new. It is redundant and its justification is circular.",
+              "type": "consistency_error",
+              "correction": "Remove the new grammar rule, or replace it with a rule that is actually new, such as a note that the stative verb ɲìkwa 'be hungry' is intransitive and takes no object suffix. Cite the existing rules instead of presenting them as new.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb ɲìkwa 'to be hungry' is labelled 'stative' and 'intransitive', but the spec does not establish a stative/intransitive verb class. The labels are unsupported by the grammar and the lexicon.",
+              "type": "lexical_error",
+              "correction": "Describe the new verb with the spec's own categories (e.g., low-toned verb taking subject prefix and optional object suffix), or flag the stative/intransitive classification as provisional.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss '2SG.AGR-be.hungry' does not mark the prefix's boundary and the spec's gloss convention (e.g., 2SG.S/A), and the stem is not glossed with its tone pattern, which the spec treats as meaningful.",
+              "type": "glossing_error",
+              "correction": "Use the spec's glossing convention, e.g., '2SG.S/A-be.hungry Q', to match the grammar's examples.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 694,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The subject prefix ku- is written without a hyphen (kuɲìkwa), while the specification's examples consistently separate bound prefixes from roots with a hyphen (e.g., wà-tsktʃà-là, tì-tsktʃà-là).",
+              "type": "glossing_error",
+              "correction": "Write the sentence as 'ku-ɲìkwa lìn' to match the morpheme-boundary convention used in the specification's examples.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb ɲìkwa 'to be hungry' is introduced without a note that it is a new lexical item to be added to the lexicon, and its valency (whether it takes an object suffix) is not stated, although the spec says most verbs take subject prefixes and optional object suffixes.",
+              "type": "lexical_error",
+              "correction": "Add a lexicon-style note for ɲìkwa specifying word class (verb), low tone, and that it takes subject prefixes and optional object suffixes, consistent with other low-toned verbs.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 266,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new verb ɲìkwa is introduced with a valency claim (takes subject prefixes and optional object suffixes) that is not attested anywhere in the source. It is presented as established rather than as a provisional coinage.",
+              "type": "lexical_error",
+              "correction": "Mark ɲìkwa as a provisional, newly coined verb in the new_words entry, consistent with how the lexicon flags other inferred items, or add a note that its valency is unverified.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry uses a key-value object format ({\"ɲìkwa\": \"description\"}) that does not match the structure of the lexicon entries (word, class, gloss, notes), making the entry harder to integrate.",
+              "type": "consistency_error",
+              "correction": "Format the new word entry with the same fields used in the lexicon (form, word class, gloss, and notes), so it can be added directly.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 330,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new verb ɲìkwa is used with the 2SG subject prefix ku-, but its entry states that its valency is unattested. The subject-prefix behavior is assumed rather than confirmed.",
+              "type": "consistency_error",
+              "correction": "Keep the ku- prefix, since the grammar makes subject agreement obligatory for low-toned verbs, but mark the new entry as provisional and add it to the lexicon with the same field structure as other entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 384,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_words entry places the lexical description inside a single free-text string rather than in discrete fields, so the part of speech, tone, and status are not machine-readable.",
+              "type": "consistency_error",
+              "correction": "Restructure the new_words entry with separate keys for form, gloss, part of speech, tone, and status, matching the format of the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation's use of the 2SG subject prefix ku- on the provisional verb ɲìkwa is an assumption, since the entry itself states that valency is not yet attested. The gloss presents this agreement as established.",
+              "type": "glossing_error",
+              "correction": "Either note in the gloss or new_words entry that the prefix assignment is provisional, or treat the verb as unverified for agreement until attested.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 458,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The sentence omits the obligatory subject prefix. The grammar states that agreement is obligatory for the subject, except in subject-gapped relative clauses, and this sentence is a main clause.",
+              "type": "grammatical_violation",
+              "correction": "Add a subject prefix to the verb (e.g., ku- for the 2SG reading, giving ku-ɲìkwa lìn 'Are you hungry?'), or use the appropriate prefix for the intended subject, and gloss it as 2SG.S/A.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule claims that subject agreement may be left unmarked for provisional verbs. No such exception exists in the specification, so the rule contradicts the established grammar.",
+              "type": "grammatical_violation",
+              "correction": "Remove the invented rule. Verbs in this language take subject prefixes regardless of lexical status. Valency uncertainty affects only object suffixes, which are optional, not the obligatory subject prefix.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'no agreement marking; 2SG reading is provisional' is internally inconsistent. It acknowledges a 2SG reading while leaving the 2SG prefix ku- unrealized, so the gloss does not map onto any morpheme in the sentence.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb with its actual subject prefix (e.g., '2SG.S/A-be.hungry Q') and note the provisional status of the lexical item separately, not as a missing agreement marker.",
+              "priority": 2
+            },
+            {
+              "issue": "The new verb ɲìkwa is not in the lexicon. Its introduction is reasonable, but the translation does not note that the word is a coinage and gives no justification for its form beyond the provisional status.",
+              "type": "lexical_error",
+              "correction": "Mark ɲìkwa explicitly as a new coinage in the lexicon with its phonological justification (e.g., the onset ɲ and the low tone on the initial syllable, which are consistent with the phonology), and treat its valency as unverified without suspending subject agreement.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 867,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The tone of the second syllable of the new verb ɲìkwa is not marked, so the lexical tone pattern is ambiguous. Verbs in the lexicon are low-toned, but the marking on the final syllable is missing.",
+              "type": "phonological_violation",
+              "correction": "Mark both syllables explicitly for tone (e.g., ɲìkwà) so that the low-tone citation form of the new verb is unambiguous.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry states that the verb's valency is unverified, yet the translation uses it as a transitive-style form with the subject prefix only. This is consistent with the rules but leaves the coinage's status loosely documented.",
+              "type": "consistency_error",
+              "correction": "Keep the coinage note, but state that the new verb is intransitive-like in use here, or note that the object suffix is simply not used, so the usage is fully explained.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 329,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new verb ɲìkwà has no documented derivational basis. It appears to contain the root kwà 'eat' plus an unexplained ɲì- element, but the grammar documents no such prefix. The coinage is presented as an unanalysed root without justification.",
+              "type": "lexical_error",
+              "correction": "Either coin an unanalysed root with a note that it is a new lexical item, or explicitly document a productive derivation (for example a new prefix or tone-based derivation) in new_grammar_rules if the morpheme is meant to be segmented.",
+              "priority": 2
+            },
+            {
+              "issue": "The entry states that ɲìkwà is 'intransitive-like' and takes no object suffix. The grammar says all low-toned verbs take an optional object suffix, so this restriction is an undocumented exception to the verb paradigm.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim that the verb is intransitive-like, or document the restriction as a new grammar rule. Otherwise, classify ɲìkwà as an ordinary low-toned verb with optional object suffix.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules field is empty, yet the coined verb's behaviour (obligatory subject prefix, no object suffix) is presented as a rule, creating an internal inconsistency between the word entry and the stated rules.",
+              "type": "consistency_error",
+              "correction": "Either move the behavioural note into new_grammar_rules as a documented rule or drop the behavioural claims from the word entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss '2SG.S-be.hungry' treats the verb stem as 'be.hungry' with no indication that it is a new coinage. The source-language meaning and the basis of the translation are not recorded, so the gloss cannot be verified against the source text.",
+              "type": "glossing_error",
+              "correction": "Mark the stem as a new coinage in the gloss (for example with an asterisk) and state the source sentence or intended meaning in the output so the rendering can be checked.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 342,
+        "amended": false
+      }
+    ]
+  }
+}

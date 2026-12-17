@@ -1,0 +1,211 @@
+# Grammar
+
+## Morphology
+
+Words are mostly isolating. Roots are typically CV(N) or have dense consonant onsets, and most grammatical meaning is carried by separate function words. The main exception is the verb, which can take a small set of bound agreement affixes and a few derivational prefixes.
+
+Bound affixes are either CV or a single bare consonant. No bound affix ends in a consonant coda. The only bare-consonant affix is the causative prefix *ʃ-* (see Word formation), which has no vowel of its own and fuses with the onset of the following root. Only nasals may close a syllable, and only at the end of a word. Vowels cannot stand alone as syllables except word-initially.
+
+The verb is the only inflected category. It bears a subject prefix that agrees with the subject's animacy and person, and an object suffix that may index an animate object:
+
+```
+ʃmáŋ    tì-tsktʃà-là
+man     1SG.S/A-see-3ANIM.O
+'I see the man.'
+```
+
+```
+çwá     wà-tsktʃà-là
+child   3ANIM.S/A-see-3ANIM.O
+'The child sees him/her (an animate).'
+```
+
+Subject prefixes are *tì-* (1SG), *ku-* (2SG), *wà-* (3 animate), and *hà-* (3 inanimate). Object suffixes are *-mi* (1), *-ʃi* (2), and *-là* (3 animate). Agreement is obligatory for the subject, with the exception of subject-gapped relative clauses (see Subordination). Nouns carry no case.
+
+When both arguments are third-person animate, the subject prefix *wà-* and the object suffix *-là* are the same whichever noun is the agent. In such cases the grammatical relations are identified by word order: in the default SOV order, the first noun phrase is the subject and the preverbal object follows it. More generally, agreement distinguishes the arguments only when they differ in person, in animacy, or in whether they are indexed on the verb. Otherwise word order identifies the relations.
+
+Object indexation depends on animacy. Inanimate objects are never indexed. Animate objects may be indexed by the suffix *-là* (or *-mi*/*-ʃi* for 1 and 2 persons), but indexation of animate objects is optional. Therefore, the subject prefix reveals the animacy of the subject (*wà-* animate, *hà-* inanimate), and the presence of an object suffix indicates an animate object. The absence of an object suffix does not establish the animacy of the object: it may be an inanimate object, an unindexed animate object, or an unindexed argument of any kind.
+
+```
+ʃmáŋ    ɾjútsa    wà-pʃìta
+man     stone     3ANIM.S/A-carry
+'The man carries the stone.'
+```
+
+```
+ʃmáŋ    çwá       wà-pʃìta-là
+man     child     3ANIM.S/A-carry-3ANIM.O
+'The man carries the child.'
+```
+
+```
+ʃmáŋ    pɾàm      wà-kwà
+man     fish      3ANIM.S/A-eat
+'The man eats fish.'
+```
+
+In the last example, *pɾàm* 'fish' is animate, but the object is not indexed.
+
+Tense, aspect, and mood are not marked on the verb. Time is inferred from context, and the same form can be read in several ways:
+
+```
+ʃmáŋ    ɾjútsa    wà-pʃìta
+man     stone     3ANIM.S/A-carry
+'The man carries / carried / will carry the stone.'
+```
+
+Word formation is fairly productive. The prefix *pí-* forms agent nouns from verbs:
+
+```
+pí-pʃìta
+AGT-carry
+'carrier, porter'
+```
+
+The bare consonant prefix *ʃ-* forms a causative. It fuses with the root's onset to create a cluster, which is one of the language's characteristic onset patterns. The causative is restricted to consonant-initial roots. Vowel-initial verbs cannot take *ʃ-* and form causatives periphrastically instead.
+
+```
+ʃ-kwà
+CAUS-eat
+'feed'
+```
+
+```
+ʃmáŋ    çwá       wà-ʃkwà-là
+man     child     3ANIM.S/A-CAUS.eat-3ANIM.O
+'The man feeds the child.'
+```
+
+A verb can also be converted to a noun by changing its tone, without any segmental affix. This process is productive for verbs with a low-toned citation form, and the high-toned form names the product, substance, or result of the action:
+
+```
+kwà     (low tone)    'eat'
+kwá     (high tone)   'food'
+
+pʃìta   (low tone)    'carry'
+pʃíta   (high tone)   'load, cargo'
+```
+
+Tone-converted nouns are nominal and do not take the verbal prefixes or suffixes. The agent prefix *pí-* attaches only to low-toned verbs, so *pí-pʃìta* 'carrier' is formed from the verb, and it does not derive from *pʃíta* 'load'.
+
+Nouns are classified only by two-way animacy, and this distinction matters for verb agreement. Animate nouns include *ʃmáŋ* 'man', *çwá* 'child', *hjàmí* 'bird', and *pɾàm* 'fish'. Inanimate nouns include *ɾjútsa* 'stone', *ɬàpí* 'fire', and *mpìn* 'hand'. Nouns do not inflect for number. Plurality is expressed with the function word *ŋàn* 'many', which precedes the noun. *ŋàn* does not change the form of the subject prefix, so a plural animate subject still takes *wà-*:
+
+```
+ŋàn     çwá       wà-kwà        pɾàm
+many    child     3ANIM.S/A-eat fish
+'Many children eat fish.'
+```
+
+Independent pronouns are *ú* (1SG) and *kú* (2SG). Third-person referents are expressed by nouns or by the agreement affixes alone.
+
+## Syntax
+
+The basic word order is SOV, and the verb is usually the clause-final content word:
+
+```
+ʃmáŋ    pɾàm      wà-kwà
+man     fish      3ANIM.S/A-eat
+'The man eats fish.'
+```
+
+Non-verbal predication, including locative predication, uses no copula. The predicate noun phrase or postpositional phrase follows the subject:
+
+```
+ú       kwá   ká
+1SG     food  LOC
+'I (am) at the food.'
+```
+
+Adpositions are postpositions that follow their noun phrase. The locative postposition *ká* marks location:
+
+```
+ɬàpí    ká
+fire    LOC
+'at the fire'
+```
+
+```
+ʃmáŋ    ɬàpí    ká      wà-tsktʃà
+man     fire    LOC     3ANIM.S/A-see
+'The man looks at the fire.'
+```
+
+Possession uses the genitive particle *nà*, which follows the possessor and precedes the possessed noun:
+
+```
+ʃmáŋ    nà      çwá
+man     GEN     child
+'the man's child'
+```
+
+Modifiers precede the nouns they modify. The adjective *hàn* 'big' precedes its noun:
+
+```
+hàn     ʃmáŋ
+big     man
+'big man'
+```
+
+Negation is expressed by the preverbal particle *mú*, placed directly before the verb:
+
+```
+ʃmáŋ    ɾjútsa    mú      wà-pʃìta
+man     stone     NEG     3ANIM.S/A-carry
+'The man does not carry the stone.'
+```
+
+Yes/no questions are marked by the clause-final particle *lìn*. Word order does not change:
+
+```
+ʃmáŋ    ɾjútsa    wà-pʃìta    lìn
+man     stone     3ANIM.S/A-carry  Q
+'Does the man carry the stone?'
+```
+
+Noun phrases are coordinated with *sù*, which appears between the conjuncts. The verb agrees with the coordinated subject as follows: if at least one conjunct is animate, the subject prefix is *wà-*; if all conjuncts are inanimate, the subject prefix is *hà-*:
+
+```
+çwá     sù      ʃmáŋ    pɾàm      wà-kwà
+child   and     man     fish      3ANIM.S/A-eat
+'The child and the man eat fish.'
+```
+
+Subordination is limited to relative clauses. They are formed with the participial suffix *-kà* on the verb, and they precede the noun they modify. The relative clause is internally gapped, so the head noun is missing from the clause. The gap is identified by the verb's morphology as follows:
+
+- **Object gap:** The subject prefix is present, and the object suffix is absent regardless of the animacy of the gapped object. The gapped object is the head noun, and it is not indexed on the verb. This is an exception to the optional indexation of animate objects: in object-gap relatives, the absence of the object suffix is obligatory, because the head noun is the object.
+
+```
+[ʃmáŋ   wà-pʃìta-kà]    ɾjútsa
+man     3ANIM.S/A-carry-REL   stone
+'the stone that the man carries'
+```
+
+```
+[ʃmáŋ   wà-pʃìta-kà]    çwá
+man     3ANIM.S/A-carry-REL   child
+'the child that the man carries'
+```
+
+- **Subject gap:** The subject prefix is omitted. The object suffix is obligatory if the object is animate, and it is absent if the object is inanimate. The overt object noun phrase is placed before the verb. The head noun is the subject. The obligatory object suffix in this construction is what identifies the gap, so it is required even though object indexation is otherwise optional.
+
+```
+[çwá    pʃìta-là-kà]    ʃmáŋ
+child   carry-3ANIM.O-REL   man
+'the man who carries the child'
+```
+
+```
+[ɾjútsa    pʃìta-kà]    ʃmáŋ
+stone      carry-REL    man
+'the man who carries the stone'
+```
+
+Subject-gapped relative clauses are thus the only exception to obligatory subject agreement.
+
+Arguments are often omitted because the verb's agreement affixes already encode them. A sentence can consist of a verb with an animate object index and no overt noun phrase:
+
+```
+wà-tsktʃà-là
+3ANIM.S/A-see-3ANIM.O
+'He/she sees him/her (an animate).'
+```

@@ -1,0 +1,47 @@
+data,model,language_id,etapa,tip_eroare,solutie,rezultat
+2026-12-16,gemini-2.5-pro,-,alegere model,model redirectionat (deprecated -> gemini-3.8-flash),exclus din experiment,evitata etichetarea gresita a datelor
+2026-12-16,gemini-2.5-flash-lite,-,test compatibilitate,404 no longer available to new users,inlocuit cu gemini-3.6-flash,ok
+2026-12-16,gemini-4-hydrogen / gemini-3.8-flash / gemini-3.6-flash,-,planificare,rate limit nivel gratuit 20 RPD,de decis (nivel platit sau limitare),in asteptare
+2026-12-16,gemini-3.5-flash-lite,-,alegere model,cota gratuita 500 RPD (vs 20 la flash/hydrogen),propus ca model 2,compatibil (test OK fara redirectionare)
+2026-12-16,gemini-3.1-flash-lite,ee4c2691,translation,503 UNAVAILABLE (server suprasolicitat) la propozitia 6/10,backup in output/backup/ee4c2691_incercare1 + reluare etapa translation,in curs
+2026-12-16,gemini-3.1-flash-lite,ee4c2691,phonology,QA esuat (scor maxim 7/10; prag 9) dupa 10 iteratii,niciuna (comportament original: se pastreaza ultima versiune),fonologie completa (5/5 sectiuni)
+2026-12-16,gemini-3.1-flash-lite,ee4c2691,grammar,QA esuat (scor maxim 8/10; prag 9) dupa 10 iteratii,niciuna (comportament original),gramatica completa (Morphology + Syntax)
+2026-12-16,gemma-4-31b-it / gemma-4-26b-a4b-it,-,test compatibilitate,400 Thinking budget is not supported (si cu 0),ar necesita 2 modificari de cod,decizie in asteptare
+2026-12-16,gemini-3.5-flash-lite,ad77c281,phonology,503 UNAVAILABLE la primul apel,folder gol mutat in output/failed + reincercare,esuat
+2026-12-16,gemini-3.5-flash-lite,244e7717,phonology,503 UNAVAILABLE la primul apel,folder gol mutat in output/failed + reincercare,esuat
+2026-12-16,gemini-3.5-flash-lite,29591ec7,phonology,503 UNAVAILABLE la primul apel,folder gol mutat in output/failed + reincercare dupa 15 min,esuat
+2026-12-16,claude-haiku-5-5,-,configurare,pipeline fara suport Claude,adaugat LLMClientAnthropic + rutare claude + uv add anthropic,test --debug OK; asteapta cheie + credit
+2026-12-16,gemma-4-31b-it / gemma-4-26b-a4b-it,-,alegere model,necesita modificari de cod (thinking budget respins),decizie: nu se foloseste; se foloseste claude-haiku-5-5,exclus
+2026-12-16,gemini-3.5-flash-lite,d39cc40f,phonology,503 UNAVAILABLE la primul apel (a 4-a incercare; dupa 15 min pauza),folder gol mutat in output/failed + reincercari automate la 20 min (max 6),esuat
+2026-12-16,gemini-3.1-flash-lite,ee4c2691,translation,503 UNAVAILABLE la propozitia 10/10 (reluarea 1; 147 apeluri),backup in output/backup/ee4c2691_incercare2 (9 propozitii pastrate),partial 9/10
+2026-12-16,gemini-3.1-flash-lite,ee4c2691,translation,lipsa propozitia 10,traducere doar a propozitiei 10 cu --translation-sentence (acelasi prompt si QA; fisier translation.json),in curs
+2026-12-16,gemini-3.1-flash-lite,ee4c2691,translation (propozitia 10),503 UNAVAILABLE dupa 18 apeluri (QA in curs),reincercare dupa 10 min,esuat
+2026-12-16,gemini (toate),-,configurare,503 repetat opreste etape intregi (pipeline fara reincercare),adaugat retry_options in LLMClientGemini (429/5xx; 8 incercari; 5-120 s),test OK
+2026-12-16,gemini-3.1-flash-lite,ee4c2691,translation (propozitia 10),-,reincercare propozitia 10 cu --translation-sentence,OK (20 apeluri; QA 10/10 la iteratia 10); limba completa 10/10 traduceri
+2026-12-16,gemini-3.5-flash-lite,70db406f,phonology,503 UNAVAILABLE persistent (13 apeluri; reincercarile automate 8x epuizate),folder fara fonologie salvata mutat in output/failed; reluare maine dimineata,esuat
+2026-12-16,gemini-3.1-flash-lite,16731c2a,phonology,QA esuat dupa 10 iteratii,niciuna (comportament original),fonologie completa
+2026-12-16,gemini-3.1-flash-lite,16731c2a,grammar,QA esuat dupa 10 iteratii,niciuna (comportament original),gramatica completa
+2026-12-16,gemini-3.1-flash-lite,16731c2a,translation,amanata (cota zilnica insuficienta: ~200 apeluri necesare),traducere maine dupa 10:00 cu --language-id,in asteptare
+2026-12-16,gemini-3.1-flash-lite,6fc61b38,translation,amanata (cota zilnica epuizata),traducere maine dupa 10:00 cu --language-id,in asteptare
+2026-12-16,claude-haiku-5-5,e5b70699,toate,QA gramatica si lexicon esuat dupa 10 iteratii (continuat),niciuna (comportament original),COMPLET: 241 apeluri; cost 0.742 USD; lexicon 108; 10/10 traduceri
+2026-12-16,gemini-3.5-flash-lite,3db20b51,phonology,eroare in fonologie dupa 1 apeluri (seria B 1/6),folder fara fonologie mutat in output/failed,esuat
+2026-12-16,claude-haiku-4-5,09422171,phonology,conexiune internet cazuta (hotspot telefon deconectat),folder fara date mutat in output/failed,esuat
+2026-12-16,claude-haiku-5-5,1903a72d,phonology,conexiune internet cazuta (hotspot telefon deconectat),folder fara date mutat in output/failed,esuat
+2026-12-16,claude-haiku-5-5,e539234a,phonology,conexiune internet cazuta (hotspot telefon deconectat),folder fara date mutat in output/failed,esuat
+2026-12-16,claude-haiku-4-5,f5d59157,grammar,conexiune internet cazuta (hotspot telefon deconectat),reluare cu --language-id de la grammar,in curs
+2026-12-16,claude-haiku-5-5,12f5de55,translation,conexiune internet cazuta (hotspot telefon deconectat),reluare cu --language-id de la translation,in curs
+2026-12-16,gemini-3.5-flash-lite,2108beb3,grammar,getaddrinfo failed (internet cazut),reluare cu --language-id de la grammar,in curs
+2026-12-16,gemini-3.5-flash-lite,2108beb3,toate,pipeline complet dar continut trunchiat: phonology.txt fara sectiuni (doar lista de cuvinte); grammar.txt 3 randuri fara Morphology/Syntax; lexicon cu coloane decalate,niciuna - pastrat ca rezultat real (va fi not usable la eda_cc),complet tehnic / calitate slaba
+2026-12-16,gemini-3.5-flash-lite,c1aac757,translation,WinError 10065 (internet cazut ~20:02),reluare automata cu --language-id de la translation,in curs
+2026-12-16,claude-haiku-4-5,f5d59157,grammar,conexiune cazuta din nou ~20:06,reluare automata dupa 5 min (resume_lang),in curs
+2026-12-16,claude-haiku-5-5,12f5de55,toate,traducere intrerupta de caderea internetului; reluata,resume_lang (--language-id),COMPLET: lexicon 113; 10/10 traduceri
+2026-12-16,gemini-3.5-flash-lite,2108beb3,toate,BUG pipeline: llm_client pastra doar ultima bucata (part) a raspunsului Gemini (147 bucati la 115 apeluri) -> fonologie/gramatica/lexicon trunchiate,corectura in LLMClientGemini.generate (bucatile se lipesc); limba mutata in output/failed (nu se numara),exclus
+2026-12-16,gemini-3.5-flash-lite,c1aac757,toate,acelasi BUG pipeline (206 bucati la 178 apeluri) -> gramatica 177 caractere; lexicon 1 rand,corectura aplicata; limba mutata in output/failed (nu se numara),exclus
+2026-12-16,gemini-3.1-flash-lite,ee4c2691/16731c2a/6fc61b38,-,verificare: 3.1 trimite mereu o singura bucata,niciuna - datele 3.1 nu sunt afectate de bug,OK
+2026-12-16,gemini-3.5-flash-lite,cee8dac5,toate,-,prima limba 3.5 cu corectura bucatilor,COMPLET: 69 apeluri; fonologie 5/5; gramatica cu SOV; lexicon 105; 10/10 traduceri
+2026-12-16,claude-haiku-5-5,f83f4d38,toate,-,-,COMPLET (cost ~0.71 USD)
+2026-12-16,claude-haiku-5-5,0a54335d,toate,-,-,COMPLET (cost ~0.66 USD)
+2026-12-16,claude-haiku-4-5,f5d59157,grammar,2 caderi de internet (17:45 si 20:06); gramatica reluata de 2 ori,resume_lang,COMPLET: lexicon 97; 10/10 traduceri; cost total ~11.52 USD (din care ~2.48 pierduti la caderi)
+2026-12-17,gemini-3.1-flash-lite,16731c2a/6fc61b38,translation,generare oprita la cererea Irinei inainte de traduceri,incluse in data/limbi fara traduceri (fonologie+gramatica+lexicon complete; neevaluabile la check_sov),partial
+2026-12-17,claude-haiku-5-5,b3f4c23c,lexicon,internet cazut la 05:07 (laptop in sleep / hotspot); generare oprita la cererea Irinei,mutat in output/failed,esuat
+2026-12-17,gemini-3.5-flash-lite,fc9228bb,phonology,generare oprita la cererea Irinei in timpul fonologiei,mutat in output/failed,oprit

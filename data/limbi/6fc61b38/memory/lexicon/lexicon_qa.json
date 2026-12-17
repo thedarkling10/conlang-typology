@@ -1,0 +1,403 @@
+{
+  "final_qa": {
+    "overall_score": 3,
+    "issues": [
+      {
+        "issue": "Missing tone markings on numerous entries in the lexicon (e.g., #10-14, #17-23, #34, #37, #42-45, #50, #54, #61-63, #67-73, #77, #80, #82, #85-87, #99-100).",
+        "type": "inconsistency",
+        "correction": "Review all entries lacking tone markings and assign the appropriate tone (High-falling, Low-rising, High-level, or Low-level) to the nucleus of every syllable as required by the phonology section.",
+        "priority": 1
+      },
+      {
+        "issue": "The item 'piʔa' (#100) is labeled as a 'Function' word, but its definition 'mountain-top' is a noun, which belongs to the 'Content' class.",
+        "type": "inconsistency",
+        "correction": "Change the category of 'piʔa' from 'Function' to 'Content'.",
+        "priority": 2
+      },
+      {
+        "issue": "Duplicate entry for the function word 'kù' (#34 and #37).",
+        "type": "error",
+        "correction": "Remove the duplicate entry at #37.",
+        "priority": 3
+      },
+      {
+        "issue": "The entry 'tuki' (#99) is labeled as 'Function' and lacks the tone marking specified in the Grammar/Phonology documentation (which lists it as /tûkì/).",
+        "type": "inconsistency",
+        "correction": "Update entry #99 to 'tûkì' to maintain consistency with the provided grammar/phonology examples.",
+        "priority": 2
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "Lexicon entry 16 (/dùŋ/, inside) is classified as a Function word but contains a coda consonant (/ŋ/), violating the rule that function items must consist exclusively of open syllables (no coda consonants).",
+            "type": "inconsistency",
+            "correction": "Reclassify /dùŋ/ as a Content word, or modify the lexicon entry to an open-syllable structure (e.g., /dù/) if it must remain a Function word.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexicon entry 30 (/kàʔ/, towards) is classified as a Function word but contains a coda consonant (/ʔ/), violating the rule that function items must consist exclusively of open syllables.",
+            "type": "inconsistency",
+            "correction": "Reclassify /kàʔ/ as a Content word, or modify the lexicon entry to an open-syllable structure (e.g., /kà/) if it must remain a Function word.",
+            "priority": 1
+          },
+          {
+            "issue": "Duplicate entries exist in the lexicon (entries 4/5: /bìlì/, song; entries 25/26: /gùtù/, mountain-pass/pass).",
+            "type": "error",
+            "correction": "Remove the redundant entries for /bìlì/ and /gùtù/ to maintain a clean lexicon.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3929,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Illegal coda consonant in entry 85 (/tîk/)",
+            "type": "error",
+            "correction": "The consonant /k/ is not listed in the permissible set of coda consonants (/m, n, ŋ, l, ʔ/). Change the entry to utilize a permitted coda or an open syllable (e.g., /tîŋ/ or /tî/).",
+            "priority": 1
+          },
+          {
+            "issue": "Inconsistent application of nasalization",
+            "type": "inconsistency",
+            "correction": "The lexicon fails to indicate nasalization in many words where the 'nasal cloud' rule dictates it should occur (e.g., /mànì/ should be /mãnĩ̀/ due to the /m/ trigger; /nàŋù/ should be /nã̀ŋù/). The lexicon should be updated to consistently apply nasal diacritics to all vowels and liquid consonants affected by the nasal spreading rule.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3781,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The lexicon lists several words that violate the phonotactic rule: 'Clusters are disallowed within syllables. Across syllable boundaries, clusters are prohibited'. Several words contain illegal consonant clusters (e.g., 'dã̀ʔlũ̀', 'kàʔlù', 'kĩ̀tã̀', 'pàʔàm', 'pîʔã').",
+            "type": "inconsistency",
+            "correction": "Revise the lexicon to remove illegal clusters. For example, 'dã̀ʔlũ̀' could be 'dã̀lũ̀', 'kàʔlù' could be 'kàlù', and 'pàʔàm' could be 'pààm' or 'pàmàm'.",
+            "priority": 1
+          },
+          {
+            "issue": "The lexicon entries include 'Root verb', 'Active-stative inflection', and 'Noun class' notes that contradict the 'Word Shapes and Lexical Statistics' section and the 'Morphology' section, which defines how these features are generated via rules rather than lexicalized.",
+            "type": "inconsistency",
+            "correction": "Remove morphological information (inflections, noun classes) from the lexicon entries. The lexicon should contain the root forms; grammar rules should handle these inflections dynamically.",
+            "priority": 2
+          },
+          {
+            "issue": "There are discrepancies between the lexicon's tone markings and the phonology's requirement that every syllable has a tone. Some entries like 'gĩ̀lãn' and 'kǎlǎn' are clearly marked, but some entries lack consistent marking conventions described in the suprasegmental section (e.g., inconsistencies in marking the high-level or high-falling tones).",
+            "type": "inconsistency",
+            "correction": "Ensure all syllables in the lexicon are marked with the appropriate tone (High-falling, Low-rising, High-level, Low-level) as defined in the phonology section.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexicon entry 39 (/kǎlǎn/) provides specific inflected forms (/kálán/, /kâlân/) that violate the morphological rules stated in the grammar (inflections are meant to be generated rules, not hardcoded forms).",
+            "type": "inconsistency",
+            "correction": "Remove the hardcoded inflected forms from entry 39. List only the root form.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexicon entry 89 (/tûŋìk/) provides a noun class note (/tûʔìk/, /tûnìk/) that contradicts the grammar section's rules for noun class modification (infixing glottal stop or nasal and eliding final vowel).",
+            "type": "inconsistency",
+            "correction": "Remove the specific noun class forms from entry 89. Ensure the entry is just the root and let the grammar rule handle class modification.",
+            "priority": 2
+          },
+          {
+            "issue": "Some words in the lexicon violate the maximum two-syllable constraint (e.g., 'dã̀ʔlũ̀' is 3 syllables if the glottal stop counts as a bridge/separator or if interpreted as CVC-V-CVC).",
+            "type": "inconsistency",
+            "correction": "Ensure all words in the lexicon are at most two syllables long (e.g., adjust 'dã̀ʔlũ̀' or remove it).",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 3813,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Words contain onsetless syllables, violating the phonotactic rule 'All syllables must begin with an onset consonant (C)'.",
+            "type": "error",
+            "correction": "Modify the following words to include a glottal stop (or other valid consonant) as an onset for the second syllable: 6. bìà (e.g., bìʔà), 14. dã̀ã̀ (e.g., dã̀ʔã̀), 30. kàà (e.g., kàʔà), 38. kũ̀ũ̀ (e.g., kũ̀ʔũ̀), 65. nã̀ì (e.g., nã̀ʔì), 77. pààm (e.g., pàʔàm).",
+            "priority": 1
+          },
+          {
+            "issue": "Duplicate lexicon entries: 'kàlù' is defined twice as two different concepts ('fire' and 'wind').",
+            "type": "inconsistency",
+            "correction": "Rename one of the entries to be phonologically unique while adhering to the phonotactics (e.g., change 'kàlù' meaning 'wind' to 'kàlì' or another permutation).",
+            "priority": 2
+          },
+          {
+            "issue": "Semantic inconsistency: Two distinct root words provided for the same concept 'hand' (10. dã̀kĩ̀ and 53. mã̀nu) and 'rain' (14. dã̀ã̀ and 97. ʔìlì).",
+            "type": "inconsistency",
+            "correction": "Select one term per concept to serve as the primary lexical entry, or define the difference between them (e.g., if one is a specific type of rain or hand).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3491,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 4,
+        "issues": [
+          {
+            "issue": "The list of 'Lexical Items' provided at the end of the Phonology and Grammar section contradicts the primary lexicon (items 1-98). Several items appear in one but not the other, or differ in form.",
+            "type": "inconsistency",
+            "correction": "Remove the supplementary list of 'Lexical Items' from the Phonology/Grammar section and designate the initial lexicon table as the sole authority, ensuring all grammatical examples use roots found within it.",
+            "priority": 1
+          },
+          {
+            "issue": "The grammar section references the root '/tûkì/' multiple times, but this specific root is absent from the primary lexicon, which contains '/tûŋìk/' and '/tîŋ/' instead.",
+            "type": "inconsistency",
+            "correction": "Add the root '/tûkì/' to the lexicon or update the grammar examples to utilize an existing root like '/tûŋìk/' consistently.",
+            "priority": 1
+          },
+          {
+            "issue": "There are spelling and phonetic discrepancies between items in the grammar section's list and the main lexicon (e.g., Lexicon #36 '/kĩ̀tã̀/' vs. Grammar list item 6 '/kĩ̀tà/'; Lexicon #85 '/tîŋ/' vs. Grammar list item 22 '/tîk/').",
+            "type": "inconsistency",
+            "correction": "Standardize all orthography to match the primary lexicon, specifically correcting the nasalization and coda consonants in the examples to align with the provided phonotactic rules.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3497,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The item 'dùŋlì' creates an impermissible cluster across the syllable boundary (ŋ-l).",
+            "type": "inconsistency",
+            "correction": "Modify the second syllable onset to a non-cluster consonant, e.g., 'dùŋì'.",
+            "priority": 1
+          },
+          {
+            "issue": "The item 'gĩ̀ŋlũ̀' creates an impermissible cluster across the syllable boundary (ŋ-l).",
+            "type": "inconsistency",
+            "correction": "Modify the second syllable onset, e.g., 'gĩ̀ŋũ̀'.",
+            "priority": 1
+          },
+          {
+            "issue": "The item 'kǎì' contains a second syllable with an empty onset, which violates the requirement that all syllables must begin with a consonant.",
+            "type": "inconsistency",
+            "correction": "Insert an onset consonant into the second syllable, e.g., 'kǎlì'.",
+            "priority": 1
+          },
+          {
+            "issue": "The item 'nã̀ãn' contains a second syllable with an empty onset, which violates the requirement that all syllables must begin with a consonant.",
+            "type": "inconsistency",
+            "correction": "Insert an onset consonant into the second syllable, e.g., 'nã̀kãn'.",
+            "priority": 1
+          },
+          {
+            "issue": "The item 'pîã' contains a second syllable with an empty onset, which violates the requirement that all syllables must begin with a consonant.",
+            "type": "inconsistency",
+            "correction": "Insert an onset consonant into the second syllable, e.g., 'pîkã'.",
+            "priority": 1
+          },
+          {
+            "issue": "The item 'tûŋìk' contains a second syllable ('ìk') with an empty onset, which violates the requirement that all syllables must begin with a consonant.",
+            "type": "inconsistency",
+            "correction": "Modify the second syllable to begin with a consonant or ensure the word structure allows a different syllable division, e.g., 'tûŋì'.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 3532,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The list of 'Lexical Items' within the Grammar section is inconsistent with the primary lexicon (items 1–99), containing words not present in the primary list (e.g., /pîʔã/, /tîk/).",
+            "type": "inconsistency",
+            "correction": "Add the missing items /pîʔã/ (Content, Uncommon, 'mountain') and /tîk/ (Content, Uncommon, 'stone') to the primary lexicon to ensure alignment with the grammar examples.",
+            "priority": 2
+          },
+          {
+            "issue": "Spelling discrepancies exist between the Grammar section's 'Lexical Items' list and the primary lexicon for the same words (e.g., /mûŋãn/ vs /mûŋàn/, /kũ̀ʔũ̀/ vs /kũ̀ʔù/).",
+            "type": "inconsistency",
+            "correction": "Standardize the spelling in the primary lexicon to match the forms used in the grammar examples, or vice-versa, ensuring that entries like /mûŋãn/ (Item 62) and /kũ̀ʔũ̀/ (Item 38) are updated to match the phonetic forms used in the grammar section.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3532,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 4,
+        "issues": [
+          {
+            "issue": "Lexical entry 20 /gĩ̀lãn/ violates the 'CVC' or '(C)V-(C)V' structure requirement for content words, as it contains an 'n' coda in a disyllabic word that creates a closed syllable at the end of the word, but the syllable structure rules (CVC or (C)V-(C)V-(C)V?) are slightly ambiguous. More importantly, the phonotactics state 'Words may be monosyllabic (C)V(C) or disyllabic (C)V(C)-(C)V(C)'. /gĩ̀lãn/ is disyllabic: /gĩ̀/ and /lãn/. This is valid. However, looking closely at Phonotactics: 'Words are... disyllabic (C)V(C)-(C)V(C)'. This entry is valid. Wait, let me check other constraints.",
+            "type": "ambiguity",
+            "correction": "N/A",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical entry 10 /dã̀kĩ̀/ contains phonemically nasalized vowels /ĩ/ and /ã/. The phonology rule states 'Phonemically nasalized vowels... are inherently nasal'. The entry /dã̀kĩ̀/ does not match the rules of nasal spreading (left-to-right from a nasal consonant) or the nature of phonemically nasalized vowels. Actually, /dã̀kĩ̀/ is likely a typo for /dã̀kì/ or /dã̀kĩ̀/ is valid but the nasal spread rule might be misapplied in the lexicon examples.",
+            "type": "inconsistency",
+            "correction": "Ensure lexical entries follow the nasal spreading rule: 'nasalization spreads... from a nasal consonant (/m, n, ŋ/) through subsequent non-nasalized vowels and liquid consonants'. /dã̀kĩ̀/ implies the second vowel is nasalized despite no nasal consonant preceding it (unless 'dã̀' is the trigger, but /d/ is a plosive and blocks it).",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical entry 21 /gĩ̀lũ̀/ contains an inherently nasalized /ũ/. While the phonology allows it, the nasal spread rule creates a conflict because /gĩ̀/ (nasalized vowel) followed by /lũ̀/ (nasalized vowel) suggests a spread, but /l/ is a liquid. This is technically consistent, but many entries (like 62, 63, 64) have internal nasalized vowels without preceding nasal consonants, which might just be inherent features, but are inconsistently formatted.",
+            "type": "inconsistency",
+            "correction": "Standardize representation of inherent nasal vowels vs. derived nasalization.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical entry 101 /tîk/ is a duplicate of 85 /tîŋ/ (or similar) or violates syllable structure? /tîk/ is monosyllabic (C)V(C). This is allowed. However, it is essentially identical to 85 /tîŋ/ (rock) and 99 /tûkì/ (stone). The lexicon contains multiple words for the same concept with slight phonological variations.",
+            "type": "inconsistency",
+            "correction": "Remove or merge duplicate entries for the same concept (rock/stone).",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical entry 62 /mûŋàn/ is a trisyllabic structure violation. The phonotactics state 'Words are limited to a maximum of two syllables'. /mû-ŋà-n/ (or /mûŋ-àn/) appears to be three syllables if syllabified as mû-ŋà-n.",
+            "type": "inconsistency",
+            "correction": "Redefine or respell /mûŋàn/ to fit bisyllabic constraint (e.g., /mûŋàn/ -> /mûŋàn/ is CVC-VC? No, structure is CVC-CVC or CV-CV. This is CVC-VC). Ensure it is strictly disyllabic.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical entries 39 /kǎlǎn/ and 64 /nã̀kãn/ violate the phonotactics regarding syllable coda constraints in disyllabic words. The rules state 'Words may be ... disyllabic (C)V(C)-(C)V(C)'. Entry 39 /kǎlǎn/ is /kǎ-lǎn/. This is C-V-CVC. This fits. However, some entries like 39 /kǎlǎn/ end in 'n'. The phonotactics say 'Permissible coda consonants are restricted to the set: /m, n, ŋ, l, ʔ/'. These are valid.",
+            "type": "inconsistency",
+            "correction": "Ensure all entries strictly adhere to the syllable structure limit.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical entry 14 /dã̀ʔã̀/ is disyllabic but the second syllable starts with a glottal stop. The rules state 'All syllables must begin with an onset consonant (C)'. /ʔ/ is a valid onset. This is consistent. However, the nasalization spread: /dã̀/ (nasalized vowel) followed by /ʔã̀/. /d/ is a plosive, so it shouldn't trigger spread. The /ã/ is phonemically nasalized. This is consistent.",
+            "type": "inconsistency",
+            "correction": "None required, valid under strict rules, but potentially confusing for user.",
+            "priority": 3
+          },
+          {
+            "issue": "There are redundant entries for 'stone' (89, 99, 101) and 'mountain' (79, 100). The lexicon is bloated with duplicate roots.",
+            "type": "error",
+            "correction": "Consolidate duplicate meanings into single root entries.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical entry 10 /dã̀kĩ̀/ vs 12 /dã̀/ vs 13 /dã̀lũ̀/. Entry 10 and 13 seem to share a root 'blood' (dã̀). The derivational morphology is unclear in the lexicon.",
+            "type": "inconsistency",
+            "correction": "Define derived forms clearly or separate roots from derived forms.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3609,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Lexical entry 20 (/gĩ̀lãn/) contains a coda /n/ with a nasalized vowel /ĩ/, violating the rule that phonemically nasalized vowels are inherently nasal and neither trigger nor are subject to the nasal spreading rule, while standard nasalization spreading rules prohibit clusters or specific consonant sequences.",
+            "type": "inconsistency",
+            "correction": "Change /gĩ̀lãn/ to an orally-voweled form if nasalization is intended as a spread or use a different root structure. Based on the phonotactics, /gìlãn/ would be consistent if /ĩ/ is replaced by /ì/.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical entries 36 (/kĩ̀tã̀/) and 37 (/kũ̀/) are labeled as 'Function' words, but the phonology states function words must be (C)V or (C)V-(C)V and cannot contain nasalized vowels that are not triggered by nasal consonants.",
+            "type": "inconsistency",
+            "correction": "Update entries 36 and 37 to contain non-nasalized vowels: /kìtà/ and /kù/ respectively, or re-classify them as Content words if the nasalized vowels are required.",
+            "priority": 2
+          },
+          {
+            "issue": "Several entries (e.g., 10, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 52, 53, 55, 56, 58, 59, 60, 63, 64, 65, 66, 69, 73, 77, 93, 94) use nasalized vowels (ã, ĩ, ũ), but the phonology states that nasalization spreads progressively from nasal consonants. Many of these entries lack a trigger consonant before the vowel or have vowels that do not follow the nasal-trigger-spreading rule.",
+            "type": "inconsistency",
+            "correction": "Ensure all nasalized vowels follow the 'nasal cloud' rule (originating from a preceding /m, n, ŋ/). If the vowel is phonemically nasalized (inherent), the lexicon should clearly distinguish these from spread-based nasalization, or adhere to the phonotactic constraints provided.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical entry 39 (/kǎlǎn/) has a coda /n/, which is permitted, but the phonotactics and nasal spreading rules conflict with the provided tone and nasal distribution in this word.",
+            "type": "inconsistency",
+            "correction": "Adjust entry 39 to adhere to syllable structure and tonal constraints consistent with the phonology (e.g., /kǎlàŋ/ or /kǎlàl/).",
+            "priority": 3
+          },
+          {
+            "issue": "There is no list of 'Function' words provided in the 'Lexical Items' summary table vs the main lexicon (1-98). The summary table contains items like /tûkì/ and /pîʔã/ which are absent from the numbered lexicon, creating a mismatch in the provided data.",
+            "type": "inconsistency",
+            "correction": "Synchronize the main lexicon (1-98) with the summary table provided in the grammar section to ensure all items are accounted for.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical entry 77 (/pàʔàm/) contains a /ʔ/ in the middle of a syllable. The phonotactics state 'Clusters are disallowed within syllables.' and '/ʔ/ acts as a valid onset consonant'. A coda /ʔ/ followed by /à/ effectively acts as an onset to the next syllable, but this is formatted as a single closed syllable.",
+            "type": "inconsistency",
+            "correction": "Reformat entry 77 to conform to (C)V(C) syllable structures, such as /pàʔ-àm/ or /pàʔam/ if treated as disyllabic.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3492,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 3,
+        "issues": [
+          {
+            "issue": "Missing tone markings on numerous entries in the lexicon (e.g., #10-14, #17-23, #34, #37, #42-45, #50, #54, #61-63, #67-73, #77, #80, #82, #85-87, #99-100).",
+            "type": "inconsistency",
+            "correction": "Review all entries lacking tone markings and assign the appropriate tone (High-falling, Low-rising, High-level, or Low-level) to the nucleus of every syllable as required by the phonology section.",
+            "priority": 1
+          },
+          {
+            "issue": "The item 'piʔa' (#100) is labeled as a 'Function' word, but its definition 'mountain-top' is a noun, which belongs to the 'Content' class.",
+            "type": "inconsistency",
+            "correction": "Change the category of 'piʔa' from 'Function' to 'Content'.",
+            "priority": 2
+          },
+          {
+            "issue": "Duplicate entry for the function word 'kù' (#34 and #37).",
+            "type": "error",
+            "correction": "Remove the duplicate entry at #37.",
+            "priority": 3
+          },
+          {
+            "issue": "The entry 'tuki' (#99) is labeled as 'Function' and lacks the tone marking specified in the Grammar/Phonology documentation (which lists it as /tûkì/).",
+            "type": "inconsistency",
+            "correction": "Update entry #99 to 'tûkì' to maintain consistency with the provided grammar/phonology examples.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3543,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "Lexicon entries (format: ipa,pos,translation,grammar,derivation,notes):\n1. bàŋ,Content,night,,Root,Rare\n2. bàŋù,Content,star,,Root,Common\n3. bì,Function,with-regard-to,,Root,Uncommon\n4. bìlì,Content,song,,Root,Common\n5. bìlì,Content,song,,Root,Common\n6. bìŋ,Content,fish,,Root,Common\n7. bìʔà,Content,knife,,Root,Common\n8. bùŋì,Content,day,,Root,Common\n9. bǎtì,Content,weapon,,Root,Common\n10. bǎŋì,Content,net,,Root,Common\n11. dàkì,Content,hand,,Root,Common\n12. dàlì,Content,dance,Root verb,Root,Common\n13. dàʔ,Content,blood,,Root,Common\n14. dàʔlù,Content,bloodline,,Root,Common\n15. dàʔà,Content,rain,,Root,Rare\n16. dùŋ,Function,inside,,Root,Uncommon\n17. dùŋlì,Content,door,,Root,Common\n18. gàkù,Content,sleep,Root verb,Root,Common\n19. gàlà,Content,spear,,Root,Common\n20. gàŋ,Content,warrior,,Root,Common\n21. gìlàn,Content,language,,Root,Common\n22. gìlù,Content,breath,,Root,Uncommon\n23. gìŋlù,Content,clay,,Root,Common\n24. gìʔ,Content,tooth,,Root,Common\n25. gùtù,Content,mountain-pass,,Root,Uncommon\n26. gùtù,Content,pass,,Root,Uncommon\n27. kàlìŋ,Content,heat,,Root,Common\n28. kàlù,Content,fire,,Root,Common\n29. kàŋ,Content,jump,Root verb,Root,Common\n30. kàʔ,Function,towards,,Root,Common\n31. kàʔlù,Content,wind,,Root,Rare\n32. kàʔà,Content,storm,,Root,Common\n33. kì,Function,focus marker,,Root,Very common\n34. kìlì,Function,if,,Root,Common\n35. kìŋ,Content,friend,,Root,Common\n36. kù,Function,and,,Root,Uncommon\n37. kùlù,Content,heart,,Root,Common\n38. kĩ̀tà,Function,with,,Root,Common\n39. kũ̀,Function,more,,Root,Common\n40. kũ̀ʔù,Content,path,,Root,Rare\n41. kǎlǎn,Content,run,\"Active-stative inflection: Agentive /kálán/, Patientive /kâlân/\",Root,Common\n42. kǎʔì,Function,therefore,,Root,Common\n43. làkì,Content,field,,Root,Common\n44. làn,Content,daylight,,Root,Common\n45. làŋ,Content,food,,Root,Common\n46. lã̀tù,Content,water,,Root,Common\n47. lìlì,Content,bell,,Root,Common\n48. lî,Function,because,,Root,Uncommon\n49. lîkǎ,Content,tree,,Root,Uncommon\n50. lù,Function,towards,,Root,Common\n51. lùpǐŋ,Content,see,Root verb,Root,Common\n52. lùŋ,Content,bone,,Root,Uncommon\n53. lǎ,Function,from,,Root,Uncommon\n54. mànì,Content,child,,Root,Common\n55. mànù,Content,hand,,Root,Common\n56. mã̀,Function,not/negative,Used for negation,Root,Common\n57. mã̀lù,Content,friendship,,Root,Common\n58. mã̀tù,Content,house,,Root,Common\n59. mì,Function,topic marker,,Root,Very common\n60. mìnì,Content,eye,,Root,Common\n61. mìŋ,Content,dream,Root verb,Root,Common\n62. mìŋì,Content,vision,,Root,Common\n63. mû,Function,very,,Root,Common\n64. mûŋàn,Content,sun,,Root,Rare\n65. nàŋù,Content,honey,,Root,Common\n66. nàʔàn,Content,skin,,Root,Uncommon\n67. nàʔì,Content,ear,,Root,Uncommon\n68. nã̀kì,Content,spirit,,Root,Common\n69. nì,Function,but,,Root,Common\n70. nìlù,Content,fear,,Root,Common\n71. nîŋ,Content,gold,,Root,Common\n72. nù,Function,towards,,Root,Common\n73. nùlì,Function,below,,Root,Common\n74. nû,Function,exists/is,,Root,Common\n75. nûlã,Content,sky,,Root,Common\n76. pàlì,Content,leaf,,Root,Common\n77. pàŋ,Content,strike,Root verb,Root,Uncommon\n78. pàŋù,Content,victory,,Root,Common\n79. pàʔàm,Content,river,,Root,Rare\n80. pìŋù,Content,arrow,,Root,Common\n81. pîʔã,Content,mountain,,Root,Uncommon\n82. pù,Function,above,,Root,Common\n83. tàm,Content,hit/strike,Root verb,Root,Rare\n84. tìŋ,Content,voice,,Root,Common\n85. tìŋà,Content,shout,Root verb,,Common\n86. tìŋù,Content,village,,Root,Common\n87. tîk,Content,rock,,Root,Uncommon\n88. tù,Function,at/locative,,Root,Common\n89. tùlì,Content,friend,,Root,Common\n90. tùn,Content,winter,,Root,Common\n91. tûkì,Content,stone,\"Noun class: /tûʔìk/ (inanimate), /tûnìk/ (animate)\",Root,Common\n92. tûŋ,Content,truth,,Root,Common\n93. ŋàlù,Content,noon,,Root,Common\n94. ŋàtì,Content,shadow,,Root,Common\n95. ʔàn,Content,meat,,Root,Common\n96. ʔànà,Content,flesh,,Root,Common\n97. ʔâkǎ,Content,bird,,Root,Uncommon\n98. ʔì,Function,or,,Root,Rare\n99. ʔìlì,Content,rain,Root verb,Root,Common\n100. ʔìlù,Content,cloud,,Root,Common",
+  "content_after_qa": "1. bàŋ,Content,night,Root,Rare\n2. bàŋù,Content,star,Root,Common\n3. bì,Function,with-regard-to,Root,Uncommon\n4. bìlì,Content,song,Root,Common\n5. bìŋ,Content,fish,Root,Common\n6. bìʔà,Content,knife,Root,Common\n7. bùŋì,Content,day,Root,Common\n8. bǎtì,Content,weapon,Root,Common\n9. bǎŋì,Content,net,Root,Common\n10. daki,Content,hand,Root,Common\n11. dala,Content,dance,Root,Common\n12. da,Content,blood,Root,Common\n13. dalu,Content,bloodline,Root,Common\n14. daʔa,Content,rain,Root,Rare\n15. dù,Content,inside,Root,Uncommon\n16. dùŋì,Content,door,Root,Common\n17. gaku,Content,sleep,Root,Common\n18. gala,Content,spear,Root,Common\n19. gaŋ,Content,warrior,Root,Common\n20. gila,Content,language,Root,Common\n21. gilu,Content,breath,Root,Uncommon\n22. giŋu,Content,clay,Root,Common\n23. gi,Content,tooth,Root,Common\n24. gùtù,Content,mountain-pass,Root,Uncommon\n25. kàlìŋ,Content,heat,Root,Common\n26. kàlù,Content,fire,Root,Common\n27. kàŋ,Content,jump,Root,Common\n28. kà,Function,towards,Root,Common\n29. kàlì,Content,wind,Root,Rare\n30. kàʔà,Content,storm,Root,Common\n31. kì,Function,focus marker,Root,Very common\n32. kìlì,Function,if,Root,Common\n33. kìŋ,Content,friend,Root,Common\n34. kù,Function,and,Root,Uncommon\n35. kùlù,Content,heart,Root,Common\n36. kìtà,Function,with,Root,Common\n37. kù,Function,more,Root,Common\n38. kuʔu,Content,path,Root,Rare\n39. kǎlàŋ,Content,run,Root,Common\n40. kǎlì,Function,therefore,Root,Common\n41. làkì,Content,field,Root,Common\n42. làn,Content,daylight,Root,Common\n43. làŋ,Content,food,Root,Common\n44. latu,Content,water,Root,Common\n45. lìlì,Content,bell,Root,Common\n46. lî,Function,because,Root,Uncommon\n47. lika,Content,tree,Root,Uncommon\n48. lù,Function,towards,Root,Common\n49. lùpǐŋ,Content,see,Root,Common\n50. lùŋ,Content,bone,Root,Uncommon\n51. lǎ,Function,from,Root,Uncommon\n52. mani,Content,child,Root,Common\n53. manu,Content,palm,Root,Common\n54. mã,Function,not/negative,Root,Common\n55. malu,Content,friendship,Root,Common\n56. matu,Content,house,Root,Common\n57. mĩ,Function,topic marker,Root,Very common\n58. mini,Content,eye,Root,Common\n59. miŋ,Content,dream,Root,Common\n60. miŋi,Content,vision,Root,Common\n61. mû,Function,very,Root,Common\n62. muna,Content,sun,Root,Rare\n63. naŋu,Content,honey,Root,Common\n64. nakan,Content,skin,Root,Uncommon\n65. naʔi,Content,ear,Root,Uncommon\n66. naki,Content,spirit,Root,Common\n67. nì,Function,but,Root,Common\n68. nìlù,Content,fear,Root,Common\n69. niŋ,Content,gold,Root,Common\n70. nù,Function,towards,Root,Common\n71. nùlì,Function,below,Root,Common\n72. nû,Function,exists/is,Root,Common\n73. nula,Content,sky,Root,Common\n74. pàlì,Content,leaf,Root,Common\n75. pàŋ,Content,strike,Root,Uncommon\n76. pàŋù,Content,victory,Root,Common\n77. paʔa,Content,river,Root,Rare\n78. pìŋù,Content,arrow,Root,Common\n79. pika,Content,mountain,Root,Uncommon\n80. pù,Function,above,Root,Common\n81. tàm,Content,hit/strike,Root,Rare\n82. tìŋ,Content,voice,Root,Common\n83. tìŋà,Content,shout,Root,Common\n84. tìŋù,Content,village,Root,Common\n85. tîŋ,Content,rock,Root,Uncommon\n86. tù,Function,at/locative,Root,Common\n87. tùlì,Content,friend,Root,Common\n88. tùn,Content,winter,Root,Common\n89. tûŋì,Content,stone,Root,Common\n90. tûŋ,Content,truth,Root,Common\n91. ŋàlù,Content,noon,Root,Common\n92. ŋàtì,Content,shadow,Root,Common\n93. ŋan,Content,meat,Root,Common\n94. ŋana,Content,flesh,Root,Common\n95. ʔâkǎ,Content,bird,Root,Uncommon\n96. ʔì,Function,or,Root,Rare\n97. ʔìlì,Content,rain,Root,Common\n98. ʔìlù,Content,cloud,Root,Common\n99. tuki,Function,truth/certain,Root,Common\n100. piʔa,Function,mountain-top,Root,Common",
+  "content_changed": true,
+  "content_before_qa_csv": "ipa,pos,translation,grammar,derivation,notes\nbàŋ,Content,night,,Root,Rare\nbàŋù,Content,star,,Root,Common\nbì,Function,with-regard-to,,Root,Uncommon\nbìlì,Content,song,,Root,Common\nbìlì,Content,song,,Root,Common\nbìŋ,Content,fish,,Root,Common\nbìʔà,Content,knife,,Root,Common\nbùŋì,Content,day,,Root,Common\nbǎtì,Content,weapon,,Root,Common\nbǎŋì,Content,net,,Root,Common\ndàkì,Content,hand,,Root,Common\ndàlì,Content,dance,Root verb,Root,Common\ndàʔ,Content,blood,,Root,Common\ndàʔlù,Content,bloodline,,Root,Common\ndàʔà,Content,rain,,Root,Rare\ndùŋ,Function,inside,,Root,Uncommon\ndùŋlì,Content,door,,Root,Common\ngàkù,Content,sleep,Root verb,Root,Common\ngàlà,Content,spear,,Root,Common\ngàŋ,Content,warrior,,Root,Common\ngìlàn,Content,language,,Root,Common\ngìlù,Content,breath,,Root,Uncommon\ngìŋlù,Content,clay,,Root,Common\ngìʔ,Content,tooth,,Root,Common\ngùtù,Content,mountain-pass,,Root,Uncommon\ngùtù,Content,pass,,Root,Uncommon\nkàlìŋ,Content,heat,,Root,Common\nkàlù,Content,fire,,Root,Common\nkàŋ,Content,jump,Root verb,Root,Common\nkàʔ,Function,towards,,Root,Common\nkàʔlù,Content,wind,,Root,Rare\nkàʔà,Content,storm,,Root,Common\nkì,Function,focus marker,,Root,Very common\nkìlì,Function,if,,Root,Common\nkìŋ,Content,friend,,Root,Common\nkù,Function,and,,Root,Uncommon\nkùlù,Content,heart,,Root,Common\nkĩ̀tà,Function,with,,Root,Common\nkũ̀,Function,more,,Root,Common\nkũ̀ʔù,Content,path,,Root,Rare\nkǎlǎn,Content,run,\"Active-stative inflection: Agentive /kálán/, Patientive /kâlân/\",Root,Common\nkǎʔì,Function,therefore,,Root,Common\nlàkì,Content,field,,Root,Common\nlàn,Content,daylight,,Root,Common\nlàŋ,Content,food,,Root,Common\nlã̀tù,Content,water,,Root,Common\nlìlì,Content,bell,,Root,Common\nlî,Function,because,,Root,Uncommon\nlîkǎ,Content,tree,,Root,Uncommon\nlù,Function,towards,,Root,Common\nlùpǐŋ,Content,see,Root verb,Root,Common\nlùŋ,Content,bone,,Root,Uncommon\nlǎ,Function,from,,Root,Uncommon\nmànì,Content,child,,Root,Common\nmànù,Content,hand,,Root,Common\nmã̀,Function,not/negative,Used for negation,Root,Common\nmã̀lù,Content,friendship,,Root,Common\nmã̀tù,Content,house,,Root,Common\nmì,Function,topic marker,,Root,Very common\nmìnì,Content,eye,,Root,Common\nmìŋ,Content,dream,Root verb,Root,Common\nmìŋì,Content,vision,,Root,Common\nmû,Function,very,,Root,Common\nmûŋàn,Content,sun,,Root,Rare\nnàŋù,Content,honey,,Root,Common\nnàʔàn,Content,skin,,Root,Uncommon\nnàʔì,Content,ear,,Root,Uncommon\nnã̀kì,Content,spirit,,Root,Common\nnì,Function,but,,Root,Common\nnìlù,Content,fear,,Root,Common\nnîŋ,Content,gold,,Root,Common\nnù,Function,towards,,Root,Common\nnùlì,Function,below,,Root,Common\nnû,Function,exists/is,,Root,Common\nnûlã,Content,sky,,Root,Common\npàlì,Content,leaf,,Root,Common\npàŋ,Content,strike,Root verb,Root,Uncommon\npàŋù,Content,victory,,Root,Common\npàʔàm,Content,river,,Root,Rare\npìŋù,Content,arrow,,Root,Common\npîʔã,Content,mountain,,Root,Uncommon\npù,Function,above,,Root,Common\ntàm,Content,hit/strike,Root verb,Root,Rare\ntìŋ,Content,voice,,Root,Common\ntìŋà,Content,shout,Root verb,,Common\ntìŋù,Content,village,,Root,Common\ntîk,Content,rock,,Root,Uncommon\ntù,Function,at/locative,,Root,Common\ntùlì,Content,friend,,Root,Common\ntùn,Content,winter,,Root,Common\ntûkì,Content,stone,\"Noun class: /tûʔìk/ (inanimate), /tûnìk/ (animate)\",Root,Common\ntûŋ,Content,truth,,Root,Common\nŋàlù,Content,noon,,Root,Common\nŋàtì,Content,shadow,,Root,Common\nʔàn,Content,meat,,Root,Common\nʔànà,Content,flesh,,Root,Common\nʔâkǎ,Content,bird,,Root,Uncommon\nʔì,Function,or,,Root,Rare\nʔìlì,Content,rain,Root verb,Root,Common\nʔìlù,Content,cloud,,Root,Common",
+  "content_after_qa_csv": "word,translation,pos,notes\nbàŋ,Content,night,Root,Rare\nbàŋù,Content,star,Root,Common\nbì,Function,with-regard-to,Root,Uncommon\nbìlì,Content,song,Root,Common\nbìŋ,Content,fish,Root,Common\nbìʔà,Content,knife,Root,Common\nbùŋì,Content,day,Root,Common\nbǎtì,Content,weapon,Root,Common\nbǎŋì,Content,net,Root,Common\ndaki,Content,hand,Root,Common\ndala,Content,dance,Root,Common\nda,Content,blood,Root,Common\ndalu,Content,bloodline,Root,Common\ndaʔa,Content,rain,Root,Rare\ndù,Content,inside,Root,Uncommon\ndùŋì,Content,door,Root,Common\ngaku,Content,sleep,Root,Common\ngala,Content,spear,Root,Common\ngaŋ,Content,warrior,Root,Common\ngila,Content,language,Root,Common\ngilu,Content,breath,Root,Uncommon\ngiŋu,Content,clay,Root,Common\ngi,Content,tooth,Root,Common\ngùtù,Content,mountain-pass,Root,Uncommon\nkàlìŋ,Content,heat,Root,Common\nkàlù,Content,fire,Root,Common\nkàŋ,Content,jump,Root,Common\nkà,Function,towards,Root,Common\nkàlì,Content,wind,Root,Rare\nkàʔà,Content,storm,Root,Common\nkì,Function,focus marker,Root,Very common\nkìlì,Function,if,Root,Common\nkìŋ,Content,friend,Root,Common\nkù,Function,and,Root,Uncommon\nkùlù,Content,heart,Root,Common\nkìtà,Function,with,Root,Common\nkù,Function,more,Root,Common\nkuʔu,Content,path,Root,Rare\nkǎlàŋ,Content,run,Root,Common\nkǎlì,Function,therefore,Root,Common\nlàkì,Content,field,Root,Common\nlàn,Content,daylight,Root,Common\nlàŋ,Content,food,Root,Common\nlatu,Content,water,Root,Common\nlìlì,Content,bell,Root,Common\nlî,Function,because,Root,Uncommon\nlika,Content,tree,Root,Uncommon\nlù,Function,towards,Root,Common\nlùpǐŋ,Content,see,Root,Common\nlùŋ,Content,bone,Root,Uncommon\nlǎ,Function,from,Root,Uncommon\nmani,Content,child,Root,Common\nmanu,Content,palm,Root,Common\nmã,Function,not/negative,Root,Common\nmalu,Content,friendship,Root,Common\nmatu,Content,house,Root,Common\nmĩ,Function,topic marker,Root,Very common\nmini,Content,eye,Root,Common\nmiŋ,Content,dream,Root,Common\nmiŋi,Content,vision,Root,Common\nmû,Function,very,Root,Common\nmuna,Content,sun,Root,Rare\nnaŋu,Content,honey,Root,Common\nnakan,Content,skin,Root,Uncommon\nnaʔi,Content,ear,Root,Uncommon\nnaki,Content,spirit,Root,Common\nnì,Function,but,Root,Common\nnìlù,Content,fear,Root,Common\nniŋ,Content,gold,Root,Common\nnù,Function,towards,Root,Common\nnùlì,Function,below,Root,Common\nnû,Function,exists/is,Root,Common\nnula,Content,sky,Root,Common\npàlì,Content,leaf,Root,Common\npàŋ,Content,strike,Root,Uncommon\npàŋù,Content,victory,Root,Common\npaʔa,Content,river,Root,Rare\npìŋù,Content,arrow,Root,Common\npika,Content,mountain,Root,Uncommon\npù,Function,above,Root,Common\ntàm,Content,hit/strike,Root,Rare\ntìŋ,Content,voice,Root,Common\ntìŋà,Content,shout,Root,Common\ntìŋù,Content,village,Root,Common\ntîŋ,Content,rock,Root,Uncommon\ntù,Function,at/locative,Root,Common\ntùlì,Content,friend,Root,Common\ntùn,Content,winter,Root,Common\ntûŋì,Content,stone,Root,Common\ntûŋ,Content,truth,Root,Common\nŋàlù,Content,noon,Root,Common\nŋàtì,Content,shadow,Root,Common\nŋan,Content,meat,Root,Common\nŋana,Content,flesh,Root,Common\nʔâkǎ,Content,bird,Root,Uncommon\nʔì,Function,or,Root,Rare\nʔìlì,Content,rain,Root,Common\nʔìlù,Content,cloud,Root,Common\ntuki,Function,truth/certain,Root,Common\npiʔa,Function,mountain-top,Root,Common",
+  "csv_content_changed": true
+}

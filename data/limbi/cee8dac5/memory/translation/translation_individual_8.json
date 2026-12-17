@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "dalu hĩtə tũ ʃine-ma",
+            "gloss": "dog three NEG see-PRS",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Negation suffix or particle",
+                    "justification": "The provided grammar lacks a specific negation marker, so a suffix `-ma` (or negative marker) is added following head-marking and suffixal patterns."
+                }
+            ]
+        }
+    ]
+}

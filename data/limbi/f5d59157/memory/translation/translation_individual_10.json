@@ -1,0 +1,23 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "du-i-pɹim˥ du-i-θɑŋk˥ ne˩ du-ɑ̃-tʃõŋ.kɑ˩ du-ɑ̃-ɡɑp˩",
+            "gloss": "DU-3SG.ANIM-small DU-3SG.ANIM-kick CONJ DU-1DU-house.LOC DU-1DU-sleep",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Subject agreement retention in coordinate predicates with distinct subjects: When finite verbs are coordinated with ne˩ and have different subjects, subject agreement marking typically persists on both predicates to indicate the subject shift across the coordinate domain. This applies the existing rule that subject agreement is obligatory on all finite verbs (documented in §Verb Morphology) to coordinate structures where subjects differ, though pragmatic factors may influence agreement marking retention.",
+                    "justification": "The example du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩ shows retention of distinct subject agreement markers on both coordinated finite verbs: du-i- marks third person dual animate (they two) while du-ɑ̃- marks first person dual animate (we two). This is consistent with the existing grammar rule that subject agreement is obligatory on finite verbs and the documented pragmatic optionality of subject NP ellipsis in coordinates (§Coordination and Subordination). The retention of distinct subject agreement markers on both verbs serves a disambiguating function without introducing new obligatory requirements—it represents the typical realization when subjects are semantically distinct."
+                },
+                {
+                    "rule": "Lexicalized nasal vowel locative marking for tʃoŋ.kɑ: The noun tʃoŋ.kɑ 'house' belongs to a closed class of lexicalized locative nouns (documented in lexicon entries 63, 51, and 116: tʃoŋ.kɑ, pʃiʃ, θɑu) that form locatives through nasal vowel extension on the initial syllable of the first morpheme, producing tʃõŋ.kɑ˩. The nasal feature applies to the first vowel (o→õ) while the stem's final syllable tone (˩) remains unchanged. This lexicalized exception applies instead of the productive tæ- locative prefix.",
+                    "justification": "The locative form tʃõŋ.kɑ˩ correctly applies the documented nasal vowel pattern to the location noun tʃoŋ.kɑ (lexicon entry 63). The nasal vowel appears on the first syllable's vowel (o becomes õ) while the original tone marking on the final syllable persists, confirming this systematic exception to productive locative marking. This pattern is documented in the existing grammar (§Locative Marking) and lexicon entries for all three lexicalized location nouns; no new rule is introduced, only consistent application of existing documented practice."
+                },
+                {
+                    "rule": "Adjective substantive usage: Adjectives may function as noun substantives (noun-like arguments) when appearing with agreement morphology in argument positions. The form du-i-pɹim˥ 'the two small ones' uses the adjective pɹim˥ 'small' with dual animate agreement (du-i-) functioning as a noun phrase argument, eliminating the need for an overt noun head.",
+                    "justification": "The phrase du-i-pɹim˥ appears as the subject of du-i-θɑŋk˥ 'they-two kick'. Rather than requiring an explicit noun (*du-i-pɹim˥ du-i-o 'two small people'), the adjective pɹim˥ with dual animate agreement serves as a complete noun phrase meaning 'the two small ones'. This is consistent with the documented prenominal adjective agreement rule (§Adjective Agreement) and extends it to allow adjectives bearing agreement morphology to function as substantive noun phrases in argument positions without an explicit noun head. The dual animate agreement marking (du-i-) supplies the necessary nominal content (reference to two animate entities), making the overt noun semantically redundant."
+                }
+            ]
+        }
+    ]
+}

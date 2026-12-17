@@ -1,0 +1,27 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "p'op'is moka ze:k",
+            "gloss": "fish-PL water see:NEG",
+            "new_words": [
+                {
+                    "moka": "water"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Plurality is marked through initial consonant reduplication followed by the vowel /a/, which shifts to /o/ when the root begins with a peripheral consonant. For 'p'is', this results in 'p'op'is'.",
+                    "justification": "Maintains the established phonological rule regarding peripheral consonants."
+                },
+                {
+                    "rule": "Transitive verbs require an explicit object. In an SOV language structure, the non-human subject (agent) precedes the object and the verb.",
+                    "justification": "Addresses the syntactic incompleteness issue identified in the assessment."
+                },
+                {
+                    "rule": "Non-human subjects are explicitly marked by their position at the head of the sentence structure. No additional particle is required; the sentence order S-O-V satisfies the requirement.",
+                    "justification": "Clarifies the ambiguity regarding 'explicit marking' by defining positional marking as the syntactic mechanism."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "na talu xumaf sumil ʃiral mis",
+            "gloss": "na talu xumaf sumil ʃiral mis\nSTAT (ext.) person (ext.) three (ext.) cat (ext.) see (ext.) NEG (ext.)",
+            "new_words": [
+                {"na": "STAT particle (documented; used here with a perception predicate, ext.)"},
+                {"talu": "person (ext.; noun, stem with final vowel u, back harmony class; proposed, not in documented lexicon; provisional)"},
+                {"xumaf": "three (ext.; unratified numeral; uninflected prenominal modifier; provisional, pending numeral class ratification)"},
+                {"sumil": "cat (ext.; noun, stem with final vowel il, front harmony class; proposed, not in documented lexicon; provisional)"},
+                {"ʃiral": "see (ext.; stative-class verb used as a bare stem for non-volitional perception; provisional, pending ratification of the perception extension)"},
+                {"mis": "negation (ext.; post-verbal particle; provisional, pending ratification)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The whole sentence is provisional. Every extension item, including the STAT particle na in its perception use, the noun talu, the numeral xumaf, the noun sumil, the verb ʃiral, and the particle mis, is glossed with (ext.) and is not valid under the current specification until the flagged items are ratified.",
+                    "justification": "The specification requires every extension item to carry (ext.) in the gloss line, and the gloss now flags each one, including na, which was previously unflagged."
+                },
+                {
+                    "rule": "The perception verb ʃiral is treated as a stative-class predicate, extended to cover non-volitional perception. The experiencer is marked by the STAT particle na and the stimulus noun phrase follows. Noun phrases carry no case or agreement and are marked only by position. The construction is flagged as an extension because the documented stative definition covers states, sensations, and properties only.",
+                    "justification": "The classification is stated as an explicit extension of the documented stative class rather than presented as a core rule. Non-volitionality is supported by the fact that ʃiral is not licensed in imperatives or with 'deliberately'."
+                },
+                {
+                    "rule": "Numerals are a proposed (ext.) class of uninflected prenominal modifiers that directly precede the noun they quantify. Here xumaf modifies sumil, giving the stimulus phrase xumaf sumil ('three cats'). The experiencer talu is not modified by the numeral. Nouns are assumed to carry no number marking. Both the numeral class and the no-number-marking assumption are pending ratification and are tied together: the no-number-marking assumption is needed only because the numeral proposal is used to express plurality.",
+                    "justification": "Placing the numeral immediately before its head noun satisfies the proposed prenominal rule. Stating the dependency explicitly lets the specification accept or reject the numeral class and the number-marking assumption as one unit."
+                },
+                {
+                    "rule": "Negation is expressed by the post-verbal particle mis, which follows the verb and precedes any TAM particles. Present tense is unmarked.",
+                    "justification": "This follows the fixed particle order V – (NEG) – (TAM) – (Q/REP/IMP). The (ext.) flag marks mis as an extension item rather than a documented core particle."
+                }
+            ]
+        }
+    ]
+}

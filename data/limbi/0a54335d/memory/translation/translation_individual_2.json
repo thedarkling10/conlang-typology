@@ -1,0 +1,26 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ní lɛ́ɾɛ̀ wɨ̀ ɲɛ́ mɔ́ mɛ́sɛ̀ dɔ́lɔ̀ qɤ́",
+            "gloss": "NOM book GEN 1SG LOC somewhere be.located Q",
+            "new_words": [
+                {"mɛ́sɛ̀": "somewhere (locative noun; complement of mɔ́ 'LOC')"},
+                {"dɔ́lɔ̀": "to be located (intransitive verb root, disyllabic, back harmonic set; proposed as a root not in the existing lexicon, to be verified against the lexicon before adoption)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Locative predicates use an intransitive lexical verb in clause-final position, following SOV order. The locative phrase mɔ́ + NP precedes the verb as an oblique. The verb is left unsuffixed because it is intransitive and has no object for the fused 3SG.A.3SG.O marker to agree with.",
+                    "justification": "The specification gives no copula and describes verb-final clauses, so a lexical verb fills the predicate slot. The -lù suffix is documented as a fused 3SG.A.3SG.O transitive marker, so it is not applied to an intransitive predicate with a 3SG subject. A new disyllabic root with back harmony matches the verb lexicon shape and avoids the existing kɔ́ɾɔ̀ 'to cut'."
+                },
+                {
+                    "rule": "The question is marked by the documented yes/no particle qɤ́, placed clause-finally. The sentence is a yes/no question asking whether the speaker's book is located somewhere.",
+                    "justification": "Using only the attested qɤ́ particle keeps question marking within the specification and avoids an undocumented wh-question strategy."
+                },
+                {
+                    "rule": "Genitive possession with a pronominal possessor: the possessed noun comes first, then the genitive particle wɨ̀, then the possessor pronoun ɲɛ́ '1SG'. The pronoun harmonizes as a content word, while the function item wɨ̀ keeps its fixed vowel.",
+                    "justification": "This follows the existing possessive construction (sɔ́lɔ̀ wɨ̀ wɛ́ɲɛ̀ 'the child's house') and the specification's treatment of pronouns as harmonizing content words and function items as non-harmonizing."
+                }
+            ]
+        }
+    ]
+}

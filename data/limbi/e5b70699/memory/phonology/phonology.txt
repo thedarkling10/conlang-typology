@@ -1,0 +1,98 @@
+# Phonology
+
+## Consonants
+
+| Manner \ Place | Bilabial | Labiodental | Alveolar | Post-alveolar | Palatal | Velar | Uvular | Glottal | Labial-velar |
+|---|---|---|---|---|---|---|---|---|---|
+| Stop | p, b | | t, d | | | k, ɡ | q, ɢ | | |
+| Nasal | m | | n | | | ŋ | | | |
+| Fricative | | f, v | s, z | ʃ, ʒ | | x, ɣ | χ, ʁ | h | |
+| Approximant | | | | | j | | | | w |
+| Lateral approximant | | | l | | | | | | |
+| Trill | | | r | | | | | | |
+
+The labial-velar approximant /w/ is a single segment. The language has no separate labialized consonants.
+
+## Vowels
+
+| Height \ Backness | Front | Back |
+|---|---|---|
+| Close | i | u |
+| Open | | a, aː |
+
+Note: /aː/ is the long counterpart of /a/ and is the only contrastive long vowel. All other vowels are short. Vowels are monophthongs; there are no diphthongs, so /uw/ and /uj/ cannot form a single syllable nucleus.
+
+## Phonotactics
+
+Syllables are maximally CCVC, with onset clusters limited to an obstruent followed by a liquid or approximant (for example, /tr/, /kl/, /pw/). The fricative /h/ is excluded from onset clusters.
+
+Permitted codas are nasals (/m, n, ŋ/), liquids (/l, r/), and voiceless fricatives (/f, s, ʃ, x, χ, h/). Codas are limited to a single consonant. Voiced stops, voiced fricatives (/v, z, ʒ, ɣ, ʁ/), voiceless stops (/p, t, k, q/), and approximants (/j, w/) do not occur in codas. Consequently, /d/ and /ɡ/ never occur word-finally. The coda /h/ is permitted by the rules above but is unattested in the sample lexicon.
+
+Uvulars /q ɢ χ ʁ/ may not appear in onset clusters.
+
+Because /j/ and /w/ occur only as onsets, the sequences /uj/ and /uw/ arise only across a syllable boundary. The vowel /u/ cannot directly precede /j/ across a syllable boundary (i.e., /uj/ with /j/ as the following onset is not permitted). The sequence /uw/ is permitted across a syllable boundary, as in /puwil/, which is syllabified pu.wil.
+
+Medial consonant clusters are syllabified by the maximal onset principle: as many consonants as possible are assigned to the following onset, subject to the onset restrictions above; remaining consonants form the coda of the preceding syllable. For example, /xaldif/ is syllabified /xal.dif/, /tulsaki/ as /tul.sa.ki/, /sumxan/ as /sum.xan/, and /kwaɣil/ as /kwa.ɣil/.
+
+## Suprasegmentals
+
+Stress falls on the penultimate syllable of every polysyllabic word, and there is no contrastive stress. Monosyllabic words are stressed on their only syllable.
+
+Vowel length is contrastive only for /a/, so /aː/ is the sole long vowel and it never appears in a word-final syllable. /aː/ may occur in any non-final syllable, whether stressed or unstressed. In trisyllabic words, /aː/ may therefore occur in the antepenultimate (unstressed) syllable. Vowel length does not otherwise depend on stress.
+
+Vowel harmony operates on suffixes. The "final vowel" of a root is the nucleus of the root's final syllable, regardless of whether earlier syllables contain long vowels or uvulars (e.g., /taːlis/ has final vowel /i/). Suffix vowels agree with this final vowel in backness and rounding. A root whose final vowel is /i/ selects unrounded front suffix vowels (/i/), a root whose final vowel is /u/ selects rounded back suffix vowels (/u/), and a root whose final vowel is /a/ selects unrounded back suffix vowels (/a/). Because /aː/ never occurs in a word-final syllable, a root's final vowel can never be /aː/. Because the language has no front rounded vowels, these three alternants exhaust the harmonic possibilities.
+
+Uvular consonants do not block or alter harmony; the harmonic vowel is determined solely by the root's final syllable nucleus.
+
+Examples with a locative suffix /-Vs/ (V = harmonic vowel):
+- /kati/ + locative → /kati-is/ (final /i/ → /i/)
+- /pluma/ + locative → /pluma-as/ (final /a/ → /a/)
+- /sanmu/ + locative → /sanmu-us/ (final /u/ → /u/)
+- /druqi/ + locative → /druqi-is/ (uvular in root; final /i/ → /i/)
+- /priqa/ + locative → /priqa-as/ (uvular in root; final /a/ → /a/)
+
+## Word Shapes and Lexical Statistics
+
+Most content words are disyllabic or trisyllabic, and many have open syllables with simple onsets. Monosyllabic content words are uncommon, and words of four or more syllables are rare, mostly limited to longer compounds. Onset clusters (obstruent plus liquid or approximant) appear in many content words but are rare in function words. Closed syllables are more common among content words than among function words. Long /aː/ occurs in some content words, always in a non-final syllable, and is uncommon overall.
+
+Function items fall into two groups. The core function items are monosyllabic, typically CV, VC, or CVC, and are very common in running speech (e.g., /ta/, /in/, /mu/, /na/). A peripheral set of function items is less frequent and includes monosyllabic items of lower frequency (e.g., /ʃi/, /tis/, /xan/, /kwa/, /ʁu/, /mis/) and a small number of disyllabic items (/tamu/, /ʃanin/). Trisyllabic function items are rare (none are attested in the sample lexicon below). Occasionally a monosyllabic function item has a simple onset cluster (for example, /kwa/). Many function items end in a nasal, liquid, or voiceless fricative, and few have a uvular onset. Because the long vowel cannot occur in a word-final syllable, monosyllabic function items never contain /aː/.
+
+Content items are numerous and varied in shape. Many have uvular or fricative onsets, either word-initially (for example, /qaʃin/, /hiɣal/, /sumxan/) or in a non-initial syllable (for example, /priqa/ and /druqi/ with uvular onsets, and /kaːsiʃ/ and /tulsaki/ with fricative onsets). Function items form a small set with restricted shapes.
+
+Clauses follow SOV order. For example, /in pluma kati taːlis/ means "The feather carries the stone," where /in/ is a nominative (subject) marker, /pluma/ is "feather," /kati/ is "stone," and /taːlis/ is "carries."
+
+**Content items**
+- /kati/, common (disyllabic)
+- /pluma/, common (disyllabic)
+- /trisa/, uncommon (disyllabic)
+- /qaʃin/, uncommon (disyllabic)
+- /ɡaːrun/, common (disyllabic)
+- /kwaɣil/, uncommon (disyllabic)
+- /sanmu/, uncommon (disyllabic)
+- /bwisi/, uncommon (disyllabic)
+- /hulir/, common (disyllabic)
+- /fjaki/, uncommon (disyllabic)
+- /xaldif/, rare (disyllabic)
+- /priqa/, uncommon (disyllabic)
+- /taːlis/, common (disyllabic)
+- /kaːsiʃ/, uncommon (disyllabic)
+- /tulsaki/, uncommon (trisyllabic)
+- /druqi/, rare (disyllabic)
+- /klinaʃ/, uncommon (disyllabic)
+- /hiɣal/, uncommon (disyllabic)
+- /puwil/, rare (disyllabic)
+- /sumxan/, rare (disyllabic)
+
+**Function items**
+- /ta/, very common (monosyllabic)
+- /in/, very common (monosyllabic)
+- /mu/, very common (monosyllabic)
+- /na/, very common (monosyllabic)
+- /ʃi/, common (monosyllabic)
+- /tis/, common (monosyllabic)
+- /xan/, uncommon (monosyllabic)
+- /kwa/, uncommon (monosyllabic)
+- /ʁu/, uncommon (monosyllabic)
+- /mis/, rare (monosyllabic)
+- /tamu/, common (disyllabic)
+- /ʃanin/, rare (disyllabic)

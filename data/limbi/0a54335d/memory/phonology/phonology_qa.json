@@ -1,0 +1,296 @@
+{
+  "final_qa": {
+    "overall_score": 9,
+    "issues": [
+      {
+        "issue": "The vowel 'a' is placed in the Front unrounded column of the vowel table, but the harmony section describes it as neutral, compatible with both classes, and not front or back. The table placement implies a front-class membership that the harmony rules do not assign.",
+        "type": "ambiguity",
+        "correction": "Mark 'a' as neutral in the vowel table (for example, in a separate cell or with a footnote) rather than placing it in the Front unrounded column.",
+        "priority": 3
+      },
+      {
+        "issue": "The diminutive rule for complex onsets says the result is a single long consonant written C₁C₁ occupying one onset position. The same notation is used for simple-onset doubling, which yields two onset positions, so the notation is ambiguous about whether the geminate is one segment or two.",
+        "type": "ambiguity",
+        "correction": "State explicitly that the geminate is a single segment with a length or geminate marker (for example, Cː), and distinguish it from a doubled simple onset in the notation.",
+        "priority": 3
+      },
+      {
+        "issue": "The lowering rule states that the trigger can be in 'the same syllable or an adjacent syllable', but it does not say whether a trigger in a suffix can lower a vowel in the root, or whether the rule applies across a suffix boundary within the same phonological word. The text only says lowering does not cross word boundaries.",
+        "type": "ambiguity",
+        "correction": "Clarify that lowering applies to any close vowel within the phonological word regardless of morpheme boundaries, or state any morpheme-based restriction.",
+        "priority": 3
+      },
+      {
+        "issue": "The harmony domain rule says that a root with only neutral 'a' takes front-class suffixes by default, but no listed item or example demonstrates this case, and it is unclear how the front default interacts with suffixes that themselves contain only 'a'.",
+        "type": "ambiguity",
+        "correction": "Add an example of an all-'a' root with a suffix and specify how suffix vowels are assigned when the suffix itself contains only neutral vowels.",
+        "priority": 3
+      },
+      {
+        "issue": "The Consonants table lists w in both the Labial and Velar columns, while the Approximant/Liquid row also includes j in the Palatal column. The footnote then explains w's double listing but does not say how w's place is counted for complex-onset or phonotactic statements, and the tables are otherwise consistent.",
+        "type": "ambiguity",
+        "correction": "Add a note on how the double listing of w is counted in inventory totals and in any place-based rules.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The word mɛʔɔ̀lɔ contains front vowel ɛ and back vowels ɔ, violating the stated rule that a word's vowels are either all front or all back.",
+            "type": "inconsistency",
+            "correction": "Change the vowels to a single harmonic class (e.g., mɛʔɛ̀lɛ or mɔʔɔ̀lɔ), or revise the harmony rule to admit exceptions (e.g., for medial glottal stops or specific morphemes) and state them.",
+            "priority": 1
+          },
+          {
+            "issue": "The text says content words 'rarely stay monosyllabic', yet several listed content items are monosyllabic (plɨ̀m, ʈɾɤ̀ɲ, søʔ̀, ɾyɲ, and the root of ħħɛ̀l).",
+            "type": "inconsistency",
+            "correction": "Revise the statistical claim to acknowledge that monosyllabic content words occur, though they are less common than disyllabic ones, or reclassify the listed items.",
+            "priority": 2
+          },
+          {
+            "issue": "The harmonic class of ɨ is unclear. The vowel table labels ɨ 'Central/Back unrounded', but harmony is defined only as front versus back. Words such as cɨ̀ɾɨ and ʈɨɾɨkɔ̀nɔ are therefore ambiguous as to which class they belong to.",
+            "type": "ambiguity",
+            "correction": "State explicitly whether ɨ and ɤ count as front or back for harmony, and whether unrounded vowels are part of the rounding harmony at all.",
+            "priority": 2
+          },
+          {
+            "issue": "The rule that rounded vowels spread to other rounded vowels is not clearly separated from the front/back harmony rule. It is unclear whether rounding harmony operates independently of backness, and how it interacts with unrounded vowels.",
+            "type": "ambiguity",
+            "correction": "Give a precise statement of the rounding harmony rule, including whether it applies across unrounded vowels and how it interacts with the front/back rule.",
+            "priority": 3
+          },
+          {
+            "issue": "The lowering rule refers to 'nearby close vowels' without defining 'nearby' or the resulting lowered vowel. No listed word tests the rule.",
+            "type": "ambiguity",
+            "correction": "Define the domain (e.g., adjacent syllable or whole word) and the output of lowering (e.g., i→ɛ, u→o), and provide an example.",
+            "priority": 3
+          },
+          {
+            "issue": "Tone marking is inconsistent. ɾyɲ and ʈœɾœ have no tone diacritic, although tone is described as lexically contrastive for all content and function items. Many other items also lack a final tone mark, such as kwɔ́nɔ, ɲɔ̀ɾɔ, qɔ́sɤ, and kkùlɔ.",
+            "type": "inconsistency",
+            "correction": "Mark a High or Low tone on every syllable of every listed item, or explain that unmarked vowels are toneless or predictable.",
+            "priority": 3
+          },
+          {
+            "issue": "The harmony claim that a root's first vowel determines all suffix vowels conflicts with the mixed-harmony example mɛʔɔ̀lɔ, and the description does not say how harmony applies to monosyllabic words or to function items with a single vowel.",
+            "type": "ambiguity",
+            "correction": "Clarify the scope of harmony (roots, suffixes, clitics, and particles) and whether it applies to words with only one harmonizing vowel.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4726,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The lowering example /qisɔ/ → [qesɔ] combines front i with back ɔ in the same word, which violates the backness harmony rule (all non-neutral vowels in a word must share one class).",
+            "type": "inconsistency",
+            "correction": "Change the example to a form that respects backness harmony (e.g., /qisø/ → [qesø] or a back-harmonic example such as /qusɔ/ → [qosɔ]), or revise the harmony rules if mixed-class words are intended.",
+            "priority": 1
+          },
+          {
+            "issue": "The lowering rule states that close vowels lower when a uvular or pharyngeal occurs in an adjacent syllable, but the example /qisɔ/ has the uvular q in the same syllable as the lowered vowel i.",
+            "type": "inconsistency",
+            "correction": "Either change the rule to 'in the same or an adjacent syllable' or change the example so the uvular/pharyngeal is in a neighbouring syllable.",
+            "priority": 2
+          },
+          {
+            "issue": "The diminutive doubles the first consonant of the root, but for roots with complex onsets (e.g., kwɔ́nɔ̀, plɨ̀m, ʈɾɤ̀ɲ) this would yield a three-consonant onset, which violates the stated (C)(C)V(C) syllable template and the complex-onset restriction.",
+            "type": "inconsistency",
+            "correction": "Specify how diminutives apply to complex onsets (e.g., double only the first consonant of a simple onset, or geminate the whole onset cluster or only the second consonant), and mark the resulting forms accordingly.",
+            "priority": 2
+          },
+          {
+            "issue": "The tone diacritic in søʔ̀ is placed on the glottal coda ʔ rather than on the vowel. Elsewhere tones sit on vowels (e.g., jɛ́ʔ, ʂjɛ̀ʔ), and the rules say every syllable carries a tone, so the vowel's tone is unmarked.",
+            "type": "error",
+            "correction": "Write the tone on the nucleus vowel (e.g., sø̀ʔ) so the syllable's tone is marked consistently with the other items.",
+            "priority": 2
+          },
+          {
+            "issue": "The intensive form is defined as doubling the pharyngeal ħ (ħħ), but the listed example ħħɛ̀l is described as the intensive of a monosyllabic root, and the root's shape is not given. It is unclear whether intensive formation requires an existing ħ in the root or inserts one, and what happens to roots lacking ħ.",
+            "type": "ambiguity",
+            "correction": "State explicitly whether the intensive only applies to roots containing ħ (and where), or whether it adds ħ, and give the base form of ħħɛ̀l.",
+            "priority": 2
+          },
+          {
+            "issue": "Rounding harmony is redundant with backness harmony: since all non-neutral vowels must share one backness class, rounded vowels already must share a class, so the separate rounding rule adds no constraint.",
+            "type": "ambiguity",
+            "correction": "Remove the separate rounding rule or specify a distinct constraint that it adds (e.g., restrictions on rounding within a class).",
+            "priority": 3
+          },
+          {
+            "issue": "It is unclear whether postpositions and particles (e.g., mɔ́, ɾí, wɨ̀, kà) are free words with fixed vowels or clitics that undergo harmony. The text says free function items keep fixed vowels, yet also describes postpositions that follow noun phrases, and clitics are said to harmonize.",
+            "type": "ambiguity",
+            "correction": "Explicitly classify each function item as a free word or a clitic, and state whether clitic postpositions harmonize with the host root.",
+            "priority": 2
+          },
+          {
+            "issue": "The diminutive rule does not say what happens to roots that begin with a vowel (no consonant to double) or with the glottal stop (doubling would create word-initial ʔ, which is banned).",
+            "type": "ambiguity",
+            "correction": "Specify the diminutive's behaviour for vowel-initial and ʔ-initial roots.",
+            "priority": 3
+          },
+          {
+            "issue": "The lowering rule does not specify whether it applies to all close vowels in the word or only the nearest one, nor whether it is allophonic or contrast-creating (lowered i→e could merge with existing e).",
+            "type": "ambiguity",
+            "correction": "State the scope of lowering within the word and clarify whether it is a phonetic/allophonic process or a phonemic alternation.",
+            "priority": 3
+          },
+          {
+            "issue": "The consonant table places the labial-velar approximant w under Velar only, and the glide j under Palatal, without noting w's labial component; its place is ambiguous.",
+            "type": "ambiguity",
+            "correction": "Mark w as labial-velar (or list it under both Labial and Velar) for clarity.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5570,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "ʂjɛ̀ʔ is labeled 'disyllabic with complex onset and glottal coda', but it contains only one vowel (ɛ) and is therefore monosyllabic.",
+            "type": "error",
+            "correction": "Relabel ʂjɛ̀ʔ as monosyllabic (with complex onset and glottal coda), consistent with its shape.",
+            "priority": 2
+          },
+          {
+            "issue": "The glottal stop is said to be barred word-initially, yet the diminutive rule refers to 'ʔ-initial roots', implying such roots exist and are word-initial.",
+            "type": "inconsistency",
+            "correction": "Either state that ʔ-initial roots are excluded from the diminutive because ʔ cannot be word-initial, or allow word-initial ʔ and remove the word-initial ban. Rewrite the diminutive exclusion to match the chosen rule.",
+            "priority": 1
+          },
+          {
+            "issue": "The diminutive with a complex onset is described as geminating C1 and deleting C2  'so that the onset remains a single consonant', but a geminate C1 is two consonant positions, so the onset is not a single consonant in the usual sense.",
+            "type": "ambiguity",
+            "correction": "Clarify whether the result is a geminate onset (C1C1) or a single consonant, and state the surface shape explicitly.",
+            "priority": 2
+          },
+          {
+            "issue": "The intensive is said to apply to any root containing ħ and double that ħ, but it is unclear whether the ħ must be root-initial. The section on morphology also says derived forms show gemination 'in their root-initial position', which conflicts with a rule that doubles any ħ. Words such as ħɔ̀ɾɔ̀ contain root-initial ħ, yet no intensive is given for them.",
+            "type": "ambiguity",
+            "correction": "Specify the position of ħ the intensive targets and reconcile it with the statement about root-initial gemination. Give the intensive form of a root like ħɔ̀ɾɔ̀ or explain why it is absent.",
+            "priority": 3
+          },
+          {
+            "issue": "The harmony section says backness harmony alone governs the distribution of rounded vowels, and that unrounded vowels are 'transparent to any rounding-related generalisation'. No rounding-related generalisation is stated, so these sentences are confusing and imply a rounding rule that is never defined.",
+            "type": "ambiguity",
+            "correction": "Remove the rounding-related wording and state directly that rounding is not independently constrained; harmony is only by backness class.",
+            "priority": 3
+          },
+          {
+            "issue": "The lowering rule states that [e] derived from /i/ is not distinct from underlying /e/ in those environments, creating neutralization. The rule also does not say whether 'adjacent syllable' covers both the preceding and following syllable.",
+            "type": "ambiguity",
+            "correction": "State that the neutralization is intended, and specify that 'adjacent' means either the immediately preceding or following syllable within the word.",
+            "priority": 3
+          },
+          {
+            "issue": "Function items are said to be separate phonological words that do not undergo harmony, yet they follow noun phrases as postpositions and markers. It is unclear whether they count as suffixes of the preceding word, which would bring them under harmony.",
+            "type": "ambiguity",
+            "correction": "State explicitly that postposed function items are separate phonological words for harmony purposes, and clarify how they are distinguished from suffixes.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 6408,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The diminutive rule applies to any root whose onset is not ʔ, which includes ħ. The intensive rule doubles root-initial ħ to ħħ. For ħ-initial roots such as ħɛ̀l and ħɔ̀ɾɔ̀, the diminutive and intensive therefore yield the same form (ħħɛ̀l, ħħɔ̀ɾɔ̀), so the two morphological processes are indistinguishable and the listed intensive forms are also predicted diminutives.",
+            "type": "inconsistency",
+            "correction": "Exclude ħ-initial roots from the diminutive rule (or define a distinct surface form for the diminutive or intensive), and state explicitly which morphological category ħħ-initial forms belong to.",
+            "priority": 2
+          },
+          {
+            "issue": "The footnote states that w is a labial-velar approximant that patterns with both labial and velar places, but the consonant table places w only in the Velar column and leaves the Labial column empty.",
+            "type": "inconsistency",
+            "correction": "Place w in both the Labial and Velar columns of the approximant row (or add a separate labial-velar column), so the table matches the footnote.",
+            "priority": 3
+          },
+          {
+            "issue": "The harmony domain rule says a root's first non-neutral vowel determines the class of suffixes, but it does not say what happens when a root contains only the neutral vowel a (e.g., a monosyllabic or all-a root with a suffix).",
+            "type": "ambiguity",
+            "correction": "Specify the harmonic class of suffixes attached to roots containing only a (for example, that they take a default class or surface as neutral, with a stated default).",
+            "priority": 3
+          },
+          {
+            "issue": "The syllable-shape notation 'CVN' uses N as an archiphonemic nasal, but N is not defined in the phonology, and the coda inventory lists specific nasals (m, n, ɲ).",
+            "type": "ambiguity",
+            "correction": "Define N as a cover symbol for the nasal codas, or write out the permitted nasal codas explicitly.",
+            "priority": 3
+          },
+          {
+            "issue": "Lowering is described as producing an [e] that is neutralised with underlying /e/, but the rule does not say whether lowering is blocked or conditioned by any other factor, and the interaction between lowering and the lexical contrast (e.g., /i/ vs /e/ in lowering environments) is only partially specified. The lowering context also includes adjacent syllables across any word boundary, which is not clearly bounded.",
+            "type": "ambiguity",
+            "correction": "State explicitly that lowering is restricted to the same phonological word and that no blocking conditions exist, or list any exceptions.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 7128,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 9,
+        "issues": [
+          {
+            "issue": "The vowel 'a' is placed in the Front unrounded column of the vowel table, but the harmony section describes it as neutral, compatible with both classes, and not front or back. The table placement implies a front-class membership that the harmony rules do not assign.",
+            "type": "ambiguity",
+            "correction": "Mark 'a' as neutral in the vowel table (for example, in a separate cell or with a footnote) rather than placing it in the Front unrounded column.",
+            "priority": 3
+          },
+          {
+            "issue": "The diminutive rule for complex onsets says the result is a single long consonant written C₁C₁ occupying one onset position. The same notation is used for simple-onset doubling, which yields two onset positions, so the notation is ambiguous about whether the geminate is one segment or two.",
+            "type": "ambiguity",
+            "correction": "State explicitly that the geminate is a single segment with a length or geminate marker (for example, Cː), and distinguish it from a doubled simple onset in the notation.",
+            "priority": 3
+          },
+          {
+            "issue": "The lowering rule states that the trigger can be in 'the same syllable or an adjacent syllable', but it does not say whether a trigger in a suffix can lower a vowel in the root, or whether the rule applies across a suffix boundary within the same phonological word. The text only says lowering does not cross word boundaries.",
+            "type": "ambiguity",
+            "correction": "Clarify that lowering applies to any close vowel within the phonological word regardless of morpheme boundaries, or state any morpheme-based restriction.",
+            "priority": 3
+          },
+          {
+            "issue": "The harmony domain rule says that a root with only neutral 'a' takes front-class suffixes by default, but no listed item or example demonstrates this case, and it is unclear how the front default interacts with suffixes that themselves contain only 'a'.",
+            "type": "ambiguity",
+            "correction": "Add an example of an all-'a' root with a suffix and specify how suffix vowels are assigned when the suffix itself contains only neutral vowels.",
+            "priority": 3
+          },
+          {
+            "issue": "The Consonants table lists w in both the Labial and Velar columns, while the Approximant/Liquid row also includes j in the Palatal column. The footnote then explains w's double listing but does not say how w's place is counted for complex-onset or phonotactic statements, and the tables are otherwise consistent.",
+            "type": "ambiguity",
+            "correction": "Add a note on how the double listing of w is counted in inventory totals and in any place-based rules.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 7806,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Coronal | Retroflex | Palatal | Velar | Uvular | Pharyngeal | Glottal |\n|---|---|---|---|---|---|---|---|---|\n| **Stop** | p | t | ʈ | c | k | q | | ʔ |\n| **Fricative** | f | s | ʂ | ç | x | | ħ | |\n| **Nasal** | m | n | | ɲ | | | | |\n| **Approximant / Liquid** | | l, ɾ | | j | w | | | |\n\n## Vowels\n\n| | Front unrounded | Front rounded | Central/Back unrounded | Back rounded |\n|---|---|---|---|---|\n| **Close** | i | y | ɨ | u |\n| **Close-mid** | e | ø | ɤ | o |\n| **Open-mid** | ɛ | œ | | ɔ |\n| **Open** | a | | | |\n\n## Phonotactics\n\nSyllables take the form (C)(C)V(C), where a complex onset is allowed only if the second consonant is a liquid or approximant (l, ɾ, j, w), and codas are limited to nasals and the glottal stop. Words are built from these syllables and their vowels must agree in backness and rounding with the other vowels in the word: a single word's vowels are either all front or all back, and rounded vowels spread to other rounded vowels in the word, so a root's first vowel determines the harmonic class of every suffix. Uvular and pharyngeal consonants trigger a lowering of nearby close vowels, and the glottal stop cannot occur word-initially.\n\n## Suprasegmentals\n\nThe language has two level tones, High and Low, which are lexically contrastive and mark some inflectional distinctions. Stress falls on the first syllable of every word and is not contrastive. Vowel length is not phonemic. Gemination occurs only in a few morphological contexts: an intensive form doubles the pharyngeal fricative ħ (ħħ), and a diminutive doubles the first consonant of the root. Gemination does not otherwise contrast lexical items.\n\n## Word Shapes and Lexical Statistics\n\nMost words are disyllabic, and a large share of content words fall into the two- and three-syllable range. Monosyllabic words are common among function items, while content words rarely stay monosyllabic. Words of four or more syllables are rare and mostly found in longer content roots or in compounds. Typical syllables are open CV, with CVN and CVʔ closed syllables appearing in some items. Complex onsets and closed syllables with both onset clusters and codas are uncommon, and most words with complex onsets are content words.\n\nFunction items are typically short, with most being monosyllabic or disyllabic, and many carry a single vowel with a simple CV or CVC shape. Several are very frequent, and they are mainly case-like postpositions and particles that follow their noun phrases, consistent with SOV order. Content items are more varied in shape, and most have two or three syllables, with a smaller number having four syllables. Harmonic vowel sets are consistent across each word, so a word's first vowel largely determines the shape of its suffixes and clitics. Tonal contrast is present in both classes. Morphologically derived forms, such as intensives and diminutives, are uncommon and show gemination in their root-initial position.\n\n**Function items**\n\n- kà (function, very frequent; Low tone, object marker following the object noun)\n- ní (function, very frequent; High tone, subject marker)\n- mɔ́ (function, frequent; High tone, locative postposition)\n- ɾí (function, frequent; High tone, comitative postposition)\n- wɨ̀ (function, common; Low tone, genitive particle)\n- ħà (function, common; Low tone, past marker)\n- lɔ́m (function, uncommon; High tone, plural particle)\n- ʂɛ̀n (function, uncommon; Low tone, conjunction)\n- jɛ́ʔ (function, uncommon; High tone, negation)\n- qɤ́ (function, uncommon; High tone, interrogative)\n\n**Content items**\n\n- sɔ́lɔ̀ (content, common; disyllabic)\n- cɨ̀ɾɨ (content, common; disyllabic)\n- kwɔ́nɔ (content, common; disyllabic with complex onset)\n- ʂjɛ̀ʔ (content, uncommon; disyllabic with complex onset and glottal coda)\n- plɨ̀m (content, uncommon; monosyllabic with complex onset and nasal coda)\n- ʈɾɤ̀ɲ (content, uncommon; monosyllabic with complex onset and palatal nasal coda)\n- ħɔ̀ɾɔ̀ (content, common; disyllabic)\n- ħħɛ̀l (content, uncommon; intensive form of a monosyllabic root)\n- kkùlɔ (content, uncommon; diminutive form with doubled root-initial consonant)\n- qɔ́sɤ (content, common; disyllabic)\n- xɔ́lɔ̀ (content, common; disyllabic)\n- ɲɔ̀ɾɔ (content, common; disyllabic)\n- jɛ̀wɛ́ (content, uncommon; disyllabic with glide onset)\n- wɛ́ɲɛ̀ (content, common; disyllabic)\n- søʔ̀ (content, uncommon; monosyllabic with glottal coda)\n- ɾyɲ (content, rare; monosyllabic with nasal coda)\n- ʈœɾœ (content, uncommon; disyllabic, rounded harmonic set)\n- mɛʔɔ̀lɔ (content, uncommon; trisyllabic with medial glottal stop)\n- kɤ̀lɔ̀mɔ (content, uncommon; trisyllabic, back harmonic set)\n- ʈɨɾɨkɔ̀nɔ (content, rare; tetrasyllabic, back harmonic set)",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Coronal | Retroflex | Palatal | Velar | Uvular | Pharyngeal | Glottal |\n|---|---|---|---|---|---|---|---|---|\n| **Stop** | p | t | ʈ | c | k | q | | ʔ |\n| **Fricative** | f | s | ʂ | ç | x | | ħ | |\n| **Nasal** | m | n | | ɲ | | | | |\n| **Approximant / Liquid** | w* | l, ɾ | | j | w* | | | |\n\n\\* w is a labial-velar approximant and patterns with both labial and velar places. It is listed in both the Labial and Velar columns.\n\n## Vowels\n\n| | Front unrounded | Front rounded | Central/Back unrounded | Back rounded |\n|---|---|---|---|---|\n| **Close** | i | y | ɨ | u |\n| **Close-mid** | e | ø | ɤ | o |\n| **Open-mid** | ɛ | œ | | ɔ |\n| **Open** | a | | | |\n\n**Harmonic classes:** Front vowels are i, y, e, ø, ɛ, œ. Back vowels are ɨ, ɤ, u, o, ɔ. The open vowel a is neutral and may occur in words of either class.\n\n## Phonotactics\n\nSyllables take the form (C)(C)V(C). A complex onset is allowed only if the second consonant is a liquid or approximant (l, ɾ, j, w). Codas are limited to nasals and the glottal stop. In this description, N is not a separate segment. Nasal codas are written out explicitly as m, n, or ɲ, and CVN denotes a syllable with any one of these nasal codas.\n\n**Backness harmony:** All non-neutral vowels within a phonological word belong to the same class, either front or back. The vowel a is compatible with both classes. Harmony is defined by backness alone. Rounding is not independently constrained: front rounded vowels (y, ø, œ) occur only in front-class words, and back rounded vowels (u, o, ɔ) occur only in back-class words, as a consequence of backness harmony.\n\n**Domain of harmony:** Harmony applies within a phonological word, including roots and suffixes. A root's first non-neutral vowel determines the harmonic class of every suffix attached to it. If a root contains only the neutral vowel a, its suffixes take the front class by default, and the first non-neutral vowel of the resulting word then governs any further suffixes. The function items listed below are free words, not clitics or suffixes, even when they follow a noun phrase. Each is a separate phonological word that keeps its fixed vowels regardless of the preceding word, and it does not undergo harmony. Monosyllabic words are trivially harmonic.\n\n**Lowering:** Close vowels lower when a uvular or pharyngeal consonant (q or ħ) occurs in the same syllable or in an adjacent syllable (the immediately preceding or immediately following syllable) within the same phonological word. Lowering does not cross word boundaries, so a function item does not trigger or undergo lowering with the noun phrase it follows. The lowering rule applies as follows: i → e, y → ø, ɨ → ɤ, u → o. Lowering applies to every eligible close vowel in the word, and no other blocking conditions exist. It is an allophonic, surface-level process: underlying /i/ surfaces as [e] in these environments, and the resulting [e] is neutralised with underlying /e/ in those environments (this neutralisation is intended). For example, /qusɔ/ surfaces as [qosɔ].\n\n**Glottal stop:** The glottal stop cannot occur word-initially. It may occur word-medially as an onset or as a coda.\n\n## Suprasegmentals\n\nThe language has two level tones, High and Low. Tone is lexically contrastive and marks some inflectional distinctions. Every syllable carries a tone, marked on the nucleus vowel. Stress falls on the first syllable of every word and is not contrastive. Vowel length is not phonemic.\n\nGemination occurs only in a few morphological contexts:\n\n- **Intensive:** Applies only to roots whose root-initial consonant is ħ. The intensive doubles that root-initial ħ (ħ → ħħ). The intensive is the only morphological process that applies to ħ-initial roots. For example, the intensive ħħɛ̀l is derived from the root ħɛ̀l, and the intensive ħħɔ̀ɾɔ̀ is derived from the root ħɔ̀ɾɔ̀.\n- **Diminutive:** Applies only to roots with a root-initial consonant onset other than ʔ and ħ. Vowel-initial roots form no diminutive. Because ʔ cannot occur word-initially, no root begins with ʔ. ħ-initial roots are excluded and take only the intensive. For a simple onset (C), the diminutive doubles the root-initial consonant (C → CC). For a complex onset (C₁C₂), the diminutive geminates C₁ and deletes C₂. The result is a single long consonant, written C₁C₁, occupying one onset position, so the surface onset is a geminate consonant with no C₂.\n\nGemination does not otherwise contrast lexical items.\n\n## Word Shapes and Lexical Statistics\n\nMost words are disyllabic, and a large share of content words fall into the two- and three-syllable range. Monosyllabic words are common among function items. Monosyllabic content words are uncommon but do occur, and they are less frequent than disyllabic content words. Words of four or more syllables are rare and mostly found in longer content roots or in compounds.\n\nTypical syllables are open CV, with CVN and CVʔ closed syllables appearing in some items. Complex onsets and closed syllables with both onset clusters and codas are uncommon. Most words with complex onsets are content words.\n\nFunction items are typically short, with most being monosyllabic or disyllabic. Many carry a single vowel with a simple CV or CVC shape. Several are very frequent. They are mainly case-like postpositions and particles that follow their noun phrases, consistent with SOV order.\n\nContent items are more varied in shape. Most have two or three syllables, and a smaller number have four syllables. Harmonic vowel sets are consistent across each word, so a word's first non-neutral vowel largely determines the shape of its suffixes. Tonal contrast is present in both classes. Morphologically derived forms, such as intensives and diminutives, are uncommon and show gemination in their root-initial position.\n\n**Function items**\n\n- kà (function, very frequent; Low tone, object marker following the object noun)\n- ní (function, very frequent; High tone, subject marker)\n- mɔ́ (function, frequent; High tone, locative postposition)\n- ɾí (function, frequent; High tone, comitative postposition)\n- wɨ̀ (function, common; Low tone, genitive particle)\n- ħà (function, common; Low tone, past marker)\n- lɔ́m (function, uncommon; High tone, plural particle)\n- ʂɛ̀n (function, uncommon; Low tone, conjunction)\n- jɛ́ʔ (function, uncommon; High tone, negation)\n- qɤ́ (function, uncommon; High tone, interrogative)\n\n**Content items**\n\n- sɔ́lɔ̀ (content, common; disyllabic)\n- cɨ̀ɾɨ́ (content, common; disyllabic)\n- kwɔ́nɔ̀ (content, common; disyllabic with complex onset)\n- ʂjɛ̀ʔ (content, uncommon; monosyllabic with complex onset and glottal coda)\n- plɨ̀m (content, uncommon; monosyllabic with complex onset and nasal coda)\n- ʈɾɤ̀ɲ (content, uncommon; monosyllabic with complex onset and palatal nasal coda)\n- ħɔ̀ɾɔ̀ (content, common; disyllabic)\n- ħħɔ̀ɾɔ̀ (content, uncommon; intensive form of the disyllabic root ħɔ̀ɾɔ̀, with geminated root-initial ħ)\n- ħħɛ̀l (content, uncommon; intensive form of the monosyllabic root ħɛ̀l)\n- kùlɔ́ (content, common; disyllabic)\n- kkùlɔ́ (content, uncommon; diminutive form of the disyllabic root kùlɔ́, with geminated root-initial consonant)\n- qɔ́sɤ̀ (content, common; disyllabic)\n- xɔ́lɔ̀ (content, common; disyllabic)\n- ɲɔ̀ɾɔ́ (content, common; disyllabic)\n- jɛ̀wɛ́ (content, uncommon; disyllabic with glide onset)\n- wɛ́ɲɛ̀ (content, common; disyllabic)\n- sø̀ʔ (content, uncommon; monosyllabic with glottal coda)\n- ɾýɲ (content, rare; monosyllabic with nasal coda)\n- ʈœ́ɾœ̀ (content, uncommon; disyllabic, front rounded harmonic set)\n- mɔʔɔ̀lɔ́ (content, uncommon; trisyllabic with medial glottal stop, back harmonic set)\n- kɤ̀lɔ̀mɔ́ (content, uncommon; trisyllabic, back harmonic set)\n- ʈɨ́ɾɨ̀kɔ́nɔ̀ (content, rare; tetrasyllabic, back harmonic set)",
+  "content_changed": true
+}

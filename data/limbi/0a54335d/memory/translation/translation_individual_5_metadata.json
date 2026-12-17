@@ -1,0 +1,384 @@
+{
+  "input_sentence": "Are you hungry?",
+  "lexicon_available": true,
+  "sentence_index": 5,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The suffix -lù is glossed as a generic 3SG agreement marker for a subject, but the lexicon and grammar define it only as the fused 3SG.A.3SG.O form (agent acting on a third-person object). The sentence is intransitive ('be well'), so the gloss is inconsistent with the documented paradigm.",
+          "type": "glossing_error",
+          "correction": "Either gloss -lù with the attested fused form and explain why it appears on an intransitive verb, or use a different form. Do not present it as a simple subject agreement marker without support in the specification.",
+          "priority": 2
+        },
+        {
+          "issue": "The grammar describes no intransitive or subject-only agreement paradigm. Using the transitive fused suffix on an intransitive stative verb introduces an unlicensed morphological pattern without any new grammar rule being declared.",
+          "type": "grammatical_violation",
+          "correction": "Declare the intransitive agreement pattern in new_grammar_rules, or restructure the sentence to use only documented verbal morphology (e.g., a transitive frame or a bare root with a documented function word).",
+          "priority": 2
+        },
+        {
+          "issue": "The new_grammar_rules field is empty even though the translation implies a new rule (stative verbs taking transitive agreement suffixes without an object), so the new items and rules are internally inconsistent.",
+          "type": "consistency_error",
+          "correction": "Add a new_grammar_rules entry describing how stative/intransitive verbs take agreement, and make the gloss and the rule agree.",
+          "priority": 3
+        },
+        {
+          "issue": "The new_words entry gives harmony class but no tone pattern or lexicon-style fields, and the description 'listed as a verb rather than a separate stative class' refers to a classification the specification never establishes.",
+          "type": "lexical_error",
+          "correction": "Provide a standard lexicon entry (word, translation, pos, notes) consistent with the existing lexicon format and drop the unsupported claim about a stative class.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new second-person pronoun tɨ́ and the new adjective mɔ̀ʂɔ́ 'hungry' are not marked as new in the gloss line, although they are listed under new_words.",
+              "type": "glossing_error",
+              "correction": "Mark the invented items as '(new)' in the gloss or conlang notation, consistent with the grammar's convention for invented items.",
+              "priority": 3
+            },
+            {
+              "issue": "The new rule for stative adjectives as clausal predicates without a copula is a construction the grammar does not describe. It is disclosed as an invention, but it extends the grammar beyond the attested verbal predicate system.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the predicate construction explicitly as a proposed extension, or express the meaning in a way that fits the attested verb-based clause pattern, if one is available.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1629,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The sentence relies on a stative-adjective predicate with no copula, which the grammar does not attest. The translation admits this is an unlicensed extension, so the sentence cannot be treated as grammatical under the specification.",
+              "type": "grammatical_violation",
+              "correction": "Express the predicate with an attested construction, such as a verb-based predicate or a new verb for 'be hungry' that takes the attested -lù/-ɲù or -lỳ/-ɲỳ agreement suffixes, or clearly mark the sentence as ungrammatical or provisional.",
+              "priority": 1
+            },
+            {
+              "issue": "The interrogative qɤ́ is described in the grammar as clause-final and 'after the verb', but the translated sentence places it after an adjectival predicate. The rule is extended without support.",
+              "type": "grammatical_violation",
+              "correction": "Either restrict the Q-particle claim to verbal predicates, or use a verbal predicate so that qɤ́ follows the verb as attested.",
+              "priority": 2
+            },
+            {
+              "issue": "The second-person pronoun tɨ́ is invented and assigned a back harmonic class. The grammar explicitly states that second-person pronouns are not described, so the item is an unsupported addition, even though it is marked as new.",
+              "type": "lexical_error",
+              "correction": "Mark the form as a proposed item in the lexicon and note that the second-person pronoun paradigm is undocumented, or avoid the pronoun by using a third-person or null-subject construction if the spec permits it.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words tɨ́ and mɔ̀ʂɔ́ are not added to the lexicon, so the translation is not internally consistent with the lexicon provided. The lexicon also has no entry for the proposed adjective 'hungry'.",
+              "type": "consistency_error",
+              "correction": "Add entries for tɨ́ and mɔ̀ʂɔ́ to the lexicon with their POS, harmonic class and frequency status, or flag them as provisional with a note stating that they are not yet part of the lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1663,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The suffix -lù is glossed as AGR.2SG, but the grammar and lexicon define -lù only as the fused 3SG.A.3SG.O agreement suffix. Second-person agreement is explicitly not described in the specification.",
+              "type": "glossing_error",
+              "correction": "Gloss -lù consistently with its attested value (3SG.A.3SG.O) or remove the person assignment. Do not introduce an unattested second-person agreement form.",
+              "priority": 1
+            },
+            {
+              "issue": "The new_grammar_rules entry claims -lù marks second-person singular, which contradicts the lexicon and the Morphology section. The stated justification is therefore based on a misreading of the agreement paradigm.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim that -lù is a 2SG marker. Either restrict the construction to attested forms or document the form as an unverified innovation.",
+              "priority": 1
+            },
+            {
+              "issue": "The fused transitive suffix -lù (3SG.A.3SG.O, which requires an object) is attached to the intransitive stem mɔ̀ʂɔ́ 'be hungry'. The grammar gives no intransitive agreement paradigm, so this form is unsupported.",
+              "type": "grammatical_violation",
+              "correction": "Use a predicate form that the grammar licenses, such as a free-word construction or a verb with an attested agreement pattern, and do not reuse the transitive object-agreement suffix on an intransitive stem.",
+              "priority": 1
+            },
+            {
+              "issue": "The invented verb mɔ̀ʂɔ́ 'to be hungry' is presented as a verb, but the lexicon has no intransitive verb with its agreement class. Its inclusion depends on an unverified paradigm, so it is not well justified.",
+              "type": "lexical_error",
+              "correction": "Either provide a documented basis for the verb's agreement class and transitivity or use an existing attested adjective or predicate construction, such as a free word with the attested stative pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The rationale is inconsistent: it says the replacement follows the specification while relying on a second-person form that the specification says is not described, and it omits the subject marker without a licensed alternative.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to cite only attested forms and explain clearly how the predicate and subject are handled within the documented grammar.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1315,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The rule that the second-person subject is left unexpressed is not supported by the grammar, which states that second-person pronouns and second-person agreement are not described. Leaving the subject unexpressed as second person is therefore an undocumented assumption presented as a grammar rule.",
+              "type": "grammatical_violation",
+              "correction": "Either remove the claim about an unexpressed second-person subject and mark the sentence as relying on an undocumented construction, or restrict the rule to what the grammar documents (third-person arguments may be left unexpressed, with agreement marking them).",
+              "priority": 1
+            },
+            {
+              "issue": "The predicate is given as a bare stem with no agreement suffix. Every documented verb in the lexicon takes a fused agreement suffix (-lù/-lỳ/-ɲù/-ɲỳ), and the grammar gives no intransitive paradigm, so the translation proposes an unsupported verb form without establishing that the stem is verbal or intransitive.",
+              "type": "grammatical_violation",
+              "correction": "Mark the new stem as unverified, or propose an intransitive form and explain how it fits the documented verb inventory. Acknowledge that the verb class is not established by the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The new stem mɔ̀ʂɔ́ is not in the lexicon and is given no POS, so the gloss 'be.hungry' and the intransitive classification rest on the translator's assumption rather than on the documented data.",
+              "type": "lexical_error",
+              "correction": "Present the form as a proposed addition with an explicit POS, and check it for consistency with existing adjective and verb patterns (e.g., adjectives like jɔ́ɾɔ̀ or ʂɨ́lɨ̀ are not verbal).",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'be.hungry' is a predicate-level gloss without tense, person, or number indication, and the glossing does not indicate that the subject is absent or what person it is understood to be, making the sentence's referent ambiguous in the gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss the sentence to show that no overt subject or agreement is present, e.g., '(2SG?) be.hungry Q', and indicate that the person reading is an inference.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1233,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The meaning 'hungry' for the new stem mɔ̀ʂɔ́ is a guess. The source sentence is not given, and the gloss carries an unresolved '(?)', so the semantic translation cannot be verified.",
+              "type": "semantic_error",
+              "correction": "Either confirm the intended meaning against the source text and remove the '(?)', or mark the gloss explicitly as a provisional placeholder that does not claim a verified translation.",
+              "priority": 1
+            },
+            {
+              "issue": "The new word mɔ̀ʂɔ́ has no established word class, yet the gloss 'hungry' is used as if it were a predicate. The gloss does not state whether it is an adjective, intransitive verb, or other category, which makes the sentence's structure unclear.",
+              "type": "glossing_error",
+              "correction": "Gloss the stem with an explicit provisional class (e.g., 'hungry (adj, provisional)') and note that it is a new root in the gloss line, consistent with the '(new)' convention used in the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence has no overt subject and no marked person, so the question 'hungry Q' is underspecified. The grammar's clause-initial subject marker ní is absent, and the translation provides no basis for the implied subject.",
+              "type": "grammatical_violation",
+              "correction": "Either add an explicit subject (with ní and a noun or third-person form) or note in the gloss that the subject is unexpressed and third-person, and do not imply second-person reference, which the grammar does not describe.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry is structured as a key-value object whose key is the conlang word. The entry also contains a long justification rather than a lexicon-style entry, so it does not fit the lexicon format.",
+              "type": "consistency_error",
+              "correction": "Present new words in the same format as the lexicon (word, translation, pos, notes), so that the new stem can be added consistently.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1237,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The meaning 'hungry' for mɔ̀ʂɔ́ is a guess. No source sentence or lexicon entry supports it, and the translation itself admits the gloss is unverified, so the claimed semantic content cannot be checked.",
+              "type": "semantic_error",
+              "correction": "Mark the translation as unresolved, or obtain the source text and confirm the meaning of mɔ̀ʂɔ́ before presenting a gloss as a translation.",
+              "priority": 1
+            },
+            {
+              "issue": "mɔ̀ʂɔ́ is added as a new root without a lexicon entry, word class, or tone-and-harmony justification. Its word class is left 'unassigned', yet the sentence uses it as a predicate, which requires a class.",
+              "type": "lexical_error",
+              "correction": "Assign a provisional word class (adjective or verb) consistent with its predicate use, add it to the lexicon with a harmonic-class note, and justify the choice against the grammar's predicate patterns.",
+              "priority": 2
+            },
+            {
+              "issue": "The predicate appears without any agreement suffix or aspect marker, while verbal predicates in this grammar take fused agreement suffixes. The sentence does not show whether mɔ̀ʂɔ́ is verbal or non-verbal, so its grammatical status is unclear.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether mɔ̀ʂɔ́ is verbal or non-verbal. If verbal, add a suffix consistent with the subject; if non-verbal, state that the predicate is non-verbal and take the grammar's treatment of such predicates into account.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rule' restates the documented yes/no question formation (clause-final qɤ́ after the predicate). It is not a new rule, so the output is internally inconsistent.",
+              "type": "consistency_error",
+              "correction": "Remove the rule from new_grammar_rules or reframe it as a reference to the existing interrogative rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry uses a non-standard structure: it maps the word to a description string rather than providing a translation, class, and harmony information. The gloss also mixes provisional commentary into the glossed string.",
+              "type": "glossing_error",
+              "correction": "Use a consistent structure for new words (form, gloss, class, harmonic set) and keep provisional commentary out of the interlinear gloss line.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1100,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The sentence has no usable translation. The root mɔ̀ʂɔ́ is left as an unidentified placeholder, so the output does not convey what the sentence means.",
+              "type": "semantic_error",
+              "correction": "Identify the meaning of mɔ̀ʂɔ́ from the source text or lexicon, or flag the sentence as untranslatable. Provide an English rendering of the whole question, such as 'Is it [X]?'.",
+              "priority": 1
+            },
+            {
+              "issue": "The new word mɔ̀ʂɔ́ is listed with a placeholder note instead of a gloss, word class, or harmonic set. It is also absent from the lexicon.",
+              "type": "lexical_error",
+              "correction": "Assign a provisional gloss, a word class (e.g., verb or noun), and a harmonic class. Add it to the lexicon with its phonological notes. mɔ̀ʂɔ́ is phonologically well formed (back harmonic set, no lowering trigger), so it can be given a full entry.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss contains bracketed UNRESOLVED and Q annotations rather than morpheme-by-morpheme glosses. The root is not glossed, and the claim 'subject unexpressed' is an assertion without support.",
+              "type": "glossing_error",
+              "correction": "Replace the placeholder with a proper interlinear gloss, e.g., 'mɔ̀ʂɔ́ [root, meaning TBD] qɤ́ [Q]', and state the basis for any claim about the subject, or remove that claim.",
+              "priority": 2
+            },
+            {
+              "issue": "The output lacks a free English translation of the sentence and does not explain why the sentence cannot be translated.",
+              "type": "consistency_error",
+              "correction": "Include a clear English translation or an explicit statement that translation is not possible, with the reason, in the sentence entry.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 551,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The root mɔ̀ʂɔ́ ('be well') is not in the lexicon, yet the gloss treats it as an established meaning. The source text is not provided, so the meaning is a guess.",
+              "type": "lexical_error",
+              "correction": "Mark the root as a new item with '(new)' per the grammar's conventions, add a complete lexicon entry (word, translation, pos, harmonic set, notes), or flag the translation as unverifiable rather than presenting the gloss as settled.",
+              "priority": 1
+            },
+            {
+              "issue": "The part of speech is left unresolved ('V/ADJ pending confirmation'). The grammar gives no copula or predicate-adjective construction, so the sentence's grammatical structure cannot be verified.",
+              "type": "grammatical_violation",
+              "correction": "Assign a definite word class consistent with the grammar, or explain how a predicate without an overt verb or copula is licensed by the described morphology and syntax.",
+              "priority": 2
+            },
+            {
+              "issue": "The free translation 'Is it well?' includes an unexpressed third-person subject ('it') with no agreement marker or pronoun. The grammar permits unexpressed third-person arguments only when a verb agreement marker indicates them, and this sentence has no verb.",
+              "type": "grammatical_violation",
+              "correction": "Either supply a verb with agreement marking, or revise the free translation so it does not imply a third-person argument that the form does not encode.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry uses a non-standard key-value structure and omits the lexicon fields (pos, harmonic class, notes, frequency) that the spec's lexicon format requires.",
+              "type": "consistency_error",
+              "correction": "Format the new word as a full lexicon entry with word, translation, pos, notes, and status fields matching the existing lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss is hedged throughout ('provisional', 'to be confirmed'), so it does not give a definitive morpheme-by-morpheme analysis.",
+              "type": "glossing_error",
+              "correction": "Provide a definite gloss for the new root, with its class and meaning stated, or explicitly state that the root is unattested and the gloss is a placeholder.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 480,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb mɔ̀ʂɔ́ appears with no verbal agreement suffix, yet the translation leaves the referent unexpressed and says it is 'not encoded in the form'. The grammar states that an unexpressed third-person argument is indicated by the verb's agreement marker (e.g., sɔ́ɾɔ̀-lù 'he/she sees it'), so the referent should be encoded by a suffix.",
+              "type": "grammatical_violation",
+              "correction": "Add an appropriate fused agreement suffix (e.g., a 3SG subject form such as -lù or -lỳ, matching the back class of mɔ̀ʂɔ́), or else add a nominal subject/topic. Revise the gloss to state that the referent is indicated by the agreement suffix.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss states that the referent 'must be supplied from context', which does not match the grammar's mechanism for unexpressed third-person arguments (agreement marking on the verb). The free translation is therefore not grounded in the described grammar.",
+              "type": "glossing_error",
+              "correction": "Gloss the form with the agreement morpheme that encodes the unexpressed third-person argument, and describe the referent according to the verbal suffix rather than as an unencoded referent.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word is listed as 'stative V' and 'be well', but the grammar has no description of stative verbs or of the verb class this root belongs to. The word class assignment is unsupported by the specification.",
+              "type": "lexical_error",
+              "correction": "Assign the new root to a class already described in the lexicon (e.g., verb or adjective, as with jɔ́ɾɔ̀ 'good'), or justify the new category in the grammar. Ensure the lexicon entry includes its harmonic class and suffix behaviour.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field uses a non-standard key-value structure, with the word as the key and the definition as the value, instead of the word, translation, pos, and notes fields used in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Format the new entry to match the lexicon fields: word, translation, pos, and notes, including the harmonic class and suffix behaviour.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 508,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The suffix -lù is glossed as a generic 3SG agreement marker for a subject, but the lexicon and grammar define it only as the fused 3SG.A.3SG.O form (agent acting on a third-person object). The sentence is intransitive ('be well'), so the gloss is inconsistent with the documented paradigm.",
+              "type": "glossing_error",
+              "correction": "Either gloss -lù with the attested fused form and explain why it appears on an intransitive verb, or use a different form. Do not present it as a simple subject agreement marker without support in the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammar describes no intransitive or subject-only agreement paradigm. Using the transitive fused suffix on an intransitive stative verb introduces an unlicensed morphological pattern without any new grammar rule being declared.",
+              "type": "grammatical_violation",
+              "correction": "Declare the intransitive agreement pattern in new_grammar_rules, or restructure the sentence to use only documented verbal morphology (e.g., a transitive frame or a bare root with a documented function word).",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules field is empty even though the translation implies a new rule (stative verbs taking transitive agreement suffixes without an object), so the new items and rules are internally inconsistent.",
+              "type": "consistency_error",
+              "correction": "Add a new_grammar_rules entry describing how stative/intransitive verbs take agreement, and make the gloss and the rule agree.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry gives harmony class but no tone pattern or lexicon-style fields, and the description 'listed as a verb rather than a separate stative class' refers to a classification the specification never establishes.",
+              "type": "lexical_error",
+              "correction": "Provide a standard lexicon entry (word, translation, pos, notes) consistent with the existing lexicon format and drop the unsupported claim about a stative class.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 569,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+# Phonology
+
+## Consonants
+
+|      | Bilabial | Labiodental | Dental | Alveolar | Postalveolar | Retroflex | Palatal | Velar | Labial-velar | Uvular | Pharyngeal | Glottal |
+|------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Stop** | p b |  |  | t d |  | ʈ ɖ | c ɟ | k ɡ |  |  |  | ʔ |
+| **Affricate** |  | pf bv |  | ts dz | tʃ dʒ |  | tɕ dʑ |  |  |  |  |  |
+| **Fricative** |  | f v | θ ð | s z ɬ ɮ | ʃ ʒ |  | ɕ ʑ | x ɣ |  | χ ʁ | ħ ʕ | h |
+| **Nasal** | m | ɱ |  | n |  | ɳ | ɲ | ŋ |  |  |  |  |
+| **Lateral** |  |  |  | l |  | ɭ | ʎ |  |  |  |  |  |
+| **Trill/Tap** |  |  |  | r ɾ |  |  |  |  |  |  |  |  |
+| **Approximant** |  | ʋ |  |  |  |  | j |  | w |  |  |  |
+
+Voicing is the only laryngeal contrast among obstruents. Every obstruent with a voiced partner is listed in pairs above. The glottal consonants /ʔ/ and /h/ have no voiced counterparts and do not take part in the voicing contrast. The approximant /ʋ/ has no voiceless partner because it is a sonorant.
+
+The approximant /w/ is labial-velar, with simultaneous labial and velar articulation. It is given its own column and is not a plain velar.
+
+## Vowels
+
+|       | Front | Central | Back |
+|-------|:---:|:---:|:---:|
+| **Close** | i, iː |  | u, uː |
+| **Open** |  | a, aː |  |
+
+Vowel length is contrastive for all three vowels: /i/ ~ /iː/, /u/ ~ /uː/, and /a/ ~ /aː/.
+
+## Phonotactics
+
+Syllables take the form (C)(C)V(C).
+
+- **Onset clusters** are limited to two consonants, consisting of a stop or fricative followed by one of the liquids /l/, /ɾ/, /r/ or one of the glides /j/, /w/. No other two-consonant onsets occur. The glottal consonants /ʔ/ and /h/ do not occur as the first member of an onset cluster. The approximant /ʋ/ is a sonorant but is not a glide and does not occur in onset clusters. There are no three-consonant clusters anywhere in the language.
+- **Medial clusters** occur across a syllable boundary, where the first consonant closes one syllable and the second opens the next. A syllable with a coda may not be followed by a complex (two-consonant) onset. Across a boundary, a coda is therefore always followed by a single onset consonant. Affricates count as single consonants.
+- **Codas:** All consonants may close a syllable except /ʔ/, /h/, /ħ/, /ʕ/, /j/, and /w/. Thus /ʋ/ is a permitted coda. Obstruent codas (stops, affricates, and fricatives) are permitted word-finally and before a sonorant onset. An obstruent coda may not precede an obstruent onset, so obstruent-obstruent sequences are avoided.
+
+Vowel harmony operates on backness. Suffix vowels agree in backness with the root's harmonizing vowel, so suffixes alternate between /i/ and /u/. The vowel /a/ is transparent and does not trigger or block harmony.
+
+- **Harmony class** is determined by the rightmost harmonizing vowel (/i/ or /u/) in the root. Roots containing both /i/ and /u/ take the harmony class of whichever comes last.
+- If a root contains only /a/, the suffix takes the front alternant /i/ by default.
+
+The phoneme inventory is large relative to the vowel system, so the language relies on a broad set of consonant contrasts.
+
+## Suprasegmentals
+
+Stress is fixed on the final syllable of every word and is not contrastive.
+
+Lexical tone is highly elaborate. Each syllable carries a tone, and every syllable is marked in transcription. Tone levels are notated as ˩ (low), ˧ (mid), and ˥ (high). Contours are notated as follows:
+
+- Level: ˩, ˧, ˥
+- Rising: ˩˧, ˧˥, or a rise across three levels such as ˩˧˥
+- Falling: ˥˩ or ˧˩
+- Dipping: ˧˩˧
+- Rising-falling: ˩˥˩
+
+Tone melodies are the main means of distinguishing otherwise identical segment sequences. Vowel length is contrastive in a two-way system of short and long vowels. Long vowels frequently carry tonal contours that are simplified in fast speech.
+
+## Word Shapes and Lexical Statistics
+
+Most function items are monosyllabic and take a short vowel with a simple tone, either level or a single contour. The typical shapes are CV, V, and CVC. A smaller group of function items has a long vowel (CVː or Vː), as in /wiː˥/ and /ʒiː˧˥/. These are less common. A few function items have a sonorant coda, such as /ɲaŋ˩˧/. Most function items are open syllables. Many function items are among the most frequent words in the language, and their short, light shapes reflect this.
+
+Content items are mostly disyllabic or trisyllabic, and longer forms are fairly common. Typical shapes include CVCV, CVːCV, CVCVCV, CCVCV, CVCCV, CVCCVː, and CVːCVCV. Onset clusters of a stop or fricative plus liquid or glide occur in some forms, as in /kɾi˧na˥/. Heterosyllabic medial clusters occur in forms such as /kaɾ˩ʃaː˧˥/, where the coda /ɾ/ is a sonorant. Many content items carry a contour tone on at least one syllable, and long vowels frequently bear rising, falling, dipping, or rising-falling contours. Monosyllabic content items exist but are fewer, and most of them are uncommon. Examples include /ʃuː˩/ (uncommon), /θaɭ˧˥/ (uncommon), and /ʃaːk˩/ (uncommon). Quadrisyllabic content items are rare and tend to be compounds or derived forms.
+
+Word length is therefore skewed toward short forms in the function category and toward two- and three-syllable forms in the content category. Most words in running speech are light, and heavier, longer words are less frequent overall. Because stress is final and not contrastive, syllable count is not signaled by stress, and tone melody often serves as the main cue to word identity. The pair /ʃin˩/ and /ʃiːn˥/ shows how vowel length and tone work together to separate otherwise similar shapes: the first is a short vowel with a low level tone, and the second is a long vowel with a high level tone.
+
+### Sample lexical items
+
+Function items (common unless noted):
+- /ta˧/
+- /ʔu˩/
+- /na˧˥/
+- /kin˩/
+- /lu˧/
+- /hu˥˩/
+- /ma˩/
+- /ʃin˩/ (common)
+- /ʃiːn˥/ (uncommon)
+- /wiː˥/ (uncommon)
+- /ʒiː˧˥/ (rare)
+- /ɲaŋ˩˧/ (uncommon)
+
+Content items (common unless noted):
+- /ba˧la˧˥/ (CVCV)
+- /tsi˩ɾu˩/ (CVCV)
+- /ɣun˧tsi˧/ (CVCV)
+- /dʑiː˥ɲu˥/ (CVːCV)
+- /ʋar˥ti˥˩/ (CVCV, monomorphemic root; its final /-ti/ is part of the root and is not the plural suffix)
+- /kaɾ˩ʃaː˧˥/ (CVCCVː)
+- /ʔa˩ɣu˧li˥/ (CVCVCV)
+- /kɾi˧na˥/ (CCVCV)
+- /ɕiː˧tʃu˧˥/ (CVːCV)
+- /θa˩ɭi˩/ (CVCV)
+- /ʎaŋ˥ku˥˩/ (CVCCV)
+- /ʋu˧li˧/ (CVCV)
+- /ɬuːm˧/ (uncommon)
+- /ʃuː˥ka˧ɾi˥˩/ (uncommon, CVːCVCV)
+- /tsaː˧˩˧li˩/ (uncommon, dipping contour)
+- /ɣiː˩˥˩na˧/ (uncommon, rising-falling contour)
+- /ʃaːk˩/ (uncommon, monosyllabic, obstruent coda)
+- /ʔa˩ɣu˧li˥na˧/ (rare, compound, CVCVCVCV, quadrisyllabic)
+- /ʔat˩ma˧/ (uncommon, obstruent coda /t/ before sonorant onset /m/)
+
+### Suffixation
+
+The plural suffix has the alternants /-ti/ and /-tu/. The vowel of the suffix follows the harmony class of the root. The suffix always carries a fixed mid tone (˧), regardless of the root's tone. Only content items take the plural suffix; function items do not pluralize.
+
+Content roots ending in an obstruent coda do not take the plural suffix. Attaching /-ti/ or /-tu/ would create an obstruent-obstruent sequence, which the phonotactics forbid, and no epenthetic vowel is posited. Such roots are invariant in the plural. Examples include /ʃaːk˩/.
+
+- /ba˧la˧˥ ti˧/ "fruit-PL" (root contains only /a/, so the default front alternant /ti/ is used)
+- /ʋu˧li˧ ti˧/ "ʋuli-PL" (rightmost harmonizing vowel is /i/, so front /ti/)
+- /dʑiː˥ɲu˥ tu˧/ "dʑiːɲu-PL" (rightmost harmonizing vowel is /u/, so back /tu/)
+- /ɬuːm˧ tu˧/ "ɬuːm-PL" (back root; the sonorant coda /m/ permits the following onset)
+
+## Sample Clauses
+
+Clauses are SOV. The function item /ta˧/ marks the subject (SUBJ), and /ʔu˩/ marks the object (OBJ).
+
+1. /ʋar˥ti˥˩ ta˧ ba˧la˧˥ ʔu˩ tsi˩ɾu˩/
+   bird SUBJ fruit OBJ eat
+   "The bird eats the fruit."
+
+2. /ʋar˥ti˥˩ ta˧ kaɾ˩ʃaː˧˥/
+   bird SUBJ run
+   "The bird runs." (intransitive clause, with subject marking and no object)

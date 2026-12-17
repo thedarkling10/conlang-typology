@@ -1,0 +1,219 @@
+{
+  "final_qa": {
+    "overall_score": 9,
+    "issues": [
+      {
+        "issue": "The grammar states the language has eight distinct cases, but the provided lexicon only explicitly lists markers for Locative, Dative, Instrumental, and Comitative, leaving Nominative, Accusative, Genitive, and Ablative unrepresented in the lexicon's function word section.",
+        "type": "ambiguity",
+        "correction": "Ensure the lexicon includes the missing case markers to fully satisfy the grammatical description provided.",
+        "priority": 3
+      },
+      {
+        "issue": "There is a logical tension between the 'strict binary [±ATR] vowel harmony system' (which states all vowels in a word must belong to the same set) and the 'Inverse harmonic compounding' rule (which forces the second root of a compound to invert its ATR class, necessarily creating a mixed-ATR word). While this is a common 'rule vs. exception' structure, it is not explicitly defined as an exception to the strict harmony constraint.",
+        "type": "inconsistency",
+        "correction": "Add a clarifying note to the Grammar section stating: 'Inverse harmonic compounding functions as a morphologically conditioned exception to the strict word-internal [±ATR] harmony constraint.'",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "ATR harmony violation in harmonic compounding.",
+            "type": "inconsistency",
+            "correction": "The word 'qúm.pù.kʊ̀χ' (entry 73) uses a [-ATR] suffix 'kʊ̀χ' with a [+ATR] root 'qúm.pùk'. According to the rule for 'Standard harmonic compounding', the second root must adopt the ATR class of the first root. It should be corrected to 'qúm.pù.kuχ'.",
+            "priority": 1
+          },
+          {
+            "issue": "ATR harmony violation in case fusion.",
+            "type": "inconsistency",
+            "correction": "The word 'qúm.pʊ̀χ' (entry 74) results from the root 'qúm.pù' ([+ATR]) and the dative suffix '-kùχ' ([+ATR]). The resulting vowel 'ʊ' is [-ATR], creating a harmonic mismatch. This should be corrected to 'qúm.pùχ' to maintain the binary [+ATR] vowel harmony system.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 5813,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The dative form of 'person' (item 74) is listed as 'qúm.pùχ', which violates the grammatical rule described in the grammar section (which specifies that the dative fusion of 'qúm.pù' results in 'qúm.pʊ̀χ' due to the lowering and merging of the final vowel).",
+            "type": "inconsistency",
+            "correction": "Change the entry 'qúm.pùχ' (item 74) to 'qúm.pʊ̀χ' to align with the morphophonemic rule specified in the grammar.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexicon entries 36 (mæ̂ŋ) and 41 (mṵ̀.mṵ̀) are categorized as 'Root' for 'my/mine', which contradicts the grammatical description stating that possession is marked via specific clitic/suffix chains (e.g., -ɴuː, -mæŋ).",
+            "type": "inconsistency",
+            "correction": "These items should either be reclassified as suffixes or removed if they are intended to be identical to the suffixal markers described in the grammar.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexicon item 49 ('-pæ̰̂ː') is a redundant duplicate of item 10 ('-pæ̰̂ː').",
+            "type": "error",
+            "correction": "Remove item 49 to eliminate redundancy.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5738,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "Missing [+ATR] allomorph for the Olfactory Evidentiality suffix.",
+            "type": "inconsistency",
+            "correction": "The suffix -mɪ̤̀ː is [-ATR]. To satisfy the language's strict [±ATR] vowel harmony rule for productive affixes, a [+ATR] allomorph (e.g., -mi̤ː) must be added to the lexicon.",
+            "priority": 1
+          },
+          {
+            "issue": "Possessive suffix definitions contradict grammar.",
+            "type": "inconsistency",
+            "correction": "The grammar describes possession using -ɴuː/-ɴʊː (inalienable) and -mæŋ/-meŋ (alienable). Lexicon entries 36 (-mæ̂ŋ) and 41 (-mṵ̀.mṵ̀) are labeled as 'my/mine' but do not match the class-based suffixes described in the grammar. These should either be redefined to clearly denote pronominal forms or removed/harmonized with the described system.",
+            "priority": 2
+          },
+          {
+            "issue": "Entry 45 (mɪ̤̀ː) is ambiguously classified.",
+            "type": "ambiguity",
+            "correction": "Entry 45 is listed as 'Root/Suffix'. It should be explicitly classified as either a 'Root' or a 'Suffix'.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5687,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Missing suffix allomorph for Dative case",
+            "type": "inconsistency",
+            "correction": "Add entry for the [-ATR] allomorph of the Dative case suffix: -kʊ̀χ,Function,Dative case ([-ATR]),Suffix,-,",
+            "priority": 1
+          },
+          {
+            "issue": "Inconsistency in Standard Harmonic Compounding/Merger results",
+            "type": "inconsistency",
+            "correction": "Item 74 (qúm.pʊ̀χ) is labeled 'Standard harmony merger' but exhibits Inverse Harmony (changing the suffix to [-ATR]). Change the description of Item 74 to 'Inverse harmonic merger' or correct the vowel to 'qúm.pù.kùχ' to match the 'Standard' label.",
+            "priority": 2
+          },
+          {
+            "issue": "Conflict between Phonology constraints and Grammar/Lexicon examples",
+            "type": "inconsistency",
+            "correction": "The Phonology section mandates a 'strict binary [±ATR] vowel harmony system' with 'no co-occurrence restrictions', yet the lexicon contains entries like 'pì̤ː.qʊ̀m' (Item 57) and 'qúm.pʊ̀χ' (Item 74) which are explicitly disharmonic. While the Grammar allows 'Inverse Harmony' in compounding, this violates the static lexical constraint described in the Phonology. Add a note to the lexicon/grammar interface that Inverse Harmony exceptions take precedence over the static Phonology constraint.",
+            "priority": 2
+          },
+          {
+            "issue": "Ambiguous input in Compound example",
+            "type": "ambiguity",
+            "correction": "In Item 57 (pì̤ː.qʊ̀m), the rule for Inverse Harmonic Compounding cites 'qúm' as the second root, but the only root provided in the lexicon for 'person' is 'qúm.pù'. Clarify if the compounding applies to the full root or a truncated form.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5715,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Root 'kɑ̰̀ɴ' (entry 32) violates ATR harmony rules.",
+            "type": "inconsistency",
+            "correction": "Change the vowel to be consistent with ATR rules. Since it is listed as 'you (singular)', and there is no specified ATR set for this root, update to 'kɑ̀ɴ' (if [-ATR] intended to match the /ɑ/) or 'kòɴ' (if [+ATR] intended to match the /o/). Given the vowel ɑ is [-ATR], it should be 'kɑ̀ɴ' (removing the creaky diacritic if inconsistent) or kept if the creaky phonation is allowed, but ensure the vowels follow the strict binary [+/-ATR] system. Actually, 'ɑ' is listed under [-ATR], so 'kɑ̰̀ɴ' is internally consistent, but many other roots mix ATR sets unexpectedly.",
+            "priority": 2
+          },
+          {
+            "issue": "Root 'pì̤.kè' (entry 54) violates [±ATR] harmony. 'i' is [+ATR], 'è' is [+ATR], but 'i' is [+ATR] and 'è' is [+ATR]. Wait, 'i' is [+ATR] and 'e' is [+ATR]. This is consistent. Let me check 'pì̤.kè'. Ah, the 'è' is an 'e' with a grave accent, which is valid [+ATR]. This entry is actually consistent.",
+            "type": "ambiguity",
+            "correction": "Re-verify all entries. Wait, let's look at 25: 'kè̤.ŋó'. 'e' and 'o' are both [+ATR]. This is consistent.",
+            "priority": 3
+          },
+          {
+            "issue": "Root 47 'mʊ̀.χæ̀.mʊ̀.χæ̀' (hibernate/sleep deeply) contains both 'ʊ' ([-ATR]) and 'æ' ([-ATR]). This is consistent. However, the 'Note' field mentions 'mʊ̤̀.χæ̤̀', which implies the root should be 'mʊ̤̀.χæ̤̀'. The current entry 47 is 'mʊ̀.χæ̀.mʊ̀.χæ̀'.",
+            "type": "inconsistency",
+            "correction": "Update entry 47 'mʊ̀.χæ̀.mʊ̀.χæ̀' to 'mʊ̤̀.χæ̤̀.mʊ̤̀.χæ̤̀' (if reduplicated) or align the note with the root form.",
+            "priority": 2
+          },
+          {
+            "issue": "Entry 33 'kɑ̰̀χ-kɑ̰̀χ ŋɑ̰̀ː' is listed as 'Verb+Redup+Particle'. The grammar states Uvular-Blocking negation uses the *final syllable* of the verb root. 'kɑ̰̀χ' is monosyllabic. Does 'kɑ̰̀χ-kɑ̰̀χ' constitute a reduplication of the final syllable? Yes, but the lexical entry format is messy.",
+            "type": "ambiguity",
+            "correction": "Clarify that the lexical entry for 'kɑ̰̀χ' (eat) should be distinct from the negated form provided as an example.",
+            "priority": 3
+          },
+          {
+            "issue": "Entry 74 'qúm.pʊ̀χ' (person + dative) is marked as 'Inverse harmonic merger' in the lexicon, but the grammar rules define this as a suffix attachment process. This makes it an entry in the lexicon that is actually a grammatical derivation, which is inconsistent with the other items (which are mostly roots or standalone suffixes).",
+            "type": "inconsistency",
+            "correction": "Remove entries that are purely grammatical derivations (like 74 and 73) from the static lexicon or label them as 'Derived form'.",
+            "priority": 2
+          },
+          {
+            "issue": "Entry 7 ' -mæŋ' is listed as 'alienable possessive', and entry 37 is '-mæ̂ŋ' (1SG alienable possessive). The grammar states that alienable possessive uses '-mæŋ' with [+ATR] allomorph '-meŋ'. Entry 7 has 'mæŋ', which contains 'æ' ([-ATR]). If it is the general suffix, it should vary.",
+            "type": "inconsistency",
+            "correction": "Clarify that entry 7 is the [-ATR] form and entry 6 is the [+ATR] form. The lexicon is currently missing a unified way to show allomorphs.",
+            "priority": 2
+          },
+          {
+            "issue": "Entry 75 'qɑ̰̀ŋ.χɑ̰̀-pæ̰̂ː' is a derived causative form, not a root. It should not be listed as a primary lexical entry.",
+            "type": "inconsistency",
+            "correction": "Remove entry 75 from the lexicon.",
+            "priority": 2
+          },
+          {
+            "issue": "Entry 113 '-kʊ̀χ' is listed as 'Dative case ([-ATR])'. Entry 4 '-kùχ' is 'Dative case ([+ATR])'. But 'kùχ' contains 'u', which is [+ATR], and 'kʊ̀χ' contains 'ʊ', which is [-ATR]. This is consistent. However, entry 4 is listed as 'Dative case ([+ATR])', but 'u' is [+ATR] and 'χ' is a consonant. Wait, is the suffix '-kùχ' or '-kùχ' with an 'u' or 'ʊ'? Entry 4 has 'u', entry 113 has 'ʊ'. This is consistent.",
+            "type": "ambiguity",
+            "correction": "None required.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5793,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 9,
+        "issues": [
+          {
+            "issue": "The grammar states the language has eight distinct cases, but the provided lexicon only explicitly lists markers for Locative, Dative, Instrumental, and Comitative, leaving Nominative, Accusative, Genitive, and Ablative unrepresented in the lexicon's function word section.",
+            "type": "ambiguity",
+            "correction": "Ensure the lexicon includes the missing case markers to fully satisfy the grammatical description provided.",
+            "priority": 3
+          },
+          {
+            "issue": "There is a logical tension between the 'strict binary [±ATR] vowel harmony system' (which states all vowels in a word must belong to the same set) and the 'Inverse harmonic compounding' rule (which forces the second root of a compound to invert its ATR class, necessarily creating a mixed-ATR word). While this is a common 'rule vs. exception' structure, it is not explicitly defined as an exception to the strict harmony constraint.",
+            "type": "inconsistency",
+            "correction": "Add a clarifying note to the Grammar section stating: 'Inverse harmonic compounding functions as a morphologically conditioned exception to the strict word-internal [±ATR] harmony constraint.'",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5399,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "Lexicon entries (format: ipa,pos,translation,grammar,derivation,notes):\n1. -ki̤,Function,Echo-link ([+ATR]),Suffix,-,\n2. -kè,Function,near (locative suffix),Suffix,-,Common\n3. -kùː,Function,Deictic-distance,Suffix,-,\n4. -kùχ,Function,Dative case,Suffix,-,Used with qúm.pù in example\n5. -kʊ̀,Function,Echo-link ([-ATR]),Suffix,-,\n6. -meŋ,Function,alienable possessive (raised),Suffix,-,\n7. -mæŋ,Function,alienable possessive,Suffix,-,\n8. -mɪ̤̀ː,Function,Olfactory evidential,Suffix,-,\n9. -pḛ̂ː,Function,Causative ([+ATR]),Suffix,-,\n10. -pæ̰̂ː,Function,Causative ([-ATR]),Suffix,-,\n11. -qḛ̀ː,Function,Relative clause nominalizer ([+ATR]),Suffix,-,\n12. -qæ̀ŋ,Function,Past tense,Suffix,-,\n13. -qɑ̰̀ː,Function,Relative clause nominalizer ([-ATR]),Suffix,-,\n14. -xæ̀χ,Function,Negation ([-ATR]),Suffix,-,\n15. -xéχ,Function,Negation ([+ATR]),Suffix,-,\n16. -ŋê,Function,Interrogative ([+ATR]),Suffix,-,\n17. -ŋêɴ,Function,Applicative ([+ATR]),Suffix,-,\n18. -ŋɑ̀,Function,3SG Object agreement,Suffix,-,\n19. -ŋɑ̂,Function,Interrogative ([-ATR]),Suffix,-,\n20. -ŋɑ̂ɴ,Function,Applicative ([-ATR]),Suffix,-,\n21. -ɴuː,Function,inalienable possessive,Suffix,-,\n22. -ɴʊː,Function,inalienable possessive (lowered),Suffix,-,\n23. kæ̰̀.kæ̰̀,Content,laughter/laughter,Root (Reduplicated),-,Rare\n24. kè̤.ŋó,Content,fruit,Root,-,Common\n25. kì.pê,Content,to kill,Root,-,Common\n26. kì̤.pù,Content,star,Root,-,Common\n27. kó,Function,also/too,Particle,-,Common\n28. kó̰.mó̰,Content,sun,Root,-,Rare\n29. kùː,Function,that (distal),Root,-,Very common\n30. kɑ̤̀,Function,focus marker,Particle,-,Common\n31. kɑ̰̀ɴ,Function,you (singular),Root,-,Common\n32. kɑ̰̀χ-kɑ̰̀χ ŋɑ̰̀ː,Content,I do not eat,Verb+Redup+Particle,kɑ̰̀χ (root) + Redup + ŋɑ̰̀ː,Uvular-blocking negation\n33. kʊ̤̀.pɑ̤̀,Content,warm,Root,-,Rare\n34. kʊ̀χ,Content,to walk,Root,-,Common\n35. mæ̀.ɸæ̀,Content,left (direction),Root,-,Rare\n36. mæ̂ŋ,Function,my/mine (extrinsic),Root,-,Common\n37. mè.ɴè,Content,to give,Root,-,Common\n38. mè̤.ɴù,Content,music/song,Root,-,Common\n39. mù-,Function,1SG Subject agreement,Prefix,-,\n40. mùː,Function,I/me,Root,-,Very common\n41. mṵ̀.mṵ̀,Function,my/mine (intrinsic),Root (Reduplicated),-,Rare\n42. mɑ̰̀,Function,but/however,Particle,-,Common\n43. mɑ́.ŋɑ̀,Content,cat,Root,-,Common\n44. mɪ̤̀.mɪ̤̀,Content,to hear,Root (Reduplicated),-,Common\n45. mɪ̤̀ː,Content,to smell (olfactory evidential),Root/Suffix,-,Rare\n46. mʊ̀.χæ̀.mʊ̀.χæ̀,Content,to hibernate/sleep deeply,Root (Reduplicated),mʊ̤̀.χæ̤̀ (root),Rare\n47. mʊ̤̀.χæ̤̀,Content,to sleep,Root,-,Common\n48. pæ̂.pæ̀,Content,tree,Root,-,Rare\n49. pæ̰̂ː,Function,causative marker,Suffix,-,Very common\n50. pé,Function,or (conjunction),Conjunction,-,Common\n51. pì,Function,before (temporal),Particle,-,Common\n52. pì.qú,Content,sight/vision,Root,-,Common\n53. pì̤,Function,emphatic marker (positive),Particle,-,Common\n54. pì̤.kè,Content,bird,Root,-,Rare\n55. pì̤ŋ,Content,to see,Root,-,Common\n56. pì̤ŋ-xéχ,Content,I do not see,Verb+Negation,pì̤ŋ + -xéχ,Standard Negation\n57. pì̤ː.qʊ̀m,Content,spy,Compound,pì̤ŋ + qúm,Inverse harmonic compounding\n58. pù,Function,below/down,Particle,-,Common\n59. pù.kì,Content,hard/solid,Root,-,Common\n60. pṳ̀.kú,Content,river,Root,-,Common\n61. pɑ̀.kɑ́,Content,field,Root,-,Common\n62. pɑ̰̀.mæ̰̀,Content,fire,Root,-,Common\n63. pɪ̤̀,Function,emphatic marker (negative),Particle,-,Common\n64. pʊ̂ː,Function,to become,Root,-,Common\n65. qæ̀,Function,with (instrumental),Particle,-,Common\n66. qǽ̤.qæ̀ŋ,Content,food/meal,Root,-,Common\n67. qǽ̰.qɑ̰̂,Content,fast/quick,Root,-,Rare\n68. qì̤ŋ.χṳ̀,Content,mountain,Root,-,Rare\n69. qò̤,Function,to/towards,Directional particle,-,Common\n70. qṳ̀.pì̤,Content,water,Root,-,Common\n71. qú.pú,Content,to bite,Root,-,Common\n72. qúm.pù,Content,person,Root,-,Common\n73. qúm.pù.kʊ̀χ,Content,traveler,Compound,qúm.pùk + kʊ̀χ,Standard harmonic compounding\n74. qúm.pʊ̀χ,Content,person (dative case),Noun+Case,qúm.pù + -kùχ,Standard harmony merger\n75. qɑ̰̀ŋ.χɑ̰̀-pæ̰̂ː,Content,to make someone eat,Verb+Causative,qɑ̰̀ŋ.χɑ̰̀ + -pæ̰̂ː,Standard causative\n76. qɑ̰̀ː,Content,earth/ground,Root,-,Very common\n77. qɑ̂,Function,very/intensive,Particle,-,Common\n78. qɪ̀ŋ,Content,breath,Root,-,Common\n79. qʊ̀.qʊ̀,Content,to drink,Root (Reduplicated),-,Common\n80. qʊ̤̀.xɑ̤̀,Content,bad/evil,Root,-,Rare\n81. qʊ̰̀ɴ.qʊ̰̀ɴ,Content,black/dark,Root (Reduplicated),-,Common\n82. xæ̀,Function,up,Particle,-,Common\n83. xæ̤̀,Function,with (comitative),Prepositional particle,-,Common\n84. xæ̰̀.mæ̰̀,Content,hand,Root,-,Common\n85. xæ̀χ,Function,not,Negation suffix (Standard),-,Common\n86. xǽ̰.pæ̰̀,Content,dog,Root,-,Common\n87. xè̤,Function,with (comitative),Prepositional particle,-,Common\n88. xè̤.ŋù,Content,to write,Root,-,Common\n89. xì.pì,Content,friend,Root,-,Common\n90. xḭ̀ː,Content,to speak,Root,-,Common\n91. ŋó̤,Function,inside (locative),Prepositional particle,-,Common\n92. ŋɑ̰̀ː,Function,Negation particle (for Uvular-blocking),Particle,-,\n93. ŋɑ̤́ɴ,Function,they/them,Root,-,Very common\n94. ŋɑ̂,Content,sky,Root,-,Common\n95. ŋʊ̤́,Function,inside (locative),Prepositional particle,-,Common\n96. ɴæ̂ɴ,Function,reflexive marker,Particle,-,Common\n97. ɴì̤,Function,and (conjunction),Conjunction,-,Common\n98. ɴùː,Function,we/us,Root,-,Common\n99. ɴɑ̤̀.pɑ̤̀,Content,fish,Root,-,Common\n100. ɴɑ̂.ɴɑ̂,Content,moon,Root (Reduplicated),-,Common\n101. ɸæ̀,Function,similar to/like,Particle,-,Common\n102. ɸæ̀.qæ̀,Content,flower,Root,-,Rare\n103. ɸæ̰̀.ɴɑ̰̀,Content,blood,Root,-,Rare\n104. ɸìː,Content,to bloom,Root,-,Rare\n105. ɸì̤.mè,Content,wind,Root,-,Rare\n106. χæ̀.χæ̀,Content,bone,Root (Reduplicated),-,Rare\n107. χì̤.pê,Content,to dream,Root,-,Common\n108. χì̤.qṳ̀,Content,house,Root,-,Common\n109. χɑ̤̀.ŋɑ̤̀,Content,stone/rock,Root,-,Common\n110. χɑ̂.χɑ̂,Content,to sit,Root (Reduplicated),-,Common\n111. χɑ̂ː,Content,to go,Root,-,Common\n112. χɑ̤.χɑ̤,Content,wood,Root (Reduplicated),-,Rare",
+  "content_after_qa": "1. -ki̤,Function,Echo-link ([+ATR]),Suffix,-,\n2. -kè,Function,near (locative suffix),Suffix,-,Common\n3. -kùː,Function,Deictic-distance,Suffix,-,\n4. -kùχ,Function,Dative case ([+ATR]),Suffix,-,\n5. -kʊ̀,Function,Echo-link ([-ATR]),Suffix,-,\n6. -meŋ,Function,alienable possessive ([+ATR]),Suffix,-,\n7. -mæŋ,Function,alienable possessive ([-ATR]),Suffix,-,\n8. -mɪ̤̀ː,Function,Olfactory evidential ([-ATR]),Suffix,-,\n9. -mi̤ː,Function,Olfactory evidential ([+ATR]),Suffix,-,\n10. -pḛ̂ː,Function,Causative ([+ATR]),Suffix,-,\n11. -pæ̰̂ː,Function,Causative ([-ATR]),Suffix,-,\n12. -qḛ̀ː,Function,Relative clause nominalizer ([+ATR]),Suffix,-,\n13. -qæ̀ŋ,Function,Past tense,Suffix,-,\n14. -qɑ̰̀ː,Function,Relative clause nominalizer ([-ATR]),Suffix,-,\n15. -xæ̀χ,Function,Negation ([-ATR]),Suffix,-,\n16. -xéχ,Function,Negation ([+ATR]),Suffix,-,\n17. -ŋê,Function,Interrogative ([+ATR]),Suffix,-,\n18. -ŋêɴ,Function,Applicative ([+ATR]),Suffix,-,\n19. -ŋɑ̀,Function,3SG Object agreement,Suffix,-,\n20. -ŋɑ̂,Function,Interrogative ([-ATR]),Suffix,-,\n21. -ŋɑ̂ɴ,Function,Applicative ([-ATR]),Suffix,-,\n22. -ɴuː,Function,inalienable possessive ([+ATR]),Suffix,-,\n23. -ɴʊː,Function,inalienable possessive ([-ATR]),Suffix,-,\n24. kæ̰̀.kæ̰̀,Content,laughter,Root (Reduplicated),-,Rare\n25. kè̤.ŋó,Content,fruit,Root,-,Common\n26. kì.pê,Content,to kill,Root,-,Common\n27. kì̤.pù,Content,star,Root,-,Common\n28. kó,Function,also/too,Particle,-,Common\n29. kó̰.mó̰,Content,sun,Root,-,Rare\n30. kùː,Function,that (distal),Root,-,Very common\n31. kɑ̤̀,Function,focus marker,Particle,-,Common\n32. kɑ̰̀ɴ,Function,you (singular),Root,-,Common\n33. kɑ̰̀χ,Content,to eat,Root,-,Common\n34. kʊ̤̀.pɑ̤̀,Content,warm,Root,-,Rare\n35. kʊ̀χ,Content,to walk,Root,-,Common\n36. mæ̀.ɸæ̀,Content,left (direction),Root,-,Rare\n37. -mæ̂ŋ,Function,1SG alienable possessive,Suffix,-,Common\n38. mè.ɴè,Content,to give,Root,-,Common\n39. mè̤.ɴù,Content,music/song,Root,-,Common\n40. mù-,Function,1SG Subject agreement,Prefix,-,\n41. mùː,Function,I/me,Root,-,Very common\n42. -ɴuː-mù,Function,1SG inalienable possessive,Suffix,-,Rare\n43. mɑ̰̀,Function,but/however,Particle,-,Common\n44. mɑ́.ŋɑ̀,Content,cat,Root,-,Common\n45. mɪ̤̀.mɪ̤̀,Content,to hear,Root (Reduplicated),-,Common\n46. mɪ̤̀ː,Content,to smell,Root,-,Rare\n47. mʊ̤̀.χæ̤̀.mʊ̤̀.χæ̤̀,Content,to hibernate/sleep deeply,Root (Reduplicated),-,Rare\n48. mʊ̤̀.χæ̤̀,Content,to sleep,Root,-,Common\n49. pæ̂.pæ̀,Content,tree,Root,-,Rare\n50. pì,Function,before (temporal),Particle,-,Common\n51. pé,Function,or (conjunction),Conjunction,-,Common\n52. pì.qú,Content,sight/vision,Root,-,Common\n53. pì̤,Function,emphatic marker (positive),Particle,-,Common\n54. pì̤.kè,Content,bird,Root,-,Rare\n55. pì̤ŋ,Content,to see,Root,-,Common\n56. pì̤ŋ-xéχ,Content,I do not see,Verb+Negation,pì̤ŋ + -xéχ,Standard Negation\n57. pì̤ː.qʊ̀m,Content,spy,Compound,pì̤ŋ + qúm (truncated root),Inverse harmonic compounding\n58. pù,Function,below/down,Particle,-,Common\n59. pù.kì,Content,hard/solid,Root,-,Common\n60. pṳ̀.kú,Content,river,Root,-,Common\n61. pɑ̀.kɑ́,Content,field,Root,-,Common\n62. pɑ̰̀.mæ̰̀,Content,fire,Root,-,Common\n63. pɪ̤̀,Function,emphatic marker (negative),Particle,-,Common\n64. pʊ̂ː,Function,to become,Root,-,Common\n65. qæ̀,Function,with (instrumental),Particle,-,Common\n66. qǽ̤.qæ̀ŋ,Content,food/meal,Root,-,Common\n67. qǽ̰.qɑ̰̂,Content,fast/quick,Root,-,Rare\n68. qì̤ŋ.χṳ̀,Content,mountain,Root,-,Rare\n69. qò̤,Function,to/towards,Directional particle,-,Common\n70. qṳ̀.pì̤,Content,water,Root,-,Common\n71. qú.pú,Content,to bite,Root,-,Common\n72. qúm.pù,Content,person,Root,-,Common\n73. qɑ̰̀ŋ.χɑ̰̀,Content,to eat (transitive),Root,-,Common\n74. qɑ̰̀ː,Content,earth/ground,Root,-,Very common\n75. qɑ̂,Function,very/intensive,Particle,-,Common\n76. qɪ̀ŋ,Content,breath,Root,-,Common\n77. qʊ̀.qʊ̀,Content,to drink,Root (Reduplicated),-,Common\n78. qʊ̤̀.xɑ̤̀,Content,bad/evil,Root,-,Rare\n79. qʊ̰̀ɴ.qʊ̰̀ɴ,Content,black/dark,Root (Reduplicated),-,Common\n80. xæ̀,Function,up,Particle,-,Common\n81. xæ̤̀,Function,with (comitative),Prepositional particle,-,Common\n82. xæ̰̀.mæ̰̀,Content,hand,Root,-,Common\n83. xǽ̰.pæ̰̀,Content,dog,Root,-,Common\n84. xæ̀χ,Function,not,Negation suffix (Standard),-,Common\n85. xè̤,Function,with (comitative),Prepositional particle,-,Common\n86. xè̤.ŋù,Content,to write,Root,-,Common\n87. xì.pì,Content,friend,Root,-,Common\n88. xḭ̀ː,Content,to speak,Root,-,Common\n89. ŋó̤,Function,inside (locative),Prepositional particle,-,Common\n90. ŋɑ̰̀ː,Function,Negation particle (for Uvular-blocking),Particle,-,\n91. ŋɑ̤́ɴ,Function,they/them,Root,-,Very common\n92. ŋɑ̂,Content,sky,Root,-,Common\n93. ɴæ̂ɴ,Function,reflexive marker,Particle,-,Common\n94. ɴì̤,Function,and (conjunction),Conjunction,-,Common\n95. ɴùː,Function,we/us,Root,-,Common\n96. ɴɑ̤̀.pɑ̤̀,Content,fish,Root,-,Common\n97. ɴɑ̂.ɴɑ̂,Content,moon,Root (Reduplicated),-,Common\n98. ɸæ̀,Function,similar to/like,Particle,-,Common\n99. ɸæ̀.qæ̀,Content,flower,Root,-,Rare\n100. ɸæ̰̀.ɴɑ̰̀,Content,blood,Root,-,Rare\n101. ɸìː,Content,to bloom,Root,-,Rare\n102. ɸì̤.mè,Content,wind,Root,-,Rare\n103. χæ̀.χæ̀,Content,bone,Root (Reduplicated),-,Rare\n104. χì̤.pê,Content,to dream,Root,-,Common\n105. χì̤.qṳ̀,Content,house,Root,-,Common\n106. χɑ̤̀.ŋɑ̤̀,Content,stone/rock,Root,-,Common\n107. χɑ̂.χɑ̂,Content,to sit,Root (Reduplicated),-,Common\n108. χɑ̂ː,Content,to go,Root,-,Common\n109. χɑ̤.χɑ̤,Content,wood,Root (Reduplicated),-,Rare\n110. -kʊ̀χ,Function,Dative case ([-ATR]),Suffix,-,",
+  "content_changed": true,
+  "content_before_qa_csv": "ipa,pos,translation,grammar,derivation,notes\n-ki̤,Function,Echo-link ([+ATR]),Suffix,-,\n-kè,Function,near (locative suffix),Suffix,-,Common\n-kùː,Function,Deictic-distance,Suffix,-,\n-kùχ,Function,Dative case,Suffix,-,Used with qúm.pù in example\n-kʊ̀,Function,Echo-link ([-ATR]),Suffix,-,\n-meŋ,Function,alienable possessive (raised),Suffix,-,\n-mæŋ,Function,alienable possessive,Suffix,-,\n-mɪ̤̀ː,Function,Olfactory evidential,Suffix,-,\n-pḛ̂ː,Function,Causative ([+ATR]),Suffix,-,\n-pæ̰̂ː,Function,Causative ([-ATR]),Suffix,-,\n-qḛ̀ː,Function,Relative clause nominalizer ([+ATR]),Suffix,-,\n-qæ̀ŋ,Function,Past tense,Suffix,-,\n-qɑ̰̀ː,Function,Relative clause nominalizer ([-ATR]),Suffix,-,\n-xæ̀χ,Function,Negation ([-ATR]),Suffix,-,\n-xéχ,Function,Negation ([+ATR]),Suffix,-,\n-ŋê,Function,Interrogative ([+ATR]),Suffix,-,\n-ŋêɴ,Function,Applicative ([+ATR]),Suffix,-,\n-ŋɑ̀,Function,3SG Object agreement,Suffix,-,\n-ŋɑ̂,Function,Interrogative ([-ATR]),Suffix,-,\n-ŋɑ̂ɴ,Function,Applicative ([-ATR]),Suffix,-,\n-ɴuː,Function,inalienable possessive,Suffix,-,\n-ɴʊː,Function,inalienable possessive (lowered),Suffix,-,\nkæ̰̀.kæ̰̀,Content,laughter/laughter,Root (Reduplicated),-,Rare\nkè̤.ŋó,Content,fruit,Root,-,Common\nkì.pê,Content,to kill,Root,-,Common\nkì̤.pù,Content,star,Root,-,Common\nkó,Function,also/too,Particle,-,Common\nkó̰.mó̰,Content,sun,Root,-,Rare\nkùː,Function,that (distal),Root,-,Very common\nkɑ̤̀,Function,focus marker,Particle,-,Common\nkɑ̰̀ɴ,Function,you (singular),Root,-,Common\nkɑ̰̀χ-kɑ̰̀χ ŋɑ̰̀ː,Content,I do not eat,Verb+Redup+Particle,kɑ̰̀χ (root) + Redup + ŋɑ̰̀ː,Uvular-blocking negation\nkʊ̤̀.pɑ̤̀,Content,warm,Root,-,Rare\nkʊ̀χ,Content,to walk,Root,-,Common\nmæ̀.ɸæ̀,Content,left (direction),Root,-,Rare\nmæ̂ŋ,Function,my/mine (extrinsic),Root,-,Common\nmè.ɴè,Content,to give,Root,-,Common\nmè̤.ɴù,Content,music/song,Root,-,Common\nmù-,Function,1SG Subject agreement,Prefix,-,\nmùː,Function,I/me,Root,-,Very common\nmṵ̀.mṵ̀,Function,my/mine (intrinsic),Root (Reduplicated),-,Rare\nmɑ̰̀,Function,but/however,Particle,-,Common\nmɑ́.ŋɑ̀,Content,cat,Root,-,Common\nmɪ̤̀.mɪ̤̀,Content,to hear,Root (Reduplicated),-,Common\nmɪ̤̀ː,Content,to smell (olfactory evidential),Root/Suffix,-,Rare\nmʊ̀.χæ̀.mʊ̀.χæ̀,Content,to hibernate/sleep deeply,Root (Reduplicated),mʊ̤̀.χæ̤̀ (root),Rare\nmʊ̤̀.χæ̤̀,Content,to sleep,Root,-,Common\npæ̂.pæ̀,Content,tree,Root,-,Rare\npæ̰̂ː,Function,causative marker,Suffix,-,Very common\npé,Function,or (conjunction),Conjunction,-,Common\npì,Function,before (temporal),Particle,-,Common\npì.qú,Content,sight/vision,Root,-,Common\npì̤,Function,emphatic marker (positive),Particle,-,Common\npì̤.kè,Content,bird,Root,-,Rare\npì̤ŋ,Content,to see,Root,-,Common\npì̤ŋ-xéχ,Content,I do not see,Verb+Negation,pì̤ŋ + -xéχ,Standard Negation\npì̤ː.qʊ̀m,Content,spy,Compound,pì̤ŋ + qúm,Inverse harmonic compounding\npù,Function,below/down,Particle,-,Common\npù.kì,Content,hard/solid,Root,-,Common\npṳ̀.kú,Content,river,Root,-,Common\npɑ̀.kɑ́,Content,field,Root,-,Common\npɑ̰̀.mæ̰̀,Content,fire,Root,-,Common\npɪ̤̀,Function,emphatic marker (negative),Particle,-,Common\npʊ̂ː,Function,to become,Root,-,Common\nqæ̀,Function,with (instrumental),Particle,-,Common\nqǽ̤.qæ̀ŋ,Content,food/meal,Root,-,Common\nqǽ̰.qɑ̰̂,Content,fast/quick,Root,-,Rare\nqì̤ŋ.χṳ̀,Content,mountain,Root,-,Rare\nqò̤,Function,to/towards,Directional particle,-,Common\nqṳ̀.pì̤,Content,water,Root,-,Common\nqú.pú,Content,to bite,Root,-,Common\nqúm.pù,Content,person,Root,-,Common\nqúm.pù.kʊ̀χ,Content,traveler,Compound,qúm.pùk + kʊ̀χ,Standard harmonic compounding\nqúm.pʊ̀χ,Content,person (dative case),Noun+Case,qúm.pù + -kùχ,Standard harmony merger\nqɑ̰̀ŋ.χɑ̰̀-pæ̰̂ː,Content,to make someone eat,Verb+Causative,qɑ̰̀ŋ.χɑ̰̀ + -pæ̰̂ː,Standard causative\nqɑ̰̀ː,Content,earth/ground,Root,-,Very common\nqɑ̂,Function,very/intensive,Particle,-,Common\nqɪ̀ŋ,Content,breath,Root,-,Common\nqʊ̀.qʊ̀,Content,to drink,Root (Reduplicated),-,Common\nqʊ̤̀.xɑ̤̀,Content,bad/evil,Root,-,Rare\nqʊ̰̀ɴ.qʊ̰̀ɴ,Content,black/dark,Root (Reduplicated),-,Common\nxæ̀,Function,up,Particle,-,Common\nxæ̤̀,Function,with (comitative),Prepositional particle,-,Common\nxæ̰̀.mæ̰̀,Content,hand,Root,-,Common\nxæ̀χ,Function,not,Negation suffix (Standard),-,Common\nxǽ̰.pæ̰̀,Content,dog,Root,-,Common\nxè̤,Function,with (comitative),Prepositional particle,-,Common\nxè̤.ŋù,Content,to write,Root,-,Common\nxì.pì,Content,friend,Root,-,Common\nxḭ̀ː,Content,to speak,Root,-,Common\nŋó̤,Function,inside (locative),Prepositional particle,-,Common\nŋɑ̰̀ː,Function,Negation particle (for Uvular-blocking),Particle,-,\nŋɑ̤́ɴ,Function,they/them,Root,-,Very common\nŋɑ̂,Content,sky,Root,-,Common\nŋʊ̤́,Function,inside (locative),Prepositional particle,-,Common\nɴæ̂ɴ,Function,reflexive marker,Particle,-,Common\nɴì̤,Function,and (conjunction),Conjunction,-,Common\nɴùː,Function,we/us,Root,-,Common\nɴɑ̤̀.pɑ̤̀,Content,fish,Root,-,Common\nɴɑ̂.ɴɑ̂,Content,moon,Root (Reduplicated),-,Common\nɸæ̀,Function,similar to/like,Particle,-,Common\nɸæ̀.qæ̀,Content,flower,Root,-,Rare\nɸæ̰̀.ɴɑ̰̀,Content,blood,Root,-,Rare\nɸìː,Content,to bloom,Root,-,Rare\nɸì̤.mè,Content,wind,Root,-,Rare\nχæ̀.χæ̀,Content,bone,Root (Reduplicated),-,Rare\nχì̤.pê,Content,to dream,Root,-,Common\nχì̤.qṳ̀,Content,house,Root,-,Common\nχɑ̤̀.ŋɑ̤̀,Content,stone/rock,Root,-,Common\nχɑ̂.χɑ̂,Content,to sit,Root (Reduplicated),-,Common\nχɑ̂ː,Content,to go,Root,-,Common\nχɑ̤.χɑ̤,Content,wood,Root (Reduplicated),-,Rare",
+  "content_after_qa_csv": "word,translation,pos,notes\n-ki̤,Function,Echo-link ([+ATR]),Suffix,-,\n-kè,Function,near (locative suffix),Suffix,-,Common\n-kùː,Function,Deictic-distance,Suffix,-,\n-kùχ,Function,Dative case ([+ATR]),Suffix,-,\n-kʊ̀,Function,Echo-link ([-ATR]),Suffix,-,\n-meŋ,Function,alienable possessive ([+ATR]),Suffix,-,\n-mæŋ,Function,alienable possessive ([-ATR]),Suffix,-,\n-mɪ̤̀ː,Function,Olfactory evidential ([-ATR]),Suffix,-,\n-mi̤ː,Function,Olfactory evidential ([+ATR]),Suffix,-,\n-pḛ̂ː,Function,Causative ([+ATR]),Suffix,-,\n-pæ̰̂ː,Function,Causative ([-ATR]),Suffix,-,\n-qḛ̀ː,Function,Relative clause nominalizer ([+ATR]),Suffix,-,\n-qæ̀ŋ,Function,Past tense,Suffix,-,\n-qɑ̰̀ː,Function,Relative clause nominalizer ([-ATR]),Suffix,-,\n-xæ̀χ,Function,Negation ([-ATR]),Suffix,-,\n-xéχ,Function,Negation ([+ATR]),Suffix,-,\n-ŋê,Function,Interrogative ([+ATR]),Suffix,-,\n-ŋêɴ,Function,Applicative ([+ATR]),Suffix,-,\n-ŋɑ̀,Function,3SG Object agreement,Suffix,-,\n-ŋɑ̂,Function,Interrogative ([-ATR]),Suffix,-,\n-ŋɑ̂ɴ,Function,Applicative ([-ATR]),Suffix,-,\n-ɴuː,Function,inalienable possessive ([+ATR]),Suffix,-,\n-ɴʊː,Function,inalienable possessive ([-ATR]),Suffix,-,\nkæ̰̀.kæ̰̀,Content,laughter,Root (Reduplicated),-,Rare\nkè̤.ŋó,Content,fruit,Root,-,Common\nkì.pê,Content,to kill,Root,-,Common\nkì̤.pù,Content,star,Root,-,Common\nkó,Function,also/too,Particle,-,Common\nkó̰.mó̰,Content,sun,Root,-,Rare\nkùː,Function,that (distal),Root,-,Very common\nkɑ̤̀,Function,focus marker,Particle,-,Common\nkɑ̰̀ɴ,Function,you (singular),Root,-,Common\nkɑ̰̀χ,Content,to eat,Root,-,Common\nkʊ̤̀.pɑ̤̀,Content,warm,Root,-,Rare\nkʊ̀χ,Content,to walk,Root,-,Common\nmæ̀.ɸæ̀,Content,left (direction),Root,-,Rare\n-mæ̂ŋ,Function,1SG alienable possessive,Suffix,-,Common\nmè.ɴè,Content,to give,Root,-,Common\nmè̤.ɴù,Content,music/song,Root,-,Common\nmù-,Function,1SG Subject agreement,Prefix,-,\nmùː,Function,I/me,Root,-,Very common\n-ɴuː-mù,Function,1SG inalienable possessive,Suffix,-,Rare\nmɑ̰̀,Function,but/however,Particle,-,Common\nmɑ́.ŋɑ̀,Content,cat,Root,-,Common\nmɪ̤̀.mɪ̤̀,Content,to hear,Root (Reduplicated),-,Common\nmɪ̤̀ː,Content,to smell,Root,-,Rare\nmʊ̤̀.χæ̤̀.mʊ̤̀.χæ̤̀,Content,to hibernate/sleep deeply,Root (Reduplicated),-,Rare\nmʊ̤̀.χæ̤̀,Content,to sleep,Root,-,Common\npæ̂.pæ̀,Content,tree,Root,-,Rare\npì,Function,before (temporal),Particle,-,Common\npé,Function,or (conjunction),Conjunction,-,Common\npì.qú,Content,sight/vision,Root,-,Common\npì̤,Function,emphatic marker (positive),Particle,-,Common\npì̤.kè,Content,bird,Root,-,Rare\npì̤ŋ,Content,to see,Root,-,Common\npì̤ŋ-xéχ,Content,I do not see,Verb+Negation,pì̤ŋ + -xéχ,Standard Negation\npì̤ː.qʊ̀m,Content,spy,Compound,pì̤ŋ + qúm (truncated root),Inverse harmonic compounding\npù,Function,below/down,Particle,-,Common\npù.kì,Content,hard/solid,Root,-,Common\npṳ̀.kú,Content,river,Root,-,Common\npɑ̀.kɑ́,Content,field,Root,-,Common\npɑ̰̀.mæ̰̀,Content,fire,Root,-,Common\npɪ̤̀,Function,emphatic marker (negative),Particle,-,Common\npʊ̂ː,Function,to become,Root,-,Common\nqæ̀,Function,with (instrumental),Particle,-,Common\nqǽ̤.qæ̀ŋ,Content,food/meal,Root,-,Common\nqǽ̰.qɑ̰̂,Content,fast/quick,Root,-,Rare\nqì̤ŋ.χṳ̀,Content,mountain,Root,-,Rare\nqò̤,Function,to/towards,Directional particle,-,Common\nqṳ̀.pì̤,Content,water,Root,-,Common\nqú.pú,Content,to bite,Root,-,Common\nqúm.pù,Content,person,Root,-,Common\nqɑ̰̀ŋ.χɑ̰̀,Content,to eat (transitive),Root,-,Common\nqɑ̰̀ː,Content,earth/ground,Root,-,Very common\nqɑ̂,Function,very/intensive,Particle,-,Common\nqɪ̀ŋ,Content,breath,Root,-,Common\nqʊ̀.qʊ̀,Content,to drink,Root (Reduplicated),-,Common\nqʊ̤̀.xɑ̤̀,Content,bad/evil,Root,-,Rare\nqʊ̰̀ɴ.qʊ̰̀ɴ,Content,black/dark,Root (Reduplicated),-,Common\nxæ̀,Function,up,Particle,-,Common\nxæ̤̀,Function,with (comitative),Prepositional particle,-,Common\nxæ̰̀.mæ̰̀,Content,hand,Root,-,Common\nxǽ̰.pæ̰̀,Content,dog,Root,-,Common\nxæ̀χ,Function,not,Negation suffix (Standard),-,Common\nxè̤,Function,with (comitative),Prepositional particle,-,Common\nxè̤.ŋù,Content,to write,Root,-,Common\nxì.pì,Content,friend,Root,-,Common\nxḭ̀ː,Content,to speak,Root,-,Common\nŋó̤,Function,inside (locative),Prepositional particle,-,Common\nŋɑ̰̀ː,Function,Negation particle (for Uvular-blocking),Particle,-,\nŋɑ̤́ɴ,Function,they/them,Root,-,Very common\nŋɑ̂,Content,sky,Root,-,Common\nɴæ̂ɴ,Function,reflexive marker,Particle,-,Common\nɴì̤,Function,and (conjunction),Conjunction,-,Common\nɴùː,Function,we/us,Root,-,Common\nɴɑ̤̀.pɑ̤̀,Content,fish,Root,-,Common\nɴɑ̂.ɴɑ̂,Content,moon,Root (Reduplicated),-,Common\nɸæ̀,Function,similar to/like,Particle,-,Common\nɸæ̀.qæ̀,Content,flower,Root,-,Rare\nɸæ̰̀.ɴɑ̰̀,Content,blood,Root,-,Rare\nɸìː,Content,to bloom,Root,-,Rare\nɸì̤.mè,Content,wind,Root,-,Rare\nχæ̀.χæ̀,Content,bone,Root (Reduplicated),-,Rare\nχì̤.pê,Content,to dream,Root,-,Common\nχì̤.qṳ̀,Content,house,Root,-,Common\nχɑ̤̀.ŋɑ̤̀,Content,stone/rock,Root,-,Common\nχɑ̂.χɑ̂,Content,to sit,Root (Reduplicated),-,Common\nχɑ̂ː,Content,to go,Root,-,Common\nχɑ̤.χɑ̤,Content,wood,Root (Reduplicated),-,Rare\n-kʊ̀χ,Function,Dative case ([-ATR]),Suffix,-,",
+  "csv_content_changed": true
+}

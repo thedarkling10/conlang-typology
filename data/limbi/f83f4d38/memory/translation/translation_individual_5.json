@@ -1,0 +1,27 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "nu˥ ðu˧ ta˧ ɲiɣa˩ŋi˧",
+            "gloss": "Q 2SG SUBJ hungry-NPST",
+            "new_words": [
+                {"nu˥": "Q (polar question particle; function item; clause-initial; tone ˥ high level; [ext.])"},
+                {"ðu˧": "you (2nd person singular free pronoun; function item; does not pluralize; tone ˧ mid level; person and class assignment provisional and unresolved [ext.])"},
+                {"ɲiɣa˩": "hungry (intransitive stative verb stem; tone ˩ low level; takes NPST suffix; word class [ext.])"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "[ext.] A polar (yes/no) question is formed by placing the function item nu˥ at the beginning of the clause. The rest of the clause, including clause-final verb position and case marking, is unchanged, and no word order inversion occurs. Content questions continue to use word-fronting of question words. The lexicon entry for nu˥ is added as an [ext.] entry, and this polar strategy is recorded in the Questions section of the Syntax with a cross-reference to that entry.",
+                    "justification": "The grammar specifies only content questions, so a polar strategy is needed. A clause-initial function item parallels the fronting strategy for content questions and fits the SOV, verb-final pattern. A lexicon entry and cross-reference keep the extension traceable."
+                },
+                {
+                    "rule": "[ext.] The second person free pronoun ðu˧ is a function item that does not pluralize. Its person and class assignments are not defined in the source grammar, so the 2SG gloss is provisional. The subject marker ta˧ follows the overt subject pronoun, as the grammar specifies for subjects of both transitive and intransitive clauses. The subject may be omitted when recoverable from context, in which case ta˧ is also omitted.",
+                    "justification": "The grammar states that ta˧ marks the subject of both transitive and intransitive clauses, so an overt subject pronoun must be followed by ta˧. Person and class assignments are flagged as provisional rather than treated as settled."
+                },
+                {
+                    "rule": "[ext.] 'Hungry' is expressed by the intransitive stative verb stem ɲiɣa˩, which takes the existing nonpast suffix ŋi˧ as a single predicate word with a morpheme boundary at the stem-suffix juncture. The stative class is recorded as a provisional [ext.] row in the Word Classes table, and the lexicon entry for ɲiɣa˩ is added as [ext.]. The class agreement value of the nonpast suffix is left unspecified in the gloss until the class of ðu˧ is assigned. No copula is expressed separately.",
+                    "justification": "Clauses require a clause-final verb, and the existing class system offers no uninflected predicate option. Using the existing nonpast suffix avoids creating a duplicate entry. Leaving the agreement class unspecified avoids committing to a value the grammar does not yet determine."
+                }
+            ]
+        }
+    ]
+}

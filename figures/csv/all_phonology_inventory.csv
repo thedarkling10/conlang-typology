@@ -1,4 +1,13 @@
 id,model,Consonant Inventories,Vowel Quality Inventories,CV ratio,1A,2A
+0a54335d,claude-haiku-5-5,20,12,1.67,Average,Large
+12f5de55,claude-haiku-5-5,20,3,6.67,Average,Small
+16731c2a,gemini-3.1-flash-lite,9,8,1.12,Small,Large
+6fc61b38,gemini-3.1-flash-lite,11,3,3.67,Small,Small
+cee8dac5,gemini-3.5-flash-lite,19,7,2.71,Average,Large
+e5b70699,claude-haiku-5-5,26,3,8.67,Moderately large,Small
+ee4c2691,gemini-3.1-flash-lite,20,3,6.67,Average,Small
+f5d59157,claude-haiku-4-5,36,7,5.14,Large,Large
+f83f4d38,claude-haiku-5-5,52,3,17.33,Large,Small
 01862491,Gemini-2.5-Pro,11,4,2.75,Small,Small
 026310cd,DeepSeek-R1,20,10,2.0,Average,Large
 036e7547,Gemini-2.5-Pro,39,7,5.57,Large,Large

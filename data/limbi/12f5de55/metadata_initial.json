@@ -1,0 +1,16 @@
+{
+  "language_id": "12f5de55",
+  "created_at": "2026-12-16 16:59:22",
+  "model": "claude-haiku-5-5",
+  "steps": [
+    "phonology",
+    "grammar",
+    "lexicon",
+    "translation"
+  ],
+  "custom_constraints": "word order must be SOV (subject-object-verb)",
+  "parameters": {
+    "temperature": null,
+    "max_tokens": null
+  }
+}

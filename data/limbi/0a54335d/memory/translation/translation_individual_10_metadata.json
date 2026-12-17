@@ -1,0 +1,360 @@
+{
+  "input_sentence": "Two children played in the garden.",
+  "lexicon_available": true,
+  "sentence_index": 10,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The intransitive verb cɛ̀lɛ́ 'play' is given as a bare root. The spec's lexicon lists every verb with a suffix pattern (-lù/-ɲù or -lỳ/-ɲỳ), and no intransitive or subject-only agreement form is described. The bare-root claim rests on a general statement and is not confirmed for verbs.",
+          "type": "grammatical_violation",
+          "correction": "Either flag the bare intransitive form as unverified in the output, or use a documented verbal form. If the spec has no intransitive agreement, state that the form is unattested rather than presenting it as established.",
+          "priority": 2
+        },
+        {
+          "issue": "The placement of the locative adjunct mɔ́ mɛ̀ɾɛ́ before the past marker and verb is extrapolated. The spec attests locative adjuncts before the object, not before an object-less verb, and the rule is only partly supported.",
+          "type": "grammatical_violation",
+          "correction": "Mark the locative and past-marker ordering as unverified in the glossed output, or restrict claims to the attested pattern (adjunct before the object/verb within the clause).",
+          "priority": 3
+        },
+        {
+          "issue": "The sentence has no English translation or free-translation field, so semantic fidelity ('The children played in the garden') cannot be checked against the source meaning.",
+          "type": "semantic_error",
+          "correction": "Add an explicit free translation so the intended meaning can be verified against the gloss.",
+          "priority": 3
+        },
+        {
+          "issue": "The new words mɛ̀ɾɛ́ 'garden' and cɛ̀lɛ́ 'play' are not added to the lexicon in the spec's format, and their harmonic and POS classifications are marked as pending rather than assigned.",
+          "type": "lexical_error",
+          "correction": "Assign explicit POS and harmonic class (front) to both new words, and add them to the lexicon entries in the spec's format.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The rule for intransitive verbs states that the verb 'is followed directly by any tense marker,' but the sentence places the pre-verbal past marker ħà before the verb (ħà cɛ̀lɛ́). The rule contradicts the sentence and the spec, which make ħà pre-verbal.",
+              "type": "grammatical_violation",
+              "correction": "Rewrite the rule so that the tense marker precedes the bare verb root, consistent with the spec: 'The verb appears as a bare root directly after the pre-verbal past marker ħà, with no agreement suffix.'",
+              "priority": 1
+            },
+            {
+              "issue": "The justification for omitting the agreement suffix says the suffixes are 'object-linked.' The spec describes -lù/-lỳ and -ɲù/-ɲỳ as fused subject-and-object agreement suffixes (A.O), so the justification misrepresents the spec. The rule itself is a new invention, not a consequence of the existing grammar.",
+              "type": "grammatical_violation",
+              "correction": "Revise the justification to acknowledge that this is a new rule for intransitive verbs, and do not describe the existing suffixes as object-only. Alternatively, the rule should state that intransitive verbs take no fused A.O suffix, which the spec does not address.",
+              "priority": 2
+            },
+            {
+              "issue": "The numeral rule places numerals in the same class as kà and lɔ́m, but the spec describes only these two as noun-final dependents. Extending the class to numerals is an unmotivated extension, and the justification that the numeral 'already encodes plurality' is an invented claim.",
+              "type": "consistency_error",
+              "correction": "Flag the numeral placement as a new rule that extends the noun-final dependent typology, and state explicitly that it does not alter the existing description of kà and lɔ́m.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'child' is singular while the translation expresses a plural situation through the numeral 'two.' The gloss does not indicate that the numeral is a quantifier on the noun, which makes the gloss less accurate.",
+              "type": "glossing_error",
+              "correction": "Gloss the noun as 'child' and the numeral as 'two' with a note that the numeral quantifies the noun phrase, or use a gloss such as 'child-two' to show the dependency.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2048,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The numeral sɛ̀mɛ́ 'two' is placed after the noun it quantifies, which requires a new noun-final numeral dependent rule. The spec does not describe numerals, and the translation's claim that this 'does not alter' the existing postposed-dependent typology is inconsistent with the spec's statement that the noun-final dependents are kà and lɔ́m.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid introducing a numeral system and express the count with the existing plural particle lɔ́m, or explicitly acknowledge that the spec's dependent typology is being extended and justify it as a grammar change rather than a non-altering extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that the plural particle lɔ́m is omitted when a numeral is present is an ad hoc convention with no basis in the spec, and it adds further unlicensed grammar.",
+              "type": "grammatical_violation",
+              "correction": "Remove the omission convention or justify it within the spec's existing number system.",
+              "priority": 3
+            },
+            {
+              "issue": "Intransitive verbs are given as bare roots with no agreement suffix. The spec states that verbal words carry a root plus a fused suffix, or a root alone, but it does not establish a general bare-root intransitive pattern, so this is a new, unmotivated rule for the verb cɛ̀lɛ́.",
+              "type": "grammatical_violation",
+              "correction": "Either provide a fused agreement suffix for cɛ̀lɛ́ consistent with the harmonic class of its root, or document the bare-root intransitive pattern as a deliberate new rule with clearer justification.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'child-two' uses a hyphen, which implies a bound compound or affixal relationship, but sɛ̀mɛ́ is a free word separated by a space in the conlang sentence.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'child two' or 'child NUM' to reflect that the numeral is a free word.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence has no English or source-language translation, so the semantic content (e.g., whether 'two' modifies the children or means two occasions of playing) cannot be verified and remains ambiguous.",
+              "type": "semantic_error",
+              "correction": "Provide an explicit target-language translation and clarify whether 'two' counts the children or the playing events.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexical items sɛ̀mɛ́ 'two', mɛ̀ɾɛ́ 'garden', and cɛ̀lɛ́ 'to play' are not in the provided lexicon, and they are not recorded with their harmonic class, tone, or syllable structure in the lexicon-level notes.",
+              "type": "consistency_error",
+              "correction": "Add these items to the lexicon with their part of speech, harmonic class, and notes, matching the format of the existing entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2176,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The suffix -ɲỳ is used with a plural-subject meaning, but the lexicon defines -ɲỳ as the 1SG.A.3SG.O agreement form (\"I carry it\"). The spec has no plural-subject intransitive agreement, so the verb form contradicts the established paradigm and would read as 'I play it'.",
+              "type": "grammatical_violation",
+              "correction": "Use the spec's defined forms only. Either give the intransitive verb a bare form consistent with the spec, or add a new, explicitly documented plural-subject suffix with its own entry in the lexicon and grammar. Do not reuse -ɲỳ with a changed meaning.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification claims the spec's -ɲù/-ɲỳ series attests plural-subject marking and that intransitive verbs take it. The spec describes these only as fused subject-and-object agreement suffixes that require an object, so the claim misrepresents the spec.",
+              "type": "consistency_error",
+              "correction": "Remove the false claim about the spec's suffix series. Justify any new intransitive or plural-subject pattern as an explicit innovation, and mark it as new rather than attested.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss '3PL.S' is not a defined gloss in the spec's conventions, which use A/O agreement glosses and SG/PL labels only for the listed categories.",
+              "type": "glossing_error",
+              "correction": "Gloss the new suffix with a defined or explicitly introduced label, such as 'PL.S' with a note that it is a new subject-agreement category, consistent with the proposed rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The new nouns and verbs (mɛ̀ɾɛ́ 'garden', cɛ̀lɛ́ 'to play') are introduced without being marked as '(new)' in the gloss or lexicon, unlike the convention used elsewhere in the spec for invented items.",
+              "type": "consistency_error",
+              "correction": "Mark mɛ̀ɾɛ́ and cɛ̀lɛ́ as '(new)' in the gloss and add lexicon entries with POS, harmonic class, and frequency notes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2001,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The bare-root form of the intransitive verb cɛ̀lɛ́ is an invented agreement convention. Every verb example in the spec carries a suffix, and the spec does not say intransitive verbs lack agreement. The justification is reasonable but still extends the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the bare-root intransitive form as a tentative new rule requiring spec confirmation, or adopt a form consistent with the spec's documented verbal morphology.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules section is internally inconsistent in one respect: the spec's Morphemes section says a word may be 'a root alone', which supports the bare form, but the justification cites the spec's suffix series as the only agreement system without addressing that statement, so the rationale is incomplete.",
+              "type": "consistency_error",
+              "correction": "Cite the spec's 'root alone' morpheme statement as support for the bare intransitive form in the justification.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2016,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new rule that intransitive verbs appear as bare roots with no agreement suffix is not established by the spec. The spec does not describe intransitive agreement, and every verb example takes a suffix. The rule is flagged as tentative, but the sentence depends on it.",
+              "type": "grammatical_violation",
+              "correction": "Either confirm the bare-root intransitive form with the spec owner before relying on it, or express the intransitive verb using only documented forms, such as a verb root with a documented suffix if one applies.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule states that the locative adjunct follows the subject and precedes the past marker. The attested example places the locative before the object, not before a past-marked verb phrase. The justification is an extrapolation rather than a direct attestation of this order.",
+              "type": "grammatical_violation",
+              "correction": "Note in the justification that the ordering is extrapolated, or cite an attested example with a past marker and a locative adjunct.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2163,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The intransitive verb cɛ̀lɛ́ 'play' appears as a bare root with no agreement suffix. The spec attests no intransitive agreement, and every attested verb takes a suffix. The sentence therefore depends on a provisional rule the translation itself marks as unconfirmed.",
+              "type": "grammatical_violation",
+              "correction": "Either use an attested verbal form with an established suffix, or flag the sentence as dependent on spec confirmation of intransitive bare-root verbs. Do not present it as valid until confirmed.",
+              "priority": 2
+            },
+            {
+              "issue": "The placement of the locative adjunct mɔ́ mɛ̀ɾɛ́ before the past marker ħà is extrapolated. The spec attests no locative adjunct combined with a pre-verbal past marker, so this word order is unverified.",
+              "type": "grammatical_violation",
+              "correction": "Mark the word order as unverified in the output, or choose an order that follows attested patterns, such as an alternative locative placement that the spec explicitly supports.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexical items mɛ̀ɾɛ́ 'garden' and cɛ̀lɛ́ 'to play' are not added to the lexicon, so the translation is not internally consistent with the lexicon's listed items and their harmonic and suffix behaviour.",
+              "type": "consistency_error",
+              "correction": "Add mɛ̀ɾɛ́ (noun, front harmonic set) and cɛ̀lɛ́ (verb, front harmonic set, with suffix behaviour specified) to the lexicon, and state their suffix class and intransitive status.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2348,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The intransitive verb cɛ̀lɛ́ 'play' is used as a bare root with no agreement suffix. Every attested verb in the lexicon and grammar takes a fused agreement suffix (-lù/-ɲù or -lỳ/-ɲỳ), and the spec describes no intransitive or bare-root verb form.",
+              "type": "grammatical_violation",
+              "correction": "Either use an attested suffix form with an explicit object, or flag the sentence as invalid until the spec owner confirms a bare intransitive verb form. Do not present the bare-root form as established.",
+              "priority": 1
+            },
+            {
+              "issue": "The new verb cɛ̀lɛ́ 'play' is introduced with an intransitive status and suffix behaviour that the spec does not establish. It is not consistent with the lexicon's verb entries, all of which specify transitive-style suffix classes.",
+              "type": "lexical_error",
+              "correction": "Give the new verb a suffix class consistent with the existing verb system, or reuse an attested verb with a justified meaning. Mark the new entry as provisional only if the spec owner has not confirmed it.",
+              "priority": 2
+            },
+            {
+              "issue": "The grammatical rules section presents unconfirmed rules (bare intransitive verbs and the relative order of the locative adjunct and the past marker ħà) alongside established ones, and the translation is delivered as a valid sentence despite these dependencies.",
+              "type": "consistency_error",
+              "correction": "Separate confirmed from unconfirmed analysis clearly, and avoid presenting the sentence as valid while it depends on unverified placements. The locative-subject-adjunct order is attested in the spec, but the past marker's placement relative to it is not.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for cɛ̀lɛ́ gives only 'play' with no verbal agreement, and the gloss line does not indicate that the verb form is provisional, so the gloss does not reflect the uncertainty stated in the rule notes.",
+              "type": "glossing_error",
+              "correction": "Mark the verb gloss as provisional or unconfirmed, or add the agreement slot the spec requires once the form is confirmed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2194,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The verb cɛ̀lɛ́ is a front-harmonic root, but it takes the back suffix -lù. The harmony rule requires the front form -lỳ.",
+              "type": "phonological_violation",
+              "correction": "Change the suffix to -lỳ, giving cɛ̀lɛ́-lỳ, and make the new-grammar-rule note consistent with the front class.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'play-AGR' does not identify the agreement morpheme. The spec's fused suffix -lỳ/-lù is glossed 3SG.A.3SG.O, so the gloss is incomplete and does not match the attested paradigm.",
+              "type": "glossing_error",
+              "correction": "Gloss the suffix as 3SG.A.3SG.O (or the correct fused person features), matching the spec's glossing convention.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation attaches an object-agreement suffix (3SG.O) to an intransitive-sounding verb 'play' with no object in the clause. This adds a grammatical reference the sentence does not express, and the justification conflicts with the spec's pattern of agreement for transitive verbs.",
+              "type": "grammatical_violation",
+              "correction": "Either provide a verb form that does not carry object agreement, or explicitly mark the new verb's transitivity and supply an overt object, rather than borrowing the transitive fused suffix.",
+              "priority": 2
+            },
+            {
+              "issue": "The placement of the past marker ħà before the verb and after the locative adjunct is extrapolated and unverified, as the translation itself admits. This leaves the word order of the sentence uncertain.",
+              "type": "grammatical_violation",
+              "correction": "Verify the placement of ħà relative to the locative adjunct against the spec, or use the attested pattern of the past marker directly before the verb with the adjunct before it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2047,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new_grammar_rules entry claims the spec does not attest a bare verb form, but the spec's Morphemes per word section states that words contain 'a root plus a single fused verbal suffix, or a root alone.' The bare-root treatment of cɛ̀lɛ́ is therefore attested, and the justification is inaccurate.",
+              "type": "grammatical_violation",
+              "correction": "Revise the justification to cite the spec's 'or a root alone' statement. Keep the rule as a bare root but note that the intransitive agreement pattern for 'play' is not separately listed in the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The placement of the locative phrase mɔ́ mɛ̀ɾɛ́ after the subject and the placement of ħà immediately before the verb are extrapolated rather than directly attested for a sentence without an object. The translation flags this as UNVERIFIED, which is appropriate, but the sentence's word order is not fully supported by the spec's examples.",
+              "type": "grammatical_violation",
+              "correction": "Either keep the sentence with the unverified flag clearly marked, or restructure it to match an attested pattern, such as a locative adjunct placed before a verb with an overt object, following 'ní wɛ́ɲɛ̀ mɔ́ sɔ́lɔ̀ xɔ́lɔ̀ kà sɔ́ɾɔ̀-lù'.",
+              "priority": 2
+            },
+            {
+              "issue": "The new word cɛ̀lɛ́ and the new word mɛ̀ɾɛ́ are given as new lexicon items with no suffix-class information, yet the translation treats the verb as intransitive without any entry in the lexicon specifying its intransitive behaviour. The new_words entries also use a non-standard structure (a list of single-key objects) that is inconsistent with the lexicon format.",
+              "type": "consistency_error",
+              "correction": "Add both new words to the lexicon with word, translation, pos, and notes fields in the same format as existing entries, and state explicitly whether cɛ̀lɛ́ takes agreement suffixes.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss omits any marking of the plural subject's agreement and the reading 'children' versus 'child' is handled only by the plural particle. The gloss uses 'PL' correctly but leaves the verb unmarked for the plural subject, which the spec does not describe, so this is acceptable but should be noted.",
+              "type": "glossing_error",
+              "correction": "Add a note in the gloss or rules confirming that verbal agreement does not mark subject plurality in this grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2014,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The intransitive verb cɛ̀lɛ́ 'play' is given as a bare root. The spec's lexicon lists every verb with a suffix pattern (-lù/-ɲù or -lỳ/-ɲỳ), and no intransitive or subject-only agreement form is described. The bare-root claim rests on a general statement and is not confirmed for verbs.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the bare intransitive form as unverified in the output, or use a documented verbal form. If the spec has no intransitive agreement, state that the form is unattested rather than presenting it as established.",
+              "priority": 2
+            },
+            {
+              "issue": "The placement of the locative adjunct mɔ́ mɛ̀ɾɛ́ before the past marker and verb is extrapolated. The spec attests locative adjuncts before the object, not before an object-less verb, and the rule is only partly supported.",
+              "type": "grammatical_violation",
+              "correction": "Mark the locative and past-marker ordering as unverified in the glossed output, or restrict claims to the attested pattern (adjunct before the object/verb within the clause).",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence has no English translation or free-translation field, so semantic fidelity ('The children played in the garden') cannot be checked against the source meaning.",
+              "type": "semantic_error",
+              "correction": "Add an explicit free translation so the intended meaning can be verified against the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words mɛ̀ɾɛ́ 'garden' and cɛ̀lɛ́ 'play' are not added to the lexicon in the spec's format, and their harmonic and POS classifications are marked as pending rather than assigned.",
+              "type": "lexical_error",
+              "correction": "Assign explicit POS and harmonic class (front) to both new words, and add them to the lexicon entries in the spec's format.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2199,
+        "amended": false
+      }
+    ]
+  }
+}

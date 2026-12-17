@@ -1,0 +1,12 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "kuɲìkwà lìn",
+            "gloss": "2SG.S-be.hungry Q",
+            "new_words": [
+                {"ɲìkwà": "to be hungry (new coinage; intransitive-like in use, no object suffix, subject prefix obligatory)"}
+            ],
+            "new_grammar_rules": []
+        }
+    ]
+}

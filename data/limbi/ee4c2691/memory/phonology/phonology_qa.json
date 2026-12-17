@@ -1,0 +1,496 @@
+{
+  "final_qa": {
+    "overall_score": 6,
+    "issues": [
+      {
+        "issue": "The rule for /a/ allophony is contradictory regarding the glottal stop /ʔ/.",
+        "type": "inconsistency",
+        "correction": "The text states 'Glottal consonants /ʔ/ and /h/ do not trigger allophonic shifts', implying /ʔa/ should remain [ʔa]. However, it also states 'If /a/ is not preceded by a consonant (e.g., following a prothetic glottal stop...), the vowel preserves the [a] quality', which contradicts the previous clause which defines /ʔ/ as a consonant. Clarify if the onset /ʔ/ is ignored for the vowel shift or if it is counted as a 'non-shifting consonant'.",
+        "priority": 1
+      },
+      {
+        "issue": "The list of valid word-final clusters is logically incomplete or restrictive regarding the phonotactics.",
+        "type": "error",
+        "correction": "The text lists 'Oral Stop + Oral Stop' as a valid final cluster, but the consonant table shows no geminates or clusters of stops other than what is implied. The definition of 'Oral Stops' includes {p, b, t, d, k, g}. This would allow clusters like /pk/ or /db/, which may violate the falling sonority rule mentioned in the header ('Word-final clusters are permitted only if they exhibit a falling sonority profile').",
+        "priority": 2
+      },
+      {
+        "issue": "The rule for initial clusters restricts /l/ as the initial segment, but provides 'Oral Stop + Liquid/Fricative' as a pattern.",
+        "type": "inconsistency",
+        "correction": "The rule 'The liquid /l/ cannot serve as the initial segment of a cluster' is redundant if the pattern is 'Oral Stop + Liquid', as the Oral Stop is the initial segment. This is confusing and should be rephrased to ensure it doesn't forbid /l/ in other valid environments or imply /l/ is an oral stop.",
+        "priority": 3
+      },
+      {
+        "issue": "Ambiguity in 'Oral Stop + Ejective' final clusters vs. Sonority Hierarchy.",
+        "type": "ambiguity",
+        "correction": "The rules state final clusters must exhibit a 'falling sonority profile'. Ejectives generally have low sonority, similar to other oral stops. An 'Oral Stop + Ejective' cluster (e.g., /tp'/) might violate falling sonority depending on how the speaker measures sonority for ejective releases. Clarify if ejectives are treated as having higher or lower sonority than oral stops.",
+        "priority": 3
+      },
+      {
+        "issue": "Lexical item /faks/ violates the final cluster rules.",
+        "type": "error",
+        "correction": "The item /faks/ ends in /ks/. The rules allow 'Fricative + Oral Stop' (e.g., /fs/) or 'Oral Stop + Oral Stop' or 'Nasal + Oral Stop'. /ks/ is a 'Stop + Fricative' sequence. The rules permit 'Fricative + Oral Stop' but not 'Oral Stop + Fricative'. /faks/ should be removed or the phonotactic rules updated.",
+        "priority": 1
+      },
+      {
+        "issue": "Lexical item /dap'/ contains an 'Oral Stop + Ejective' final cluster, which is not strictly 'falling' sonority.",
+        "type": "inconsistency",
+        "correction": "The phonotactic rules allow 'Oral Stop + Ejective' final clusters, but the preamble requires 'falling sonority'. Given that plain stops and ejectives are similar in sonority, this cluster is likely 'flat' or 'rising' rather than 'falling'. Either remove the 'falling sonority' requirement or clarify that ejectives are excluded from the sonority constraint.",
+        "priority": 2
+      },
+      {
+        "issue": "The list of valid final clusters excludes Nasal + Nasal, but doesn't explicitly prohibit it.",
+        "type": "ambiguity",
+        "correction": "The list of valid final clusters is restrictive. Clarify if these are the *only* allowed combinations or examples of allowed combinations. If they are the only allowed ones, Nasal + Nasal is prohibited, which should be explicitly stated.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The phonotactic description permits (C)CVC, but the lexical items provided contain examples that violate this.",
+            "type": "inconsistency",
+            "correction": "Update phonotactics to (C)CVC(C) or clarify that word-final clusters are allowed beyond the restricted list, as items like 'feks' (/feks/) and 'k'lap' (/k'lap/) do not fit (C)CVC structure.",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactic description states word-final clusters are 'strictly limited to nasal-stop or fricative-stop sequences', but 'feks' (/feks/) is a fricative-fricative/stop cluster ending, and 'dap'' (/dap'/) ends in a stop-ejective sequence.",
+            "type": "inconsistency",
+            "correction": "Expand the phonotactic rule to allow final fricative-stop (e.g., 'ks') and stop-ejective (e.g., 'p'') sequences, or revise the lexicon to remove non-conforming words.",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactics permit 'a stop followed by a liquid or another stop' in word-initial clusters, but the lexicon includes 'stak', which starts with an 's' (a fricative) followed by a stop.",
+            "type": "inconsistency",
+            "correction": "Broaden the initial cluster rule to include 's + stop' or remove/rename 'stak'.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexical item 'k'lap' contains a cluster /k'l/, which consists of an ejective plus a liquid, but the phonotactic rule only mentions 'a stop followed by a liquid or another stop'.",
+            "type": "ambiguity",
+            "correction": "Clarify if ejectives are included in the definition of 'stop' for the purpose of cluster formation.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactic description mentions (C)CVC, but the lexicon contains 'k'lap' (C'CCVC) and 'ptal' (CCVC), which are arguably C'CCVC and CCVC respectively. The rule needs better definition regarding the limit of the onset.",
+            "type": "ambiguity",
+            "correction": "Explicitly define the maximum onset cluster size (e.g., CC- or CCC-).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3685,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phonotactic description allows (C)CCVC, implying a maximum of 3 consonants onset (CCC), but the inventory and examples do not support this.",
+            "type": "inconsistency",
+            "correction": "Revise the syllable structure rule to (C)CVC, or provide examples and phonemic analysis that support a three-consonant onset cluster (CCC).",
+            "priority": 1
+          },
+          {
+            "issue": "The inventory lacks liquids other than /l/ (no /r/), yet the phonotactics mention 'a liquid' (singular) or 'clusters of a stop or fricative followed by a liquid', potentially implying a broader liquid category that doesn't exist.",
+            "type": "inconsistency",
+            "correction": "Either add /r/ to the consonant inventory or explicitly define the liquid class as containing only /l/ in the phonotactics section.",
+            "priority": 2
+          },
+          {
+            "issue": "The word-final cluster rules ('nasal-stop, fricative-stop, and stop-ejective sequences') are contradicted by several provided lexical items.",
+            "type": "inconsistency",
+            "correction": "Adjust the rules to accommodate the provided data, such as /plak/ (stop-stop), /t'ut/ (ejective-stop), /dap'/ (stop-ejective), and /feks/ (fricative-fricative).",
+            "priority": 1
+          },
+          {
+            "issue": "The word /feks/ contains an 's' at the end, but the permitted word-final cluster rule does not include fricative-fricative sequences.",
+            "type": "inconsistency",
+            "correction": "Update the word-final cluster permission rule to include fricative-fricative or generalize the rule to allow broader obstruent combinations.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /k'lap/ contains a 3-consonant onset cluster /k'l/, which contradicts the phonotactic rule stating a maximum of (C)CCVC structure if (C)CCVC meant (C) followed by CC. If the rule meant (Optional C) + (C) + (C) + V + C, then the onset 'k'l' is 'CC', which is fine, but the text says 'up to (C)CCVC', which is ambiguous.",
+            "type": "ambiguity",
+            "correction": "Clarify if the structure is (C)(C)(C)VC or (C)CCVC. Given the examples, the notation is likely confusingly defined.",
+            "priority": 3
+          },
+          {
+            "issue": "The inventory of consonants is missing the ejective series /p'/, /t'/, /k'/ in the table's classification rows (they are listed separately), but the phonotactic description mentions them. While this is valid, it makes the table less readable.",
+            "type": "ambiguity",
+            "correction": "Integrate the ejective consonants into the main Consonants table under an 'Ejective' row for clarity.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3724,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The list of 'Lexical Items' includes the item /feks/, but the phoneme /e/ is not listed in the vowel inventory (which only contains /i/, /u/, /a/).",
+            "type": "inconsistency",
+            "correction": "Either add /e/ to the vowel inventory or change the lexical item /feks/ to a valid phonological form using only /i/, /u/, /a/ (e.g., /fiks/ or /faks/).",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactics section states that word-initial clusters allow 'a stop or fricative followed by the liquid /l/ or another consonant', but lexical item /ptal/ (pt-) implies a cluster of Stop+Stop, which is permissible under 'another consonant', but the item /k'lap/ starts with k'l-, which is Stop+Liquid. However, the rule 'stop or fricative followed by ... another consonant' is vague regarding whether the stop can be an ejective.",
+            "type": "ambiguity",
+            "correction": "Explicitly clarify if ejectives are permitted as the first member of a cluster (e.g., 'A stop (including ejectives) or fricative...').",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics section says 'word-initial clusters of a stop or fricative followed by the liquid /l/ or another consonant', but does not explicitly state if the liquid /l/ can be followed by another consonant (e.g., /lC-/).",
+            "type": "ambiguity",
+            "correction": "Specify if /l/ is allowed as the initial segment in clusters or only as the second segment.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics section says 'The language permits a syllable structure of up to CCVC', but then claims 'content words typically utilize the full breadth of the permitted CCVC syllable structure', yet many of the provided lexical items (e.g., /plak/, /stak/, /ptal/, /k'lap/) fit this, while others (like /t'ut/, /k'in/, /vum/) are CVC and /ba/, /si/, /nu/ are CV.",
+            "type": "ambiguity",
+            "correction": "Clarify that CCVC is the *maximum* structure, not the required structure, or adjust the description of word shapes to reflect that the structure is variable (CV, CVC, CCVC).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3797,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phonotactics state 'The language does not permit /l/ as the initial segment of a cluster.' However, the word /li/ is listed as a function word. While /li/ is CV and not a cluster, the constraint is phrased specifically to forbid /l/ in clusters. However, if a user interprets 'initial segment' as 'initial consonant of a cluster', this is fine. But looking at the word /k'lap/, it contains a /kl/ cluster. /kl/ implies /l/ is the second segment of a cluster, which is permitted. But wait, if /k'lap/ contains /kl/, this is valid. Let's look closer at the constraint: 'Word-initial clusters consist of a stop ... followed by the liquid /l/ or another consonant.' This explicitly permits clusters like /pl/ and /kl/. The constraint 'The language does not permit /l/ as the initial segment of a cluster' is technically consistent with /kl/ and /pl/ as the 'l' is the second segment. However, checking /li/: this is not a cluster. No contradiction here.",
+            "type": "ambiguity",
+            "correction": "Clarify that the restriction on /l/ applies to the first member of a CC onset, not that /l/ cannot be an onset entirely.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics state 'Word-initial clusters consist of a stop (including ejectives) or fricative followed by the liquid /l/ or another consonant.' This phrasing implies that *all* word-initial clusters must start with a stop or fricative. However, the lexicon includes /stak/, which starts with /st/. /s/ is a fricative. This is consistent. But are there any clusters starting with a nasal? The rules don't explicitly forbid nasal-initial clusters in the description of permitted combinations, but they explicitly define the *start* of the cluster as 'a stop... or fricative'. Therefore, a cluster like /nt-/ would be forbidden. This seems consistent.",
+            "type": "ambiguity",
+            "correction": "Explicitly state that word-initial clusters must begin with a stop or fricative, thereby excluding nasal-initial clusters.",
+            "priority": 3
+          },
+          {
+            "issue": "The word /k'lap/ is listed. The phonotactics allow 'up to CCVC'. /k'lap/ is CCVC. However, the phonotactics say 'Word-initial clusters consist of a stop... followed by the liquid /l/ or another consonant'. This allows /k'l-/. This is fine. But wait, the list contains /ptal/. This is CCVC. This is fine.",
+            "type": "ambiguity",
+            "correction": "None required.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics state 'The language permits a syllable structure of up to CCVC.' But the lexicon lists /k'lap/ which is CCVC, and /ptal/ which is CCVC. These fit. However, it says 'Content words may utilize any structure up to the CCVC maximum (CV, CVC, or CCVC)'. This ignores the possibility of V or VC structures. While maybe rare, they aren't explicitly prohibited, yet the statement 'any structure up to the CCVC maximum' usually implies the full set. If V and VC are not allowed, the description should specify that syllables must start with a consonant.",
+            "type": "inconsistency",
+            "correction": "Specify if syllable-initial consonants are mandatory (i.e., C-initial syllables only) or if V/VC are permitted.",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics state 'The language lacks complex phonemic vowel contrasts' and mentions 'the vowel /a/'. But the vowel table lists /i/, /u/, and /a/. This implies /i/ and /u/ are also phonemic. The text later claims /a/ undergoes shifts to [e] or [o] which act as 'hidden' vowel harmony. If the language has /i/, /u/, and /a/, that is not a lack of vowel contrast; it is a 3-vowel system. The text is contradictory regarding the total inventory vs. the claim of limited contrasts.",
+            "type": "inconsistency",
+            "correction": "Clarify that the language has a three-vowel system (/i/, /u/, /a/) and that the 'hidden' vowel harmony applies specifically to /a/.",
+            "priority": 2
+          },
+          {
+            "issue": "There is a contradiction between the vowel chart and the description. The Vowel table lists /i/, /u/, /a/. The text says 'the language lacks complex phonemic vowel contrasts' and then focuses exclusively on /a/ as having allophonic shifts. It does not mention /i/ or /u/ having phonemic status or interactions. If the language only has one phonemic vowel /a/, then the vowel chart is wrong to include /i/ and /u/ as phonemes. If it has three, saying it 'lacks complex... contrasts' is a vague descriptor but not strictly a contradiction.",
+            "type": "inconsistency",
+            "correction": "If /i/ and /u/ are phonemic, do not state that the language lacks phonemic vowel contrasts (or at least specify that the contrast is limited to three vowels).",
+            "priority": 2
+          },
+          {
+            "issue": "Phonotactics: 'The language permits a syllable structure of up to CCVC.' Lexical item /k'lap/ is CCVC. Lexical item /ptal/ is CCVC. But wait, /k'lap/ contains two plosives/ejectives /k'/ and /l/? No, /l/ is a liquid. /ptal/ contains /pt/. Both are permitted. However, look at /faks/. This is CVCC. Wait, the phonotactics say 'CCVC' is the limit. /faks/ is CCVC. That fits. /xak/ is CVC. That fits. But are there words that exceed this? The list looks fine. Wait, look at /plak/. That is CCVC. It seems the phonotactics are fine, but the categorization of /faks/ as CCVC is correct. It seems the limit of CCVC is strictly followed.",
+            "type": "ambiguity",
+            "correction": "None.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonology states 'The language lacks complex phonemic vowel contrasts' and then immediately describes vowel harmony for /a/. If /i/ and /u/ exist as phonemes in the chart, the language is not just an /a/ system. The description of 'hidden' vowel harmony applies to /a/—does it apply to /i/ or /u/? If not, this is an incomplete description of the phonology.",
+            "type": "inconsistency",
+            "correction": "Specify if /i/ and /u/ are subject to harmony or if the harmonic system is restricted solely to the /a/ vowel.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3851,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phoneme /ʔ/ (glottal stop) appears in the lexical items list as /ʔaŋ/ (#12), but the phonotactics state that 'All syllables must be consonant-initial'. While /ʔ/ is a consonant, its use as a syllable onset is often restricted in languages. More importantly, the phonotactics imply a C(C)VC structure, yet /ʔaŋ/ implies a V-initial onset if interpreted as a glottal stop onset, though it is technically consonant-initial. However, the phonotactics explicitly state 'vowel-initial syllables (V, VC) are strictly prohibited'. This is satisfied by the glottal stop, but phonemically, glottal stops are sometimes excluded from word-initial position in such descriptions. The primary issue here is that word-initial clusters must begin with a stop (including ejectives) or a fricative. Glottal stop is a plosive, but the rule excludes it from the 'stop' category in the 'Word-initial clusters' clause (which lists 'a stop... or a fricative').",
+            "type": "inconsistency",
+            "correction": "Clarify if the glottal stop /ʔ/ is considered a 'stop' for the purpose of cluster formation or if it is restricted to single-onset positions only.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item #12 /ʔaŋ/ violates the phonotactics concerning word-initial clusters? No, it's not a cluster. But wait, look at the Phonotactics: 'Word-initial clusters must begin with a stop... or a fricative... nasal-initial clusters are not permitted.' Glottal stop is a plosive/stop. If the rule says 'must begin with a stop... or a fricative', /ʔ/ should be allowed. However, the rule says 'Word-initial clusters must begin with...'. /ʔaŋ/ is not a cluster. So it is valid. However, look at Lexical Item #18 /li/. The phonotactics say: 'The liquid /l/ is permitted as the second member of a cluster, but it cannot serve as the initial segment.' Lexical item #18 /li/ violates this by having /l/ as the initial segment.",
+            "type": "inconsistency",
+            "correction": "Revise the phonotactic rule to allow /l/ in initial position or reclassify /li/ as a word where /l/ is not the initial segment (which is impossible as it is a CV word). Better: Change the phonotactic rule to 'The liquid /l/ cannot serve as the initial segment of a *cluster*' or change the word #18.",
+            "priority": 1
+          },
+          {
+            "issue": "Phonotactics state: 'All syllables must be consonant-initial; vowel-initial syllables (V, VC) are strictly prohibited.' This implies /a/ (the vowel) cannot start a word. But the list of lexical items includes #4 /ba/, #14 /nu/, #11 /si/, #21 /ma/, #18 /li/, #24 /hi/. These are all fine. Wait, check for any vowel-initial words. Scanning... none found. Okay, the constraint is adhered to in the lexicon. However, the phonotactics state 'Word-initial clusters must begin with a stop (including ejectives) or a fricative'. It lists what they must begin with. What about single-consonant onsets? The rule implies C-initial is required, but doesn't explicitly state that a non-cluster C-initial syllable must start with a stop or fricative. This creates ambiguity regarding nasal onsets (e.g., /ma/, /nu/, /li/). Are nasals/liquids allowed as single-consonant onsets?",
+            "type": "ambiguity",
+            "correction": "Explicitly state: 'Single consonant onsets may consist of any consonant, but word-initial clusters are restricted to [stop/fricative] + [C].'",
+            "priority": 3
+          },
+          {
+            "issue": "The vowel /a/ 'undergoes frequent, heavy allophonic shifts to [e] or [o] when adjacent to specific consonants.' The consonants adjacent to /a/ in the list (e.g., #1 /plak/, #13 /k'at/, #8 /k'a/) involve stops. The prompt does not define *which* consonants trigger the shift, making the phonology incomplete/unverifiable.",
+            "type": "ambiguity",
+            "correction": "List the specific conditioning environments for the allophonic shifts of /a/.",
+            "priority": 2
+          },
+          {
+            "issue": "Phonotactics: 'Word-initial clusters must begin with a stop (including ejectives) or a fricative, followed by... another consonant; nasal-initial clusters are not permitted.' Item #10 /ptal/ follows this. Item #5 /stak/ follows this. Item #25 /k'lap/ follows this. These seem fine. But look at item #10 /ptal/. It is a CCVC structure. The rule says 'up to C(C)VC'. This is fine. Is there any violation of 'nasal-initial clusters are not permitted'? None found.",
+            "type": "ambiguity",
+            "correction": "No correction needed, but checking the validity: the description is internally consistent regarding clusters.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4189,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The rule for the allophonic shift of /a/ relies on 'front' and 'back' categories that are phonetically problematic. It classifies labials (/p, b, m, f, v/) as 'front consonants'. While labials are often articulatorily 'front', they are typically not considered fronting contexts for vowels in phonology; alveolar consonants are the standard fronting context. More importantly, it classifies glottals (/ʔ, h/) as 'back consonants'. Glottals are articulatorily neutral or inherently tied to the following vowel and are rarely considered 'back' in the same sense as velars.",
+            "type": "inconsistency",
+            "correction": "Redefine the harmonic classes. Perhaps align them with place of articulation more traditionally (e.g., Alveolar/Labial vs. Velar), and remove or reclassify the glottals to avoid phonetic misclassification.",
+            "priority": 2
+          },
+          {
+            "issue": "The list of 'front' consonants includes labials (/p, b, m, f, v/) and alveolars (/t, d, n, s, z, l/). However, /l/ is an approximant, and /n/ is a nasal. While they are 'alveolar', classifying them all under the single blanket term 'front consonants' is broad, but technically acceptable. However, the allophonic rule creates conflict with the listed lexical items. For example, /ba/ (Function) has a labial /b/ (front), so it should be [be]. But the lexical list writes it as /ba/. If it's phonemic /a/, the transcription should indicate the realization.",
+            "type": "inconsistency",
+            "correction": "Clarify if lexical entries are underlying forms or surface forms. If they are underlying, note that they will be realized differently in speech.",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics state 'All syllables must be consonant-initial; vowel-initial syllables (V, VC) are strictly prohibited.' However, the lexical item /ʔaŋ/ uses a glottal stop onset. While /ʔ/ is a consonant, if the language relies on glottal stop for V-initial words (common in many languages), it is technically C-initial. If /ʔ/ is considered a consonant, then the rule is satisfied, but if the language intended to prohibit *any* vowel-initial roots, this should be explicitly clarified that glottal stops serve as the required consonant onset for V-initial roots.",
+            "type": "ambiguity",
+            "correction": "Clarify the status of the glottal stop in the constraint: 'Syllables must be consonant-initial, including glottal stop onsets.'",
+            "priority": 3
+          },
+          {
+            "issue": "The rule states: 'Word-initial clusters must begin with a stop... or a fricative, followed by the liquid /l/ or another consonant; nasal-initial clusters are not permitted.' But the lexical list includes /ptal/. This is a stop-stop-vowel cluster. This violates the maximum syllable structure C(C)VC (only two consonants permitted in onset).",
+            "type": "error",
+            "correction": "Adjust the syllabic structure to permit C(C)C- onsets, or correct the lexical example /ptal/ to a valid C(C)VC shape like /ptal/ (treating it as /p.tal/ if bisyllabic) or change it to /tal/.",
+            "priority": 1
+          },
+          {
+            "issue": "The lexical item /k'lap/ is listed. It is C(C)VC, which fits, but the onset is /k'l/. This is a three-consonant cluster /k'l/. The rules state syllable structure is up to C(C)VC. This is an error in the provided examples.",
+            "type": "error",
+            "correction": "Remove /k'lap/ or change to a valid C(C)VC form like /k'ap/.",
+            "priority": 1
+          },
+          {
+            "issue": "The rule for /a/ shifting to [e] or [o] is phonemic-level rule, but the provided lexicon lists all words using 'a'. E.g., /plak/. According to the rule, since /k/ is a back consonant, /plak/ should be [plok]. If the lexicon represents underlying forms, the phonology description should explicitly state that the provided transcriptions are underlying phonemic representations.",
+            "type": "ambiguity",
+            "correction": "Add a statement: 'Lexical transcriptions provided are underlying forms. Surface realization is subject to the harmonic shift rules.'",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 4325,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 5,
+        "issues": [
+          {
+            "issue": "The rule for /a/ shifting says [o] occurs near dorsal consonants, but then lists 'labials: /p, b, m, f, v/' as dorsal. Labials are bilabial, not dorsal.",
+            "type": "inconsistency",
+            "correction": "Either reclassify labials as dorsal (incorrect linguistically) or redefine the allophonic environment to include labials and velars under a new category (e.g., 'peripheral' or 'non-coronal').",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactic rules state 'All syllables must be consonant-initial; vowel-initial syllables (V, VC) are strictly prohibited.' However, the lexical item /ʔaŋ/ implies a phonetic realization starting with a glottal stop. While the glottal stop is a consonant, the phrasing 'Vowel-initial syllables... are strictly prohibited' is potentially confusing if the language uses a glottal stop as an onset for underlying vowel-initial words. It is unclear if /ʔaŋ/ is underlyingly /aŋ/ (violating the rule) or /ʔaŋ/ (consistent).",
+            "type": "ambiguity",
+            "correction": "Clarify that all phonemic roots are underlyingly consonant-initial, or that /ʔ/ is inserted via rule into all potential vowel-initial words.",
+            "priority": 3
+          },
+          {
+            "issue": "Word-initial clusters must begin with a stop (including ejectives and the glottal stop) or a fricative. However, /ʔ/ is a glottal stop, but is it considered a 'stop' for the purpose of cluster formation? Glottal stops rarely appear in word-initial clusters in most natural languages.",
+            "type": "ambiguity",
+            "correction": "Specify if /ʔ/ is allowed in word-initial clusters (e.g., /ʔl-/ or /ʔk-/). If it is not intended to cluster, clarify the definition of 'stop' to exclude glottals for cluster onsets.",
+            "priority": 2
+          },
+          {
+            "issue": "The prompt states 'Word-initial clusters must begin with a stop... or a fricative, followed by the liquid /l/ or another consonant.' But /stak/ is listed as a valid lexical item, which starts with /s/ (fricative) + /t/ (stop). This is a cluster, but it is not a 'stop/fricative + liquid/consonant' structure in the direction described (the liquid is at the end). Wait, the rule says 'followed by... another consonant'. /st/ fits this. However, many of the listed lexical items like /plak/ (p+l) are consistent. The rule seems consistent, but the 'fricative-stop' cluster /st/ in /stak/ contradicts the rule if the rule implies *only* stops can precede other consonants in clusters.",
+            "type": "inconsistency",
+            "correction": "Clarify the valid sequences for CC clusters (e.g., 'Must be Stop+Liquid or Fricative+Stop/Liquid').",
+            "priority": 2
+          },
+          {
+            "issue": "The allophonic rule for /a/ shifting to [e] when adjacent to coronal consonants (alveolars) is physically impossible to apply to the lexical item /dap'/. The word /dap'/ contains /d/ (coronal/alveolar) and /p'/ (labial/ejective). This creates a conflict where the vowel /a/ is adjacent to both a coronal and a labial simultaneously.",
+            "type": "inconsistency",
+            "correction": "Define priority for conflicting allophonic environments (e.g., 'coronals take precedence') or define the scope of the rule (e.g., 'the preceding consonant determines the shift').",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 4672,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The allophonic rule for /a/ contradicts the consonant classification provided in the table. The rule states: 'When the preceding consonant is coronal (/t, d, n, s, z, l/), /a/ shifts to [e]. When the preceding consonant is peripheral (/p, b, m, f, v, k, g, ŋ, x/), /a/ shifts to [o].' This implies that these consonants are exclusively categorized as coronal or peripheral. However, the glottal consonants /ʔ/ and /h/ are excluded from these categories, and more importantly, the ejective consonants (/p', t', k'/) are omitted from the rule entirely.",
+            "type": "inconsistency",
+            "correction": "Explicitly define the behavior of the ejective series (/p', t', k'/) in the allophonic rule for /a/, or categorize them as coronal or peripheral.",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactics section claims 'All syllables must be consonant-initial; vowel-initial syllables (V, VC) are strictly prohibited.' However, the lexical list contains /ʔaŋ/, which is a valid form under the rules (using ʔ as a placeholder), but the logic implies a contradiction regarding how V-initial roots are treated if ʔ is phonemic vs. phonetic padding.",
+            "type": "ambiguity",
+            "correction": "Clarify if V-initial roots are fundamentally forbidden or if they are mandated to take a prothetic ʔ to satisfy the onset constraint.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics section states 'The glottal stop /ʔ/ is not permitted as an element of any word-initial cluster.' But the previous sentence allows for 'Word-initial clusters must begin with a stop... or a fricative'. This is consistent, but the rule 'All syllables must be consonant-initial' combined with the prohibition of ʔ in clusters creates potential issues for roots that might need ʔ as a coda or medial segment in complex structures.",
+            "type": "ambiguity",
+            "correction": "Specify if ʔ is restricted to the onset position only or if it can occur in coda positions.",
+            "priority": 3
+          },
+          {
+            "issue": "The lexical item /k'a/ (an uncommon content word) provides a test for the allophonic rule. Since /k'/ is an ejective and not categorized as coronal or peripheral in the description, the surface realization of this word is undefined by the current rule set.",
+            "type": "error",
+            "correction": "Assign the ejective stops to the coronal or peripheral category to ensure consistent allophonic shifting for words like /k'a/ and /t'ut/.",
+            "priority": 2
+          },
+          {
+            "issue": "The text mentions 'Because the language follows strict SOV word order, verb-final consonants often coalesce with initial consonants of cliticized pronouns'. However, there is no description of pronouns or cliticization mechanics provided, making this explanation unverifiable within the provided text.",
+            "type": "ambiguity",
+            "correction": "Include a brief summary of pronominal cliticization or remove the structural explanation as it is extraneous information not supported by the data.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4750,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The rule for /a/ shifting states that if the preceding consonant is coronal, /a/ becomes [e], and if peripheral, /a/ becomes [o]. However, for underlying vowel-initial roots (like /ʔaŋ/), the text says they take a prothetic glottal stop /ʔ/. Since /ʔ/ does not trigger an allophonic shift, the surface form is [ʔaŋ]. This is consistent. However, consider a root like /a/ appearing in a non-initial position in a compound (e.g., CV-aV). It is unclear how the shift applies if there is no preceding consonant, or if the preceding consonant is a vowel.",
+            "type": "ambiguity",
+            "correction": "Clarify that the vowel /a/ only undergoes shifts when following a consonant within the same syllable or morpheme boundary, or specify that word-initial /a/ (after the prothetic /ʔ/) remains /a/.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics section states that word-initial clusters must begin with a stop or fricative, followed by /l/ or another consonant (e.g., Fricative+Stop). However, it also says, 'The glottal stop /ʔ/ is not permitted as an element of any word-initial cluster'. This excludes /ʔ/ from the 'stop' category for initial clusters, creating a conflict with the broad definition of stops provided in the table (/p, b, t, d, k, g, ʔ/).",
+            "type": "inconsistency",
+            "correction": "Explicitly exclude /ʔ/ from the definition of 'stop' allowed in word-initial clusters.",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics section says, 'All syllables must be consonant-initial'. It then says, 'Roots that are underlyingly vowel-initial are mandated to take a prothetic glottal stop /ʔ/ to satisfy the onset constraint.' This implies that syllable-initial vowel sequences like /...CV-a.../ might arise. If an /a/ follows a vowel (V-a), there is no preceding consonant to trigger the shift. The rule only defines behavior for 'the consonant immediately preceding it'.",
+            "type": "ambiguity",
+            "correction": "Define the behavior of /a/ when preceded by another vowel (e.g., in hiatus), or strictly prohibit vowel sequences.",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics rule for clusters states: 'Word-initial clusters must begin with a stop... or a fricative, followed by the liquid /l/ or another consonant'. Yet the example provided for an initial cluster is 'Fricative+Stop' (e.g., /stak/). The rule description 'followed by the liquid /l/ or another consonant' is too broad if it implies any consonant can follow, contradicting the 'st' example or potentially allowing illegal clusters like 'f+n' or 's+h'.",
+            "type": "ambiguity",
+            "correction": "Specify the permitted combinations for clusters more clearly (e.g., restrict the second element of the cluster to specific classes of sounds).",
+            "priority": 2
+          },
+          {
+            "issue": "The list of Lexical Items contains /stak/. According to the phonotactics, 'Word-initial clusters must begin with a stop... or a fricative, followed by... another consonant'. /st/ is a Fricative+Stop. This matches the rule. However, the rule 'the liquid /l/ cannot serve as the initial segment of a cluster' is stated, but the rule for clusters says they start with a 'stop... or a fricative'. This implies /l/ can never be the first element, which is correct, but the inclusion of the rule is slightly redundant or potentially confusing in context of the 'any consonant in the inventory' rule for single onsets.",
+            "type": "ambiguity",
+            "correction": "Clarify that /l/ can only occur as a single onset or the second element of a cluster.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics section states 'Word-final clusters are permitted in a broad range of combinations', including 'nasal-stop', 'fricative-stop', etc. However, the phoneme /ŋ/ is a nasal. Does a word like /...ŋk/ (Nasal-Stop) count as a valid final cluster? The rules don't explicitly forbid specific final cluster combinations, which creates potential conflicts with the phonotactic constraints of other languages (e.g., sonority sequencing principles) often found in such systems.",
+            "type": "ambiguity",
+            "correction": "Provide explicit constraints for valid word-final clusters to prevent an infinite/undefined set of combinations.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4392,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The rule for /a/ allophony is contradictory regarding the glottal stop /ʔ/.",
+            "type": "inconsistency",
+            "correction": "The text states 'Glottal consonants /ʔ/ and /h/ do not trigger allophonic shifts', implying /ʔa/ should remain [ʔa]. However, it also states 'If /a/ is not preceded by a consonant (e.g., following a prothetic glottal stop...), the vowel preserves the [a] quality', which contradicts the previous clause which defines /ʔ/ as a consonant. Clarify if the onset /ʔ/ is ignored for the vowel shift or if it is counted as a 'non-shifting consonant'.",
+            "priority": 1
+          },
+          {
+            "issue": "The list of valid word-final clusters is logically incomplete or restrictive regarding the phonotactics.",
+            "type": "error",
+            "correction": "The text lists 'Oral Stop + Oral Stop' as a valid final cluster, but the consonant table shows no geminates or clusters of stops other than what is implied. The definition of 'Oral Stops' includes {p, b, t, d, k, g}. This would allow clusters like /pk/ or /db/, which may violate the falling sonority rule mentioned in the header ('Word-final clusters are permitted only if they exhibit a falling sonority profile').",
+            "priority": 2
+          },
+          {
+            "issue": "The rule for initial clusters restricts /l/ as the initial segment, but provides 'Oral Stop + Liquid/Fricative' as a pattern.",
+            "type": "inconsistency",
+            "correction": "The rule 'The liquid /l/ cannot serve as the initial segment of a cluster' is redundant if the pattern is 'Oral Stop + Liquid', as the Oral Stop is the initial segment. This is confusing and should be rephrased to ensure it doesn't forbid /l/ in other valid environments or imply /l/ is an oral stop.",
+            "priority": 3
+          },
+          {
+            "issue": "Ambiguity in 'Oral Stop + Ejective' final clusters vs. Sonority Hierarchy.",
+            "type": "ambiguity",
+            "correction": "The rules state final clusters must exhibit a 'falling sonority profile'. Ejectives generally have low sonority, similar to other oral stops. An 'Oral Stop + Ejective' cluster (e.g., /tp'/) might violate falling sonority depending on how the speaker measures sonority for ejective releases. Clarify if ejectives are treated as having higher or lower sonority than oral stops.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical item /faks/ violates the final cluster rules.",
+            "type": "error",
+            "correction": "The item /faks/ ends in /ks/. The rules allow 'Fricative + Oral Stop' (e.g., /fs/) or 'Oral Stop + Oral Stop' or 'Nasal + Oral Stop'. /ks/ is a 'Stop + Fricative' sequence. The rules permit 'Fricative + Oral Stop' but not 'Oral Stop + Fricative'. /faks/ should be removed or the phonotactic rules updated.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical item /dap'/ contains an 'Oral Stop + Ejective' final cluster, which is not strictly 'falling' sonority.",
+            "type": "inconsistency",
+            "correction": "The phonotactic rules allow 'Oral Stop + Ejective' final clusters, but the preamble requires 'falling sonority'. Given that plain stops and ejectives are similar in sonority, this cluster is likely 'flat' or 'rising' rather than 'falling'. Either remove the 'falling sonority' requirement or clarify that ejectives are excluded from the sonority constraint.",
+            "priority": 2
+          },
+          {
+            "issue": "The list of valid final clusters excludes Nasal + Nasal, but doesn't explicitly prohibit it.",
+            "type": "ambiguity",
+            "correction": "The list of valid final clusters is restrictive. Clarify if these are the *only* allowed combinations or examples of allowed combinations. If they are the only allowed ones, Nasal + Nasal is prohibited, which should be explicitly stated.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4554,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Alveolar | Velar | Glottal |\n| :--- | :---: | :---: | :---: | :---: |\n| **Plosive** | p, b | t, d | k, g | ʔ |\n| **Nasal** | m | n | ŋ | |\n| **Fricative** | f, v | s, z | x | h |\n| **Approximant**| | l | | |\n| **Ejective** | p' | t' | k' | |\n\n## Vowels\n\n| | Front | Back |\n| :--- | :---: | :---: |\n| **Close** | i | u |\n| **Open** | | a |\n\n## Phonotactics\n\nThe language permits a syllable structure of (C)CVC, allowing word-initial clusters of a stop followed by a liquid or another stop, though word-final clusters are strictly limited to nasal-stop or fricative-stop sequences. While the language lacks complex phonemic vowel contrasts, the vowel /a/ undergoes frequent, heavy allophonic shifts to [e] or [o] when adjacent to specific consonants, effectively functioning as a form of \"hidden\" vowel harmony that is realized morphophonologically rather than phonemically. Because the language follows strict SOV word order, verb-final consonants often coalesce with initial consonants of cliticized pronouns, leading to a highly fluid and rhythmically rapid speech pattern.\n\n## Suprasegmentals\n\nProsody is governed by a rigid, fixed-stress system where the initial syllable of every root always bears the primary stress. This stress is purely demarcative, serving to clearly mark the boundaries of lexical items in the SOV structure, and there are no tonal or pitch-accent distinctions to carry semantic weight. The lack of pitch variation is compensated for by the use of distinct vowel lengthening on the stressed syllable only when the verb phrase is negated, creating a unique prosodic signature for negative polarity that is absent in declarative statements.\n\n## Word Shapes and Lexical Statistics\n\nThe language exhibits a highly constrained distribution of word shapes, dictated by its rigid phonotactic rules and demarcative stress. Content words typically utilize the full breadth of the permitted (C)CVC syllable structure, often appearing as disyllabic or trisyllabic constructions through compounding or affixation, though monosyllabic roots are also abundant. Function words are predominantly monosyllabic and frequently favor simple CV or CVC structures, with a notable preference for clusters involving sonorants to facilitate rapid concatenation with the following lexical items. While content words show a diverse range of onsets—including the ejective series and complex stop-liquid clusters—function words are largely restricted to simpler onset phonology to maintain rhythmic speed. Rare word shapes are those exceeding three syllables, which are generally avoided in favor of cliticization or compounding, keeping the lexical density per phrase relatively high. The interaction between the SOV structure and the phonotactics results in a speech rhythm where function words essentially act as phonetic bridges between the more stable, heavy, and stress-bearing content roots.\n\n### Lexical Items\n\n1. /plak/ - Content (Common)\n2. /t'ut/ - Content (Common)\n3. /k'in/ - Content (Rare)\n4. /ba/ - Function (Common)\n5. /stak/ - Content (Common)\n6. /vum/ - Content (Rare)\n7. /naf/ - Function (Common)\n8. /k'a/ - Content (Uncommon)\n9. /gux/ - Content (Uncommon)\n10. /ptal/ - Content (Rare)\n11. /si/ - Function (Common)\n12. /ʔaŋ/ - Content (Uncommon)\n13. /k'at/ - Content (Common)\n14. /nu/ - Function (Common)\n15. /feks/ - Content (Uncommon)\n16. /dap'/ - Content (Rare)\n17. /t'uŋ/ - Content (Uncommon)\n18. /li/ - Function (Rare)\n19. /xak/ - Content (Common)\n20. /p'is/ - Content (Uncommon)\n21. /ma/ - Function (Common)\n22. /bux/ - Content (Common)\n23. /zuv/ - Content (Rare)\n24. /hi/ - Function (Uncommon)\n25. /k'lap/ - Content (Rare)",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Alveolar | Velar | Glottal |\n| :--- | :---: | :---: | :---: | :---: |\n| **Plosive** | p, b | t, d | k, g | ʔ |\n| **Nasal** | m | n | ŋ | |\n| **Fricative** | f, v | s, z | x | h |\n| **Approximant**| | l | | |\n| **Ejective** | p' | t' | k' | |\n\n*Note: For the purpose of phonotactic constraints, Oral Stops are defined as {p, b, t, d, k, g}.*\n\n## Vowels\n\n| | Front | Back |\n| :--- | :---: | :---: |\n| **Close** | i | u |\n| **Open** | | a |\n\nThe language possesses a stable three-vowel system consisting of /i/, /u/, and /a/. The vowel /a/ undergoes frequent, heavy allophonic shifts determined by the consonant immediately preceding it within the same syllable. For the purpose of these shifts, consonants are divided into two categories:\n\n1. **Coronal:** /t, d, n, s, z, l, t'/\n2. **Peripheral:** /p, b, m, f, v, k, g, ŋ, x, p', k'/\n\nWhen the preceding consonant is coronal, /a/ shifts to [e]. When the preceding consonant is peripheral, /a/ shifts to [o]. Glottal consonants /ʔ/ and /h/ do not trigger allophonic shifts. If /a/ is not preceded by a consonant (e.g., following a prothetic glottal stop where the /ʔ/ is treated as a separate onset, or if hiatus were to occur), the vowel preserves the [a] quality. The vowels /i/ and /u/ are not subject to this harmonic shifting. Lexical transcriptions provided represent underlying phonemic forms; surface realizations vary according to these allophonic rules.\n\n## Phonotactics\n\nThe language permits a syllable structure of up to CCVC. All syllables must be consonant-initial. Roots that are underlyingly vowel-initial are mandated to take a prothetic glottal stop /ʔ/ to satisfy this constraint. \n\n**Initial Clusters:**\nWord-initial clusters must adhere to one of the following patterns:\n1. **Oral Stop + Liquid/Fricative:** Oral Stop {p, b, t, d, k, g} + {l, f, v, s, z, x, h}\n2. **Fricative + Oral Stop:** Fricative {f, v, s, z, x, h} + Oral Stop {p, b, t, d, k, g}\n\nThe liquid /l/ cannot serve as the initial segment of a cluster. The glottal stop /ʔ/ is strictly prohibited from participating in any initial cluster. \n\n**Final Clusters:**\nWord-final clusters are permitted only if they exhibit a falling sonority profile. Valid final cluster combinations are restricted to:\n*   Nasal + Oral Stop\n*   Fricative + Oral Stop\n*   Oral Stop + Oral Stop\n*   Fricative + Fricative\n*   Oral Stop + Ejective\n\n## Suprasegmentals\n\nProsody is governed by a rigid, fixed-stress system where the initial syllable of every root always bears the primary stress. This stress is purely demarcative, serving to clearly mark the boundaries of lexical items; there are no tonal or pitch-accent distinctions to carry semantic weight. The lack of pitch variation is compensated for by the use of distinct vowel lengthening on the stressed syllable only when the verb phrase is negated, creating a unique prosodic signature for negative polarity that is absent in declarative statements.\n\n## Word Shapes and Lexical Statistics\n\nThe language exhibits a constrained distribution of word shapes, dictated by its rigid phonotactic rules and demarcative stress. Content words may utilize any structure up to the CCVC maximum (CV, CVC, or CCVC), often appearing as disyllabic or trisyllabic constructions through compounding or affixation, though monosyllabic roots are also abundant. Function words are predominantly monosyllabic and frequently favor simple CV or CVC structures, with a notable preference for clusters involving sonorants. While content words show a diverse range of onsets—including the ejective series and complex clusters—function words are largely restricted to simpler onset phonology to maintain rhythmic speed. Rare word shapes are those exceeding three syllables, which are generally avoided in favor of compounding.\n\n### Lexical Items\n\n1. /plak/ - Content (Common)\n2. /t'ut/ - Content (Common)\n3. /k'in/ - Content (Rare)\n4. /ba/ - Function (Common)\n5. /stak/ - Content (Common)\n6. /vum/ - Content (Rare)\n7. /naf/ - Function (Common)\n8. /k'a/ - Content (Uncommon)\n9. /gux/ - Content (Uncommon)\n10. /pal/ - Content (Rare)\n11. /si/ - Function (Common)\n12. /ʔaŋ/ - Content (Uncommon)\n13. /k'at/ - Content (Common)\n14. /nu/ - Function (Common)\n15. /faks/ - Content (Uncommon)\n16. /dap'/ - Content (Rare)\n17. /t'uŋ/ - Content (Uncommon)\n18. /li/ - Function (Rare)\n19. /xak/ - Content (Common)\n20. /p'is/ - Content (Uncommon)\n21. /ma/ - Function (Common)\n22. /bux/ - Content (Common)\n23. /zuv/ - Content (Rare)\n24. /hi/ - Function (Uncommon)\n25. /kap/ - Content (Rare)",
+  "content_changed": true
+}

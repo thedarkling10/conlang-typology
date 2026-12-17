@@ -1,0 +1,141 @@
+{
+  "sentences": [
+    {
+      "conlang_sentence": "dalu hĩtə sekə-a",
+      "gloss": "dog big sleep-PAT.PRS",
+      "new_words": [],
+      "new_grammar_rules": [],
+      "english_sentence": "The big dog is sleeping.",
+      "sentence_index": 1
+    },
+    {
+      "conlang_sentence": "kõtu-nu zowã xu-ka",
+      "gloss": "book-POSS.3SG what in-COP",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Interrogative locative copular construction for 'where'",
+          "justification": "The language uses a cleft-heavy strategy for content questions by attaching the copula/nominalization marker '-ka' to the interrogative phrase, matching the language's established grammar rules."
+        }
+      ],
+      "english_sentence": "Where is my book?",
+      "sentence_index": 2
+    },
+    {
+      "conlang_sentence": "tota lumã-nu lupa-tu",
+      "gloss": "water person-POSS.3SG give-FUT",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Future tense suffix `-tu` / `-to`",
+          "justification": "The grammar mentions a balanced suffixal tense-aspect system subject to vowel harmony. Since the prompt requires future tense ('will give'), a future suffix harmonizing with front/back vowels is introduced, following the pattern of present `-ta` and past `-pa`."
+        }
+      ],
+      "english_sentence": "She will give him water.",
+      "sentence_index": 3
+    },
+    {
+      "conlang_sentence": "[pa] [pata] [lumã-nu] [wakə] [xu-ʃi] [lida-pa]",
+      "gloss": "DEM child person-GEN house in-LOC walk-PST",
+      "new_words": [
+        {
+          "xu-ʃi": "to (locative directional)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Allative / Directional construction",
+          "justification": "Combined the locative postposition [xu] with the locative particle [ʃi] to express directional movement 'to that house', consistent with postpositional and locative structures."
+        }
+      ],
+      "english_sentence": "This child walked to that house yesterday.",
+      "sentence_index": 4
+    },
+    {
+      "conlang_sentence": "suto-ka",
+      "gloss": "be.hot-NOM.COP",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "State/property predication for physical feelings",
+          "justification": "The language lacks a direct word for 'hungry', but uses the adjective 'suto' (hot/warm, or by extension feeling internal state, though we can use suto 'hot' or create a state verb. Alternatively, using the cleft-heavy interrogative strategy with an adjective/stative root as a nominalized predicate head, parallel to the wh-question/cleft structure)."
+        }
+      ],
+      "english_sentence": "Are you hungry?",
+      "sentence_index": 5
+    },
+    {
+      "conlang_sentence": "ʔaʃa neka lupa-ma",
+      "gloss": "bird red give-IMP.2SG",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Imperative mood suffix",
+          "justification": "Added an imperative suffix -ma harmonized with the open central vowel 'a' of the verb root 'lupa' according to the language's vowel harmony rules."
+        }
+      ],
+      "english_sentence": "Give me the red bird!",
+      "sentence_index": 6
+    },
+    {
+      "conlang_sentence": "neɡi mãxu-ti zola-ta",
+      "gloss": "woman man-TOP speak-AGT.PRS",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Noun coordination is handled via juxtaposition with a topic or coordinating particle, or head-marking on the final noun of the coordinated phrase.",
+          "justification": "The specification lacks an explicit 'and' conjunction particle for noun phrases, so listing them sequentially with the topic marker `-ti` or case marking on the head is a natural extension of head-marking and agglutinating tendencies."
+        }
+      ],
+      "english_sentence": "The woman and the man are talking.",
+      "sentence_index": 7
+    },
+    {
+      "conlang_sentence": "dalu hĩtə tũ ʃine-ma",
+      "gloss": "dog three NEG see-PRS",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Negation suffix or particle",
+          "justification": "The provided grammar lacks a specific negation marker, so a suffix `-ma` (or negative marker) is added following head-marking and suffixal patterns."
+        }
+      ],
+      "english_sentence": "I do not see three cats.",
+      "sentence_index": 8
+    },
+    {
+      "conlang_sentence": "gopo bilo-a",
+      "gloss": "mountain black-PAT.PRS",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Intransitive stative predication uses the patientive present suffix (-a) for quality attribution in existential/copular contexts.",
+          "justification": "Consistent with the split-S active-stative alignment where states/involuntary predicates take patientive marking (e.g., [sekə-a] 'sleeps')."
+        }
+      ],
+      "english_sentence": "There is a black mountain.",
+      "sentence_index": 9
+    },
+    {
+      "conlang_sentence": "pata-bu gata-xe zitu-pa",
+      "gloss": "child-PL garden-LOC play-PST",
+      "new_words": [
+        {
+          "gata": "garden"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Plural suffix and postposition attachment with vowel harmony",
+          "justification": "Plural marking and locative postpositions attach as suffixes directly to the noun. The locative suffix 'xu' undergoes vowel harmony triggered by the central vowel 'a' of the root 'gata', harmonizing to 'xe'."
+        }
+      ],
+      "english_sentence": "Two children played in the garden.",
+      "sentence_index": 10
+    }
+  ],
+  "progress": {
+    "completed": 10,
+    "total": 10
+  }
+}

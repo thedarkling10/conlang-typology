@@ -1,0 +1,334 @@
+{
+  "input_sentence": "Where is my book?",
+  "lexicon_available": true,
+  "sentence_index": 2,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The gloss attaches the postposition ʔi˧ to 'book' ('what.Q at/in book'), but in the conlang form ʔi˧ follows the interrogative ʃuː˧ and the postposition's noun phrase is the question word. The gloss misrepresents the constituent structure and implies 'in the book'.",
+          "type": "glossing_error",
+          "correction": "Gloss the first part as a unit, e.g., 'what.Q-at/in' (or 'where'), and gloss 'book' separately as 'book', so the gloss reflects the fronted postpositional phrase rather than a locative on 'book'.",
+          "priority": 2
+        },
+        {
+          "issue": "The fronting of a postpositional phrase to clause-initial position is a new grammar rule that extends the content-question fronting rule. The specification fronts only question words with their own case markers, so this construction is not supported by the existing grammar.",
+          "type": "grammatical_violation",
+          "correction": "Either mark the postpositional fronting as an explicit extension in the grammar (already flagged, but the sentence should be reconciled with the base rule), or restructure the question so the interrogative with its own case marker is fronted, e.g., use a locative question word or keep the phrase in its base position.",
+          "priority": 3
+        },
+        {
+          "issue": "The noun 'book' and the verb stem 'be located' are proposed new lexicon entries, but the lexicon in the specification does not contain them, and the lexicon's word-class table does not define a locative copula. The translation depends on these unvalidated items.",
+          "type": "lexical_error",
+          "correction": "Add 'book' and 'be located' to the lexicon as formal entries with full tonal, harmony, and class information before using them in translations.",
+          "priority": 3
+        },
+        {
+          "issue": "The word 'where' is not a lexicon item; it is synthesized from ʃuː˧ 'what' and ʔi˧ 'at/in'. The lexicon does not list a locative interrogative, so the choice of ʃuː˧ for a locative question is an extension rather than an attested lexical choice.",
+          "type": "lexical_error",
+          "correction": "Flag the composed 'where' as a proposed lexicon entry with its own item, or specify a dedicated locative question word, and note that ʃuː˧ 'what' is used non-animately.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The rule justification for 'where' claims question words have 'short vowels and simple tones, consistent with /ʃuː˧/ and /ʋi˧/', but /ʃuː˧/ has a long vowel, so the claim is inaccurate.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to state that question words are function items with simple level or contour tones, without claiming all have short vowels.",
+              "priority": 3
+            },
+            {
+              "issue": "The new first-person pronoun /ŋa˩/ (1SG) conflicts with the grammar's statement that person distinctions are not defined. The gloss and rule introduce a person system the grammar does not provide.",
+              "type": "grammatical_violation",
+              "correction": "Either gloss ŋa˩ as a neutral or unspecified possessor/pronoun, or explicitly mark the person extension as a proposed [ext.] addition consistent with the free-pronoun rule.",
+              "priority": 2
+            },
+            {
+              "issue": "New lexical items (ɖi˧ 'where', ŋa˩, tɕu˧ma˩ 'book', ʔaː˩ɾi˩ 'be located') are introduced without a free English translation of the whole sentence, and none are formally added to the lexicon, so the translation cannot be verified against a complete source.",
+              "type": "glossing_error",
+              "correction": "Provide a full free translation (e.g., 'Where is my book?') and register the new items in the lexicon with POS, class, and tone notes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2368,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Tone descriptions in new_words use Chao-style numerals ('tone 21', 'tone 33', 'tone 33-21', 'tone 21-22') that do not match the specification's notation (˩, ˧, ˥ and contours). The transcribed forms use only level tones, so these labels are inconsistent with the transcription.",
+              "type": "consistency_error",
+              "correction": "Describe tones with the specification's notation: ŋa˩ as low level (˩), ɖi˧ as mid level (˧), tɕu˧ma˩ as mid-then-low (˧ ˩ level syllables), and ʔaː˩ɾi˩ as low level on both syllables, rather than numeric contour labels such as '21' or '33-21'.",
+              "priority": 2
+            },
+            {
+              "issue": "The first-person pronoun /ŋa˩/ is introduced although the grammar states that person distinctions are not defined. The [ext.] tag acknowledges this, but the new free pronoun still adds an undefined person system to the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Keep the [ext.] marking explicit in the gloss and rule, and note in the justification that this is a proposed extension. Alternatively, express 'my' with an existing construction, such as a possessed noun with no overt possessor, to avoid extending the pronoun system.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical items tɕu˧ma˩ 'book', ʔaː˩ɾi˩ 'be located', and ɖi˧ 'where' are not listed in the lexicon. The translation introduces them without the lexicon entries and, for 'where', without the corresponding lexicon class, which makes the new vocabulary unverifiable against the given inventory.",
+              "type": "lexical_error",
+              "correction": "Add entries for tɕu˧ma˩, ʔaː˩ɾi˩, and ɖi˧ to the lexicon with their word class, tone, and notes so the new items are documented consistently with the other entries.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line for the free translation uses 'be.located-NPST.CLII' while the rule text calls the locative verb 'an intransitive verb stem', and the glosses for the verb and the nonpast suffix are not separated as morphemes (ʔaː˩ɾi˩ + ʃi˧). The morpheme boundary is not shown in the transcription.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as 'be.located-NPST.CLII' with an explicit boundary in the transcription, e.g., ʔaː˩ɾi˩-ʃi˧, or segment the suffix so the stem and agreement suffix are clearly separated.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2682,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The verb stem and suffix are joined with a hyphen (ʔaː˩ɾi˩-ʃi˧). The specification's transcription convention writes stem and suffix without a hyphen (e.g., tsi˩ɾu˩ŋu˧, θa˩ɭi˩ʃi˧).",
+              "type": "glossing_error",
+              "correction": "Write the conlang form as ʔaː˩ɾi˩ʃi˧, keeping the morpheme break only in the gloss line.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for the locative verb rule states that 'the language has no copula', but the specification never states this. It is an unsupported claim about the grammar.",
+              "type": "consistency_error",
+              "correction": "Rephrase the justification to say that the specification defines no copula verb for locative existentials, or that the locative verb is a proposed extension, rather than asserting a copula-less grammar as established fact.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3184,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The first-person singular pronoun /ŋa˩/ is introduced, but the grammar explicitly states that person distinctions are not defined. Although tagged [ext.], it extends the grammar's pronoun system beyond what the specification supports.",
+              "type": "grammatical_violation",
+              "correction": "Either treat the possessor as an unspecified or implicit possessor, or mark the extension more clearly as a proposed addition that conflicts with the stated absence of person distinctions, and avoid presenting it as a settled pronoun value.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule fronts the bare question word /ɖi˧/ without a case marker, and justifies this by appeal to an 'existing content-question rule for words that take no case marker.' The specification's fronting rule only describes fronting a question word together with its own case marker. The bare-word fronting is an unsupported extension presented as established.",
+              "type": "grammatical_violation",
+              "correction": "Mark the bare-word fronting as a proposed [ext.] rule rather than citing an existing rule, or reformulate the question using a locative postposition such as /ʔi˧/ that the lexicon already supplies.",
+              "priority": 2
+            },
+            {
+              "issue": "The proposed word /ɖi˧/ 'where' duplicates the function of the existing postposition /ʔi˧/ 'at/in (locative)' and is introduced without justification for a separate locative interrogative.",
+              "type": "lexical_error",
+              "correction": "Justify the new interrogative as a distinct item or use the existing locative postposition /ʔi˧/ combined with a question word such as /ʋi˧/-type formation, noting the choice.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb stem /ʔaː˩ɾi˩/ 'be located' is presented as the locative existential copula, but its stem-final tone and form are not checked against the perfective or lexicon conventions (no perfective form or lexicon entry is given). The entry is listed only in the new_words section.",
+              "type": "consistency_error",
+              "correction": "Provide the perfective form and the lexicon-format entry for the new stem so that it is consistent with other verb stems in the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line does not mark the suffix as a separate morpheme in the conlang form, and the free translation is embedded in the gloss field rather than kept separate. This departs from the glossing format used in the specification.",
+              "type": "glossing_error",
+              "correction": "Present the gloss with the suffix separated as -ʃi˧ within the verb and keep the free translation in its own field, matching the specification's gloss convention.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3245,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The interrogative ʋi˧ is glossed and described as 'what', but the lexicon defines ʋi˧ as the animate question word 'who'. The correct word for 'what' is ʃuː˧.",
+              "type": "lexical_error",
+              "correction": "Replace ʋi˧ with ʃuː˧ so the phrase is ʃuː˧ ʔi˧ 'what at', and revise the rule that cites ʋi˧ 'what' to cite ʃuː˧ 'what'. Alternatively, gloss ʋi˧ as 'who' and rebuild the locative question from a non-animate source.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule text states that the 'where' phrase is built from ʋi˧ 'what' plus ʔi˧, which conflicts with the lexicon entry for ʋi˧ and with the gloss. The justification therefore rests on a misidentified lexical item.",
+              "type": "consistency_error",
+              "correction": "Correct the justification to cite ʃuː˧ 'what' (function word, interrogative) and state that the combination is a proposed extension, consistent with the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation proposes a new 'where' construction, but the interrogative combined with a postposition is not a documented pattern in the grammar, so the construction is not fully supported by the specification.",
+              "type": "grammatical_violation",
+              "correction": "Mark the locative question construction explicitly as a proposed extension in the rules, as the justification partly does, and keep the new word tɕu˧ma˩ flagged as proposed in the lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2474,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The locative interrogative 'where' is built by fronting ʃuː˧ together with the postposition ʔi˧. The spec's fronting rule covers a question word plus its own case marker, and ʔi˧ is a postposition, so this is an extension beyond the specification.",
+              "type": "grammatical_violation",
+              "correction": "Keep the proposal but explicitly mark the fronting of a postposition with the question word as a [ext.] rule, or express the locative question with the existing fronting pattern and note the extension in the justification.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line embeds the free translation inside the gloss field, and it uses 'at.LOC' while the lexicon entry for ʔi˧ is glossed simply as 'at/in (locative)'. The gloss format is inconsistent with the lexicon.",
+              "type": "glossing_error",
+              "correction": "Separate the free translation from the morpheme gloss line and use the same gloss label for ʔi˧ as in the lexicon (e.g., 'at/in.LOC' or 'at/in') throughout.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb stem ʔaː˩ɾi˩ 'be located' and the noun tɕu˧ma˩ 'book' are not in the provided lexicon. They are proposed additions, but the translation does not provide the required lexicon-format entries, and the rules say the perfective form is unspecified.",
+              "type": "lexical_error",
+              "correction": "Add both items to the lexicon with a complete entry (word, translation, POS, class, harmony class, perfective form status) so the new words are consistently documented.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2502,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The question phrase fronts the postposition ʔi˧ together with the question word ʃuː˧. The specification's fronting rule covers only a question word plus its own case marker, and a postposition is not a case marker. The translation acknowledges this as an extension but does not justify it against the existing rule.",
+              "type": "grammatical_violation",
+              "correction": "Front only the question word, or mark the postposition-plus-question-word fronting as a clearly proposed extension with an explicit grammar entry and a rationale tied to the existing question-fronting rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The locative existential verb ʔaː˩ɾi˩ is introduced without a fixed lexicon entry format or a stated rule for its perfective and past forms. The entry says the perfective is unspecified, so the sentence depends on an undefined stem-tone behavior.",
+              "type": "lexical_error",
+              "correction": "Provide a complete lexicon entry for ʔaː˩ɾi˩ including its perfective form, and state how locative existential clauses handle past tense.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line labels the nominal 'book' with CLII, but nouns take no gender marking in this grammar; the class is lexical and surfaces only on the verb. The gloss should not present the noun's class as a morpheme.",
+              "type": "glossing_error",
+              "correction": "Gloss 'book' as a plain noun (e.g., 'book (Class II)') without a suffix-style CLII marker, reserving CLII glossing for the verb.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2417,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The content question places the question word ʃuː˧ together with the postposition ʔi˧ in situ, before the verb, instead of fronting them to clause-initial position. The grammar states that content questions use word-fronting, with the question word and its case marker moving to clause start. The postposition ʔi˧ functions as the marker of the question phrase, so the fronting rule applies.",
+              "type": "grammatical_violation",
+              "correction": "Front the question phrase to clause-initial position: ʃuː˧ ʔi˧ tɕu˧ma˩ ta˧ ʔaː˩ɾi˩ʃi˧, with the gloss 'what.Q at/in.LOC book SUBJ be.located.NPST.CLII'. Alternatively, revise the new rule to state explicitly that an extension to locative questions is proposed, and mark that extension as [ext.]."
+            },
+            {
+              "issue": "The justification for the locative question rule misreads the fronting specification. It claims the rule covers only a question word with its own case marker, but ʔi˧ is a postposition that marks the locative phrase, so the question phrase falls under the rule. The reasoning is therefore inconsistent with the stated grammar.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to state that the question phrase ʃuː˧ ʔi˧ is fronted under the existing rule, or explicitly propose a locative-question extension and label it [ext.] with its reason."
+            }
+          ]
+        },
+        "content_length": 2710,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The fronting rule is extended to include the postposition ʔi˧ with the question word. The specification's fronting rule covers the question word plus its own case marker, and ʔi˧ is a postposition, so this is a stretch of the stated rule.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the extension explicitly as a new [ext.] rule covering postpositional question phrases, or restructure the locative question so the fronted unit fits the existing rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the abbreviation LOC, which is not defined in the grammar's list of glossing conventions.",
+              "type": "glossing_error",
+              "correction": "Gloss ʔi˧ as a postposition with a defined abbreviation (for example, 'at/in' or a newly declared [ext.] abbreviation added to the conventions).",
+              "priority": 3
+            },
+            {
+              "issue": "The conlang form writes the verb stem and suffix as one unbroken word (ʔaː˩ɾi˩ʃi˧) while the proposed stem is listed separately in new_words. The gloss breaks the morphemes, but the stem's boundary is not marked in the transcription. This is permitted by the stated rule but inconsistent with how the rest of the grammar treats verb forms in running text.",
+              "type": "consistency_error",
+              "correction": "Keep the stem-suffix form as written, but ensure the new_words entry and the gloss line reference the same segmentation consistently.",
+              "priority": 3
+            },
+            {
+              "issue": "The new-rule entry on the locative question word asserts that ʃuː˧ 'what' plus ʔi˧ yields 'where' without any stated lexical or grammatical basis in the specification. This is a proposed extension that should be flagged as [ext.] in the gloss or rule list.",
+              "type": "lexical_error",
+              "correction": "Mark the locative question construction as a proposed extension and note that 'where' is not a lexicon item in the specification.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2768,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss attaches the postposition ʔi˧ to 'book' ('what.Q at/in book'), but in the conlang form ʔi˧ follows the interrogative ʃuː˧ and the postposition's noun phrase is the question word. The gloss misrepresents the constituent structure and implies 'in the book'.",
+              "type": "glossing_error",
+              "correction": "Gloss the first part as a unit, e.g., 'what.Q-at/in' (or 'where'), and gloss 'book' separately as 'book', so the gloss reflects the fronted postpositional phrase rather than a locative on 'book'.",
+              "priority": 2
+            },
+            {
+              "issue": "The fronting of a postpositional phrase to clause-initial position is a new grammar rule that extends the content-question fronting rule. The specification fronts only question words with their own case markers, so this construction is not supported by the existing grammar.",
+              "type": "grammatical_violation",
+              "correction": "Either mark the postpositional fronting as an explicit extension in the grammar (already flagged, but the sentence should be reconciled with the base rule), or restructure the question so the interrogative with its own case marker is fronted, e.g., use a locative question word or keep the phrase in its base position.",
+              "priority": 3
+            },
+            {
+              "issue": "The noun 'book' and the verb stem 'be located' are proposed new lexicon entries, but the lexicon in the specification does not contain them, and the lexicon's word-class table does not define a locative copula. The translation depends on these unvalidated items.",
+              "type": "lexical_error",
+              "correction": "Add 'book' and 'be located' to the lexicon as formal entries with full tonal, harmony, and class information before using them in translations.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'where' is not a lexicon item; it is synthesized from ʃuː˧ 'what' and ʔi˧ 'at/in'. The lexicon does not list a locative interrogative, so the choice of ʃuː˧ for a locative question is an extension rather than an attested lexical choice.",
+              "type": "lexical_error",
+              "correction": "Flag the composed 'where' as a proposed lexicon entry with its own item, or specify a dedicated locative question word, and note that ʃuː˧ 'what' is used non-animately.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2800,
+        "amended": false
+      }
+    ]
+  }
+}

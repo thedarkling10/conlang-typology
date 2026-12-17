@@ -1,0 +1,369 @@
+{
+  "input_sentence": "Are you hungry?",
+  "lexicon_available": true,
+  "sentence_index": 5,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 6,
+      "issues": [
+        {
+          "issue": "The nonpast suffix ŋi˧ is defined in the lexicon as NPST.CLI (Class I subject agreement), but the translation's gloss and rule leave its agreement class unspecified. The form ɲiɣa˩ŋi˧ therefore commits to Class I agreement while the text claims agreement is undetermined.",
+          "type": "consistency_error",
+          "correction": "Either gloss the suffix as NPST.CLI and state that the subject ðu˧ is treated as Class I, or choose a different agreement form only if the grammar provides one. The rule and gloss must match the lexicon's definition of ŋi˧.",
+          "priority": 1
+        },
+        {
+          "issue": "The gloss 'hungry-NPST' does not follow the grammar's glossing convention, which requires the tense and gender suffix to be glossed as a fused unit (e.g., NPST.CLI).",
+          "type": "glossing_error",
+          "correction": "Gloss the verb as 'hungry-NPST.CLI' (or the appropriate fused form) and keep the morpheme boundary consistent with the rest of the grammar.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss uses abbreviations 'Q' and '2SG' that are not listed in the grammar's gloss conventions.",
+          "type": "glossing_error",
+          "correction": "Add Q and 2SG to the Conventions list as [ext.] abbreviations, or gloss the pronoun as 'you' and the particle as a described function item consistent with existing practice.",
+          "priority": 3
+        },
+        {
+          "issue": "The new second-person pronoun ðu˧ is introduced with a rule and gloss but no lexicon entry or Word Classes row is specified, unlike the other new items (nu˥, ɲiɣa˩).",
+          "type": "lexical_error",
+          "correction": "Add an [ext.] lexicon entry for ðu˧ and a provisional row for free pronouns in the Word Classes table, so the new item is traceable as the other additions are.",
+          "priority": 3
+        },
+        {
+          "issue": "The new stative verb class is said to be recorded in the Word Classes table, but the table as specified has no stative category; the proposed class is merely an unrecorded extension of verbs.",
+          "type": "grammatical_violation",
+          "correction": "Treat ɲiɣa˩ as a verb stem in the existing Verbs class (with [ext.] marking) rather than creating a separate stative class, or explicitly define the stative class in the table before relying on it.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The justification for the verb stem ɲiːɣa˩ says it has a 'falling-type tone like other stems,' but the tone is a low level tone (˩), not a contour.",
+              "type": "glossing_error",
+              "correction": "Correct the justification to say the stem has a long vowel with a low level tone, or revise the tone if a falling contour was intended (e.g., ɲiːɣa˩˥˩ or similar, consistent with the long-vowel contour convention).",
+              "priority": 3
+            },
+            {
+              "issue": "The pronoun ðu˧ is assigned no gender class, yet the verb takes the Class I suffix -ŋi˧. The grammar does not state the gender of pronouns, so the choice of CLI agreement is not justified by any rule.",
+              "type": "consistency_error",
+              "correction": "Add a rule stating that the second person pronoun is Class I (animate), or note that its agreement class follows from its animacy, so the CLI suffix is licensed.",
+              "priority": 2
+            },
+            {
+              "issue": "The new yes/no particle ʃa˥ is introduced as a clause-initial function item, but it is not added to the lexicon, and the grammar's Question Words section does not mention yes/no questions, so the new rule is not integrated with the existing grammar.",
+              "type": "consistency_error",
+              "correction": "Add ʃa˥ to the lexicon as a Q particle and note in the Syntax section that polar questions are marked by clause-initial ʃa˥.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2687,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The justification says ʃa˥ is phonologically distinct from the existing ʃa˩ 'also' 'by tone and segments', but the two forms are segmentally identical and differ only in tone.",
+              "type": "consistency_error",
+              "correction": "State that ʃa˥ is distinguished from ʃa˩ 'also' by tone alone, and check that this tonal minimal pair is acceptable given the grammar's emphasis on tone as the main contrast.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule says the pronoun ðu˧ is 'required for explicit reference' because person is not encoded on the verb. The grammar explicitly allows pronominal subjects to be left implicit in context, so 'required' contradicts the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Reword the rule so the free pronoun is used for explicit reference, while the subject may be left implicit in context as the grammar allows.",
+              "priority": 2
+            },
+            {
+              "issue": "The new stative verb ɲiːɣa˩ is not in the lexicon. Its entry is only proposed in the rule text, and the new_words list gives no part-of-speech entry in the lexicon format.",
+              "type": "lexical_error",
+              "correction": "Add ɲiːɣa˩ to the lexicon with its POS (intransitive stative verb stem), harmony class, and perfective form, in the same format as other entries.",
+              "priority": 3
+            },
+            {
+              "issue": "Vowel harmony is justified by the long front vowel /iː/ of the stem, but the spec defines harmony only on /i/ and /u/ and does not say whether length affects the harmonizing class. The choice of front ŋi˧ relies on an unstated extension.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state in the rule that /iː/ counts as a harmonizing front vowel, consistent with the existing ʃiːɾa˧ entry, or cite that precedent.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3391,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new question particle ma˥ differs from the existing function item ma˩ 'from' only in tone. The justification claims ma˥ is segmentally distinct from all existing function items, which is false. Tone is contrastive in this language, so ma˥ and ma˩ form a minimal pair that the translation does not acknowledge.",
+              "type": "lexical_error",
+              "correction": "Acknowledge the tonal minimal pair with ma˩ 'from', correct the claim of segmental distinctness, and either choose a segmentally distinct form for the Q particle or explicitly justify the tone-only contrast and note the risk of confusion in the Syntax section."
+            },
+            {
+              "issue": "The translation introduces new lexical items (ma˥, ðu˧, ɲiːɣa˩) but does not add them to the LEXICON section with the required format. The lexicon entries for these words are only described inside the new_words field.",
+              "type": "consistency_error",
+              "correction": "Add entries for ma˥ (Q), ðu˧ (2SG pronoun), and ɲiːɣa˩ (be hungry, stative verb) to the lexicon in the standard format, with consistent notes on tone, harmony class, and POS."
+            },
+            {
+              "issue": "The proposed rule says 'the Syntax section notes that polar questions are marked by clause-initial ma˥,' but the grammar's Syntax section is not updated in the translation. The rule is only described, not integrated, so the Q particle is not specified within the existing question system in the grammar.",
+              "type": "consistency_error",
+              "correction": "Explicitly integrate the polar question construction into the Questions subsection of Syntax, including its tone and its relation to content questions, so the new rule is consistent with the existing description."
+            }
+          ]
+        },
+        "content_length": 3611,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The justification for nu˥ claims it avoids a 'tonal minimal pair with ma˩ from', but nu˥ and ma˩ differ segmentally (/n/ vs /m/, /u/ vs /a/), so no minimal pair exists to avoid.",
+              "type": "consistency_error",
+              "correction": "Remove the reference to a tonal minimal pair with ma˩ from the justification and state only that nu˥ is segmentally distinct from existing function items.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb stem ɲiːɣa˩ is given front harmony because it contains /iː/, and the rule states that length does not remove harmonizing class. The specification defines harmony in terms of the harmonizing vowels /i/ and /u/ and does not explicitly address long vowels, so this rule is an unstated extension presented as settled.",
+              "type": "grammatical_violation",
+              "correction": "Mark the long-vowel harmony rule as a proposed extension [ext.], or align it explicitly with the lexicon's existing treatment of /iː/ (e.g., ʃiːpa˩, θiːm˩) and note the source of that treatment.",
+              "priority": 3
+            },
+            {
+              "issue": "The pronoun ðu˧ is introduced as a new function item with Class I agreement, but the specification's Word Classes table and Pronouns section do not define pronoun gender class or list ðu˧ in the lexicon. The class assignment is an unmarked extension.",
+              "type": "lexical_error",
+              "correction": "Add ðu˧ to the lexicon and mark the pronoun's class assignment as an [ext.] extension, consistent with the grammar's labeling of other proposed extensions.",
+              "priority": 3
+            },
+            {
+              "issue": "The predicate 'hungry' is rendered as an intransitive stative verb, which is a new word class assignment not present in the specification's verb or modifier categories. The rule acknowledges adjectives are uninflected modifiers but does not justify the stative verb category against the existing class table.",
+              "type": "grammatical_violation",
+              "correction": "Label the stative verb category as an [ext.] extension and note that it is introduced to satisfy the clause-final verb requirement for predicate adjectives.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3776,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb stem ɲiːɣa˩ has a long vowel /iː/ as its only front vowel, but the harmony rule names only /i/ and /u/ as harmonizing vowels. The choice of front suffix ŋi˧ depends on treating /iː/ as harmonizing, which the grammar does not establish.",
+              "type": "phonological_violation",
+              "correction": "Either state explicitly in the grammar that long /iː/ counts as a harmonizing vowel, or justify the front suffix through a different rule. Keep the [ext.] marking on the harmony extension.",
+              "priority": 2
+            },
+            {
+              "issue": "'Hungry' is rendered as an intransitive stative verb stem, a new word class created for this sentence. The grammar lists no stative verb category, and the closest existing category, modifiers, is uninflected. The new category is flagged as an extension, but it is still an unattested word-class assignment.",
+              "type": "grammatical_violation",
+              "correction": "Acknowledge in the lexicon and rules that ɲiːɣa˩ is a newly coined stative verb stem, or consider an alternative such as a copular/predicate construction consistent with the existing modifier and verb classes.",
+              "priority": 2
+            },
+            {
+              "issue": "The pronoun ðu˧ is assigned to Class I and so takes the CLI suffix, but the grammar's Class I/II assignment for pronouns is not specified. The assignment is marked [ext.] but rests on an unstated inference.",
+              "type": "grammatical_violation",
+              "correction": "Keep the [ext.] marker and note explicitly that pronoun class assignment is not given by the source grammar, so the CLI agreement is provisional.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are supplied as single-key objects with the lexical form as key and a long glossing note as value. This is not a consistent glossary format, and the entries do not give a clear part-of-speech or translation field.",
+              "type": "glossing_error",
+              "correction": "Restructure each new word entry with separate fields for form, gloss, part of speech, and notes, so the lexicon entry is machine-readable and consistent with the existing lexicon format.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3266,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new words nu˥ (Q), ðu˧ (you), and ɲiɣa˩ (be hungry) are not added to the lexicon, even though the translation treats them as established items.",
+              "type": "consistency_error",
+              "correction": "Add nu˥, ðu˧, and ɲiɣa˩ to the lexicon with their word class, tone, and notes, marking the provisional entries as [ext.].",
+              "priority": 3
+            },
+            {
+              "issue": "The translation introduces a new stative verb category, which the grammar does not define, and assigns 'hungry' to it. The rule is flagged as provisional, but the grammar's word-class table is not updated to match.",
+              "type": "grammatical_violation",
+              "correction": "Add the stative verb class to the Word Classes table as an [ext.] entry, with its inflection pattern and the fact that it takes CLI/CLII suffixes, so the new rule is consistent with the grammar's stated classes.",
+              "priority": 3
+            },
+            {
+              "issue": "The Class I assignment for the pronoun ðu˧ is an inference, and the grammar's pronoun section does not define pronoun classes. The verb agreement ŋi˧ depends on this unverified assignment.",
+              "type": "grammatical_violation",
+              "correction": "Keep the provisional marking, and note in the grammar's extension list that ðu˧ is a pronoun whose gender-class assignment is unresolved, so the agreement is not treated as settled.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2808,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The tone label for nu˥ is given as 'tone 455 [high]', a numeric tone-letter notation that does not match the specification's ˩/˧/˥ system.",
+              "type": "glossing_error",
+              "correction": "Describe nu˥ only with the spec's tone notation, e.g. 'tone ˥ (high level)', and drop the numeric '455' label.",
+              "priority": 2
+            },
+            {
+              "issue": "The tone label for ɲiɣa˩ is given as 'tone 21 [low-falling]', but the transcription uses a level low tone ˩. The label contradicts the transcription.",
+              "type": "glossing_error",
+              "correction": "Label the tone as level low ˩ (or change the transcription to a falling contour if that was intended), so the lexicon entry matches the written form.",
+              "priority": 2
+            },
+            {
+              "issue": "A new word class, 'stative verb', is introduced as an [ext.] category with inflection, even though the grammar's word-class table has no such category. This is a large grammatical extension for a single gloss.",
+              "type": "grammatical_violation",
+              "correction": "Either keep the stative class clearly marked as a provisional [ext.] extension in the word-class table, or express 'hungry' with an existing pattern such as a noun with a copula-free nominal predicate. At minimum, record the class change in the Word Classes table.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses person labels (2SG) and the translation relies on a pronoun class assignment, although the grammar explicitly states that person distinctions are not defined and that pronoun gender class is unresolved.",
+              "type": "consistency_error",
+              "correction": "Gloss ðu˧ as a provisional 2nd-person free pronoun with a note that person and class are [ext.] and unresolved, and make sure the Class I suffix on the verb is marked as provisional in the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The new polar question particle nu˥ is added as a clause-initial function item, but the grammar says function items never pluralize and carry case or relational roles. Placing a question particle clause-initially is a new syntactic pattern, which is only weakly justified by the grammar's fronting strategy.",
+              "type": "grammatical_violation",
+              "correction": "Mark the polar question strategy explicitly as [ext.] in the Questions section of the Syntax, and cross-reference the new particle in the lexicon so the extension is traceable.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3097,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb takes the Class I nonpast suffix -ŋi˧, but the subject pronoun ðu˧ is explicitly left with unresolved class assignment. The suffix therefore presupposes a class that the same translation says is undetermined.",
+              "type": "consistency_error",
+              "correction": "Either define the pronoun's class within the [ext.] rules, or mark the suffix as provisional in both the gloss and the rule text, and state explicitly that the CLI choice is a placeholder pending class assignment for ðu˧.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the abbreviation STAT, which is not in the grammar's list of glossing conventions.",
+              "type": "glossing_error",
+              "correction": "Add STAT to the glossing conventions as an [ext.] abbreviation, or gloss the stative form in a way consistent with the existing conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules state that nu˥ is cross-referenced to a lexicon entry, but the lexicon has no entries for nu˥, ðu˧, or ɲiɣa˩, and the Word Classes table has not been updated with the stative class as the rules claim.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for nu˥, ðu˧, and ɲiɣa˩, and add the stative class row to the Word Classes table, both marked [ext.].",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3318,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The overt subject ðu˧ 'you' is not followed by the subject marker ta˧. The grammar states that ta˧ marks the subject of both transitive and intransitive clauses, and the translation gives no justification for dropping it.",
+              "type": "grammatical_violation",
+              "correction": "Insert ta˧ after the pronoun, giving: nu˥ ðu˧ ta˧ ɲiɣa˩ŋi˧ (Q 2SG SUBJ hungry-NPST.CLI), and gloss ta˧ as SUBJ.",
+              "priority": 1
+            },
+            {
+              "issue": "The suffix ŋi˧ is already attested in the lexicon as 'suffix, NPST.CLI' with an established front-harmony alternant. The translation presents it as a new [ext.] placeholder, which is inconsistent with the existing entry.",
+              "type": "consistency_error",
+              "correction": "Treat ŋi˧ as the existing NPST.CLI suffix and cite its existing lexicon entry. Do not register it as a new [ext.] item or as a provisional placeholder.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss assigns Class I agreement (CLI) to the verb even though the translation itself states that the class of ðu˧ is unresolved. The gloss therefore commits to a value the analysis says is undetermined.",
+              "type": "glossing_error",
+              "correction": "Either leave the agreement class unspecified in the gloss, or clearly note that the CLI choice is a provisional default that has no basis in the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The rules say the stative class is added to the Word Classes table and that lexicon entries for ɲiɣa˩ and ŋi˧ are added, but neither the table row nor the lexicon entries appear in the output. The extension is therefore not traceable as claimed.",
+              "type": "consistency_error",
+              "correction": "Provide the Word Classes row for stative verbs and the lexicon entries for ɲiɣa˩ (and the Q particle nu˥ and pronoun ðu˧), or remove the claim that they were added.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3713,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The nonpast suffix ŋi˧ is defined in the lexicon as NPST.CLI (Class I subject agreement), but the translation's gloss and rule leave its agreement class unspecified. The form ɲiɣa˩ŋi˧ therefore commits to Class I agreement while the text claims agreement is undetermined.",
+              "type": "consistency_error",
+              "correction": "Either gloss the suffix as NPST.CLI and state that the subject ðu˧ is treated as Class I, or choose a different agreement form only if the grammar provides one. The rule and gloss must match the lexicon's definition of ŋi˧.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'hungry-NPST' does not follow the grammar's glossing convention, which requires the tense and gender suffix to be glossed as a fused unit (e.g., NPST.CLI).",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as 'hungry-NPST.CLI' (or the appropriate fused form) and keep the morpheme boundary consistent with the rest of the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses abbreviations 'Q' and '2SG' that are not listed in the grammar's gloss conventions.",
+              "type": "glossing_error",
+              "correction": "Add Q and 2SG to the Conventions list as [ext.] abbreviations, or gloss the pronoun as 'you' and the particle as a described function item consistent with existing practice.",
+              "priority": 3
+            },
+            {
+              "issue": "The new second-person pronoun ðu˧ is introduced with a rule and gloss but no lexicon entry or Word Classes row is specified, unlike the other new items (nu˥, ɲiɣa˩).",
+              "type": "lexical_error",
+              "correction": "Add an [ext.] lexicon entry for ðu˧ and a provisional row for free pronouns in the Word Classes table, so the new item is traceable as the other additions are.",
+              "priority": 3
+            },
+            {
+              "issue": "The new stative verb class is said to be recorded in the Word Classes table, but the table as specified has no stative category; the proposed class is merely an unrecorded extension of verbs.",
+              "type": "grammatical_violation",
+              "correction": "Treat ɲiɣa˩ as a verb stem in the existing Verbs class (with [ext.] marking) rather than creating a separate stative class, or explicitly define the stative class in the table before relying on it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3148,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ɲa˧ ta˧ ʋaːðu˧ ʔu˩ ɖi˩ sa˧ɣu˧ɾa˩ɣi˧ŋi˧",
+            "gloss": "PRON.CLI[ext., person unspecified] SUBJ water OBJ FUT[ext.] IO.ANIM-OBJ.CLII-give-NPST.CLI 'Someone will give water to an unspecified animate recipient.'",
+            "new_words": [
+                {"ɲa˧": "free pronoun (function item, Class I animate, non-pluralizing, person unspecified) [ext.]; tone: mid (˧)"},
+                {"ɖi˩": "future marker (function item, preverbal, non-pluralizing, does not alter the verb's NPST suffix) [ext.]; tone: low (˩)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "[ext.] Free pronouns are function items that take the subject marker ta˧ like other subject NPs. ɲa˧ is a Class I (animate) form, glossed PRON.CLI[ext., person unspecified], and the verb takes Class I agreement. The free pronoun encodes no person distinction; its only marking is Class I for agreement.",
+                    "justification": "The source grammar does not list pronouns, so this behavior is a proposed extension and is tagged [ext.] in both the gloss and the lexicon entry for ɲa˧. Classifying it as a function item matches the rule. The Class I marking matches the verb's agreement, and the gloss states that person is unspecified, consistent with the grammar's undefined person distinctions."
+                },
+                {
+                    "rule": "[ext.] The future is marked by the function item ɖi˩, placed between the object NP and the verb. It does not pluralize and does not alter the verb's NPST suffix. This extends the function-item class beyond the case markers, postpositions and question words currently listed in the word-class table, and the word-class notes should record this addition.",
+                    "justification": "The grammar gives no explicit placement rule for function items, so this preverbal placement is a proposed extension, tagged [ext.] in the gloss and lexicon entry for ɖi˩. A separate function item avoids inventing a new verbal suffix and keeps SOV order. The short vowel follows the common function-item shape, and the low tone (˩) matches the transcription."
+                },
+                {
+                    "rule": "[ext.] The IO.ANIM prefix on the verb indexes an animate indirect object (recipient). When the recipient is not overtly expressed, the prefix indexes an unexpressed animate recipient recoverable from context, with no person value assigned.",
+                    "justification": "The grammar expresses pronominal objects and indirect objects through verb prefixes alone, while pronominal subjects are expressed by free pronouns. This rule follows that pattern. Leaving person unassigned avoids contradicting the grammar's undefined person distinctions, and the English translation 'someone' reflects this neutrality."
+                }
+            ]
+        }
+    ]
+}

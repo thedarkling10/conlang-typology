@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "na=xaldif kaɣil",
+            "gloss": "na=xaldif kaɣil\nSTAT=xaldif kaɣil\nSTAT=mountain be.dark\n'The mountain is dark.'",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "(Existing rule, applied) The stative subject marker na is a proclitic on the subject noun, and the stative root is the clause-final predicate. Stative roots are predicated directly with no copula or existential predicate.",
+                    "justification": "The existential predicate miril and the existential use of na are removed. They introduced a new predicate class and a new function for na that conflicted with the specification and created parsing ambiguity. The stative construction uses only attested elements, so no new class, lexicon entry, or abbreviation is needed. The translation becomes a predicative stative clause, which keeps the original content about the dark mountain."
+                }
+            ]
+        }
+    ]
+}

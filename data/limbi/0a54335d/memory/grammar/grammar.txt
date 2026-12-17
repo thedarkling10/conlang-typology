@@ -1,0 +1,222 @@
+# Grammar
+
+## Morphology
+
+### Conventions
+
+- **Tone:** High tone is marked with an acute accent (´), and Low tone with a grave accent (`). Every syllable carries a tone. Tone is lexically contrastive and also marks some inflectional distinctions, such as the High tone of the habitual reduplicant shown below. Suffixes are written with their tones in these notes.
+- **Glosses:** NOM = nominative, ACC = accusative, LOC = locative, COM = comitative, GEN = genitive, PL = plural, PST = past, NEG = negation, Q = interrogative, CONJ = conjunction, HAB = habitual, INT = intensive, DIM = diminutive, A = agent, O = object, 1SG = first person singular, 3SG = third person singular. Agreement glosses are written as subject and object markers, so 3SG.A.3SG.O means third-person singular agent acting on a third-person singular object.
+- **Invented items:** Some examples use new roots, marked as "(new)". They are consistent with the phonology.
+
+### Phonology
+
+**Syllable structure:** Syllables are (C)(C)V(C). A complex onset must have a liquid or glide second member (l, ɾ, j, w). Codas are restricted to m, n, ɲ, and ʔ. Complex onsets are mostly found in content words:
+
+  kwɔ́nɔ̀
+  '(content word)'
+
+  ʈɾɤ̀ɲ
+  '(content word)'
+
+A monosyllable with a complex onset and a palatal nasal coda, ʈɾɤ̀ɲ, is one of the most marked shapes in the lexicon.
+
+**The glottal stop:** ʔ cannot begin a word. Word-medially it can be an onset or a coda, so it sits at syllable boundaries:
+
+  mɔ́ʔɔ̀lɔ́
+  mɔ.ʔɔ̀.lɔ́ (ʔ as onset of syllable 2; a coda parse mɔʔ.ɔ̀.lɔ́ is also possible)
+  '(content word, trisyllabic)'
+
+Word-final ʔ is a coda:
+
+  sø̀ʔ
+  '(content word, monosyllabic)'
+
+**Backness harmony:** Every non-neutral vowel in a word must share a backness class.
+
+- **Front:** i, y, e, ø, ɛ, œ
+- **Back:** ɨ, ɤ, u, o, ɔ
+- **Neutral:** a
+
+Rounding follows automatically: front rounded vowels occur only in front words, and back rounded vowels only in back words.
+
+  ʈœ́ɾœ̀-lỳ
+  pull-3SG.A.3SG.O
+  '(he/she) pulls it'
+
+Here the front root ʈœ́ɾœ̀ selects the front form of the suffix, -lỳ, not -lù.
+
+  sɔ́ɾɔ̀-lù
+  see-3SG.A.3SG.O
+  '(he/she) sees it'
+
+The back root sɔ́ɾɔ̀ selects -lù.
+
+**Default for a-only roots:** A root containing only the neutral vowel a takes front-class suffixes by default. The first non-neutral vowel of the resulting word (including the suffixes) then determines the harmonic class of any further suffixes. For example, the a-only root tàrà (new, 'carry') takes the front forms of the suffixes:
+
+  tàrà-lỳ (new)
+  carry-3SG.A.3SG.O
+  '(he/she) carries it'
+
+  tàrà-ɲỳ (new)
+  carry-1SG.A.3SG.O
+  'I carry it'
+
+### Word structure
+
+**Morphemes per word:** Words typically contain a root plus a single fused verbal suffix, or a root alone. A word may also carry a habitual reduplicant prefix (see Aspect, tense, and mood), which is a separate bound syllable and may attach to verbal and non-verbal roots alike. Function words are free forms.
+
+**Fusion:** Verbal suffixes are highly fusional. A single suffix can encode both the subject and the object, so the boundary between the agreement marker and the vowel harmony vowel is not always separable:
+
+  sɔ́ɾɔ̀-lù
+  see-3SG.A.3SG.O
+  'he/she sees it'
+
+**Vowel harmony in affixes:** Suffixes take the backness class of the root's first non-neutral vowel. For a-only roots, the default front class applies (see above). The 1SG subject variant of the same agreement slot is therefore back-harmonic with back roots:
+
+  sɔ́ɾɔ̀-ɲù
+  see-1SG.A.3SG.O
+  'I see it'
+
+**Pronouns:** Pronouns are free content words that obey harmony. They are treated as content words for harmony purposes, and they take harmonic suffixes like other content words. The first-person pronoun is ɲɛ́ 'I', a front word.
+
+### Case
+
+Case is expressed by free function words, not affixes. The subject marker ní (nominative) and the object marker kà (accusative) form a nominative-accusative system. The two markers are positioned asymmetrically: ní is a clause-initial subject marker that precedes the subject noun phrase, while kà is a postposed object marker that follows the object noun phrase (see Postposed dependents under Syntax):
+
+  ní wɛ́ɲɛ̀ kùlɔ́ kà sɔ́ɾɔ̀-lù
+  NOM child dog ACC see-3SG.A.3SG.O
+  'The child sees the dog.'
+
+### Derivation
+
+Derivation is uncommon and mostly done by gemination. The intensive doubles a root-initial ħ, and the diminutive geminates a simple onset (or C₁ of a complex onset). In the diminutive of a complex-onset root, C₂ is deleted. Vowel-initial roots form no diminutive, and the diminutive does not apply to ħ-initial roots, which take only the intensive:
+
+  kkùlɔ́
+  DIM-dog
+  'puppy' (from kùlɔ́ 'dog')
+
+  ppɨ̀m
+  DIM-plɨm
+  'small plɨm' (C₁ geminated, C₂ deleted, from plɨ̀m)
+
+  ħħɛ̀l
+  INT-big
+  'very big' (from ħɛ̀l 'big')
+
+### Aspect, tense, and mood
+
+**Reduplication for aspect:** Reduplication marks habitual aspect by prefixing a High-toned copy of the root's initial segments:
+
+- For a root with a simple onset, the reduplicant copies the onset consonant and the vowel (CV).
+- For a root with a complex onset, the reduplicant copies only the first consonant and the following vowel (C₁V), so the complex onset is not copied.
+- For a vowel-initial root, the reduplicant is the initial vowel alone (V).
+
+The reduplicant is a separate syllable and does not change the harmonic class of the root. Harmony is determined by the root alone: the reduplicant's vowel is ignored for harmony, and suffixes take the class of the root's first non-neutral vowel, or the default front class for a-only roots. Habitual reduplication is a general process and applies to all roots, including ħ-initial roots and non-verbal content words. The intensive gemination of ħ is a separate derivational process and does not replace habitual reduplication:
+
+  sɔ́-sɔ́ɾɔ̀-lù
+  HAB-see-3SG.A.3SG.O
+  'he/she keeps seeing it'
+
+  tá-tàrà-lỳ (new)
+  HAB-carry-3SG.A.3SG.O
+  'he/she keeps carrying it'
+
+  kɔ́-kwɔ́nɔ̀ (new)
+  HAB-(content word)
+  'keeps (being) (content word)'
+
+  ħɔ́-ħɔ̀ɾɔ̀ (new)
+  HAB-(content word, ħ-initial)
+  'keeps (being) (content word)'
+
+  ɔ́-ɔ̀lɔ̀ (new)
+  HAB-(content word, vowel-initial)
+  'keeps (being) (content word)'
+
+**Other aspect and mood:** Apart from habitual reduplication, no other bound aspect or mood affixes are described in this grammar. Other aspect and mood meanings are expressed by free words. Past tense is a free pre-verbal word, and the interrogative is a free clause-final word:
+
+  ní wɛ́ɲɛ̀ kùlɔ́ kà ħà sɔ́ɾɔ̀-lù
+  NOM child dog ACC PST see-3SG.A.3SG.O
+  'The child saw the dog.'
+
+## Syntax
+
+**Basic word order:** The language is SOV. Subject, object, and verb follow this order in the clause. Subject and object markers stand in the positions described under Case above:
+
+  ní ɲɛ́ kùlɔ́ kà sɔ́ɾɔ̀-ɲù
+  NOM 1SG dog ACC see-1SG.A.3SG.O
+  'I see the dog.'
+
+**Argument overtness:** First-person subject and object pronouns are always overt, even though the verb agrees with them. Agreement does not license omission of these pronouns:
+
+  ní ɲɛ́ kùlɔ́ kà sɔ́ɾɔ̀-ɲù
+  NOM 1SG dog ACC see-1SG.A.3SG.O
+  'I see the dog.' (The pronoun ɲɛ́ cannot be dropped.)
+
+Second-person pronouns and second-person agreement forms are not described in this grammar.
+
+Third-person arguments, including third-person pronouns, may be realised as full noun phrases, as in the examples above, or may be left unexpressed, in which case the verb's agreement marker alone indicates them, as in sɔ́ɾɔ̀-lù 'he/she/it sees it'. Third-person pronouns are not described in this grammar.
+
+**Head-initial phrases:** Adpositions and possessives place the head first, which is unusual in an SOV language. Relative clauses follow their head noun.
+
+- **Prepositions:** mɔ́ is a locative preposition and ɾí a comitative preposition, both preceding their noun phrase:
+
+  mɔ́ sɔ́lɔ̀
+  LOC house
+  'in the house'
+
+  ɾí wɛ́ɲɛ̀
+  COM child
+  'with the child'
+
+- **Possessives:** The genitive particle wɨ̀ sits between the possessed noun and the possessor. The possessed noun comes first, so the possessor follows it:
+
+  sɔ́lɔ̀ wɨ̀ wɛ́ɲɛ̀
+  house GEN child
+  'the child's house'
+
+- **Relative clauses:** These follow the head noun, and the gap is the object. The head noun of a relative clause bears no case marker in this construction; the head is understood as the object of the embedded clause, and the kà marker is not used on it. The embedded clause otherwise follows the normal clause order, with the subject marker ní beginning the embedded clause:
+
+  kùlɔ́ ní wɛ́ɲɛ̀ sɔ́ɾɔ̀-lù
+  dog NOM child see-3SG.A.3SG.O
+  'the dog that the child sees'
+
+  When a relative-modified noun phrase is the object of the matrix clause, the kà marker follows the whole noun phrase, including the relative clause:
+
+  ní ɲɛ́ kùlɔ́ ní wɛ́ɲɛ̀ sɔ́ɾɔ̀-lù kà sɔ́ɾɔ̀-ɲù
+  NOM 1SG dog NOM child see-3SG.A.3SG.O ACC see-1SG.A.3SG.O
+  'I see the dog that the child sees.'
+
+**Postposed dependents:** Two dependent markers follow the noun they modify: the object marker kà, which is the case marker of the object, and the plural particle lɔ́m. Because these markers follow the noun, they are noun-final dependents. Relative clauses also follow the head noun, but they are clausal modifiers and not case or number markers. The typology is therefore as follows: adpositions (mɔ́, ɾí) and the possessed noun in a possessive construction are head-initial; the object marker kà and the plural lɔ́m are noun-final; relative clauses are postnominal. This gives a split between the head-initial adpositional and possessive system and the postposed noun-final dependents.
+
+**Locative adjuncts:** A locative phrase such as mɔ́ sɔ́lɔ̀ may appear as a clause-level adjunct before the object. It locates the event of the clause and does not attach to the object noun:
+
+  ní wɛ́ɲɛ̀ mɔ́ sɔ́lɔ̀ xɔ́lɔ̀ kà sɔ́ɾɔ̀-lù
+  NOM child LOC house water ACC see-3SG.A.3SG.O
+  'In the house, the child sees the water.'
+
+**Number:** The plural particle lɔ́m follows the noun it modifies and precedes the object marker:
+
+  ní ɲɛ́ kùlɔ́ lɔ́m kà sɔ́ɾɔ̀-ɲù
+  NOM 1SG dog PL ACC see-1SG.A.3SG.O
+  'I see the dogs.'
+
+**Coordination:** The conjunction ʂɛ̀n links noun phrases:
+
+  wɛ́ɲɛ̀ ʂɛ̀n kùlɔ́
+  child CONJ dog
+  'the child and the dog'
+
+**Negation:** The negation word jɛ́ʔ is pre-verbal and follows the object marker:
+
+  ní ɲɛ́ kùlɔ́ kà jɛ́ʔ sɔ́ɾɔ̀-ɲù
+  NOM 1SG dog ACC NEG see-1SG.A.3SG.O
+  'I do not see the dog.'
+
+The past marker ħà and the negation jɛ́ʔ are not combined in the data described here. Their relative order is not specified, and this grammar does not describe a past negative form.
+
+**Yes/no questions:** The interrogative qɤ́ is clause-final, after the verb:
+
+  ní wɛ́ɲɛ̀ kùlɔ́ kà sɔ́ɾɔ̀-lù qɤ́
+  NOM child dog ACC see-3SG.A.3SG.O Q
+  'Does the child see the dog?'

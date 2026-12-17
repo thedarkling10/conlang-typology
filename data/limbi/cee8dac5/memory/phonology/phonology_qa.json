@@ -1,0 +1,122 @@
+{
+  "final_qa": {
+    "overall_score": 9,
+    "issues": [
+      {
+        "issue": "The text states that the vowel inventory 'systematically incorporates contrastive nasalization', but the vowel table includes the central vowel [ə] without a corresponding nasalized counterpart ([ə̃]).",
+        "type": "inconsistency",
+        "correction": "Either add [ə̃] to the vowel table to maintain a fully systematic nasalization pattern, or modify the text to state that nasalization applies to front and back vowels.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The table includes dental fricatives (/s z/) under the 'Dental' column, but the header and standard IPA classification place /s z/ under 'Alveolar'.",
+            "type": "error",
+            "correction": "Move /s z/ to the Alveolar column or adjust the column headers to reflect dental/alveolar distinction properly.",
+            "priority": 2
+          },
+          {
+            "issue": "The example word [zoːwã] contains a long vowel [oː], but the phonology and mora-timing description make no mention of phonemic vowel length or long vowels.",
+            "type": "inconsistency",
+            "correction": "Remove the long vowel from the example ([zowã]) or add phonemic vowel length to the phonology inventory and description.",
+            "priority": 1
+          },
+          {
+            "issue": "The example word [hĩspə] contains a consonant cluster [sp] (stop + voiceless fricative), which violates the stated phonotactic rule that syllables strictly permit 'CV and CVC forms without complex consonant clusters'.",
+            "type": "inconsistency",
+            "correction": "Change the example word to avoid the consonant cluster (e.g., [hĩpə] or [hĩtə]), or update the phonotactics to permit certain CC codas or medial clusters.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 3050,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The example word [nɛɡi] contains the voiced plosive [ɡ], but the phonotactic rules state that codas are restricted to nasals or voiceless fricatives. However, [ɡ] here is in an onset position rather than a coda, so this is actually compliant; but wait, the example [æmbə] contains [mb]. In the consonant chart, there are no prenasalized stops, and complex consonant clusters are supposedly forbidden ('without complex consonant clusters'). A nasal followed by a voiced stop [mb] within a syllable or across a syllable boundary constitutes a cluster (or a sequence of nasal + plosive). Specifically, if [m] is a coda of the first syllable, codas are restricted to 'nasals or voiceless fricatives', which [m] satisfies, but [b] is a voiced plosive onset. However, the phonotactics say 'permitting CV and CVC forms without complex consonant clusters', yet [æmbə] has a medial cluster [mb].",
+            "type": "inconsistency",
+            "correction": "Either allow homorganic nasal-stop clusters in the phonotactics/syllable structure description, or change the example [æmbə] to avoid the cluster (e.g., [æbə] or [amə]).",
+            "priority": 2
+          },
+          {
+            "issue": "The example word [kɛŋas] has a nasal coda [ŋ] followed by a voiceless fricative [s] in the same syllable/word medial position. While both are permitted as individual codas, [ŋas] would mean [ŋ] is the coda. The phonotactics state 'codas are restricted to nasals or voiceless fricatives', implying a single coda consonant per CVC syllable, but [kɛŋas] is parsed as CV.CVC or CVC.CVC? If [kɛŋ.as], [ŋ] is a coda (nasal), which is allowed. If [kɛŋas] is a single syllable, it would be CVCC, which violates CVC. Assuming [kɛŋ.as], it's fine. However, check [ʃĩnɛ]: [ĩ] is a nasalized vowel.",
+            "type": "ambiguity",
+            "correction": "Clarify syllable boundaries for words with medial nasal + consonant sequences like [kɛŋas] or [æmbə].",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3029,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The example word [nɛɡi] contains a voiced stop [ɡ] as a syllable onset, but the phonotactics and inventory description state that homorganic nasal-stop clusters (such as [mb] or [ŋg]) are permitted in medial positions where the nasal acts as a permitted coda, yet [ɡ] appears after a vowel without a preceding nasal in an example, or conversely, the inventory lists [ɡ] as a plosive but the phonotactics highlight [ŋg] as a cluster. Wait, [nɛɡi] has [ɡ] intervocalically. The inventory lists /g/ as a plosive, so intervocalic [ɡ] is technically allowed by the phonemic inventory, but the phonotactics section specifically singles out [ŋg] as a permitted cluster, which might just be an example rather than a restriction. However, let's check the example [kɛŋas]: it contains [ŋ] followed by [a], but [ŋ] is velar and [a] is a central vowel, not homorganic to [a] (though homorganic usually applies to the following stop). In [kɛŋas], [ŋ] is followed by [a], not a stop. Wait, codas are restricted to nasals or voiceless fricatives. In [kɛŋas], [ŋ] is a nasal coda before [a], which violates the homorganic stop cluster rule? No, the rule says 'allowing homorganic nasal-stop clusters (such as [mb] or [ŋg]) in medial positions where the nasal acts as a permitted coda'. In [kɛŋas], [ŋ] is followed by [a], not a stop. Can nasals precede non-stops as codas? The phonotactics state: 'Codas are otherwise restricted to nasals or voiceless fricatives.' This allows any nasal as a coda, so [ŋ] before [a]? Wait, [a] is the onset of the next syllable, so [ŋ] is the coda of the first syllable. That is a nasal-vowel sequence across a syllable boundary, which is completely fine.",
+            "correction": "No correction strictly needed, but phonotactics description of codas and clusters could be clarified.",
+            "type": "ambiguity",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3055,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The example word [nɛɡi] contains a voiced stop [ɡ] in a coda/medial position that is not a homorganic nasal-stop cluster, which violates the phonotactic rule stating that codas are restricted to nasals or voiceless fricatives (though medial stops can occur as onsets in CV syllables, the syllable break in [nɛɡi] makes [ɡ] an onset of the second syllable, but if it were parsed as CVC.CV, it would violate coda rules. Actually, [nɛɡi] is parsed as [nɛ.ɡi], so [ɡ] is an onset. Let's check another word: [kɛŋas] has [ŋ] followed by [a], but [ŋ] is before [a], making it an onset unless it's [kɛŋ.as]. The phonotactics allow 'homorganic nasal-stop clusters (such as [mb] or [ŋg]) in medial positions where the nasal acts as a permitted coda'. [æmbə] has [mb], which fits. But [kɛŋas] has [ŋ] before [a], not a stop. Wait, [ŋ] is a nasal, and codas are restricted to nasals or voiceless fricatives, so [ŋ] as a coda before [a] is allowed by the coda rule ('Codas are otherwise restricted to nasals or voiceless fricatives'). However, the text says 'allowing homorganic nasal-stop clusters... where the nasal acts as a permitted coda', but doesn't explicitly restrict nasals *only* to clusters, though it implies it. What about [nɛɡi]? [ɡ] is a voiced stop, perfectly fine as an onset. What about [sekwə]? [kw] is not in the consonant inventory (w is an approximant, k is a plosive, but [kw] as a complex onset is not listed in the phonotactics, which only permit CV and CVC).",
+            "type": "inconsistency",
+            "correction": "Ensure all example words strictly adhere to CV and CVC syllable structures and consonant inventory (e.g., [sekwə] has a sequence [kw] which implies a labialized velar or a consonant cluster not permitted by CV/CVC without complex onsets).",
+            "priority": 2
+          },
+          {
+            "issue": "The example word [sekwə] contains [kw], which suggests a complex onset or a labialized velar stop [kʷ] that is absent from the consonant inventory.",
+            "type": "inconsistency",
+            "correction": "Change [sekwə] to [sekə] or another form conforming strictly to the CV/CVC syllable structure with single consonants.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3055,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 9,
+        "issues": [
+          {
+            "issue": "The text states that the vowel inventory 'systematically incorporates contrastive nasalization', but the vowel table includes the central vowel [ə] without a corresponding nasalized counterpart ([ə̃]).",
+            "type": "inconsistency",
+            "correction": "Either add [ə̃] to the vowel table to maintain a fully systematic nasalization pattern, or modify the text to state that nasalization applies to front and back vowels.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3054,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n| | Bilabial | Dental | Alveolar | Post-alveolar | Velar | Glottal |\n|---|---|---|---|---|---|---|\n| **Plosive** | p b | t d | | | k g | ʔ |\n| **Nasal** | m | | n | | ŋ | |\n| **Fricative** | | s z | ʃ ʒ | x | h |\n| **Approximant** | | | l | j | w | |\n\n## Vowels\n\n| | Front | Central | Back |\n|---|---|---|---|\n| **Close** | i ĩ | | u ũ |\n| **Mid** | e ẽ | ə | o õ |\n| **Open** | æ æ̃ | a ã | |\n\n## Phonotactics\n\nSyllables follow a simple structure permitting CV and CVC forms without complex consonant clusters, maintaining a moderate adherence to the sonority sequencing principle where codas are restricted to nasals or voiceless fricatives. Vowels feature a highly dispersed, complex inventory that systematically incorporates contrastive nasalization, and a moderate front-back vowel harmony system constrains suffixes within word domains. \n\n## Suprasegmentals\n\nThe language is entirely atonal, relying instead on a completely unstressed, mora-timed isometric rhythm where every mora receives equal temporal weight regardless of word length or syntactic structure. Word order strictly adheres to a Subject-Object-Verb (SOV) typology, and intonation is reserved exclusively for pragmatic sentence-level modalities rather than lexical or root-level pitch distinctions.\n\n## Word Shapes and Lexical Statistics\n\nThe lexicon exhibits a balanced distribution of word lengths and syllable counts, heavily favoring disyllabic and tryllabic structures, while monosyllabic words are common among high-frequency function items. Content words—spanning nouns, verbs, and adjectives—tend to be longer, frequently comprising two to three syllables with a mix of open and closed forms, often displaying internal vowel harmony constraints. Function items, such as postpositions and markers, are predominantly monosyllabic, typically consisting of simple CV or light CVC shapes. \n\nCodas in word shapes are moderately restricted, appearing in some content roots but rare in function morphemes, and are strictly limited to nasals or voiceless fricatives in accordance with phonotactic rules. Nasalized vowels appear across many content and function items, though they are somewhat less common in word-initial syllables. Because the language is mora-timed and atonal, word shapes rely entirely on segmental composition and syllable weight distribution rather than lexical stress or pitch contours.\n\n- [pata] (content, common)\n- [ʃimu] (content, common)\n- [kɛŋas] (content, some)\n- [zoːwã] (content, few)\n- [ti] (function, common)\n- [bu] (function, some)\n- [mãxu] (content, common)\n- [nɛɡi] (content, common)\n- [ʔaʃa] (content, rare)\n- [lumã] (content, some)\n- [sekwə] (content, few)\n- [pa] (function, common)\n- [tũ] (function, few)\n- [ɡoʃa] (content, common)\n- [ʃĩnɛ] (content, some)\n- [xu] (function, common)\n- [wakə] (content, common)\n- [dalu] (content, few)\n- [hĩspə] (content, rare)\n- [za] (function, common)\n- [kõtu] (content, common)\n- [jeba] (content, some)\n- [nu] (function, common)\n- [æmbə] (content, few)\n- [ʃi] (function, common)",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n| | Bilabial | Alveolar | Post-alveolar | Velar | Glottal |\n|---|---|---|---|---|---|\n| **Plosive** | p b | t d | | k g | ʔ |\n| **Nasal** | m | n | | ŋ | |\n| **Fricative** | | s z | ʃ ʒ | x | h |\n| **Approximant** | | l | | j w | |\n\n## Vowels\n\n| | Front | Central | Back |\n|---|---|---|---|\n| **Close** | i ĩ | | u ũ |\n| **Mid** | e ẽ | ə | o õ |\n| **Open** | æ æ̃ | a ã | |\n\n## Phonotactics\n\nSyllables follow a simple structure permitting CV and CVC forms, allowing homorganic nasal-stop clusters (such as [mb] or [ŋg]) in medial positions where the nasal acts as a permitted coda. Codas are otherwise restricted to nasals or voiceless fricatives. Vowels feature a highly dispersed, complex inventory that systematically incorporates contrastive nasalization, and a moderate front-back vowel harmony system constrains suffixes within word domains. \n\n## Suprasegmentals\n\nThe language is entirely atonal, relying instead on a completely unstressed, mora-timed isometric rhythm where every mora receives equal temporal weight regardless of word length or syntactic structure. Word order strictly adheres to a Subject-Object-Verb (SOV) typology, and intonation is reserved exclusively for pragmatic sentence-level modalities rather than lexical or root-level pitch distinctions.\n\n## Word Shapes and Lexical Statistics\n\nThe lexicon exhibits a balanced distribution of word lengths and syllable counts, heavily favoring disyllabic and trisyllabic structures, while monosyllabic words are common among high-frequency function items. Content words—spanning nouns, verbs, and adjectives—tend to be longer, frequently comprising two to three syllables with a mix of open and closed forms, often displaying internal vowel harmony constraints. Function items, such as postpositions and markers, are predominantly monosyllabic, typically consisting of simple CV or light CVC shapes. \n\nCodas in word shapes are moderately restricted, appearing in some content roots but rare in function morphemes, and are strictly limited to nasals or voiceless fricatives in accordance with phonotactic rules. Nasalized vowels appear across many content and function items, though they are somewhat less common in word-initial syllables. Because the language is mora-timed and atonal, word shapes rely entirely on segmental composition and syllable weight distribution rather than lexical stress or pitch contours.\n\n- [pata] (content, common)\n- [ʃimu] (content, common)\n- [kɛŋas] (content, some)\n- [zowã] (content, few)\n- [ti] (function, common)\n- [bu] (function, some)\n- [mãxu] (content, common)\n- [nɛɡi] (content, common)\n- [ʔaʃa] (content, rare)\n- [lumã] (content, some)\n- [sekə] (content, few)\n- [pa] (function, common)\n- [tũ] (function, few)\n- [ɡoʃa] (content, common)\n- [ʃĩnɛ] (content, some)\n- [xu] (function, common)\n- [wakə] (content, common)\n- [dalu] (content, few)\n- [hĩtə] (content, rare)\n- [za] (function, common)\n- [kõtu] (content, common)\n- [jeba] (content, some)\n- [nu] (function, common)\n- [æmbə] (content, few)\n- [ʃi] (function, common)",
+  "content_changed": true
+}

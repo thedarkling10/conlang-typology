@@ -1,0 +1,95 @@
+# Phonology
+
+## Consonants
+
+|  | Labial | Dental | Alveolar | Postalveolar | Palatal | Velar | Uvular |
+|---|---|---|---|---|---|---|---|
+| **Stops (Voiceless)** | p | t̪ | t | | c | k | q |
+| **Stops (Voiced)** | b | d̪ | d | | ɟ | ɡ | ɢ |
+| **Fricatives (Voiceless)** | f | θ | s | ʃ | ç | x | χ |
+| **Fricatives (Voiced)** | v | ð | z | ʒ | ʝ | ɣ | ʁ |
+| **Nasals** | m | n̪ | n | | ɲ | ŋ |  |
+| **Approximants** | w |  | ɹ | | j |  |  |
+| **Affricates** | | | ts | tʃ |  |  |  |
+
+## Vowels
+
+|  | Front | Central | Back |
+|---|---|---|---|
+| **Oral** | i, e, æ | ə | ɑ, o, u |
+| **Nasal** | ĩ, ẽ, æ̃ | ə̃ | ɑ̃, õ, ũ |
+
+Nasal vowels are phonemically contrastive with their oral counterparts, creating lexically and grammatically significant oral/nasal distinctions throughout the vowel inventory. Nasal vowels are vowels with oral nasalization, phonologically distinct from nasalized consonants. The nasal quality of nasal vowels is an inherent feature of the vowel itself and remains distinct from any nasalization effects that may occur through phonetic assimilation to adjacent nasal consonants.
+
+## Phonotactics
+
+### Word-Initial Clusters
+
+Word-initial consonant clusters are limited to two consonants under the following conditions:
+- Non-alveolar fricatives (including postalveolar fricatives /ʃ/ and /ʒ/) may precede stops and other approximants (e.g., /fp-/, /θt̪-/, /χk-/, /ʃk-/, /ʃp-/, /fw-/, /tj-/, /kj-/)
+- Stops may precede approximants and other stops (e.g., /tj-/, /kj-/, /pw-/)
+- Labial stops cannot precede alveolar stops, alveolar fricatives, alveolar affricates (/ts/), postalveolar affricates (/tʃ/), alveolar nasals, or uvular consonants in word-initial position
+- Stops other than labials may precede uvular stops (/q/, /ɢ/) word-initially (e.g., /tq-/, /kq-/); however, uvular fricatives (/χ/, /ʁ/) cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially; uvular stops and fricatives are permitted as word-initial singletons only
+- Approximants /w/ and /j/ can appear as word-initial singletons or in clusters with stops, fricatives, and other approximants
+- Affricates /ts/ and /tʃ/ function as atomic units, appear word-initially as singletons only, and cannot precede or follow other consonants in clusters
+- All single fricatives, stops, nasals, and approximants are permitted as word-initial singletons
+
+### Coda Clusters and Word-Final Position
+
+Coda clusters are strictly limited to nasal + homorganic stop combinations. The following coda clusters are permitted:
+- -mp (labial nasal + labial stop)
+- -n̪t̪ (dental nasal + dental stop)
+- -nt (alveolar nasal + alveolar stop)
+- -ɲc (palatal nasal + palatal stop)
+- -ŋk (velar nasal + velar stop)
+
+Uvular stops /q/ and /ɢ/ do not form nasal + stop coda clusters in productive phonotactic patterns.
+
+Single consonants are permitted word-finally as follows:
+- Stops (p, b, t̪, d̪, t, d, c, ɟ, k, ɡ, q, ɢ) are permitted
+- Nasals (m, n̪, n, ɲ, ŋ) are permitted
+- Approximants (w, ɹ, j) are permitted
+- Among fricatives, only /s/ and /z/ may appear word-finally in a small set of lexicalized forms; other fricatives and uvular fricatives (/χ/, /ʁ/) do not appear word-finally in productive phonotactic patterns
+- Affricates do not appear word-finally in productive phonotactic patterns
+- No consonants may participate in word-final coda clusters with uvular consonants
+
+Nasal vowels may appear word-finally as the ultimate segment of a word, or may precede single consonant codas and nasal + homorganic stop coda clusters without restriction. Nasal vowels may freely precede nasal consonants in coda position.
+
+### Medial Position
+
+Medial consonant clusters may appear across syllable boundaries (onset-coda splits) under the following conditions:
+- Coda nasal + homorganic stop clusters may be followed by an onset consonant at the syllable boundary (e.g., /tʃoŋ.kɑ/, /vɑ̃nt.mɑ/); the entire coda cluster occupies the final position of the preceding syllable, and the following consonant initiates the next syllable
+- When a non-alveolar fricative or approximant precedes a stop medially at a syllable boundary, the fricative or approximant occupies coda position of the preceding syllable and the stop initiates the following syllable
+- All single fricatives, stops, nasals, and approximants are permitted as word-medial onsets
+- Medial onset clusters follow the same constraints as word-initial clusters, with the exception that stops other than labials may precede uvular stops in medial position; uvular fricatives remain restricted to singleton position medially
+- Fricatives other than /s/ and /z/ may not occupy coda position in medial syllables and must function as onsets of the following syllable when they appear before consonants medially
+- Affricates /ts/ and /tʃ/ may appear as word-medial onsets only as singletons; they cannot appear in medial coda position and cannot cluster with other consonants medially
+- Uvular consonants may appear in medial position as singletons; they cannot appear in coda position and do not participate in nasal + stop cluster formations
+
+Nasal vowels may precede both single consonant codas and nasal + homorganic stop coda clusters without restriction, and may also appear word-finally.
+
+## Suprasegmentals
+
+The language employs a two-tone system (high and low) that is lexically contrastive on the final syllable of each word, distinguishing minimal pairs across both nouns and verbs. Tone is obligatory on the final syllable of all words; tone on non-final syllables is not phonologically contrastive and serves only secondary phonetic purposes. Stress is entirely absent from the prosodic system; prominence is signaled exclusively through tonal contrasts. The nasal vowel series functions as a primary phonological layer, phonemically contrastive with oral vowels, and creates pervasive oral/nasal pairs throughout the vowel inventory that contribute additional lexical and grammatical distinctions.
+
+## Word Shapes and Lexical Statistics
+
+The language exhibits a clear distinction between content and function items in terms of word shape complexity. Content items—nouns, verbs, and adjectives—demonstrate considerable structural diversity, ranging from monosyllabic to trisyllabic forms, while function items—pronouns, prepositions, conjunctions, and grammatical particles—are predominantly monosyllabic or bisyllabic, reflecting their high frequency and grammaticalization patterns typical of SOV languages.
+
+Monosyllabic words are common across both categories, though they constitute the majority of function items. These typically follow the patterns CVC, CV, or VC, with monosyllabic function words like pronouns and prepositions representing the most frequent word class. Many monosyllabic content items exist as well, particularly high-frequency nouns and verb roots, though these are somewhat less dominant than their function-word counterparts.
+
+Bisyllabic words form the largest category for content items, featuring diverse syllable structures including CVCVC, CVCCVC, CVCV, and CCVCVC patterns. The initial consonant clusters permitted by the phonotactic system are particularly productive in this domain, allowing forms like /tʃoŋ.kɑ/ and /vɑ̃nt.mɑ/ to occur. Many verbs and nouns of moderate frequency adopt bisyllabic shapes, and some function items—especially grammatical auxiliaries and aspectual markers—also appear in this form class.
+
+Trisyllabic and longer words are found primarily among content items, particularly derived nouns and complex verbal forms that carry extensive morphological information. These longer words often feature nasal vowels in non-final syllables, creating the oral/nasal suprasegmental distinctions that permeate the system. Few function items extend to three or more syllables; when they do, they typically represent compound particles or emphatic forms.
+
+The distribution of coda consonants reflects the strict phonotactic constraints. Most words terminate in either a single consonant or a nasal-homorganic stop cluster (such as -ŋk, -nt, -ɲc, -n̪t̪, -mp). This constraint is especially pronounced in function items, which almost universally respect the coda restrictions.
+
+Tonal marking is obligatory on the final syllable of all words and is pervasive across all word classes and lengths. Minimal pairs distinguished solely by tone are common in both content and function items. High-low and low-high tonal patterns appear frequently on final syllables.
+
+The following diverse lexical items illustrate these patterns:
+
+**Function items (predominantly monosyllabic and bisyllabic):**
+/ɑ̃˥/ (pronoun), /ne˩/ (conjunction), /tæ˥/ (preposition), /mo˩/ (particle), /ɑ̃ŋ˥/ (grammatical marker), /we˥/ (auxiliary), /sa˩/ (aspectual marker), /tə̃nt˥/ (emphatic particle), /fɑ̃˥/ (negation particle)
+
+**Content items (diverse syllabic structures):**
+/pis˥/ (noun, common), /ɡɑ˩/ (noun, common), /tʃoŋ.kɑ˩/ (noun, frequent), /vɑ̃nt.mɑ˥/ (verb, frequent), /pɹæ˥/ (adjective, moderately common), /fwɑk˩/ (noun, moderately common), /θɑŋk˥/ (verb, common), /vɑ̃nt˩/ (noun, moderately common), /ro.ʃɑ̃nt˥/ (verb, moderately common), /sænt˥/ (adjective, some), /ɲɑŋ˩/ (noun, some), /ʃpæɹɑ˥/ (verb, some), /qɑ.ɹɑ̃˥/ (noun, rare)

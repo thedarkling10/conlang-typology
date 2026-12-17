@@ -1,0 +1,490 @@
+{
+  "final_qa": {
+    "overall_score": 6,
+    "issues": [
+      {
+        "issue": "The Phonotactics rule states 'All syllables must begin with an onset consonant (C)', but the word list includes /ʔì/ and /ʔâkǎ/. While /ʔ/ is defined as a consonant, the constraint 'All syllables must begin with an onset consonant' implies no vowel-initial syllables, yet the syllable structure is defined as (C)V(C).",
+        "type": "inconsistency",
+        "correction": "Clarify that the syllable structure is strictly CV(C) and that vowel-initial syllables are impossible, confirming that /ʔ/ is the mandatory onset if no other consonant exists, or explicitly allow V syllables if that was the intent.",
+        "priority": 2
+      },
+      {
+        "issue": "The rule 'The language exhibits a 'nasal cloud' effect: nasalization spreads... through subsequent non-nasalized vowels and liquid consonants' contradicts the list of permissible coda consonants, which includes /m, n, ŋ/.",
+        "type": "ambiguity",
+        "correction": "Clarify whether nasal consonants are subject to nasal spreading or if they are immune to the effect because they are already nasal. Specifically, address if the nasal spreading changes the nasal quality of an already nasal consonant.",
+        "priority": 3
+      },
+      {
+        "issue": "The rule for 'Glottal bridging' describes /kàʔ-bì/ becoming /kàʔmbì/. However, the phonotactics state 'Clusters are disallowed within syllables' and 'Across syllable boundaries, clusters are prohibited', with limited exceptions. The example /kàʔmbì/ results in a three-consonant cluster /ʔmb/, which contradicts the established prohibition on clusters, even with the exception noted.",
+        "type": "inconsistency",
+        "correction": "Explicitly define the glottal bridging rule as an override to the cluster prohibition rule, or define the permitted cluster sequences clearly to include /ʔmb/, /ʔnd/, and /ʔŋg/.",
+        "priority": 1
+      },
+      {
+        "issue": "There is a contradiction regarding the status of /ʔ/. It is defined as a 'non-nasal plosive' in the nasal spreading section ('This spread is blocked by any non-nasal plosive (/p, t, k, ʔ/)'), but it is also defined as a permitted coda consonant (/m, n, ŋ, l, ʔ/). If a coda /ʔ/ is present, it should block nasal spreading from a preceding nasal, but the syllable structure rules do not explicitly address how nasal spreading interacts with syllable boundaries.",
+        "type": "ambiguity",
+        "correction": "Explicitly state whether nasal spreading can cross syllable boundaries. If it crosses boundaries, confirm that a /ʔ/ coda blocks it for the following syllable.",
+        "priority": 2
+      },
+      {
+        "issue": "The word list contains /tîk/ (Content, uncommon). The phonotactics say 'Function items consist exclusively of open (C)V or (C)V-(C)V structures, containing no coda consonants.' /tîk/ is listed as a 'Content' word, but contains a coda /k/, which is allowed for content words. However, the tone markings 'tîk' use a circumflex. The phonology defines a circumflex as High-falling (â), but this is a voiceless plosive ending. The phonology does not specify restrictions on tone combinations with coda consonants.",
+        "type": "ambiguity",
+        "correction": "Clarify if certain coda consonants restrict tone possibilities, specifically looking at short/compressed vowels versus longer syllables.",
+        "priority": 3
+      },
+      {
+        "issue": "The word list includes /lùpǐŋ/. This contains /ŋ/ as a coda. The nasal spreading rule states nasalization spreads through liquid consonants. It is unclear if the nasal coda /ŋ/ triggers spread onto the preceding vowel /i/ or if the nasal coda is the *result* of a spread.",
+        "type": "ambiguity",
+        "correction": "Clarify if nasal consonants only initiate spreading or if they participate in the spread as targets.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The list of allowed word-final consonants (/p, t, k, ʔ, m, n, ŋ, l/) is contradicted by the existence of /lùpìŋ/, /pàŋ/, and /tîk/, which use allowed codas, but also by the phonotactics description which says roots are disyllabic, yet several examples of 'Content, rare' or 'Content, common' items are monosyllabic (/tàm/, /pàŋ/, /tîk/).",
+            "type": "inconsistency",
+            "correction": "Revise phonotactics to explicitly allow monosyllabic content roots, or restrict the data set to conform to the disyllabic rule.",
+            "priority": 2
+          },
+          {
+            "issue": "The rule for the 'nasal cloud' (nasal assimilation) states that if a nasal consonant appears, *all* vowels within the word must be nasalized. However, item /kàlàn/ contains a nasal /n/ but has oral vowels /a/, and /lùpìŋ/ contains a nasal /ŋ/ but has oral vowels /u, i/.",
+            "type": "inconsistency",
+            "correction": "Update the rule to state that nasalization is phonemic/lexical rather than a mandatory phonetic assimilation, or correct the provided lexical items to include nasalized vowels.",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactics description states that syllables may end in a single consonant, but then lists 'clusters are disallowed, save for a unique constraint where a syllable coda /ʔ/ may trigger pre-nasalization'. 'Glottal bridging' usually implies a connection between syllables, but there are no provided examples of this phenomenon in the lexical list (e.g., a form like /CVʔ-CV/ where the second syllable becomes pre-nasalized).",
+            "type": "ambiguity",
+            "correction": "Provide an example word demonstrating 'glottal bridging' to clarify how this unique constraint operates.",
+            "priority": 3
+          },
+          {
+            "issue": "The suprasegmental section states that tones must be assigned to the nucleus of *every* syllable. Item /mì/ is listed as a function word (monosyllable) with a single tone. This is consistent, but items like /kàlàn/ show tone on every syllable. However, the tone definitions (High-falling vs Low-rising) do not match the notation. /kà/ (Low) is marked with a grave accent, /làn/ with a grave accent. These are not High-falling or Low-rising.",
+            "type": "inconsistency",
+            "correction": "Align the tone notation (e.g., acute/grave/circumflex) with the defined tonal categories (High-falling/Low-rising) or redefine the tone categories to match standard IPA diacritic usage.",
+            "priority": 2
+          },
+          {
+            "issue": "The rule for 'nasal cloud' implies that nasalization is a mandatory phonetic process, but then classifies some words as 'Function' items that lack nasalization features. This makes it unclear if the 'nasal cloud' is phonological (allophone) or lexical (phoneme).",
+            "type": "ambiguity",
+            "correction": "Clarify whether nasalization is a mandatory phonological assimilation process (obligatory) or a morpheme-level lexical feature (optional/distinctive).",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3817,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The tone system is described as using High-falling (circumflex) and Low-rising (caron), but many lexical items use grave (`) and acute (´) accents which are not defined in the suprasegmentals section.",
+            "type": "inconsistency",
+            "correction": "Either define the grave and acute accents as distinct tones (e.g., Low and High) or standardize all lexical examples to use the defined circumflex and caron diacritics.",
+            "priority": 1
+          },
+          {
+            "issue": "The 'nasal cloud' effect states that if a nasal consonant appears within a morpheme, vowels are lexically specified as nasalized; however, item 13 (/nã̀kǐ/) has a nasalized first vowel but a non-nasalized second vowel, contradicting the definition of a morpheme-level feature.",
+            "type": "inconsistency",
+            "correction": "Either specify that nasalization spreads to the entire morpheme (making /nã̀kĩ/) or revise the definition of 'nasal cloud' to allow vowel-specific nasalization.",
+            "priority": 2
+          },
+          {
+            "issue": "Item 26 /pàʔmbì/ is listed as a lexical item, but the phonotactics description defines glottal bridging as a realization rule for /pàʔ-pì/, not as a lexical entry.",
+            "type": "inconsistency",
+            "correction": "Remove /pàʔmbì/ from the lexical list or clarify that glottal bridging can result in lexicalized forms distinct from their base roots.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics section states that vowels are /i, u, a/ and their nasalized counterparts, but lexical item 1 (/kǎlǎn/) contains a nasal consonant /n/ while the vowels /ǎ/ and /ǎ/ (written /ǎn/) are not marked as nasalized, which violates the 'nasal cloud' rule.",
+            "type": "inconsistency",
+            "correction": "If the 'nasal cloud' rule is absolute, transcribe as /kǎlã̃n/ or define the scope of the nasal cloud more precisely to exclude certain nasal consonants.",
+            "priority": 2
+          },
+          {
+            "issue": "The 'nasal cloud' rule states that function items 'often lack these nasal features', yet lexical item 6 (/kĩ̀tã/) and 25 (/mã̀/) are identified as function items but contain nasalized vowels.",
+            "type": "ambiguity",
+            "correction": "Clarify that function items *can* contain nasal features, rather than implying they generally lack them.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics rule mentions that roots are predominantly disyllabic, but several items are monosyllabic (e.g., 7, 8, 11, 12, 16, 17, 19, 20, 22, 23, 25). While this is allowed, there is no distinction provided between content and function monosyllables in the phonotactics table or rules, despite the explicit mention in 'Word Shapes'.",
+            "type": "ambiguity",
+            "correction": "Update the phonotactics section to explicitly outline the different permitted syllable structures for content vs. function words to avoid confusion.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3150,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The list of allowed word-final consonants (/p, t, k, ʔ, m, n, ŋ, l/) includes the glottal stop (/ʔ/), but the phonotactics section also states that words may end in a vowel, and the structure is CV(C). However, the definition of the CV(C) structure implies C is a consonant, not a glottal stop, as glottal stops typically don't occur as codas in many phonological frameworks, though they are technically allowed here. More importantly, /pǎʔăm/ (item 5) ends in /m/, which is fine, but /pîʔã/ (item 14) ends in a vowel, which is also fine. The issue is that the text claims words may end in one of those consonants, but doesn't explicitly restrict coda consonants to *only* those in the CV(C) slot.",
+            "type": "ambiguity",
+            "correction": "Clarify that the syllable structure is (C)V(C), where the final C can be any consonant from the listed set {p, t, k, ʔ, m, n, ŋ, l} or the syllable can be open (vowel-final).",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical item #12 /kùn/ is marked as a function word, but the phonotactics state 'Function items consist exclusively of open CV structures'. /kùn/ is a CVC structure.",
+            "type": "inconsistency",
+            "correction": "Reclassify /kùn/ as a content word or change its form to an open CV structure (e.g., /kù/).",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical item #23 /lǎn/ is marked as a function word, but the phonotactics state 'Function items consist exclusively of open CV structures'. /lǎn/ is a CVC structure.",
+            "type": "inconsistency",
+            "correction": "Reclassify /lǎn/ as a content word or change its form to an open CV structure (e.g., /lǎ/).",
+            "priority": 1
+          },
+          {
+            "issue": "The phonotactics describe a 'glottal bridging' rule: syllable-coda /ʔ/ triggers pre-nasalization of the following syllable's onset (e.g., /pàʔ-pì/ -> /pàʔmbì/). However, the consonant inventory does not explicitly include pre-nasalized consonants (like /mb/, /nd/, /ŋg/).",
+            "type": "ambiguity",
+            "correction": "Add a note or table section clarifying that pre-nasalized consonants are allophonic realizations triggered by glottal bridging, not underlying phonemes.",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics state 'Function items consist exclusively of open CV structures', yet item #12 /kùn/ and item #23 /lǎn/ (both CVC) are listed as functions. Furthermore, item #20 /ʔì/ and item #25 /mã̀/ are valid CV function words, but the definition excludes CVC, creating a systemic contradiction.",
+            "type": "inconsistency",
+            "correction": "Update the phonotactic rule to either allow CVC function words or reclassify the specific CVC function words.",
+            "priority": 1
+          },
+          {
+            "issue": "The 'nasal cloud' effect describes nasalization spreading progressively through vowels, but it does not specify what happens when the target is a nasalized vowel (e.g., if the underlying form is /CV-CṼ/).",
+            "type": "ambiguity",
+            "correction": "Specify if nasalization is blocked by pre-existing nasalized vowels or if it 'overwrites' them.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3157,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The list of lexemes contains inconsistencies with the declared phonotactics and phonology. For example, /mûŋlǎn/ violates the (C)V(C) structure because it has a CVC-CVC structure, but the 'n' in the first syllable creates a cluster /ŋl/, which is disallowed as clusters are generally forbidden.",
+            "type": "inconsistency",
+            "correction": "Revise the phonotactics to explicitly allow medial clusters if desired, or change the lexical item /mûŋlǎn/ to adhere to the (C)V(C) structure (e.g., /mûŋàn/).",
+            "priority": 1
+          },
+          {
+            "issue": "The 'nasal cloud' effect rule is contradictory. It states nasalization is blocked by 'specific phonotactic constraints (e.g., glottal stops)', but also states 'nasalization is a feature that spreads... if a nasal consonant is present'. It is unclear if the glottal stop is a blocker or if it triggers pre-nasalization which interacts with the cloud.",
+            "type": "ambiguity",
+            "correction": "Clarify exactly how glottal stops interact with the nasal cloud: do they block the spread of nasalization entirely, or does the pre-nasalization induced by glottal bridging restart the spread?",
+            "priority": 2
+          },
+          {
+            "issue": "Several lexemes violate the syllable structure limit. /mûŋlǎn/ and /lîŋkǎ/ appear to imply syllable structures larger than CVC (e.g., CVNC), which is not explicitly defined in the (C)V(C) framework.",
+            "type": "inconsistency",
+            "correction": "Redefine the syllable structure as (C)V(C) or (C)VC(C) to accommodate the provided lexicon, or adjust the lexicon.",
+            "priority": 1
+          },
+          {
+            "issue": "The note on 'glottal bridging' says it triggers pre-nasalization of the following syllable's onset (e.g., /pàʔ-pì/ -> /pàʔmbì/), but the table of phonemes only lists /m, n, ŋ/ as nasals. If glottal bridging creates /mb/, /nd/, or /ŋg/, these are clearly consonant clusters or pre-nasalized segments that are not in the phoneme inventory.",
+            "type": "inconsistency",
+            "correction": "Update the phoneme inventory to explicitly include pre-nasalized consonants or clarify that they are surface-level phonetic realizations only, despite violating the 'no clusters' rule.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexeme /pàʔăm/ contains a coda nasal (/m/) in the second syllable, which is permitted, but the phonotactics section says function words are exclusively open CV. The list defines /pàʔăm/ as a 'Content' word, which is fine, but checking /kĩ̀tã/ (Function) shows it is CV-CV. While the lexicon entries seem consistent with their labels, the phonotactics mention function items are 'exclusively open CV', yet /kĩ̀tã/ is CV-CV, not a single CV syllable.",
+            "type": "inconsistency",
+            "correction": "Correct the phonotactics definition to say function words are 'open (C)V-(C)V' or 'open (C)V' structures to match the provided examples.",
+            "priority": 2
+          },
+          {
+            "issue": "The tonal system description uses circumflex, caron, acute, and grave accents. However, the lexicon includes /mûŋlǎn/ (circumflex on û) and /lîŋkǎ/ (circumflex on î, caron on ǎ), which are correct, but the tone definitions are strictly on vowels. The vowel /ŋ/ is a consonant, yet /mûŋlǎn/ assigns tone to the nasal consonant in some transcriptions? Actually, re-reading: /mûŋlǎn/ - the tone is on the 'û'. This is fine. However, /nã̀kĩ/ (Content) is marked as a content word, but /kĩ̀tã/ is marked as a function word. The distinction between function and content seems somewhat fluid if both can be disyllabic.",
+            "type": "ambiguity",
+            "correction": "Clarify if function words are strictly monosyllabic or if they can be disyllabic (as /kĩ̀tã/ suggests).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3380,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The list of lexical items contains items that violate the stated phonotactics for function words.",
+            "type": "inconsistency",
+            "correction": "The phonotactics state that 'Function items consist exclusively of open (C)V or (C)V-(C)V structures'. However, item 6 (/kĩ̀tã/) is a function word ending in a vowel, which is fine, but item 25 (/mã̀/) is fine. Check if any function words end in consonants. Actually, checking the list: Item 6 is a function word (/kĩ̀tã/) - valid. Item 7 (/nû/) - valid. Item 11 (/mì/) - valid. Item 12 (/kù/) - valid. Item 16 (/tù/) - valid. Item 17 (/kì/) - valid. Item 20 (/ʔì/) - valid. Item 23 (/lǎ/) - valid. Item 25 (/mã̀/) - valid. All listed function words actually follow the rules. Correction: Retract this claim. Re-evaluating: Are there any content words that violate rules? 'Function items consist exclusively of open...'. Are any content words open? 'Content words allow for closed syllables'. This implies they don't *have* to be closed. So that is fine. Wait, item 24 /kũ̀ʔũ/ is a content word, is that valid? Yes. Let's look for other issues.",
+            "priority": 3
+          },
+          {
+            "issue": "The rule for 'Glottal bridging' states it triggers pre-nasalization of the following syllable's onset (e.g., /pàʔ-pì/ is realized as /pàʔmbì/). However, the consonant inventory has no voiced plosives (/b/, /d/, /g/).",
+            "type": "inconsistency",
+            "correction": "Either add /b/, /d/, /g/ to the phoneme inventory or change the pre-nasalization outcome to match the existing inventory (e.g., /pàʔ-pì/ -> /pàʔmpì/).",
+            "priority": 1
+          },
+          {
+            "issue": "The rule for 'Nasal cloud' states nasalization spreads progressively through the vowels of a morpheme if a nasal consonant is present. It does not define what happens if the nasal consonant is at the start vs middle of the word.",
+            "type": "ambiguity",
+            "correction": "Clarify that nasalization spreads from the nasal consonant to all subsequent vowels in the morpheme (unless blocked), or specify directionality explicitly.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics state 'Clusters are disallowed, save for \"glottal bridging\"'. However, item 4 /lîŋkǎ/ contains a /ŋk/ cluster within the first syllable coda/second syllable onset boundary, which is not 'glottal bridging'.",
+            "type": "inconsistency",
+            "correction": "Revise phonotactics to allow nasal+plosive clusters, or reclassify /ŋk/ as separate syllables if applicable (which it isn't, based on the provided syllabification /lîŋ-kǎ/).",
+            "priority": 2
+          },
+          {
+            "issue": "Item 22 /tîk/ is listed as a 'Content' word. By the rules, content words can be monosyllabic (C)V(C). This is allowed. However, the rule says 'Content roots are predominantly disyllabic, though monosyllabic roots are permissible.' This is consistent.",
+            "type": "ambiguity",
+            "correction": "No correction needed, but the rule structure is slightly loose.",
+            "priority": 3
+          },
+          {
+            "issue": "The word /pàʔăm/ (Item 5) has a glottal stop in the middle of a syllable. The phonotactics define syllable structure as (C)V(C). /pàʔ-ăm/ would be two syllables, but the written form implies one syllable with a medial glottal stop.",
+            "type": "inconsistency",
+            "correction": "Re-syllabify as /pàʔ.ăm/ or define if glottal stops can occur as medial clusters (which contradicts 'Clusters are disallowed').",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 3060,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The nasalization rule described in 'Suprasegmentals' contradicts the lexical inventory.",
+            "type": "inconsistency",
+            "correction": "Either allow nasalization to skip non-nasal consonants, or revise the lexical list to align with the blocking rule (e.g., /mã̀tũ/ contains a 't' which should block nasalization of the second vowel, yet it is nasalized).",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical item /mûŋàn/ contains a nasal consonant (ŋ) in the coda of a closed syllable, but the phonemic nasalized counterparts for vowels are restricted to the nucleus and the rule implies nasal spread.",
+            "type": "ambiguity",
+            "correction": "Clarify if nasalization of vowels is independent of the coda consonant or if /mûŋàn/ is meant to be /mûŋan/ (without the nasalized second vowel).",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item /pàʔăm/ violates the phonotactic rule: 'Clusters are disallowed within syllables. Across syllable boundaries, clusters are prohibited, save for \"glottal bridging\".' Here, the coda is /m/, not /ʔ/.",
+            "type": "error",
+            "correction": "Remove /pàʔăm/ from the list or change the syllable structure/phonotactics to allow nasal codas if /ʔ/ precedes it, though the rule specifically restricts bridging to /ʔ/ triggering pre-nasalization.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical item /lùpǐŋ/ contains a velar nasal in the coda. The phonotactic rules regarding (C)V(C) structure do not explicitly permit or forbid nasal codas, but the 'Nasal' category table does not clearly define if nasals can act as codas in all positions.",
+            "type": "ambiguity",
+            "correction": "Explicitly state which consonants are permitted in the coda position.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical item /kũ̀ʔũ/ contains a vowel /ũ/ which is phonemically nasalized. This creates a contradiction with the 'Nasal Cloud' rule which says nasalization is redundant if a target vowel is already phonemically nasalized, but it implies nasalization must spread from a nasal consonant. There is no nasal consonant in this word.",
+            "type": "inconsistency",
+            "correction": "Clarify if nasalized vowels can exist in isolation or if they require an adjacent nasal consonant trigger.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item /pîʔã/ uses the phonemic nasalized /ã/ after a glottal stop /ʔ/. The glottal stop is an obstruent and should block the nasalization spread, yet the vowel is marked nasalized. It is unclear if /ã/ is lexically nasal or spreading.",
+            "type": "ambiguity",
+            "correction": "Clarify if phonemically nasalized vowels are exempt from the blocking effect of non-nasal consonants.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 2921,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The rule for 'glottal bridging' contradicts the consonant inventory and phonotactics. The rule states: 'a syllable-coda /ʔ/ triggers the pre-nasalization of the following syllable's onset (e.g., /pàʔ-pì/ is realized as /pàʔmbì/)'. However, the onset of the following syllable is /p/, which is a voiceless stop. Pre-nasalization usually affects voiced stops (e.g., /b, d, g/). Pre-nasalizing a voiceless stop (/p/ -> /mb/?) is phonetically implausible and contradictory, as /mb/ contains a voiced labial stop.",
+            "type": "inconsistency",
+            "correction": "Restrict glottal bridging to affect only voiced stops (/b, d, g/), or specify that the /ʔ/ becomes a nasal homorganic to the following consonant while the onset remains as is, or clarify the phonetic process (e.g., the /ʔ/ merges with the onset).",
+            "priority": 1
+          },
+          {
+            "issue": "The 'nasal cloud' rule states: 'nasalization spreads... through the vowels... if a nasal consonant is present, unless blocked by a non-nasal consonant.' However, the examples in the lexicon often contradict this. For example, /mûŋan/ has a nasal consonant /m/ and /ŋ/, but the vowel /u/ is followed by a non-nasal consonant /ŋ/, and the /a/ is followed by /n/. Based on the rule, the spread should be blocked by /ŋ/ if it is non-nasal (it is), but then the rule says nasalization spreads through vowels *if a nasal consonant is present*. It is ambiguous whether the spread is triggered *by* the nasal consonant or *requires* it to be present for the spread to continue.",
+            "type": "ambiguity",
+            "correction": "Clarify the directionality and exact triggers. If it spreads 'through the vowels', define if it jumps consonants or spreads linearly until blocked. Specify if non-nasal consonants block the spread effectively.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexicon contains words that violate the stated syllable structure and cluster rules. Specifically, word #18 /mûŋan/ is a disyllabic word. Syllable 1: /mûŋ/. Syllable 2: /an/. Syllable 1 ends in /ŋ/. Syllable 2 begins with a vowel /a/. This is fine. However, word #14 /pîʔã/ contains a glottal stop in the coda, which is fine, but the vowel following it is nasalized /ã/. The glottal bridging rule claims /ʔ/ triggers pre-nasalization on the *following syllable's onset*. Here, there is no onset. The application is undefined.",
+            "type": "error",
+            "correction": "Either allow for vowel-initial syllables to ignore the bridging rule or clarify what happens when /ʔ/ is followed by a vowel or silence.",
+            "priority": 2
+          },
+          {
+            "issue": "The definition of function words states they 'consist exclusively of open (C)V or (C)V-(C)V structures'. However, word #6 /kĩ̀tã/ is listed as a 'Function' word. It is disyllabic and open, which fits. But word #25 /mã̀/ is listed as a function word and fits. However, word #24 /kũ̀ʔù/ is listed as a 'Content' word, but contains a glottal stop. The distinction seems clear, but word #7 /nû/ is a function word. Everything seems okay here, but check if any function words end in consonants. None do, so this is correct. Wait, word #24 /kũ̀ʔù/ is Content. Word #20 /ʔì/ is Function. The rules are followed, but the distinction between Content/Function based on closed syllables is not strictly enforced in the lexicon (e.g., #20 /ʔì/ is allowed, but /kĩ̀tã/ is fine). Actually, word #24 /kũ̀ʔù/ has a glottal stop, not a nasal coda. This is allowed.",
+            "type": "ambiguity",
+            "correction": "Ensure all lexicon entries strictly adhere to the defined constraints (e.g., verify if 'Content roots are predominantly disyllabic' is a guideline or a rule).",
+            "priority": 3
+          },
+          {
+            "issue": "The Phonotactics rule states 'Clusters are disallowed within syllables. Across syllable boundaries, clusters are prohibited, save for \"glottal bridging\"'. The example /pàʔ-pì/ -> /pàʔmbì/ creates an /mb/ sequence. While labeled a 'pre-nasalized consonant' (a single unit), phonetically this creates a cluster /mb/ or a segment sequence. If the language considers /mb/ a single phoneme, it conflicts with the phoneme inventory which lists /m/ and /b/ separately and does not list pre-nasalized stops.",
+            "type": "inconsistency",
+            "correction": "Add /mb/, /nd/, /ŋg/ to the phoneme inventory as allophones, or clarify that the notation /mb/ represents a unit that does not violate the cluster rule.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 3189,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The nasal spread rule contains a self-contradiction regarding phonemic nasalized vowels.",
+            "type": "inconsistency",
+            "correction": "Clarify whether phonemic nasalized vowels act as a barrier to nasal spread or if they are simply immune to it, as the current rule says they 'do not trigger spread' but the spread rule also says it spreads from nasal consonants through subsequent vowels (implying non-nasalized ones).",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical item 18 (/mûŋan/) violates the syllable structure rules.",
+            "type": "error",
+            "correction": "The syllable structure is defined as (C)V(C) or (C)V(C)-(C)V(C). /mûŋan/ has a syllabification of /mûŋ-an/. The second syllable /an/ starts with a vowel, but the allowed (C)V(C) structure implies an optional consonant onset, which is fine, but the coda rules state only /m, n, ŋ, l, ʔ/ are allowed. The word is listed as a 'content' word, but contains a nasal in the onset which might trigger nasal spread rules that interact poorly with the phonemic inventory.",
+            "priority": 2
+          },
+          {
+            "issue": "The rule for glottal bridging is phonetically ambiguous regarding the nasalization process.",
+            "type": "ambiguity",
+            "correction": "Specify if the pre-nasalization (/mb/, /nd/, /ŋg/) creates a new nasal segment that can then trigger subsequent nasal spread in the 'nasal cloud' rule, or if the nasal component of the pre-nasalized stop is phonetically distinct and inert.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item 24 (/kũ̀ʔù/) contains a phonemic nasal vowel (/ũ/) adjacent to a glottal stop in a way that suggests a potential conflict with the 'nasal cloud' rule if the vowel were not already nasalized.",
+            "type": "ambiguity",
+            "correction": "Clarify if phonemically nasalized vowels have the same duration/pitch compression constraints when adjacent to a glottal stop as non-nasalized vowels, or if their inherent nasalization interacts with the glottalization.",
+            "priority": 3
+          },
+          {
+            "issue": "The definition of content words versus function words contradicts the provided list.",
+            "type": "inconsistency",
+            "correction": "Function words are restricted to open syllables, but the lexicon lists /kĩ̀tã/ as a function word, which is an open syllable, but /mã̀/ is also listed as a function word. However, the rule says function items consist exclusively of (C)V or (C)V-(C)V structures. /kĩ̀tã/ fits, but the category boundaries are slightly loose regarding length.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3512,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The phonotactics state that 'All syllables must begin with an onset consonant (C) to ensure valid word structure; onsetless syllables are disallowed.' However, the lexical list includes '/ʔâkǎ/' (#10) and '/ʔì/' (#20). While /ʔ/ is a consonant, it is listed in the glottal column, but standard linguistic phonotactics often differentiate between glottal stop onsets and true onsetless syllables. If the intention is that all words must start with a C, then /ʔ/ serves as a C. However, if the word is intended to be onsetless, this contradicts the rule. Assuming /ʔ/ is a consonant, this might not be an error, but it is ambiguous regarding whether /ʔ/ satisfies the 'C' requirement in practice.",
+            "type": "ambiguity",
+            "correction": "Clarify that the glottal stop /ʔ/ is considered a valid onset consonant to satisfy the (C)V(C) requirement, or explicitly allow /ʔ/ as an exception to the onset rule.",
+            "priority": 3
+          },
+          {
+            "issue": "The rule 'All syllables must begin with an onset consonant' is contradicted by the lexical items. While words like /ʔâkǎ/ have an onset /ʔ/, the language structure (C)V(C) implies syllables must have onsets. A disyllabic word (C)V(C)-(C)V(C) would require an onset for the second syllable. In the provided list, many examples are provided in raw format, but there is no explicit check to see if the second syllable of disyllabic words has an onset in the provided data.",
+            "type": "inconsistency",
+            "correction": "Ensure that all provided examples of disyllabic words (e.g., /mã̀tù/) actually follow the (C)V(C)-(C)V(C) pattern. In /mã̀tù/, the second syllable /tù/ has an onset /t/. The rule seems generally followed by the examples, but it is worth noting that if an example like /mã̀ù/ existed, it would be an error.",
+            "priority": 3
+          },
+          {
+            "issue": "The 'nasal cloud' effect rule states: 'nasalization spreads... from a nasal consonant (/m, n, ŋ/) through subsequent non-nasalized vowels within the same morpheme.' The lexical list includes /mûŋàn/ (#18). This word contains /ŋ/ followed by /àn/. The /n/ is a nasal, but it is at the end of the word. The /ŋ/ is in the middle. The /m/ is at the start. This seems potentially inconsistent with the spread rule depending on how the rule handles multiple nasals.",
+            "type": "ambiguity",
+            "correction": "Clarify if nasal spread resets or continues when a second nasal consonant is encountered (e.g., does the /n/ in /mûŋàn/ initiate its own spread, or does the rule only apply to non-nasalized segments following a nasal?)",
+            "priority": 2
+          },
+          {
+            "issue": "The rule for 'Glottal bridging' says: 'a syllable-coda /ʔ/ followed by a voiced plosive (/b/, /d/, or /g/) triggers the pre-nasalization of the following syllable's onset.' The example given is /kàʔ-bì/ -> /kàʔmbì/. This creates a cluster /ʔmb/. However, the Phonotactics section also states: 'Clusters are disallowed within syllables. Across syllable boundaries, clusters are prohibited, save for \"glottal bridging\"'. The result /kàʔmbì/ contains a three-consonant cluster /ʔmb/ appearing at the syllable boundary. This effectively allows a cluster that exceeds the standard (C)V(C) constraint for the syllable start.",
+            "type": "inconsistency",
+            "correction": "Explicitly state that the result of glottal bridging (/ʔmb/, /ʔnd/, /ʔŋg/) is an authorized exception to the cluster prohibition, as it is currently implied but technically contradicts the restriction.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexical item /pàʔàm/ (#5) violates the glottal bridging rule. The rule states: 'If a syllable-coda /ʔ/ is followed by any segment other than a voiced plosive... the /ʔ/ remains a glottal stop.' /pàʔàm/ is valid under this rule. However, /pîʔã/ (#14) is listed. The /ʔ/ is followed by a nasalized vowel. This is acceptable. But /kũ̀ʔù/ (#24) contains /ʔ/ followed by /ù/. This is also acceptable. The phonotactics are logically consistent here, but the term 'Glottal bridging' implies a specific interaction that might be confused with general glottal stop occurrences. It is unclear if /ʔ/ can appear in coda position *without* being part of a bridge.",
+            "type": "ambiguity",
+            "correction": "Clarify if the glottal stop /ʔ/ is permitted in coda position word-internally freely, or only when followed by specific segments.",
+            "priority": 3
+          },
+          {
+            "issue": "Phonotactics state 'Content roots are predominantly disyllabic, though monosyllabic roots are permissible. Function items consist exclusively of open (C)V or (C)V-(C)V structures.' However, /kĩ̀tã/ (#6) is labeled as a Function word, yet it contains /n/ in the coda position of the first syllable. This violates the rule that function items must be open (C)V or (C)V-(C)V.",
+            "type": "error",
+            "correction": "Either reclassify /kĩ̀tã/ as a Content word or change the word structure to be open (e.g., /kĩ̀tà/).",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 3758,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The Phonotactics rule states 'All syllables must begin with an onset consonant (C)', but the word list includes /ʔì/ and /ʔâkǎ/. While /ʔ/ is defined as a consonant, the constraint 'All syllables must begin with an onset consonant' implies no vowel-initial syllables, yet the syllable structure is defined as (C)V(C).",
+            "type": "inconsistency",
+            "correction": "Clarify that the syllable structure is strictly CV(C) and that vowel-initial syllables are impossible, confirming that /ʔ/ is the mandatory onset if no other consonant exists, or explicitly allow V syllables if that was the intent.",
+            "priority": 2
+          },
+          {
+            "issue": "The rule 'The language exhibits a 'nasal cloud' effect: nasalization spreads... through subsequent non-nasalized vowels and liquid consonants' contradicts the list of permissible coda consonants, which includes /m, n, ŋ/.",
+            "type": "ambiguity",
+            "correction": "Clarify whether nasal consonants are subject to nasal spreading or if they are immune to the effect because they are already nasal. Specifically, address if the nasal spreading changes the nasal quality of an already nasal consonant.",
+            "priority": 3
+          },
+          {
+            "issue": "The rule for 'Glottal bridging' describes /kàʔ-bì/ becoming /kàʔmbì/. However, the phonotactics state 'Clusters are disallowed within syllables' and 'Across syllable boundaries, clusters are prohibited', with limited exceptions. The example /kàʔmbì/ results in a three-consonant cluster /ʔmb/, which contradicts the established prohibition on clusters, even with the exception noted.",
+            "type": "inconsistency",
+            "correction": "Explicitly define the glottal bridging rule as an override to the cluster prohibition rule, or define the permitted cluster sequences clearly to include /ʔmb/, /ʔnd/, and /ʔŋg/.",
+            "priority": 1
+          },
+          {
+            "issue": "There is a contradiction regarding the status of /ʔ/. It is defined as a 'non-nasal plosive' in the nasal spreading section ('This spread is blocked by any non-nasal plosive (/p, t, k, ʔ/)'), but it is also defined as a permitted coda consonant (/m, n, ŋ, l, ʔ/). If a coda /ʔ/ is present, it should block nasal spreading from a preceding nasal, but the syllable structure rules do not explicitly address how nasal spreading interacts with syllable boundaries.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether nasal spreading can cross syllable boundaries. If it crosses boundaries, confirm that a /ʔ/ coda blocks it for the following syllable.",
+            "priority": 2
+          },
+          {
+            "issue": "The word list contains /tîk/ (Content, uncommon). The phonotactics say 'Function items consist exclusively of open (C)V or (C)V-(C)V structures, containing no coda consonants.' /tîk/ is listed as a 'Content' word, but contains a coda /k/, which is allowed for content words. However, the tone markings 'tîk' use a circumflex. The phonology defines a circumflex as High-falling (â), but this is a voiceless plosive ending. The phonology does not specify restrictions on tone combinations with coda consonants.",
+            "type": "ambiguity",
+            "correction": "Clarify if certain coda consonants restrict tone possibilities, specifically looking at short/compressed vowels versus longer syllables.",
+            "priority": 3
+          },
+          {
+            "issue": "The word list includes /lùpǐŋ/. This contains /ŋ/ as a coda. The nasal spreading rule states nasalization spreads through liquid consonants. It is unclear if the nasal coda /ŋ/ triggers spread onto the preceding vowel /i/ or if the nasal coda is the *result* of a spread.",
+            "type": "ambiguity",
+            "correction": "Clarify if nasal consonants only initiate spreading or if they participate in the spread as targets.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 3815,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Alveolar | Velar | Glottal |\n| :--- | :---: | :---: | :---: | :---: |\n| **Plosive** | p | t | k | ʔ |\n| **Nasal** | m | n | ŋ | |\n| **Liquid** | | l | | |\n\n## Vowels\n\n| | Front | Back |\n| :--- | :---: | :---: |\n| **High** | i | u |\n| **Low** | | a |\n\n*Note: All vowels possess phonemic nasalized counterparts (/ĩ/, /ũ/, /ã/).*\n\n## Phonotactics\n\nThe language prefers a simple CV(C) syllable structure, allowing words to end in either a vowel or a single consonant, specifically /p, t, k, ʔ, m, n, ŋ, l/. Clusters are disallowed, save for a unique constraint where a syllable coda /ʔ/ may trigger pre-nasalization of the following syllable's onset, a phenomenon termed \"glottal bridging.\" Consequently, roots are typically disyllabic, and the phonology feels relatively open and melodic despite the presence of coda stops.\n\n## Suprasegmentals\n\nThis language utilizes a simple contour tone system consisting of a High-falling tone and a Low-rising tone, which must be assigned to the nucleus of every syllable. Furthermore, the extensive nasalization system operates on a morpheme-level bias; if a nasal consonant appears anywhere in a word, all vowels within that word typically assimilate to a nasalized state, creating a phonetic \"nasal cloud\" that often masks the distinction between voiced and voiceless environments. The interaction between glottal stops and these contour tones results in \"glottalized pitch,\" where the tone is truncated or compressed when adjacent to the glottal stop.\n\n## Word Shapes and Lexical Statistics\n\nThe lexicon of this language is predominantly characterized by disyllabic word forms, which serve as the standard template for content items. While monosyllabic words exist, they are restricted almost exclusively to function items, such as particles, demonstratives, and grammatical markers. Trisyllabic words are rare, usually emerging only through the compounding of disyllabic roots or the affixation of monosyllabic functional morphemes to disyllabic stems. \n\nContent items generally favor a CV-CVC or CVC-CVC structure, maintaining a balanced distribution of stops and nasals. Function items, by contrast, heavily favor open syllables (CV) and simpler vowel qualities, often lacking the nasalization features seen in content words, except where a morphological nasalization process triggers the \"nasal cloud\" phenomenon. The interaction of the contour tones is consistent across all word lengths; high-falling and low-rising tones are distributed with nearly equal frequency, though low-rising tones are statistically more common in word-final positions. \"Glottalized pitch\" creates a distinct phonetic realization in words containing /ʔ/, often resulting in a perceived shortening of the preceding vowel duration. The vocabulary maintains a rigid SOV structure, which governs the placement of these lexical items in syntax, ensuring that transitive verbs consistently appear in the sentence-final slot, while subjects and objects occupy the initial and medial positions, respectively.\n\n### Lexical Items\n\n1. /kàlàn/ (Content, common)\n2. /tûkpì/ (Content, common)\n3. /mã̀tũ/ (Content, common)\n4. /lîŋkà/ (Content, uncommon)\n5. /pàʔàm/ (Content, rare)\n6. /kĩ̀tã/ (Function, common)\n7. /nû/ (Function, common)\n8. /tàm/ (Content, rare)\n9. /lùpìŋ/ (Content, common)\n10. /ʔâkà/ (Content, uncommon)\n11. /mì/ (Function, very common)\n12. /kùn/ (Function, uncommon)\n13. /nã̀kì/ (Content, common)\n14. /pîʔã/ (Content, uncommon)\n15. /lã̀tũ/ (Content, common)\n16. /tù/ (Function, common)\n17. /kì/ (Function, very common)\n18. /mûŋlàn/ (Content, rare)\n19. /pàŋ/ (Content, uncommon)\n20. /ʔì/ (Function, rare)\n21. /nûlã/ (Content, common)\n22. /tîk/ (Content, uncommon)\n23. /làn/ (Function, uncommon)\n24. /kũ̀ʔũ/ (Content, rare)\n25. /mã̀/ (Function, common)",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n| | Labial | Alveolar | Velar | Glottal |\n| :--- | :---: | :---: | :---: | :---: |\n| **Plosive** | p, b | t, d | k, g | ʔ |\n| **Nasal** | m | n | ŋ | |\n| **Liquid** | | l | | |\n\n*Note: Pre-nasalized consonants (/mb/, /nd/, /ŋg/) are allophonic realizations of the voiced plosives /b/, /d/, and /g/ respectively, triggered by glottal bridging; they are not underlying phonemes.*\n\n## Vowels\n\n| | Front | Back |\n| :--- | :---: | :---: |\n| **High** | i | u |\n| **Low** | | a |\n\n*Note: All vowels possess phonemic nasalized counterparts (/ĩ/, /ũ/, /ã/). Phonemically nasalized vowels are inherently nasal and neither participate in, nor interact with, the nasal spreading rule.*\n\n## Phonotactics\n\nThe language utilizes a (C)V(C) syllable structure. Words may be monosyllabic (C)V(C) or disyllabic (C)V(C)-(C)V(C). Content roots are predominantly disyllabic, though monosyllabic roots are permissible. Function items consist exclusively of open (C)V or (C)V-(C)V structures, containing no coda consonants.\n\nClusters are disallowed within syllables. Across syllable boundaries, clusters are prohibited, with the following exceptions:\n1. **Glottal bridging:** A syllable-coda /ʔ/ followed by a voiced plosive (/b/, /d/, or /g/) triggers the pre-nasalization of the following syllable's onset (e.g., /kàʔ-bì/ is realized as /kàʔmbì/). The resulting sequence /ʔmb/, /ʔnd/, or /ʔŋg/ is permitted.\n2. The glottal stop /ʔ/ acts as a valid onset consonant, satisfying the (C) requirement.\n\nPermissible coda consonants are restricted to the set: /m, n, ŋ, l, ʔ/. All syllables must begin with an onset consonant (C) to ensure valid word structure; onsetless syllables are disallowed.\n\n## Suprasegmentals\n\nThis language utilizes a contour tone system: \n1. **High-falling** (marked with a circumflex: â, î, û).\n2. **Low-rising** (marked with a caron: ǎ, ǐ, ǔ).\n3. **High-level** (marked with an acute accent: á, í, ú).\n4. **Low-level** (marked with a grave accent: à, ì, ù).\n\nThese tones must be assigned to the nucleus of every syllable. The language exhibits a \"nasal cloud\" effect: nasalization spreads progressively (left-to-right) from a nasal consonant (/m, n, ŋ/) through subsequent non-nasalized vowels and liquid consonants within the same morpheme. This spread is blocked by any non-nasal plosive (/p, t, k, ʔ/). If a new nasal consonant is encountered, it acts as a fresh point of origin for nasalization, continuing the spread. Phonemically nasalized vowels (/ĩ/, /ũ/, /ã/) are inherent and do not trigger spread, nor are they subject to blocking; they retain their nasal quality regardless of the environment. \"Glottalized pitch\" occurs when a syllable contains a /ʔ/, resulting in a compressed pitch realization and shortened vowel duration, regardless of whether the vowel is phonemically nasalized or orally produced.\n\n## Word Shapes and Lexical Statistics\n\nContent words allow for closed syllables (coda consonants), while function words are restricted to open syllables (C)V or (C)V-(C)V. The vocabulary maintains a rigid SOV structure.\n\n### Lexical Items\n\n1. /kǎlǎn/ (Content, common)\n2. /tûkì/ (Content, common)\n3. /mã̀tù/ (Content, common)\n4. /lîkǎ/ (Content, uncommon)\n5. /pàʔàm/ (Content, rare)\n6. /kĩ̀tà/ (Function, common)\n7. /nû/ (Function, common)\n8. /tàm/ (Content, rare)\n9. /lùpǐŋ/ (Content, common)\n10. /ʔâkǎ/ (Content, uncommon)\n11. /mì/ (Function, very common)\n12. /kù/ (Function, uncommon)\n13. /nã̀kì/ (Content, common)\n14. /pîʔã/ (Content, uncommon)\n15. /lã̀tù/ (Content, common)\n16. /tù/ (Function, common)\n17. /kì/ (Function, very common)\n18. /mûŋàn/ (Content, rare)\n19. /pàŋ/ (Content, uncommon)\n20. /ʔì/ (Function, rare)\n21. /nûlã/ (Content, common)\n22. /tîk/ (Content, uncommon)\n23. /lǎ/ (Function, uncommon)\n24. /kũ̀ʔù/ (Content, rare)\n25. /mã̀/ (Function, common)",
+  "content_changed": true
+}

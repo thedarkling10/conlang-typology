@@ -59,9 +59,21 @@ class LLMClientGemini:
         if self.top_p is not None:
             config_kwargs['top_p'] = self.top_p
         generation_config = genai.types.GenerateContentConfig(**config_kwargs)
+        # [conlang-typology / Irina] Reincercare automata a ACELEIASI cereri la erori temporare de server
+        # (503 suprasolicitat, 429 limita pe minut, 500/502/504). Nu schimba prompturile sau parametrii modelului.
+        # Asteptari: 5s, 10s, 20s, 40s, 80s, apoi max 120s; maxim 8 incercari. Vezi logs/decizii_generare.md.
         client = genai.Client(
             api_key=self.api_key,
-            http_options=genai.types.HttpOptions(timeout=int(self.request_timeout * 1000))
+            http_options=genai.types.HttpOptions(
+                timeout=int(self.request_timeout * 1000),
+                retry_options=genai.types.HttpRetryOptions(
+                    attempts=8,
+                    initial_delay=5.0,
+                    max_delay=120.0,
+                    exp_base=2.0,
+                    http_status_codes=[429, 500, 502, 503, 504],
+                ),
+            )
         )
         return client, generation_config
     
@@ -79,16 +91,25 @@ class LLMClientGemini:
             config=self.generation_config
         )
         
-        thought = None
-        response_text = None
+        # [conlang-typology / Irina] Corectura: unele modele (ex. gemini-3.5-flash-lite) trimit raspunsul
+        # in MAI MULTE bucati (parts). Codul original pastra doar ultima bucata si pierdea restul
+        # (gramatici/lexicoane trunchiate). Acum bucatile se lipesc in ordine. Pentru raspunsurile
+        # intr-o singura bucata (3.1-flash-lite) rezultatul e identic cu cel original. Vezi logs/decizii_generare.md.
+        thought_parts = []
+        text_parts = []
         for part in response.candidates[0].content.parts:
             if not part.text:
                 continue
             if part.thought:
-                thought = part.text.strip()
+                thought_parts.append(part.text)
             else:
-                response_text = part.text.strip()
-                logger.info(f"LLM response: {response_text}")
+                text_parts.append(part.text)
+        thought = "".join(thought_parts).strip() or None
+        response_text = "".join(text_parts).strip() if text_parts else None
+        if len(text_parts) > 1:
+            logger.info(f"Gemini response had {len(text_parts)} text parts (joined)")
+        if response_text is not None:
+            logger.info(f"LLM response: {response_text}")
         
         self._last_thought = thought
         
@@ -388,5 +409,63 @@ class LLMClientOpenAI:
             # In real mode, reconstruct full response if we have reasoning
             full_response = f"<think>\n{reasoning}\n</think>\n\n{response}" if reasoning else response
             extracted_content = response  # Response is already the extracted content
-        
+
         return full_response, extracted_content
+
+
+# [conlang-typology / Irina] Client adaugat pentru modelele Claude (Anthropic).
+# Nu trimite temperature (Haiku 5.5 respinge valori non-implicite) si nici setari de thinking
+# (Haiku 5.5 foloseste gandire adaptiva, budget_tokens e respins). Vezi logs/decizii_generare.md.
+class LLMClientAnthropic:
+    """A wrapper class for handling Claude (Anthropic Messages API) inference."""
+
+    def __init__(self,
+                 model_checkpoint: str = 'claude-haiku-5-5',
+                 max_tokens: Optional[int] = None,
+                 sleep_between_calls: float = 60,
+                 request_timeout: float = 300,
+                 debug: bool = False):
+        self.model_checkpoint = model_checkpoint
+        # The Messages API requires max_tokens; the pipeline default is None.
+        self.max_tokens = max_tokens if max_tokens is not None else 16000
+        self.sleep_between_calls = sleep_between_calls
+        self.debug = debug
+
+        if not self.debug:
+            import anthropic
+            # Reads ANTHROPIC_API_KEY from the environment (.env via load_dotenv).
+            self.client = anthropic.Anthropic(timeout=request_timeout)
+        else:
+            self.client = None
+
+        logger.info(f"Anthropic LLM Client initialized with model: {self.model_checkpoint} (debug={self.debug})")
+
+    def generate(self, prompt: str, do_sleep: bool = True, **kwargs) -> str:
+        """Generate a response from a Claude model."""
+        if self.debug:
+            logger.info("Debug mode: returning dummy response")
+            return "Dummy content for testing pipeline functionality."
+
+        logger.info("Running Anthropic inference...")
+        response = self.client.messages.create(
+            model=self.model_checkpoint,
+            max_tokens=self.max_tokens,
+            messages=[{"role": "user", "content": prompt}],
+        )
+        if response.stop_reason != "end_turn":
+            logger.warning(f"Anthropic stop_reason: {response.stop_reason}")
+        # Keep only text blocks (thinking blocks are skipped, like the other clients do).
+        response_text = "".join(b.text for b in response.content if b.type == "text").strip()
+        logger.info(f"Anthropic usage: input_tokens={response.usage.input_tokens}, output_tokens={response.usage.output_tokens}")
+        logger.info(f"LLM response: {response_text}")
+
+        if do_sleep and self.sleep_between_calls > 0:
+            logger.info(f"Sleeping for: {self.sleep_between_calls}s")
+            sleep(self.sleep_between_calls)
+
+        return response_text
+
+    def generate_and_extract(self, prompt: str, do_sleep: bool = True, **kwargs) -> tuple[str, str]:
+        """Generate a response; the text is already free of thinking content."""
+        response = self.generate(prompt, do_sleep, **kwargs)
+        return response, response

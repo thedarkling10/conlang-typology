@@ -1,0 +1,360 @@
+{
+  "input_sentence": "This child walked to that house yesterday.",
+  "lexicon_available": true,
+  "sentence_index": 4,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 8,
+      "issues": [
+        {
+          "issue": "Harmonic violation in suffix '-la'.",
+          "type": "phonological_violation",
+          "correction": "The suffix '-la' should be rendered as '-le' because the consonant 'l' is a coronal consonant, which requires /a/ to shift to [e].",
+          "priority": 1
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "Violation of strict SOV word order. The translation places the verb complex inside the subject phrase, disrupting the SOV structure.",
+              "type": "grammatical_violation",
+              "correction": "The verb must move to the sentence-final position. The structure should be [Subject] [Object+Locative] [Verb Complex].",
+              "priority": 1
+            },
+            {
+              "issue": "Lexical misuse: 'ni' is defined in the lexicon as the 1st person pronoun, but it is glossed and used as the verb 'walk'. The root for 'walk' is 'tak'.",
+              "type": "lexical_error",
+              "correction": "Replace 'ni' with the root 'tak' (or appropriate verbal derivation).",
+              "priority": 1
+            },
+            {
+              "issue": "Phonological inconsistency: The deictic 'ka' is realized as 'ke' word-initially. The rule states /a/ shifts based on the *preceding* consonant; word-initially, it should remain 'ka'.",
+              "type": "phonological_violation",
+              "correction": "Use 'ka' at the start of the sentence.",
+              "priority": 2
+            },
+            {
+              "issue": "Grammatical misuse: The suffix '-in' is explicitly defined as a possessive marker, but it is used here as part of a locative construction. ",
+              "type": "grammatical_violation",
+              "correction": "Use the invented locative marker '-tam' directly on the noun without the possessive suffix.",
+              "priority": 2
+            },
+            {
+              "issue": "Inconsistent glossing: 'tam' is used as a locative suffix based on a verb root ('sing'), but the lexicon lists 'tam' as a verb 'to sing'. Reusing content words as functional affixes without established derivational rules is unclear.",
+              "type": "glossing_error",
+              "correction": "The language relies on head-marking morphology. Clarify if 'tam' is an established prepositional clitic or if a different affixing strategy is required.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1431,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "Failure to apply allophonic vowel shifts",
+              "type": "phonological_violation",
+              "correction": "The phonology section mandates allophonic shifts for /a/. 'ka' (peripheral) should be [ko], 't'aŋ' (coronal) should be [t'eŋ], 'sast' (coronal) should be [sest], etc.",
+              "priority": 1
+            },
+            {
+              "issue": "Contradiction of core grammar regarding nominal case",
+              "type": "grammatical_violation",
+              "correction": "The grammar specification explicitly states the language has 'no nominal case system'. The introduction of a locative case suffix 'tam' violates the established head-marking typology.",
+              "priority": 1
+            },
+            {
+              "issue": "Lexical inconsistency (homonym conflict)",
+              "type": "consistency_error",
+              "correction": "The root 'tam' is already defined in the lexicon as a verb meaning 'to sing'. It cannot be used as a locative suffix without semantic confusion.",
+              "priority": 2
+            },
+            {
+              "issue": "Unauthorized use of novel lexical roots",
+              "type": "lexical_error",
+              "correction": "The words 'tak' (walk) and 'zux' (yesterday) are not present in the provided lexicon. While constructing new words is permitted, they should ideally be derived from existing roots or conform to established patterns.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1706,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "Phonological violation: 't'eŋ' as a word violates word-final phonotactics.",
+              "type": "phonological_violation",
+              "correction": "The specification allows final clusters of (Nasal + Oral Stop), (Fricative + Oral Stop), etc. 'ŋ' (nasal) followed by nothing is fine, but the vowel shifting rules state /a/ becomes [o] after peripheral consonants (including /ŋ/). Therefore 't'aŋ' should be 't'oŋ', not 't'eŋ'. 't'eŋ' implies 't' as the onset, but 't'' is a coronal, making the vowel [e], which is correct, but the derivation 't'aŋ' -> 't'eŋ' is phonologically contradictory to the peripheral rule for ŋ.",
+              "priority": 1
+            },
+            {
+              "issue": "Grammatical violation: Word-final temporal adverb cliticized to verb.",
+              "type": "grammatical_violation",
+              "correction": "The rule states SOV order. If 'zox' (yesterday) is a temporal adverb, it shouldn't be cliticized to the main verb unless the grammar explicitly defines temporal clitics. Additionally, 'zox' starts with 'z' (coronal), so 'zux' (underlying) should surface as 'zex', not 'zox'.",
+              "priority": 2
+            },
+            {
+              "issue": "Morphological derivation error: 'tam' repurposing.",
+              "type": "grammatical_violation",
+              "correction": "Using a serial verb construction to express locatives is creative, but the specification already provides a system for verbal morphology. The lexicon lists 'tam' as 'to sing'. Repurposing it as a locative without a grammatical justification within the existing morphology (like case or prepositions) makes the sentence ungrammatical in the language's established syntax.",
+              "priority": 2
+            },
+            {
+              "issue": "Incorrect vowel shifting: 'sest'.",
+              "type": "phonological_violation",
+              "correction": "The root 'sast' begins with 's' (coronal). Coronal + 'a' -> 'e'. So 'sest' is actually a valid surface form of 'sast'. However, the derivation 'sest' (allophonic variant of 'sast') is redundant because 'sast' is the underlying form, and the phonology already handles this automatically.",
+              "priority": 3
+            },
+            {
+              "issue": "Semantic/Syntactic error: 'ka-tam-si'.",
+              "type": "semantic_error",
+              "correction": "The gloss 'ka-tam-si' (house-at) treats the deictic 'ka' (that) as a locative prefix on the verb 'tam'. This conflates deictics and verbal roots incorrectly based on the grammar provided. 'ka' (that) should be a separate noun modifier.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1810,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 2,
+          "issues": [
+            {
+              "issue": "The word 't'oŋ' violates the stated allophonic vowel shift rules. With a coronal 't'', the underlying 'a' should shift to 'e', resulting in 't'eŋ'.",
+              "type": "phonological_violation",
+              "correction": "Use 't'eŋ' for child.",
+              "priority": 1
+            },
+            {
+              "issue": "The word 'sast' violates the allophonic vowel shift rules. With a preceding coronal 's', the vowel 'a' should shift to 'e', resulting in 'sest'.",
+              "type": "phonological_violation",
+              "correction": "Use 'sest' for house.",
+              "priority": 1
+            },
+            {
+              "issue": "The root 'zux' shifting to 'zex' violates the specification that 'The vowels /i/ and /u/ are not subject to this harmonic shifting'.",
+              "type": "phonological_violation",
+              "correction": "Retain the 'u' vowel: 'zux'.",
+              "priority": 1
+            },
+            {
+              "issue": "The invented grammar rule 'Temporal Cliticization' contradicts the strict SOV syntax and the established morphology, creating non-standard structure.",
+              "type": "grammatical_violation",
+              "correction": "Adverbs should be placed as independent units or via existing morphological mechanisms, not cliticized to the verb.",
+              "priority": 1
+            },
+            {
+              "issue": "The syntax is incomplete. The sentence 'The child that house walked' implies an object for an intransitive verb 'walk', but lacks the necessary oblique/prepositional marking to indicate location.",
+              "type": "grammatical_violation",
+              "correction": "Include appropriate markers to indicate spatial relations if the verb is intransitive.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 't'oŋ' is not in the provided lexicon and its derivation is incorrectly justified by the translator.",
+              "type": "lexical_error",
+              "correction": "Select a word from the lexicon or define a new root that adheres to the established phonology.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1636,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "Phonological violation: In the word 'tam', the coronal consonant 't' requires the vowel /a/ to shift to [e] (rendering it 'tem').",
+              "type": "phonological_violation",
+              "correction": "Use 'tem' instead of 'tam'.",
+              "priority": 1
+            },
+            {
+              "issue": "Phonological violation: The suffix '-lo' violates the harmony rule. Since 'l' is a coronal consonant, the vowel should be [e], not [o].",
+              "type": "phonological_violation",
+              "correction": "Use '-le' instead of '-lo'.",
+              "priority": 1
+            },
+            {
+              "issue": "Grammatical violation: The language specification defines verbal suffixes for evidentiality (-si/-nu), not for past tense. Introducing '-lo' violates the established grammatical system.",
+              "type": "grammatical_violation",
+              "correction": "Use existing evidentiality markers or established methods to convey temporal meaning.",
+              "priority": 1
+            },
+            {
+              "issue": "Lexical error: The roots 't'aŋ' and 'sast' do not exist in the provided lexicon, making the derivation of 't'eŋ' and 'sest' invalid.",
+              "type": "lexical_error",
+              "correction": "Use existing lexicon roots or define new roots properly.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing/Syntax mismatch: The gloss indicates the noun is marked for Locative case ('house(LOC)'), but the noun 'sest' is unmarked in the conlang sentence.",
+              "type": "glossing_error",
+              "correction": "Add a proper locative marker to the noun or adjust the gloss to reflect the lack of case marking.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1811,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The translation introduces a locative case marker ('-la'), which directly contradicts the language specification stating: 'As a head-marking language with no nominal case system...'",
+              "type": "grammatical_violation",
+              "correction": "Remove the locative case marker and rely on syntax or a postposition if necessary, following the head-marking typology.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb 'walk' is translated as 'tem' (derived from 'tam'). The provided lexicon explicitly defines the root for walk as 'tak'.",
+              "type": "lexical_error",
+              "correction": "Use the correct root 'tak'. The root 'tak' (coronal start) with suffix '-si' would shift to 'tek-si'.",
+              "priority": 1
+            },
+            {
+              "issue": "The deictic 'ka' (that) is used in its underlying form. Per the phonology rules, peripheral consonants (like 'k') trigger an allophonic shift /a/ -> [o].",
+              "type": "phonological_violation",
+              "correction": "The word 'ka' should be realized as 'ko' due to the preceding/initial peripheral consonant.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1884,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "Phonological rule violation: The word 'tak' precedes the suffix '-si'. Since 't' is a coronal consonant, the vowel 'a' should have shifted to 'e' according to the Coronal/Peripheral Vowel Harmony rule. The word should be 'tek-si'.",
+              "type": "phonological_violation",
+              "correction": "Change 'tak-si' to 'tek-si'.",
+              "priority": 1
+            },
+            {
+              "issue": "Lexical/Semantic error: The serial verb construction for 'to be at the house' uses the root 'tak' (walk) instead of the noun 'sest' (house). This results in a nonsensical phrase ('walk-at-be') instead of 'house-at-be'.",
+              "type": "semantic_error",
+              "correction": "Use the noun root 'sest' in the serial verb construction: 'sest-la-si'.",
+              "priority": 1
+            },
+            {
+              "issue": "Consistency/Grammatical error: The word 'tak' is repeated twice in the sentence, causing the sentence to effectively say 'Child that house-at-be yesterday walk-walked'. The repetition makes the syntax ungrammatical.",
+              "type": "consistency_error",
+              "correction": "Remove the redundant 'tak' in the locative phrase, resulting in: 't'en ko sest-la-si zux tek-si'.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2052,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The glossing uses '(NOM)' (nominative case), which directly contradicts the grammar specification stating that the language lacks a nominal case system.",
+              "type": "grammatical_violation",
+              "correction": "Remove case markings from the gloss and rely on head-marking verbal morphology to indicate argument structure.",
+              "priority": 1
+            },
+            {
+              "issue": "The verb 'tek-si' (walked) fails to include the required agentive agreement morphology required by the language's Split-S alignment system.",
+              "type": "grammatical_violation",
+              "correction": "Include the appropriate agreement marker on the verb for the agentive subject.",
+              "priority": 1
+            },
+            {
+              "issue": "The translation introduces a '-la' locative suffix which is not defined in the provided grammar specifications.",
+              "type": "consistency_error",
+              "correction": "Use established grammatical patterns or clearly define the new suffix in the 'new_grammar_rules' section if required for the language's expansion.",
+              "priority": 2
+            },
+            {
+              "issue": "The words 't'en' (child) and 'zux' (yesterday) are not present in the provided lexicon, nor are their roots.",
+              "type": "lexical_error",
+              "correction": "Utilize existing lexical items or formally add these words to the lexicon.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2231,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Lexical collision: The word 't'an' is defined in the provided lexicon as 'winter', but used here to mean 'child'.",
+              "type": "lexical_error",
+              "correction": "Choose a different root for 'child' that is not present in the lexicon (e.g., 'p'an' or 'sok').",
+              "priority": 1
+            },
+            {
+              "issue": "Grammatical inconsistency: The user uses a prefix 'ni-' for agreement, whereas the provided grammar specification uses a suffix '-ni' for agentive agreement (e.g., 'xok-ni').",
+              "type": "grammatical_violation",
+              "correction": "Change 'ni-tek-si' to 'tek-ni-si' to maintain consistency with the provided Split-S agreement structure.",
+              "priority": 2
+            },
+            {
+              "issue": "Word order violation: 'zux' (yesterday) is placed at the end of the sentence. As a strict SOV language, temporal adverbs should typically precede the verb or the object.",
+              "type": "grammatical_violation",
+              "correction": "Move 'zux' to the beginning of the sentence: 'zux t'an ko sest-la-si tek-ni-si'.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential Phonological Violation: The word 'sest' follows the allophonic rule (sast -> sest). However, the root 'sast' contains a final 'st' cluster. The prompt's phonotactics say 'Fricative + Oral Stop' is a valid final cluster. This is actually acceptable, but the derivation process needs to be explicit.",
+              "type": "phonological_violation",
+              "correction": "The derivation is technically consistent, but ensure all invented roots follow the defined phonotactic constraints.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2092,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "Harmonic violation in suffix '-la'.",
+              "type": "phonological_violation",
+              "correction": "The suffix '-la' should be rendered as '-le' because the consonant 'l' is a coronal consonant, which requires /a/ to shift to [e].",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 2209,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "kõtu-nu zowã xu-ka",
+            "gloss": "book-POSS.3SG what in-COP",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Interrogative locative copular construction for 'where'",
+                    "justification": "The language uses a cleft-heavy strategy for content questions by attaching the copula/nominalization marker '-ka' to the interrogative phrase, matching the language's established grammar rules."
+                }
+            ]
+        }
+    ]
+}

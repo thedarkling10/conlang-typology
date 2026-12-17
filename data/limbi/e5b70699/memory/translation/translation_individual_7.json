@@ -1,0 +1,27 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "in ʒulu xuli, in trilin xuli",
+            "gloss": "in ʒulu xuli, in trilin xuli\nin= ʒulu xuli, in= trilin xuli\nAGT woman talk (ext.), AGT man talk (ext.)",
+            "new_words": [
+                {"ʒulu": "woman (noun, proposed, unverified; penultimate stress; pending lexicon entry)"},
+                {"trilin": "man (noun, proposed, unverified; penultimate stress; pending lexicon entry)"},
+                {"xuli": "talk (verb root, provisional volitional class, unverified; unrecorded coinage; class to be confirmed by imperative and 'deliberately' tests before lexicon entry is finalized)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The two subjects are rendered as two juxtaposed clauses, each with its own agent clitic /in/, separated by a comma. No coordinating conjunction is used.",
+                    "justification": "The specification has no coordinating conjunction, and /lu/ 'or' and /ɡa/ 'with' do not express 'and'. Juxtaposition avoids the unverified coordination extension. The sentence therefore states two separate actions of talking rather than one joint action, which is a deliberate trade-off until a coordination strategy is confirmed."
+                },
+                {
+                    "rule": "(ext., provisional, unverified) 'xuli' 'talk' is provisionally classed as volitional, so its subject takes the agent clitic /in/. If the imperative and 'deliberately' tests fail, the clitic and class must be revised.",
+                    "justification": "/in/ is attested as an agent marker for single agent dependents. Applying it to 'xuli' depends on the verb's unverified volitional class, so this is flagged as an extension."
+                },
+                {
+                    "rule": "(ext., inferred) Definiteness is unmarked, so English noun phrases are rendered as bare nouns with no article. Tense is not marked, so the bare verb root carries no TAM particle.",
+                    "justification": "The specification gives no article and no present-tense marker, but gives /ta/ (past) and /mu/ (irrealis) as free particles. Treating the unmarked form as default is an inference from that pattern, not an attested rule."
+                }
+            ]
+        }
+    ]
+}

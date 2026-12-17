@@ -1,0 +1,24 @@
+{
+  "input_sentence": "There is a black mountain.",
+  "lexicon_available": true,
+  "sentence_index": 9,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "evaluation_notes": "The translation correctly applies the intransitive stative predication rule, assigns the appropriate patientive present suffix (-a) to the adjective 'bilo' acting as a stative predicate modifying 'gopo', and matches all phonological, lexical, and grammatical specifications."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "evaluation_notes": "The translation correctly applies the intransitive stative predication rule, assigns the appropriate patientive present suffix (-a) to the adjective 'bilo' acting as a stative predicate modifying 'gopo', and matches all phonological, lexical, and grammatical specifications."
+        },
+        "content_length": 596,
+        "amended": false
+      }
+    ]
+  }
+}

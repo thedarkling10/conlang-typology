@@ -1,0 +1,714 @@
+{
+  "input_sentence": "She will give him water.",
+  "lexicon_available": true,
+  "sentence_index": 3,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The gloss for 'θɑu˥' lists it as 'water (nominative form with oral vowel ɑ; lexicalized locative exception...)' but the new_grammar_rules entry 5 states that nominative case is 'unmarked' and 'realized as an unmarked form without case prefixes.' The gloss should simply indicate 'water.NOM' without elaborating on the oral vowel distinction in the basic gloss line, as this detail belongs in the lexical entry, not the sentence-level gloss.",
+          "type": "glossing_error",
+          "correction": "Change the gloss line entry for θɑu˥ from listing detailed phonological and morphological information to a simple 'water.NOM' format. Reserve the detailed explanation for the new_words entry, which already contains this information.",
+          "priority": 2
+        },
+        {
+          "issue": "In the new_grammar_rules entry 2, the justification states 'obligatory phonological realization of subject agreement marking applies to all subjects (pronominal and nominal)' but then clarifies 'including contexts where the subject is doubly expressed as an overt pronoun.' However, the example sentence shows 'i-o˥' as an overt pronoun subject followed by 'i-vop˥' with subject agreement. While this is grammatically correct per the rules, the gloss could be clearer about whether the initial 'i-o˥' is functioning as a topicalized/doubled subject or a standard subject position.",
+          "type": "consistency_error",
+          "correction": "No change needed to the translation itself, but the documentation could clarify whether doubled subjects in future-marked contexts are a standard feature or restricted to certain discourse conditions. The example is grammatically correct as written.",
+          "priority": 3
+        },
+        {
+          "issue": "The morpheme break for 'ɑ-i-o˥' in the gloss shows 'ACC-3SG.ANIM-PRON' which correctly represents three morphemes. However, new_grammar_rules entry 6 states these form a 'unified pronominal complex' and entry 7 clarifies that gender marking (i-) is 'a component within the accusative-marked pronominal complex.' The notation and labeling are consistent, but learners might benefit from clearer indication that this is a single complex rather than three stacked independent morphemes.",
+          "type": "glossing_error",
+          "correction": "Consider adding a note in the gloss that brackets these morphemes together: 'ACC-[3SG.ANIM-PRON]' or use formatting to indicate they form a unified complex. The current notation is not technically incorrect but could be clearer.",
+          "priority": 3
+        },
+        {
+          "issue": "In new_grammar_rules entry 1, the rule describes recipient-prominent marking where 'accusative case prefix ɑ- followed by gender agreement marking (i- for 3SG.ANIM)' forms the complex. The lexicon entry for 'vop˥' states it is 'ditransitive verb with recipient-prominent marking' and 'obligatory three-place argument structure: AGENT [subject agreement prefix i-], RECIPIENT [ACC-marked indirect object...], THEME [nominative direct object unmarked].' This is accurate and consistent, but the description could emphasize that the RECIPIENT argument (not the THEME/patient) receives accusative marking, which is typologically unusual.",
+          "type": "consistency_error",
+          "correction": "The translation correctly implements the recipient-prominent pattern. No correction needed; the new_grammar_rules entry already notes this is 'atypical cross-linguistically for give-type verbs.' The translation is internally consistent.",
+          "priority": 3
+        },
+        {
+          "issue": "New_grammar_rules entry 5 states 'nominative case is unmarked on nominals' and 'nominative case is signaled by the absence of obligatory case marking (no prefix).' However, it then notes that for the three locative exceptions (including θɑu), the nominative form 'uses the oral vowel base form (e.g., θɑu for water nominative).' This correctly distinguishes between the unmarked (absence of prefix) and the phonological marking (oral vs. nasal vowel), but it creates potential confusion about whether the oral vowel is part of 'nominative marking' or merely a phonological property of the base form.",
+          "type": "consistency_error",
+          "correction": "The rule is actually correct: nominative is unmarked (no prefix), and the oral/nasal vowel distinction is a separate suprasegmental feature used to mark locative in these three exceptions. The confusion is clarified by the statement 'nominative is fundamentally unmarked, with case marking appearing only for oblique or non-core arguments.' The translation is consistent; this is a clarification issue in reading comprehension.",
+          "priority": 3
+        },
+        {
+          "issue": "New_grammar_rules entry 2 on obligatory subject agreement states that future marking 'triggers obligatory subject agreement realization.' The example shows 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' where both the subject pronoun 'i-o˥' and verb 'i-vop˥' carry the animate gender marker. While this demonstrates obligatory realization, it doesn't demonstrate how this differs from the 'optional' realization in neutral past/present contexts. Without a parallel past-tense example, the contrast is not fully illustrated.",
+          "type": "consistency_error",
+          "correction": "Consider providing a parallel example with past tense (e.g., 'i-o˥ ɑ-i-o˥ θɑu˥ i-vop-nt˥') showing optional subject agreement realization to fully illustrate the contrast. The current example is not incorrect but incomplete for pedagogical purposes.",
+          "priority": 2
+        },
+        {
+          "issue": "The sentence structure 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' follows the documented SOV word order with clause-initial future marker. However, checking against the grammar's statement that 'The basic clause structure is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]' and the note that 'Clause-level particles (future mo˩...) appear clause-initially, preceding the subject,' the word order appears correct. The indirect object (recipient) 'ɑ-i-o˥' appears before the direct object (theme) 'θɑu˥' as specified in entry 1 of new_grammar_rules. No violation detected.",
+          "type": "consistency_error",
+          "correction": "No correction needed. The word order is correct: [mo˩ FUT] [i-o˥ SUBJ] [ɑ-i-o˥ RECIP.ACC] [θɑu˥ THEME.NOM] [i-vop˥ VERB.SUBJ.AGREEMENT].",
+          "priority": 3
+        },
+        {
+          "issue": "In the lexicon, the entry for 'vop˥' describes it as 'ditransitive verb with recipient-prominent marking; obligatory three-place argument structure: AGENT [3SG.ANIM subject agreement prefix i-], RECIPIENT [ACC-marked indirect object with case prefix ɑ- and gender agreement i- forming pronominal complex], THEME [nominative direct object unmarked without case marking].' This matches the new_grammar_rules entry 1 and entry 7 precisely. No issue detected; internal consistency is maintained.",
+          "type": "consistency_error",
+          "correction": "No correction needed. The lexical entry for 'vop˥' is consistent with all grammar rules and the example sentence.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The original conlang sentence contains -nt˥ suffix which is documented as a past tense marker on matrix verbs. However, the future particle mo˩ appears clause-initially, which should mark future time reference, not past time. This is a fundamental tense conflict: mo˩ marks future while -nt˥ marks past.",
+              "type": "grammatical_violation",
+              "correction": "Remove the -nt˥ suffix from the verb form entirely, as future tense suppresses past tense marking. The corrected form should be 'mo˩ i-o˥ ɑ-i-o˥ θɑu i-vop˥' with no -nt˥ suffix.",
+              "priority": 1
+            },
+            {
+              "issue": "The original sentence 'vop˥-nt˥' appears to have the -nt˥ suffix attached directly to the verb stem without subject agreement marking. However, grammar rules require subject agreement prefixes to appear on all finite verbs when the subject is nominal. The subject i-o˥ (3SG.ANIM) requires the subject agreement prefix i- on the verb.",
+              "type": "grammatical_violation",
+              "correction": "The verb should carry the subject agreement prefix i- (3SG.ANIM): i-vop˥ (not vop˥-nt˥). With future particle: mo˩ i-o˥ ɑ-i-o˥ θɑu i-vop˥.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss provided shows conflicting morphological analysis. The first gloss line shows 'FUT 3SG.ANIM-give-PST' which contradicts itself (FUT + PST cannot both be true). The explanation then completely rewrites the sentence structure with 'ɑ-i-o˥' (accusative marking on indirect object) which does not appear in the original conlang sentence.",
+              "type": "glossing_error",
+              "correction": "The gloss should accurately reflect the original sentence structure. If correcting to remove -nt˥, the gloss should be: 'FUT 3SG.ANIM.SUBJ ACC-3SG.ANIM-INDOBJ water.NOM 3SG.ANIM-give' matching the stated corrected form.",
+              "priority": 1
+            },
+            {
+              "issue": "The accusative prefix ɑ- is claimed to mark the indirect object (recipient) in the corrected sentence 'ɑ-i-o˥'. However, grammar documentation states that accusative case marks direct objects, not indirect objects. For a ditransitive verb like 'give', the indirect object (recipient) should receive accusative marking according to the explanation, but the grammar does not explicitly document indirect object marking patterns for ditransitive verbs.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether accusative marking on 'i-o˥' marks an indirect object (recipient) or if a different case marking should be used. Grammar documentation should be consulted for proper ditransitive object ordering.",
+              "priority": 1
+            },
+            {
+              "issue": "The original conlang sentence shows 'θɑũ' (with nasal vowel), but the word is identified as 'water' with nominative form θɑu (oral vowel). According to grammar, θɑu is one of three lexicalized exceptions where locative case is marked through nasal vowel (θɑũ for LOC). The original sentence uses the nasal vowel form but labels it as nominative, which contradicts the lexicalized exception pattern.",
+              "type": "consistency_error",
+              "correction": "If θɑũ is intended as the nominative 'water', this contradicts the documented lexicalized exception where nasal vowel marks locative case. Either use oral vowel θɑu for nominative, or clarify the intended case marking.",
+              "priority": 1
+            },
+            {
+              "issue": "The explanation claims 'When object is expressed as full nominal, object agreement is suppressed' and shows the pattern 'i-vop˥' with no object infix. However, with two overt nominals (indirect object 'him' marked as ɑ-i-o˥ and direct object 'water'), the object agreement position should be empty only if both objects are overt nominals. The analysis is internally inconsistent about which object is marked where.",
+              "type": "grammatical_violation",
+              "correction": "For a ditransitive verb 'give' with both recipient and theme arguments, clarify the object agreement pattern: should both objects suppress agreement, or should one receive agreement marking? Current grammar documentation does not fully specify ditransitive object agreement behavior.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule 1 claims 'the indirect object (recipient) receives accusative case marking (ɑ-)' but this is not documented anywhere in the main grammar section. The grammar shows accusative marks direct objects, not indirect objects. This represents novel grammatical analysis not found in the language specification.",
+              "type": "grammatical_violation",
+              "correction": "Provide explicit documentation of how ditransitive verbs mark indirect objects vs. direct objects in the main grammar section, or revise the analysis to conform to existing grammar rules.",
+              "priority": 1
+            },
+            {
+              "issue": "The lexicon entry for θɑu (entry 116) is referenced as a locative exception, but entry 116 is not shown in the provided lexicon. The entry numbers jump inconsistently (entries 1-107 shown, then entry 115 for θɑu referenced but missing). This creates verification issues.",
+              "type": "consistency_error",
+              "correction": "Verify that entry 116 (θɑu water) is correctly documented in the lexicon with explicit locative exception notation matching entries 51 and 63.",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'θɑu' for water is documented as nominative form, but in the original sentence 'θɑũ' appears. The grammar states this is a lexicalized exception using nasal vowel for LOC, not nominative. This suggests either: (1) the original sentence is marked for locative case, or (2) there is confusion about the base form.",
+              "type": "semantic_error",
+              "correction": "Clarify whether the sentence intends to describe giving something 'in water' (locative) or giving 'water' (nominative direct object). Use θɑu if nominative is intended, θɑũ if locative is intended.",
+              "priority": 1
+            },
+            {
+              "issue": "New grammar rule 2 about future tense suppressing past tense is reasonable, but it contradicts the original sentence which includes both mo˩ (future) and -nt˥ (past). The rule is correct, but the original sentence violates it. This suggests the original sentence was incorrectly constructed.",
+              "type": "grammatical_violation",
+              "correction": "The original conlang sentence is ill-formed. Apply new grammar rule 2 to remove -nt˥ when mo˩ is present.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 4160,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'ACC-3SG.ANIM-INDOBJ' for ɑ-i-o˥ is potentially misleading. The morpheme breakdown shows ɑ- (ACC prefix) + i- (3SG.ANIM gender marker) + -o (unclear status). The gloss suggests -o is an 'object agreement infix for indirect object,' but according to the grammar, object agreement infixes appear post-aspect and pre-stem on verbs, not on pronouns. For pronouns, the structure should be case prefix + gender marker + pronoun stem.",
+              "type": "glossing_error",
+              "correction": "The pronoun ɑ-i-o˥ should be analyzed as ACC-3SG.ANIM-pronoun.stem, where ɑ- is the accusative case prefix, i- is the animate gender marker, and -o˥ is the pronominal stem with its tone. The gloss 'ACC-3SG.ANIM-INDOBJ' conflates the accusative marking with an object agreement function that belongs to verbs. For ditransitive contexts, the accusative prefix marks the indirect object (recipient), but this is case marking on the pronoun itself, not 'object agreement infix' as the current gloss suggests.",
+              "priority": 2
+            },
+            {
+              "issue": "The explanation states that the indirect object receives 'explicit ɑ- case marking' and that 'direct object appears in bare nominative form before verb.' This analysis treats the ditransitive construction as having two objects (indirect and direct), which aligns with the SOV+ditransitive description. However, the gloss term 'INDOBJ' (indirect object) is correct, but its morphological analysis in the gloss is imprecise.",
+              "type": "glossing_error",
+              "correction": "Clarify the gloss for ɑ-i-o˥ as 'ACC-3SG.ANIM' or 'RECP-3SG.ANIM' (recipient) rather than 'ACC-3SG.ANIM-INDOBJ,' making clear that the accusative prefix marks the recipient argument in ditransitive contexts. The term 'indirect object' describes the grammatical role; the morphology is 'accusative case prefix + gender marker + pronoun stem.'",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalized form 'θɑu' is marked as 'water.NOM' with the note that 'oral vowel indicates nominative case.' This is confusing because according to the grammar, nominative is typically unmarked, and the oral/nasal vowel distinction is used for the locative exception (θɑu oral for nominative; θɑũ nasal for locative). The notation 'water.NOM' suggests that nominative case is marked here, but nominative is unmarked. The correct description should note that θɑu uses the oral vowel (unmarked) in nominative contexts, contrasting with θɑũ (nasal vowel for locative).",
+              "type": "glossing_error",
+              "correction": "Change 'θɑu (water.NOM)' to 'θɑu (water)' or clarify the gloss as 'θɑu (water [nominative: oral vowel; unmarked])' to emphasize that nominative is unmarked and is the default form. The glossing should make clear that θɑu is in nominative (unmarked) form and contrast with the locative form θɑũ.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule states 'The direct object (theme/patient) appears in nominative or bare form immediately before the verb.' The term 'bare form' is imprecise given that nominative is unmarked. Additionally, the rule correctly identifies the pattern but could be more explicit about why the direct object is not marked with accusative case (ɑ-) while the indirect object is.",
+              "type": "glossing_error",
+              "correction": "Clarify the rule to state: 'The direct object (theme/patient) appears in its unmarked nominative form immediately before the verb, while the indirect object (recipient) is marked with the accusative case prefix ɑ-.' This distinguishes the two objects' morphological marking more clearly.",
+              "priority": 2
+            },
+            {
+              "issue": "The explanation of the future tense rule states: 'When mo˩ (future particle) appears clause-initially, the verb does not carry the -nt˥ past tense suffix. The future marker serves as the primary tense specification on the clause, eliminating the need for past tense morphology on the matrix verb.' This explanation is correct, but it may understate the semantic incompatibility: future and past tense are inherently contradictory, so the rule is not merely about 'need' but about semantic impossibility.",
+              "type": "semantic_error",
+              "correction": "Revise the justification to: 'The future particle mo˩ marks the entire clause for future time reference, making past tense marking (via -nt˥ suffix) semantically impossible and ungrammatical. Future and past tense are mutually exclusive temporal specifications; the presence of mo˩ precludes the -nt˥ suffix.'",
+              "priority": 3
+            },
+            {
+              "issue": "The glossing convention uses '˥' and '˩' to represent high and low tones, which is correct. However, in the gloss line, these tonal marks appear on individual morphemes (e.g., 'mo˩' as a gloss element), which may be confusing since the tonal marks should represent the phonological tone of the entire word or morpheme. This is a minor notational consistency issue.",
+              "type": "consistency_error",
+              "correction": "Ensure consistent representation of tones in glosses. If tonal marking is included in the conlang transcription (which it is), the gloss should indicate how tone aligns with morphemes. Currently, the transcription is clear, but the gloss could be more explicit about tone attribution.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule 'Subject agreement prefix is required on finite verbs' states that agreement is 'obligatory regardless of whether the subject is overt or null.' However, the grammar later clarifies that when the subject is a pronominal in neutral discourse, subject agreement marking is 'typically omitted.' This creates an apparent contradiction.",
+              "type": "consistency_error",
+              "correction": "The rule should be revised to: 'Subject agreement prefixes are required on finite verbs when the subject is expressed nominally. When the subject is a pronominal in neutral discourse, subject agreement on the verb is typically omitted; however, in emphatic or focused contexts, subject agreement appears obligatorily on the verb even with pronominal subjects.' This aligns with the fuller grammar description.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence 'mo˩ i-o˥ ɑ-i-o˥ θɑu i-vop˥' uses the third person animate singular pronoun i-o˥ as the subject. The subject agreement marker on the verb is i-vop˥, which correctly marks third person animate singular. However, the gloss line marks the subject as 'i-o˥ (3SG.ANIM-SUBJ)' using the gloss term 'SUBJ' (subject), which is redundant since pronouns are inherently subjects when in subject position. The notation is not wrong but could be simplified to just '3SG.ANIM' without the 'SUBJ' label.",
+              "type": "glossing_error",
+              "correction": "Change the gloss for i-o˥ from '3SG.ANIM-SUBJ' to simply '3SG.ANIM' or '3SG.ANIM.PRON' to avoid redundancy. The subject role is clear from word order and clause structure.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 4746,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "θɑu lacks tonal marking in the new_words entry",
+              "type": "consistency_error",
+              "correction": "The lexicon entry for θɑu (entry 116) specifies it as θɑu˥ (high tone), but the conlang_sentence shows θɑu without tonal marking. Should be θɑu˥ in the sentence to match lexical specification.",
+              "priority": 2
+            },
+            {
+              "issue": "Accusative marking on indirect object: ɑ-i-o˥ analyzed as 'ɑ- (accusative case prefix marking recipient)' but grammar specifies accusative marks direct objects, not indirect objects",
+              "type": "grammatical_violation",
+              "correction": "According to the grammar section on case systems, the accusative case (marked by ɑ-) marks direct objects. The analysis states that the indirect object (recipient) receives accusative marking with ɑ-, but this contradicts the case system definition. The rule explanation should clarify whether this language has a quirk where ditransitive recipients take accusative rather than nominative or a special recipient case.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement prefix i- on vop: explanation states 'required for finite verbs in emphatic/neutral contexts with nominal subjects' but the subject is a pronoun (i-o˥), not a nominal",
+              "type": "glossing_error",
+              "correction": "The subject of the clause is the pronoun i-o˥ (he/she), not a nominal noun. According to the grammar, subject agreement is typically omitted with pronominal subjects in neutral discourse unless in emphatic/focused contexts. The sentence should either mark it as emphatic context (not indicated in the given sentence) or the analysis should explain why subject agreement appears with a pronominal subject.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule about ditransitive object ordering uses pattern '[SUBJ] [ɑ-GENDER-RECP] [THEME.NOM] [GENDER-VERB]' but actual sentence is '[Subject] [Recipient.ACC] [Theme.NOM] [Verb.with.SUBJ.AGR]'",
+              "type": "consistency_error",
+              "correction": "The pattern template in the new grammar rule should match the actual morphological structure shown in the sentence. The template shows [GENDER-VERB] but the actual verb form is i-vop˥ which includes subject agreement prefix. The template should be corrected to '[SUBJ.AGR-VERB]' or the explanation clarified.",
+              "priority": 1
+            },
+            {
+              "issue": "Explanation claims nominative is marked by 'oral vowel /ɑ/', but phonology section shows /ɑ/ as a back oral vowel—all oral vowels would then mark nominative, which seems overly broad",
+              "type": "semantic_error",
+              "correction": "The analysis should clarify whether nominative is marked specifically by the absence of affixes (unmarked default), or whether oral vs. nasal vowel distinction on the stem itself marks case. The lexicon entry for θɑu states 'oral vowel unmarked form' contrasting with nasal θɑũ for locative, suggesting nominative = oral vowel is specific to these three lexicalized exceptions, not a productive pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "New rule states 'directly object (theme/patient) appears in its unmarked nominative form immediately before the verb' but doesn't specify whether nominative is truly unmarked across all contexts or only in ditransitive frames",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether nominative is unmarked universally or specifically in ditransitive contexts. The rule should distinguish between the general nominative case system and specific patterns in ditransitive clauses with two nominal objects.",
+              "priority": 2
+            },
+            {
+              "issue": "The explanation of future tense precluding past tense is correct, but the new rule lists this as a grammatical rule when it may be better characterized as a semantic/tense conflict principle",
+              "type": "consistency_error",
+              "correction": "Consider whether this is a core grammatical constraint (morphological incompatibility) or a semantic principle (mutually exclusive temporal specifications). If it's semantic, the characterization in the new_grammar_rules should reflect this distinction.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 6253,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'FUT 3SG.ANIM-SUBJ ACC-3SG.ANIM water 3SG.ANIM-give' is inconsistent with stated word order and agreement patterns. The gloss shows 'ACC-3SG.ANIM' but according to the grammar, accusative marking on the recipient should be 'ɑ-i-o˥' (accusative prefix + animate gender marker). The gloss should clarify this is recipient (indirect object), not direct object.",
+              "type": "glossing_error",
+              "correction": "Change gloss to: 'FUT 3SG.ANIM-SUBJ ACC-3SG.ANIM-RECP water.NOM 3SG.ANIM-give' or similar to make clear the accusative-marked argument is the recipient (indirect object), not the theme (direct object).",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'θɑu˥' for water is listed as having oral vowel 'ɑ' in nominative but nasal vowel 'ɑũ' in locative. However, according to the grammar (entries 51, 63, 116), these three nouns form a closed class that uses nasal vowel alternation for locative. The notation should be clearer about which vowel is marked (the lexicalized exception applies here).",
+              "type": "consistency_error",
+              "correction": "Explicitly confirm in the new_words entry that θɑu˥ is one of the three lexicalized locative exceptions that use nasal vowel (θɑũ˥) instead of productive tæ- prefix, to prevent confusion with the standard tæ- locative marking system.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule about 'ditransitive object ordering with accusative marking on recipient' creates a potential conflict with the stated general rule that 'accusative marks direct objects.' The rule needs clearer explanation that ditransitive 'give' verbs are typologically exceptional in marking the recipient (indirect object) with accusative rather than the theme (direct object).",
+              "type": "grammatical_violation",
+              "correction": "Clarify in the rule that this represents a recipient-prominent marking system where the ditransitive verb 'give' assigns accusative case to the recipient (indirect object) rather than to the theme (direct object), which is marked nominative. This should explicitly state that this is a typological exception to the general principle that accusative typically marks direct objects.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule stating 'subject agreement marking is obligatory with clause-initial future particles' contradicts the general grammar rule that subject agreement marking is optional with pronominal subjects in neutral discourse contexts. The rule as stated suggests it becomes obligatory only with future markers, but this needs clearer specification about whether this applies to all pronominal subjects or only certain contexts.",
+              "type": "grammatical_violation",
+              "correction": "Clarify that subject agreement marking becomes obligatory with clause-initial future particles regardless of subject type (nominal or pronominal). This should explicitly state that future marking overrides the normal optionality of subject agreement with pronominal subjects, making agreement obligatory in all future-marked contexts.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ vop˥' has a redundant pronoun: 'i-o˥' appears twice (once as the subject, once as part of the recipient marker 'ɑ-i-o˥'). While this may be grammatically possible, the gloss should clarify whether this represents true pronominal repetition or whether one element is functioning differently.",
+              "type": "consistency_error",
+              "correction": "Either clarify in the gloss that the subject pronoun is repeated as the recipient (which would be semantically odd for a 'give' construction), or reconsider the sentence structure to use distinct arguments (e.g., subject pronoun + nominal recipient, or subject nominal + pronominal recipient).",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'FUT 3SG.ANIM-SUBJ' for 'mo˩ i-o˥' is misleading. The subject agreement marker 'i-' is attached to the verb 'vop˥', not appearing on the pronoun 'i-o˥'. The pronoun 'i-o˥' already contains the animate gender prefix as part of its pronominal morphology. The gloss should clarify this distinction.",
+              "type": "glossing_error",
+              "correction": "Revise gloss to separate the pronominal subject from the verb agreement: 'FUT he/she(3SG.ANIM-pronoun) ACC-3SG.ANIM water 3SG.ANIM-give(subject agreement)' or use separate glossing lines to show the morphological structure more clearly.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule about nominative being unmarked states that nominative case is 'signaled by the absence of a case prefix and may be accompanied by oral (unmarked) vowels.' However, the locative exceptions (θɑu, tʃoŋ.kɑ, pʃiʃ) create ambiguity: how does one distinguish nominative 'θɑu˥' (with oral vowel) from other cases that might also use oral vowels? The rule needs refinement.",
+              "type": "grammatical_violation",
+              "correction": "Clarify that nominative is marked by the ABSENCE of obligatory case marking (no prefix), combined with the unmarked/oral vowel form of the stem. For the three locative exceptions, explicitly state that the nominative form uses the oral vowel (e.g., θɑu for water nominative), distinguishing it from locative nasal form (θɑũ).",
+              "priority": 2
+            },
+            {
+              "issue": "The rule about future particles and past tense marking states 'past tense suffix -nt˥ cannot cooccur with mo˩ because they mark mutually exclusive temporal specifications.' However, the lexicon entry for -nt˥ also lists it as a 'definite relative clause marker' in relative clauses, independent of tense. The rule needs clarification about whether this mutual exclusivity applies only to matrix verbs in past/future contexts, not relative clauses.",
+              "type": "consistency_error",
+              "correction": "Clarify that the mutual exclusivity of past tense (-nt˥) and future particle (mo˩) applies specifically to matrix verbs marking temporal reference, not to embedded relative clauses where -nt˥ marks subordination regardless of temporal interpretation.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ vop˥' lacks explicit subject agreement marking on the verb 'vop˥'. According to the grammar rule about subject agreement with future particles being obligatory, the verb should carry a subject agreement prefix (i- for 3SG.ANIM). The form should be 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' (with i- subject agreement on vop).",
+              "type": "grammatical_violation",
+              "correction": "Add subject agreement marking to the verb: change 'vop˥' to 'i-vop˥' to show obligatory subject agreement (3SG.ANIM) marking with the clause-initial future particle 'mo˩'.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss provided shows no object agreement marking on the verb 'vop˥', but according to the grammar, transitive verbs with object agreement infixes should show agreement when the object is null/pronominal. The gloss line should indicate whether object agreement is present/absent and why (whether object is considered expressed or null).",
+              "type": "glossing_error",
+              "correction": "Clarify in the gloss whether the object is expressed (nominative 'water') or null/pronominal. If water is the expressed direct object (theme), then object agreement should be suppressed (correctly absent). The gloss should explicitly note: 'water.NOM 3SG.ANIM-give [object agreement suppressed: direct object expressed]' or similar.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 4707,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'ACC-3SG.ANIM-RECP' is redundant and potentially misleading. The 'RECP' label suggests a dedicated reciprocal case marking, but the grammar specifies that the accusative prefix ɑ- with gender agreement (i-) marks the recipient. The gloss should be 'ACC-3SG.ANIM' to match the stated grammatical structure.",
+              "type": "glossing_error",
+              "correction": "Change 'ɑ-i-o˥' gloss from 'ACC-3SG.ANIM-RECP' to 'ACC-3SG.ANIM' or 'ACC.3SG.ANIM.RECIP' if emphasizing the recipient role, but remove the redundant RECP label that suggests independent morphological marking",
+              "priority": 2
+            },
+            {
+              "issue": "The first grammar rule's justification states that the accusative 'marks the recipient (indirect object) rather than the theme (direct object)' and describes this as 'recipient-prominent.' However, the lexicon entry for 'vop˥' (give) only lists it as 'transitive ditransitive' without specifying argument structure details. The rule should be integrated with or cross-referenced to lexical information about ditransitive verb frames.",
+              "type": "consistency_error",
+              "correction": "Add explicit ditransitive argument structure documentation to the vop˥ lexicon entry specifying that it takes three arguments (agent, recipient [marked ACC], theme [marked NOM]), or expand the grammar rule to include this structural information more systematically",
+              "priority": 2
+            },
+            {
+              "issue": "The rule 'Object agreement suppression with expressed direct objects' correctly states that object agreement is suppressed when a direct object is expressed as a full nominal. However, the example sentence 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' shows only subject agreement 'i-' on the verb and no object agreement position is visibly present or marked as zero. The morpheme template should explicitly show how zero object agreement is represented in phonological form.",
+              "type": "glossing_error",
+              "correction": "Clarify in the template whether zero object agreement in object-suppression contexts leaves an empty morph position or is simply not represented. The example could be annotated to show explicitly that an object agreement position is absent (e.g., through bracketing or explicit notation of the zero morpheme)",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss indicates '3SG.ANIM-SUBJ' for 'i-o˥' and '3SG.ANIM-RECP' for 'ɑ-i-o˥', but the grammar rule on nominative case states that nominative case is 'unmarked on nominals.' Since both pronouns carry explicit gender marking (i-), the glossing convention does not clearly distinguish whether these are separate morphological positions or fused elements. The morpheme breaks should be more transparent about whether the gender marker is part of the pronoun stem or a separate prefix.",
+              "type": "glossing_error",
+              "correction": "Provide explicit morpheme boundaries in the word breakdown. For 'ɑ-i-o˥', separate out: ɑ- (ACC prefix) + i- (animate gender marker) + o (pronoun stem) + ˥ (high tone). Clarify in the gloss whether these are three separate morphemes or a fused complex",
+              "priority": 2
+            },
+            {
+              "issue": "The rule on 'Nominative case is unmarked on nominals' specifies that 'θɑu' (water nominative) uses an 'oral vowel' distinct from the locative nasal form 'θɑũ'. However, the lexicon entry for θɑu˥ (entry 116) describes it as having 'oral vowel ɑ; locative uses nasal vowel θɑũ˥ as lexicalized exception to productive tæ- locative prefix.' The rule correctly represents the distinction, but the phonetic characterization of 'oral' vs. 'nasal' vowels should reference the phonology section's definition of these suprasegmental features.",
+              "type": "consistency_error",
+              "correction": "In the grammar rule, explicitly cross-reference the phonology section's definition of nasal vs. oral vowels (section: 'Vowels') to clarify that the distinction is a suprasegmental nasal vowel opposition, not a secondary articulatory feature",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' uses the demonstrative pronoun 'i-o˥' (he/she) in subject position, but the grammar rule specifies that clause-initial future particles trigger obligatory subject agreement marking. The rule states subject agreement is 'obligatory on all subjects (pronominal and nominal) in future-marked contexts.' The word 'i-vop˥' shows subject agreement 'i-' (3SG.ANIM), which is correctly present. However, the gloss does not clarify whether the subject agreement 'i-' on the verb is the same morpheme as the gender marking on the pronoun 'i-o˥', or whether it represents a separate subject agreement prefix. This ambiguity should be resolved in the glossing.",
+              "type": "glossing_error",
+              "correction": "In the gloss line, explicitly distinguish subject agreement markers on the verb from gender markers on pronouns by using different abbreviations or notation. For example, gloss 'i-o˥' as 'he[3SG.ANIM.PRON]' and 'i-vop˥' as '[3SG.ANIM.SUBJ]-give' to clarify that these are homophonous but distinct morphological elements",
+              "priority": 2
+            },
+            {
+              "issue": "The rule 'Future tense particle mo˩ marks future temporal reference' states that the future particle 'precludes past tense marking in matrix clauses' because future and past are 'mutually exclusive temporal specifications.' However, the rule also notes that '-nt˥' in embedded relative clauses is 'independent of temporal interpretation' and does not conflict with future marking. This creates a potential ambiguity: can a future-marked matrix clause contain a relative clause with a future-relative reading where -nt˥ appears? The rule should explicitly address whether future-marked matrix clauses can embed relative clauses with future semantics or whether the future-relative interpretation is blocked.",
+              "type": "grammatical_violation",
+              "correction": "Expand the rule to explicitly state: 'The future particle mo˩ blocks past tense marking (-nt˥) on the matrix verb only. In embedded clauses, -nt˥ marks subordination type (definite relative clause) independent of the matrix clause's temporal specification (future, past, or present). Thus, future-marked matrix clauses may contain relative clauses with -nt˥ without temporal conflict, as the -nt˥ marks subordination rather than absolute tense in embedded contexts.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on 'Obligatory subject agreement marking on finite verbs with clause-initial future particles' states that subject agreement becomes obligatory with future particles, 'overriding the optionality of subject agreement found in neutral past/present discourse contexts.' However, the grammar section on agreement (under 'Agreement Morphology: Subject and Object') states that 'subject agreement marking on the verb is typically omitted' in neutral discourse when a pronominal subject is present. The new rule should clarify whether this 'optionality' refers to phonological zero (no prefix) or to the pragmatic choice to include/omit subject agreement, and whether the future particle forces the phonological presence of subject agreement or simply requires its grammatical interpretation.",
+              "type": "consistency_error",
+              "correction": "Clarify the distinction between 'optionality' in neutral contexts (pragmatic choice to include/omit subject agreement morphology) and obligatory presence of subject agreement morphology in future-marked contexts. The rule should state: 'In future-marked matrix clauses, subject agreement prefixes are obligatorily realized phonologically on the verb, regardless of whether the subject is pronominal or nominal. This contrasts with neutral past/present contexts, where subject agreement with pronominal subjects may be pragmatically omitted (zero realization) while remaining semantically active.'",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'FUT 3SG.ANIM-SUBJ ACC-3SG.ANIM-RECP water.NOM 3SG.ANIM-give[SUBJ.AGR]' uses brackets around 'SUBJ.AGR' to indicate subject agreement, but this notation is not explained in the glossing conventions. The lexicon and grammar sections do not establish a standard for marking agreement features in glosses. This notation should either be integrated into a formal glossing system or removed in favor of explicit morpheme breaks.",
+              "type": "glossing_error",
+              "correction": "Adopt a consistent glossing convention for marking agreement. Either: (1) use explicit morpheme breaks with separate glosses for each morpheme (e.g., 'i-vop' = '3SG.ANIM-give'), or (2) add a note in the glossing key explaining that '[SUBJ.AGR]' indicates the verb carries obligatory subject agreement marking in this context. The current notation is ambiguous.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 7322,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss for 'θɑu˥' lists it as 'water.NOM' with an oral vowel notation, but the phonological specification states that nominals in nominative case appear unmarked without case-marking affixes. The notation should clarify that the oral vowel (ɑ) is the base form, not a case marker.",
+              "type": "glossing_error",
+              "correction": "Change 'water.NOM' to 'water' (unmarked) or add clarification in the gloss that the oral vowel is the unmarked base form, distinguishing it from the locative nasal vowel θɑũ˥",
+              "priority": 2
+            },
+            {
+              "issue": "The rule 'Object agreement suppression with expressed direct objects' (new_grammar_rules[6]) states that object agreement is suppressed when the direct object is expressed, but the verb 'i-vop˥' in the example lacks an object agreement infix position entirely. The rule should explicitly state whether the object agreement infix slot is phonologically zero-realized or whether the template itself omits the position.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether zero object agreement in 'i-vop˥' represents: (a) a zero morpheme occupying the infix position, or (b) an entirely omitted position in the morphological template. The current rule suggests (a), but the morpheme break structure should make this explicit.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'ɑ-i-o˥' is glossed as 'ACC-3SG.ANIM-RECIP' but the rule description states this represents accusative case + gender agreement + pronoun stem. The term 'RECIP' (recipient) in the gloss is semantically correct but morphologically unclear—it appears to collapse the gender marker 'i-' (which marks animate agreement) with the recipient role. The morpheme break could be misinterpreted.",
+              "type": "glossing_error",
+              "correction": "Revise gloss to 'ɑ-i-o˥' → 'ACC-3SG.ANIM-PRON' or 'ACC-3SG.ANIM-he.RECIP' to clarify that 'i-' marks animate gender agreement and the recipient role is determined by the accusative case prefix position, not by distinct morphology.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule on 'Obligatory subject agreement marking on finite verbs with clause-initial future particles' states that subject agreement must be phonologically realized in future-marked contexts. However, the rule also notes that 'subject agreement prefixes with pronominal subjects may be pragmatically omitted (zero realization) in neutral past/present discourse contexts.' This creates a category ambiguity: is zero-realization of subject agreement possible with explicit pronominal subjects in future contexts, or is phonological realization absolutely obligatory?",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether future marking creates absolute obligatory phonological realization or allows pragmatic zero-realization even in future contexts. The current formulation suggests absolute requirement, but should explicitly state whether exceptions exist for pragmatic contexts even in future-marked environments.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon entry for 'vop˥' (give) describes it as a ditransitive verb with 'obligatory three-place argument structure: AGENT [3SG.ANIM.SUBJ], RECIPIENT [ACC-3SG.ANIM], THEME [NOM-unmarked].' However, the example shows only two overt arguments (recipient and theme), with the subject expressed as a separate pronoun. The gloss does not explicitly show which argument position corresponds to which semantic role in the morphological template.",
+              "type": "glossing_error",
+              "correction": "Provide explicit alignment between the three-place argument structure documented in the lexical entry and the morphological positions in the verb form 'i-vop˥'. Show clearly: subject agreement 'i-' = AGENT position; accusative marked recipient = RECIPIENT position; nominative theme = THEME position.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule 'Gender agreement marking on pronouns and agreement verbs' states that gender markers on pronouns (e.g., 'i-' in 'i-o˥') are 'integral parts of the pronominal stem complex' distinct from gender marking on verbs. However, the example shows 'i-o˥' with a morpheme break that separates 'i-' as a prefix. If 'i-' is an integral part of the stem complex, the morpheme break should use a different notation (e.g., joined without hyphen or with internal marking) to reflect this structural difference.",
+              "type": "consistency_error",
+              "correction": "Either revise the rule to describe 'i-' as a separable prefix on pronouns (not integral), or revise the morpheme break notation for 'i-o˥' to show non-separable structure (e.g., 'i.o' or similar notation indicating non-compositional structure).",
+              "priority": 2
+            },
+            {
+              "issue": "The translation provides extensive documentation of the ditransitive construction and recipient-prominent marking, which is accurately and thoroughly described. However, the new_grammar_rules do not explicitly address how this recipient-prominent system interacts with other ditransitive verbs or whether this pattern is generalizable to all three-place predicates or specific only to 'give'-type verbs. The rule should clarify scope.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state whether the recipient-prominent accusative marking pattern documented for 'vop' (give) applies to all ditransitive verbs or is a lexical property specific to 'give'-type verbs. If limited to certain verbs, specify the scope.",
+              "priority": 3
+            },
+            {
+              "issue": "The conlang sentence uses 'mo˩' (future marker with low tone) but the lexicon entry for 'mo˩' specifies it as a future tense marker. The phonological specification for 'Suprasegmentals' establishes that 'tone is obligatory on the final syllable of each word' and distinguishes high (˥) and low (˩) tones. The notation 'mo˩' correctly reflects low tone marking, which is appropriate for the morpheme as specified in the lexicon.",
+              "type": "consistency_error",
+              "correction": "No correction needed; this is consistent. However, clarify in documentation that 'mo˩' obligatorily carries low tone as a lexical property of the morpheme, not as a variable tonal marking.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the entire sentence shows the future particle 'mo˩' in the glossing slot, but according to word order rules, particles appear clause-initially before subjects. The morpheme break in 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' correctly reflects this ordering. However, the gloss template uses 'FUT' as a free-standing gloss element rather than attaching it to show its clause-level scope. This is a notation choice rather than an error, but could be clarified.",
+              "type": "glossing_error",
+              "correction": "Consider using consistent notation for clause-level particles: either glossing them as separate [PARTICLE] or prefixing them to the following element to show their clause-level scope. Current practice is acceptable but could be more explicit.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 11272,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Glossing inconsistency: 'i-o˥' is glossed as '3SG.ANIM-PRON.SUBJ' but should be '3SG.ANIM-PRON' or '3SG.ANIM.PRON' since PRON already indicates it's a pronoun, not a separate grammatical category.",
+              "type": "glossing_error",
+              "correction": "Change gloss to 'i-o˥' as '3SG.ANIM-PRON' without redundant SUBJ label, or use '3SG.ANIM-he' if demonstrating pronominal reference.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing redundancy: 'ɑ-i-o˥' is glossed as 'ACC-3SG.ANIM-PRON.OBJ' but the OBJ label is redundant since the ACC prefix already indicates object case. Standard practice would be 'ACC-3SG.ANIM-PRON'.",
+              "type": "glossing_error",
+              "correction": "Simplify gloss to 'ACC-3SG.ANIM-PRON' without redundant OBJ marker.",
+              "priority": 2
+            },
+            {
+              "issue": "The morpheme break in 'i-vop˥' glossed as '3SG.ANIM.SUBJ-give' treats the gender marker as fused with SUBJ agreement, but according to the grammar, subject agreement markers and gender markers are distinct elements. The gloss should distinguish these.",
+              "type": "glossing_error",
+              "correction": "Clarify the morpheme structure. If 'i-' is both gender and subject agreement, the gloss should reflect this clearly, perhaps as 'i- (3SG.ANIM.SUBJ)' or document this fusion more explicitly in the new grammar rule.",
+              "priority": 2
+            },
+            {
+              "issue": "In the first new grammar rule, the word order pattern is stated as '[SUBJ.PRON] [ɑ-GENDER-RECIP.PRON] [THEME.NOM] [GENDER.SUBJ-VERB.STEM]' but the example has 'i-vop˥' where 'i-' is marked only once. According to the rule, both gender agreement on the recipient and gender/subject agreement on the verb should appear, which they do, but the notation could be clearer about whether these are the same morpheme or distinct elements.",
+              "type": "consistency_error",
+              "correction": "Clarify in the grammar rule whether gender markers on recipient pronouns and subject agreement on verbs are homophonous distinct morphemes (as stated in rule 6) or how they interact in this specific construction.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule about object agreement suppression states that 'object agreement infixes' are suppressed when the direct object is expressed, but in the example 'θɑu˥' (water) is expressed and no infix appears on 'i-vop˥'. However, the rule doesn't explicitly confirm whether 'vop' is a ditransitive verb that would normally carry object agreement infixes with null objects, making the suppression claim somewhat implicit rather than demonstrated.",
+              "type": "semantic_error",
+              "correction": "Provide a parallel example showing object agreement on 'vop' with a null/pronominal direct object to demonstrate that agreement is indeed suppressed only when the object is overtly expressed.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on 'Obligatory subject agreement marking on finite verbs with clause-initial future particles' states that subject agreement is 'absolutely obligatory' with future particles and 'may be pragmatically zero-realized' in other contexts. However, the example sentence demonstrates subject agreement being obligatory (which matches the future-marked context), so there's no actual demonstration of the contrast promised.",
+              "type": "semantic_error",
+              "correction": "Provide an example showing subject agreement optionally zero-realized in a past/present neutral context to demonstrate the claimed contrast.",
+              "priority": 2
+            },
+            {
+              "issue": "The example sentence gloss shows 'water.unmarked' for 'θɑu˥', which is accurate but could be more explicit. The notation doesn't clearly indicate that θɑu is in nominative case (unmarked for case) with an oral vowel to distinguish it from the locative suppletive form θɑũ˥.",
+              "type": "glossing_error",
+              "correction": "Change gloss for 'θɑu˥' to 'water.NOM' or 'water (oral vowel; LOC=θɑũ˥)' to make the nominative status and oral/nasal contrast explicit.",
+              "priority": 3
+            },
+            {
+              "issue": "The notation 'i-vop˥' in the example uses a single morpheme break, treating 'i-' as one unit, but according to new grammar rule 6, the language treats gender agreement markers and subject agreement prefixes as 'distinct morphological elements.' The gloss should reflect whether this is a true fusion or dual marking of the same position.",
+              "type": "consistency_error",
+              "correction": "Clarify whether 'i-' in 'i-vop˥' represents a single fused morpheme or distinct subject agreement + gender marking. If distinct, consider whether the morpheme break notation should reflect this (e.g., 'i-vop' vs. 'i-vop' with annotation).",
+              "priority": 2
+            },
+            {
+              "issue": "The first new grammar rule describes 'recipient-prominent marking' but doesn't explicitly state which of the three lexicalized locative exceptions (tʃoŋ.kɑ, pʃiʃ, θɑu) this applies to. The example uses θɑu (water), which is one of the locative exceptions. The rule should clarify whether the recipient-prominent pattern interacts with the lexicalized locative exception status of the theme argument.",
+              "type": "consistency_error",
+              "correction": "In the grammar rule, explicitly note that θɑu appears in its nominative form (oral vowel) in this example and that the locative exception lexicalization does not affect the ditransitive marking pattern documented here.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 14419,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Glossing notation inconsistency: 'ɑ-i-o˥' is glossed as 'ACC-3SG.ANIM-PRON' but according to the grammar rule for pronominal complexes, the morpheme breaks should be explicitly marked. The current notation obscures whether this is [ɑ-][i-][o˥] or [ɑ-i-][o˥].",
+              "type": "glossing_error",
+              "correction": "The morpheme break should be explicit: ɑ-i-o˥ with gloss 'ACC-3SG.ANIM-PRON' is acceptable as written, but the new grammar rule (rule 7) specifies that morpheme breaks should explicitly distinguish homophonous elements through 'position-specific gloss labels.' The current gloss does achieve this distinction through the label '3SG.ANIM' vs 'PRON', so this is internally consistent with rule 7's notation requirements.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule 2 states that subject agreement marking is 'obligatory' and 'phonologically realized' on finite verbs with future particles, but this creates a potential contradiction with the documented pattern in the base grammar that shows subject agreement as 'optional in neutral past/present discourse contexts.' The rule correctly notes this distinction exists, but the phrasing could more clearly specify that the obligatory realization applies ONLY in future-marked contexts.",
+              "type": "consistency_error",
+              "correction": "The rule is actually correctly specified in the justification section, which states 'with future marking, subject agreement must be phonologically present without exception' and contrasts this with neutral contexts. The rule is consistent with the grammar; this is a clarity issue rather than a logical error. No correction needed—the rule is accurate as written.",
+              "priority": 3
+            },
+            {
+              "issue": "New grammar rule 6 specifies that object agreement infixes are 'suppressed' with expressed direct objects and describes this as 'zero morpheme realization' occupying a structural position. However, the lexical entry for 'vop' (give) describes it as a 'ditransitive verb with recipient-prominent marking' and notes 'object agreement infixes suppressed when direct object is overtly expressed.' This is consistent with the rule, but the interaction between ditransitive marking and object agreement suppression could be more explicitly clarified in the rule itself.",
+              "type": "consistency_error",
+              "correction": "Add explicit clarification to rule 6 that recipient-prominent ditransitive verbs follow the same object agreement suppression pattern as other transitive verbs: when the theme (direct object) is overtly expressed, object agreement is suppressed regardless of whether the verb is monotransitive or ditransitive. The rule as written is correct but could be enhanced for clarity.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' shows the subject pronoun 'i-o˥' appearing after the future particle and before the recipient accusative pronoun. According to the grammar, word order is strictly SOV: [Subject] [Indirect Object] [Direct Object] [Verb]. The order shown (Subject + Recipient + Theme + Verb) is correct, but the glossing does not explicitly mark the slot roles.",
+              "type": "glossing_error",
+              "correction": "The word order is correct per SOV rules. The gloss could be enhanced by adding slot markers (e.g., [SUBJ] [RECIP] [THEME] [V]) to make the argument structure explicit, though this is not required by the existing glossing conventions. Current gloss is acceptable.",
+              "priority": 3
+            },
+            {
+              "issue": "New grammar rule 1 describes recipient-prominent marking as specific to 'give'-type verbs and 'semantically-related transfer predicates,' but does not define what constitutes 'semantically-related transfer predicates.' This creates ambiguity about which other verbs should follow this pattern.",
+              "type": "consistency_error",
+              "correction": "Add explicit examples or semantic definition of 'semantically-related transfer predicates' (e.g., 'donate, hand, pass, deliver, transmit'). Rule 7 partially addresses this by restricting the scope to 'give'-type verbs and three-place predicates expressing transfer of possession, which is more precise but still leaves room for interpretation. The rule should provide explicit semantic or lexical criteria for identifying which predicates receive recipient-prominent marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexical entry for 'vop˥' (give) states it is a 'ditransitive verb with recipient-prominent marking' and describes the argument structure as 'AGENT [subject agreement prefix i-], RECIPIENT [ACC-marked indirect object], THEME [nominative direct object unmarked].' However, the glossing convention in the sentence treats 'i-' on the verb as subject agreement, which is correct. This is internally consistent but the rule could clarify that the subject agreement prefix on the verb is distinct from the gender agreement prefix on pronouns.",
+              "type": "consistency_error",
+              "correction": "The rule and lexical entry are consistent. The distinction between subject agreement and gender agreement is correctly specified in rule 7 of the new grammar rules, which explicitly addresses homophonous but structurally distinct morphological elements. No correction needed.",
+              "priority": 3
+            },
+            {
+              "issue": "The nominalized form referenced in the new rules (e.g., 'kicking' as a nominalized form) uses obligatory nasal vowel marking per the grammar entry for nominalizations. However, in the example sentence, no nominalized forms appear, so this consistency cannot be verified in the provided translation.",
+              "type": "consistency_error",
+              "correction": "While this is not a direct error in the translation provided, any future translations including nominalized verbs should ensure they carry the obligatory nasal vowel marking as specified in the grammar. This is a note for future translations rather than an error in the current translation.",
+              "priority": 3
+            },
+            {
+              "issue": "New grammar rule 3 states that subject agreement marking is 'obligatory phonologically realized' in future-marked contexts. The example 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' shows this correctly—the subject pronoun 'i-o˥' is explicitly expressed AND the verb 'i-vop˥' carries subject agreement prefix 'i-', which is redundant but required per the rule. This is correctly implemented.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The rule and example are consistent. The redundancy (double marking of subject) is grammatically required by the rule and correctly implemented in the sentence.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for 'θɑu˥' lists 'water (nominative form with oral vowel ɑ; lexicalized locative exception uses suppletive nasal vowel form θɑũ˥).' The nominative marking is specified as 'unmarked' and 'oral vowel base form,' and the locative uses a 'suppletive nasal vowel form.' The sentence correctly shows 'θɑu˥' (nominative, direct object) without case prefix, which is accurate per the grammar rule on nominative case being unmarked.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The nominative form of 'water' (θɑu˥) is correctly used in the sentence as an unmarked direct object. The rule and lexical entry are consistent with the usage.",
+              "priority": 3
+            },
+            {
+              "issue": "New grammar rule 5 states 'Nominative case is unmarked on nominals' and specifies that 'nominative direct objects appear unmarked (θɑu˥) in contrast to the accusative-marked recipient pronoun.' This is correctly shown in the sentence where the direct object 'θɑu˥' carries no case prefix while the recipient 'ɑ-i-o˥' carries the accusative prefix 'ɑ-'. The rule and example are consistent.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The rule and example correctly demonstrate the contrast between nominative (unmarked) and accusative (marked with ɑ-) case.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules section includes 7 detailed rules explaining ditransitive marking, subject agreement, future particles, and other aspects. These are extensive and comprehensive, but rule 4 (future particle precludes past tense marking) and rule 3 (obligatory subject agreement with future) together create a complex interaction that could benefit from explicit clarification about how these rules interact when both are relevant. However, the rules as written do not contradict each other.",
+              "type": "consistency_error",
+              "correction": "The rules are logically consistent. Rule 3 addresses subject agreement realization, while rule 4 addresses temporal incompatibility. These are independent constraints that can coexist. No correction needed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 16014,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss for 'mo˩' is labeled as 'FUT' but the new grammar rule explicitly states it marks 'future time reference on matrix clause' and is incompatible with past tense marking. The gloss label should be more specific to distinguish it from other tense/aspect markers.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'FUT' to 'FUT.PART' (future particle) to consistently reflect its status as a clause-initial particle distinct from verbal tense morphology, as documented in entry 19 and the grammar section.",
+              "priority": 3
+            },
+            {
+              "issue": "The morpheme break notation in the gloss uses 'ɑ-i-o˥' suggesting three separate morphemes (ɑ-, i-, o˥), but the grammar rule and lexical documentation for entry 12 (i- prefix) clarifies that gender markers on pronouns form a 'unified pronominal complex.' The notation could be misleading about morpheme boundaries.",
+              "type": "glossing_error",
+              "correction": "Consider clarifying in the glossing conventions section that case-marked pronouns like 'ɑ-i-o˥' represent multiple stacked prefixes forming a unified complex, with morpheme breaks explicitly indicated. Add a note: 'ɑ- [case prefix] i- [gender marker] o˥ [pronoun stem]' to show the layered structure while maintaining clarity about the unified pronominal complex.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'ACC-3SG.ANIM-PRON' correctly identifies the components but the new grammar rule states this forms a 'unified pronominal complex' with 'recipient-prominent marking.' The gloss label should perhaps reflect the recipient role rather than generic 'PRON'.",
+              "type": "glossing_error",
+              "correction": "Consider adding recipient role information in context-sensitive glossing: 'ACC-3SG.ANIM-RECIP.PRON' (as shown in the new grammar rule justification) would be more semantically transparent, though the current gloss is technically accurate.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'θɑu˥' is marked as nominative in the example with gloss 'water.NOM', but the lexicon entry 116 for θɑu indicates it's one of three lexicalized locative exceptions that uses nasal vowel (θɑũ) for locative case. The nominative form is correctly shown as 'θɑu˥' (oral vowel), but the lexicon entry should be cross-referenced more explicitly in the translation documentation.",
+              "type": "consistency_error",
+              "correction": "Add explicit cross-reference in the new words section: 'θɑu˥ (water, nominative form with oral vowel; lexicalized locative exception - see lexicon entry 116 for locative suppletive nasal vowel form θɑũ˥)' to ensure learners understand this word's special behavior.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for 'i-vop˥' shows 'i-' as subject agreement prefix with gloss '3SG.ANIM.SUBJ', but the new grammar rule on 'Gender agreement and subject agreement marking on pronouns and verbs' (rule 6) emphasizes these are 'distinct morphological elements' from the specificity marker. The gloss correctly distinguishes them through different labels (3SG.ANIM.SUBJ vs PRON), but this subtle distinction could be clearer.",
+              "type": "glossing_error",
+              "correction": "The glossing is technically correct in using position-specific labels. Consider adding a note in the morpheme break documentation that explains the distinction between homophonous 'i-' on pronouns (gender marker forming pronominal complex) vs 'i-' on verbs (subject agreement marker realizing gender-person-number).",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure in the example follows [FUT] [SUBJ.PRON] [RECIP.ACC] [THEME.NOM] [VERB] pattern, but the new grammar rule specifies this exact ordering as the recipient-prominent pattern. No structural ambiguity exists, but the statement in the rule about 'recipient-prominent pattern marks the recipient (indirect object) with accusative case rather than the theme (direct object)' could mislead readers into thinking this ordering is unusual. It should emphasize that this is the standard SOV pattern with case marking changes.",
+              "type": "consistency_error",
+              "correction": "In the justification for the first new grammar rule, clarify: 'The recipient-prominent marking system maintains strict SOV word order [FUT.PART] [SUBJ] [RECIP.ACC] [THEME.NOM] [VERB.SUBJ.AGREEMENT] standard to the language, with the grammatical innovation being accusative case marking of the recipient (indirect object) rather than the theme (direct object), which is atypical cross-linguistically for 'give'-type verbs.'",
+              "priority": 2
+            },
+            {
+              "issue": "The lexical entry for 'vop˥' describes it as 'ditransitive verb with recipient-prominent marking; obligatory three-place argument structure: AGENT [3SG.ANIM subject agreement prefix i-], RECIPIENT [ACC-marked indirect object with case prefix ɑ- and gender agreement i- forming pronominal complex], THEME [nominative direct object unmarked]'. However, the entry does not explicitly note that this is semantically restricted to 'give'-type verbs and related transfer predicates, as documented in new grammar rule 7. The lexical entry should cross-reference this restriction.",
+              "type": "consistency_error",
+              "correction": "Add to the vop˥ lexical entry: 'Recipient-prominent marking applies to 'give'-type verbs and semantically-related transfer predicates expressing transfer of possession. See new grammar rule 7 for scope restrictions. Other ditransitive verbs may employ different argument marking patterns.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule 2 on 'Obligatory subject agreement marking on finite verbs with clause-initial future particles' states that 'subject agreement marking must be phonologically present on the verb in all contexts, even when the subject is explicitly expressed as a separate pronoun.' This is demonstrated correctly in the example (i-o˥ ... i-vop˥), but the rule should clarify whether this obligatory realization applies only to future-marked clauses or to all finite verbs, as it currently does.",
+              "type": "grammatical_violation",
+              "correction": "The rule correctly scopes this to future-marked contexts ('When mo˩ appears in clause-initial position'), so no correction is needed. The rule is internally consistent.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss notation uses 'ɑ-i-o˥' for the recipient pronoun, but according to the morpheme ordering template in the grammar, case prefixes attach before the stem, and gender markers appear as separable prefixes on pronouns forming pronominal complexes. The notation is correct, but the interaction with the entry on 'Gender agreement and subject agreement marking' (rule 6) could be clearer about how the morpheme breaks are justified.",
+              "type": "glossing_error",
+              "correction": "No correction needed - the gloss is accurate. However, adding an explicit note to the new grammar rules clarifying that 'ɑ-i-o˥' represents three stacked morphemes (case prefix ɑ-, gender marker i-, pronoun stem o˥) forming a unified complex would improve pedagogical clarity.",
+              "priority": 3
+            },
+            {
+              "issue": "New grammar rule 5 on 'Nominative case is unmarked on nominals' states that nominative case is 'signaled by the absence of obligatory case marking (no prefix)' and uses 'unmarked/oral vowels in the nominal stem.' However, the rule then discusses three lexicalized locative exceptions that use 'nasal vowel base form' for nominative. This could be confusing - the rule should clarify that lexicalized exceptions still use 'oral vowels' for nominative, not nasal vowels.",
+              "type": "grammatical_violation",
+              "correction": "In rule 5 justification, clarify: 'For the three lexicalized locative exceptions (θɑu 'water', tʃoŋ.kɑ 'house', pʃiʃ 'fire'), the nominative form uses the oral vowel base form (e.g., θɑu for water nominative), which is explicitly distinguished from the locative suppletive nasal vowel form (θɑũ for water locative). The lexicalized exceptions still follow the unmarked/oral vowel pattern for nominative case; the nasal vowel is used only for locative case in these three words.'",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule 2 justification includes 'this obligatory phonological realization of subject agreement marking applies to all subjects (pronominal and nominal) in future-marked contexts.' However, the grammar section under 'Pronoun System' and 'Agreement Morphology' states that subject agreement with pronominal subjects 'is typically omitted' in neutral discourse. The new rule appears to create an exception to this general pattern specific to future marking, which is correctly stated but should be highlighted more clearly as overriding the default pattern.",
+              "type": "consistency_error",
+              "correction": "The rule correctly states this is specific to future-marked contexts. No correction needed, but the rule could benefit from an explicit statement: 'This obligatory realization in future-marked contexts overrides the default pattern where subject agreement with pronominal subjects is optional in neutral discourse.'",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 17456,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss for 'θɑu˥' lists it as 'water (nominative form with oral vowel ɑ; lexicalized locative exception...)' but the new_grammar_rules entry 5 states that nominative case is 'unmarked' and 'realized as an unmarked form without case prefixes.' The gloss should simply indicate 'water.NOM' without elaborating on the oral vowel distinction in the basic gloss line, as this detail belongs in the lexical entry, not the sentence-level gloss.",
+              "type": "glossing_error",
+              "correction": "Change the gloss line entry for θɑu˥ from listing detailed phonological and morphological information to a simple 'water.NOM' format. Reserve the detailed explanation for the new_words entry, which already contains this information.",
+              "priority": 2
+            },
+            {
+              "issue": "In the new_grammar_rules entry 2, the justification states 'obligatory phonological realization of subject agreement marking applies to all subjects (pronominal and nominal)' but then clarifies 'including contexts where the subject is doubly expressed as an overt pronoun.' However, the example sentence shows 'i-o˥' as an overt pronoun subject followed by 'i-vop˥' with subject agreement. While this is grammatically correct per the rules, the gloss could be clearer about whether the initial 'i-o˥' is functioning as a topicalized/doubled subject or a standard subject position.",
+              "type": "consistency_error",
+              "correction": "No change needed to the translation itself, but the documentation could clarify whether doubled subjects in future-marked contexts are a standard feature or restricted to certain discourse conditions. The example is grammatically correct as written.",
+              "priority": 3
+            },
+            {
+              "issue": "The morpheme break for 'ɑ-i-o˥' in the gloss shows 'ACC-3SG.ANIM-PRON' which correctly represents three morphemes. However, new_grammar_rules entry 6 states these form a 'unified pronominal complex' and entry 7 clarifies that gender marking (i-) is 'a component within the accusative-marked pronominal complex.' The notation and labeling are consistent, but learners might benefit from clearer indication that this is a single complex rather than three stacked independent morphemes.",
+              "type": "glossing_error",
+              "correction": "Consider adding a note in the gloss that brackets these morphemes together: 'ACC-[3SG.ANIM-PRON]' or use formatting to indicate they form a unified complex. The current notation is not technically incorrect but could be clearer.",
+              "priority": 3
+            },
+            {
+              "issue": "In new_grammar_rules entry 1, the rule describes recipient-prominent marking where 'accusative case prefix ɑ- followed by gender agreement marking (i- for 3SG.ANIM)' forms the complex. The lexicon entry for 'vop˥' states it is 'ditransitive verb with recipient-prominent marking' and 'obligatory three-place argument structure: AGENT [subject agreement prefix i-], RECIPIENT [ACC-marked indirect object...], THEME [nominative direct object unmarked].' This is accurate and consistent, but the description could emphasize that the RECIPIENT argument (not the THEME/patient) receives accusative marking, which is typologically unusual.",
+              "type": "consistency_error",
+              "correction": "The translation correctly implements the recipient-prominent pattern. No correction needed; the new_grammar_rules entry already notes this is 'atypical cross-linguistically for give-type verbs.' The translation is internally consistent.",
+              "priority": 3
+            },
+            {
+              "issue": "New_grammar_rules entry 5 states 'nominative case is unmarked on nominals' and 'nominative case is signaled by the absence of obligatory case marking (no prefix).' However, it then notes that for the three locative exceptions (including θɑu), the nominative form 'uses the oral vowel base form (e.g., θɑu for water nominative).' This correctly distinguishes between the unmarked (absence of prefix) and the phonological marking (oral vs. nasal vowel), but it creates potential confusion about whether the oral vowel is part of 'nominative marking' or merely a phonological property of the base form.",
+              "type": "consistency_error",
+              "correction": "The rule is actually correct: nominative is unmarked (no prefix), and the oral/nasal vowel distinction is a separate suprasegmental feature used to mark locative in these three exceptions. The confusion is clarified by the statement 'nominative is fundamentally unmarked, with case marking appearing only for oblique or non-core arguments.' The translation is consistent; this is a clarification issue in reading comprehension.",
+              "priority": 3
+            },
+            {
+              "issue": "New_grammar_rules entry 2 on obligatory subject agreement states that future marking 'triggers obligatory subject agreement realization.' The example shows 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' where both the subject pronoun 'i-o˥' and verb 'i-vop˥' carry the animate gender marker. While this demonstrates obligatory realization, it doesn't demonstrate how this differs from the 'optional' realization in neutral past/present contexts. Without a parallel past-tense example, the contrast is not fully illustrated.",
+              "type": "consistency_error",
+              "correction": "Consider providing a parallel example with past tense (e.g., 'i-o˥ ɑ-i-o˥ θɑu˥ i-vop-nt˥') showing optional subject agreement realization to fully illustrate the contrast. The current example is not incorrect but incomplete for pedagogical purposes.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'mo˩ i-o˥ ɑ-i-o˥ θɑu˥ i-vop˥' follows the documented SOV word order with clause-initial future marker. However, checking against the grammar's statement that 'The basic clause structure is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb]' and the note that 'Clause-level particles (future mo˩...) appear clause-initially, preceding the subject,' the word order appears correct. The indirect object (recipient) 'ɑ-i-o˥' appears before the direct object (theme) 'θɑu˥' as specified in entry 1 of new_grammar_rules. No violation detected.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The word order is correct: [mo˩ FUT] [i-o˥ SUBJ] [ɑ-i-o˥ RECIP.ACC] [θɑu˥ THEME.NOM] [i-vop˥ VERB.SUBJ.AGREEMENT].",
+              "priority": 3
+            },
+            {
+              "issue": "In the lexicon, the entry for 'vop˥' describes it as 'ditransitive verb with recipient-prominent marking; obligatory three-place argument structure: AGENT [3SG.ANIM subject agreement prefix i-], RECIPIENT [ACC-marked indirect object with case prefix ɑ- and gender agreement i- forming pronominal complex], THEME [nominative direct object unmarked without case marking].' This matches the new_grammar_rules entry 1 and entry 7 precisely. No issue detected; internal consistency is maintained.",
+              "type": "consistency_error",
+              "correction": "No correction needed. The lexical entry for 'vop˥' is consistent with all grammar rules and the example sentence.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 18588,
+        "amended": false
+      }
+    ]
+  }
+}

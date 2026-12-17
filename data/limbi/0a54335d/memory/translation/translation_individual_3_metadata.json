@@ -1,0 +1,390 @@
+{
+  "input_sentence": "She will give him water.",
+  "lexicon_available": true,
+  "sentence_index": 3,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 5,
+      "issues": [
+        {
+          "issue": "The sentence encodes the recipient as a locative phrase (mɔ́ tɔ́lɔ̀, 'at/in person'). The specification has no ditransitive or recipient construction, and the lexicon gives mɔ́ only as 'in; at', so the recipient role is not expressed in a way the grammar supports. The translator acknowledges this in the gloss.",
+          "type": "grammatical_violation",
+          "correction": "Either avoid the recipient role, or add a documented grammar rule for recipients (e.g., a new function item or a dative-type marker) in new_grammar_rules, and gloss it accordingly. Alternatively, rephrase the clause so it does not require a recipient argument.",
+          "priority": 1
+        },
+        {
+          "issue": "The gloss 'LOC person' and the translation's apparent meaning ('gave water to a person') do not match. A locative 'at person' does not mean 'to a person', so the semantic content of the recipient is lost or misrepresented.",
+          "type": "semantic_error",
+          "correction": "Revise the gloss and translation to match the actual grammatical function of mɔ́, or use a construction that conveys the intended recipient meaning within the documented grammar.",
+          "priority": 1
+        },
+        {
+          "issue": "The new_grammar_rules field is empty even though the translation depends on an undocumented argument structure for 'give' (a three-argument verb with recipient marked by a locative). This is an unjustified inference.",
+          "type": "consistency_error",
+          "correction": "Either document the recipient construction as a new grammar rule, or revise the translation so it uses only documented constructions.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss for the verb says 'give(NEW)-3SG.A.3SG.O' with 'giver unexpressed'. This is permitted for third-person arguments, but the gloss relies on the unsupported recipient analysis and does not clearly map the three roles (giver, recipient, theme) onto the morphology.",
+          "type": "glossing_error",
+          "correction": "Gloss the sentence with each argument role explicitly tied to its marker, and note that the recipient has no documented marking if it remains unsupported.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The third-person pronoun sɛ̀ 'him/her' is newly introduced, but the specification states that third-person pronouns are not described in this grammar. The translation invents a pronoun category without acknowledging that it extends the specified system.",
+              "type": "grammatical_violation",
+              "correction": "Either express the recipient through an allowed construction, or explicitly flag sɛ̀ as a proposed extension of the grammar. Do not present it as an established pronoun.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses '3SG.OBL', an oblique case category that is not defined anywhere in the specification. Case is expressed only by free function words (ní, kà), and no oblique case exists.",
+              "type": "glossing_error",
+              "correction": "Gloss sɛ̀ as '3SG' or '3SG.PRON' and define it consistently, without introducing an undefined OBL case.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DAT 3SG.OBL' and the new-word entry 'him' are inconsistent with the rule's claim that sɛ̀ is 'him/her'. The English translation of the sentence is unstated, and the gender-neutral sɛ̀ is glossed as masculine 'him' in the word list while the rule says 'him/her'.",
+              "type": "consistency_error",
+              "correction": "Use a consistent gloss and meaning for sɛ̀ (for example '3SG (him/her)') across the new-word entry, the gloss line, and the rule text.",
+              "priority": 3
+            },
+            {
+              "issue": "The dative tà is justified as a clause-level adjunct parallel to locative phrases, but the recipient is an argument of a ditransitive verb. The spec gives no evidence that adjuncts can encode core arguments, and the rule conflicts with the claim that the verb agreement marks only one object.",
+              "type": "grammatical_violation",
+              "correction": "Justify tà as a core-argument dative marker or describe the recipient phrase as an argument, and clarify how it relates to the stated typology of adjuncts.",
+              "priority": 3
+            },
+            {
+              "issue": "The translated sentence is not presented with an English free translation, so the intended meaning (for example 'She will give him water') cannot be verified against the gloss. The subject is dropped entirely, and the sentence leaves the agent and its gender ambiguous.",
+              "type": "semantic_error",
+              "correction": "Provide an explicit free translation, and clarify that the omitted subject is indexed by -lù (3SG.A) and the referent of sɛ̀.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2450,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The dative preposition tà, the future marker ɾà, and the third-person pronoun sɛ̀ are not in the specification. The translation introduces them as proposed extensions, so the sentence depends on unestablished grammar.",
+              "type": "consistency_error",
+              "correction": "Either avoid unattested items (e.g., express the recipient with an existing construction or restrict the output to attested forms), or clearly mark all three as provisional in the glossary and rules, noting that the specification does not license them.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb pɔ́ɾɔ̀ 'to give' is a new root presented without a '(new)' marker in the sentence, and it is absent from the lexicon. Its back harmonic set and -lù selection are consistent with the spec, but it is not yet an established lexical item.",
+              "type": "lexical_error",
+              "correction": "Mark pɔ́ɾɔ̀ as a new item in the sentence and add it to the lexicon with its POS, harmonic class, and suffix selection.",
+              "priority": 3
+            },
+            {
+              "issue": "The object marker kà is glossed as 'OBJ', while the specification's glossing convention defines it as ACC (accusative).",
+              "type": "glossing_error",
+              "correction": "Change the gloss of kà from OBJ to ACC to match the grammar's glossing conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule text claims a ditransitive verb marks the recipient with a preposition because agreement indexes only one object. This is an invented grammatical principle that is not described in the specification, which only describes agreement for subject and object.",
+              "type": "grammatical_violation",
+              "correction": "Present the recipient-marking strategy explicitly as a proposal outside the specified grammar, or restructure the translation to use only attested constructions.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2406,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The new verb pɔ́ɾɔ̀ 'to give' is a ditransitive verb, but the sentence supplies only one argument (xɔ́lɔ̀ 'water'). The recipient is omitted, so the sentence does not express a complete giving event, and the meaning is altered.",
+              "type": "semantic_error",
+              "correction": "Add an overt recipient, marked with a valid construction (for example, a postpositional or noun phrase following the verb's argument structure), or gloss the sentence as an incomplete giving event and justify the omission within the grammar's rules.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule justification states that the sentence 'uses only attested forms,' yet the sentence introduces a new verb, pɔ́ɾɔ̀, that appears nowhere in the specification's lexicon. This is internally inconsistent.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to acknowledge that a new lexical item is introduced, or avoid introducing a new verb by expressing the meaning with attested vocabulary.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence has no overt subject or recipient, and the rule justification relies on the agreement suffix alone to indicate the subject. Although third-person arguments may be unexpressed, the translation leaves the event's participants almost entirely unspecified, which reduces faithfulness to the intended meaning.",
+              "type": "semantic_error",
+              "correction": "Provide a full noun phrase or unexpressed-argument context that clarifies who gave the water and to whom, or state the intended referents in the gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification text discusses removed forms (ɾà, tà, sɛ̀) that were never part of the original intended sentence, adding unnecessary and confusing explanation about the translation process rather than the sentence itself.",
+              "type": "consistency_error",
+              "correction": "Remove references to discarded forms from the rule justification and state only the grammatical basis for the sentence's structure.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1110,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The rule reassigns the 3SG.O slot of the fused suffix -lù to the recipient, while the theme is marked as the object with kà. The established grammar defines -lù's object slot as indexing the object, so this contradicts the existing agreement system.",
+              "type": "grammatical_violation",
+              "correction": "Keep 3SG.O indexing the object (theme 'water'). Express the recipient with a separate, attested mechanism (e.g., a new postposition or a locative-type function item), or restrict -lù to indexing the theme and add the recipient as an explicit noun phrase.",
+              "priority": 1
+            },
+            {
+              "issue": "The recipient is not overtly expressed and is only 'indexed' through a reinterpreted agreement slot. The sentence therefore reads as 'he/she gave water' with an unspecified recipient, and the translation's stated meaning ('give water to someone') is not supported by the sentence itself.",
+              "type": "semantic_error",
+              "correction": "Add an overt recipient noun phrase, or provide an explicit, consistent way to encode the recipient, and gloss it accordingly.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss '3SG.A.3SG.O(recipient)' is non-standard and misrepresents the morpheme's function, since the grammar glosses the object slot as the object and does not define a recipient gloss.",
+              "type": "glossing_error",
+              "correction": "Gloss -lù as 3SG.A.3SG.O consistently with the lexicon, and separately gloss the recipient element if one is added.",
+              "priority": 2
+            },
+            {
+              "issue": "The new verb pɔ́ɾɔ̀ 'give' is introduced in the new_words field with a long description instead of a lexicon-style entry (word, translation, POS, harmony class, frequency), and it is not reflected in the existing lexicon format.",
+              "type": "lexical_error",
+              "correction": "Add pɔ́ɾɔ̀ to the lexicon using the standard format: word, translation (verb, 'to give'), harmonic class (back), suffix compatibility (-lù/-ɲù), and frequency note.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule is presented as a general ditransitive rule, but the grammar has no established ditransitive construction, so the rule adds an unattested structure that conflicts with the existing verb-agreement description.",
+              "type": "consistency_error",
+              "correction": "Either remove the rule or revise it so it agrees with the established object-agreement system and documents the recipient marking explicitly.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1169,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new recipient postposition ɾɔ̀ 'to' is placed after its noun phrase. The Syntax section states that adpositions are head-initial, with the prepositions mɔ́ and ɾí preceding their noun phrases. The Lexicon also marks both as head-initial. Only kà and lɔ́m are documented as noun-final dependents.",
+              "type": "grammatical_violation",
+              "correction": "Either place ɾɔ̀ before its noun phrase (ɾɔ̀ tɔ́lɔ̀ xɔ́lɔ̀ kà ħà pɔ́ɾɔ̀-lù, with word order adjusted to keep the object marker attached to the theme), or explicitly justify and document a new postposed adposition class and reconcile it with the head-initial adposition rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for ɾɔ̀ states that it follows the back harmonic set 'so the sentence stays phonologically consistent'. Function items keep fixed vowels and do not undergo harmony, so harmonic agreement is not a relevant constraint. The justification misstates the phonological rule.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to say that ɾɔ̀ is a fixed-vowel function item, which is compatible with the sentence's back-class vowels without undergoing harmony.",
+              "priority": 3
+            },
+            {
+              "issue": "The new postposition ɾɔ̀ and the new noun tɔ́lɔ̀ are introduced in the translation but are not listed in the lexicon or function-item lists, so the translation depends on undocumented items.",
+              "type": "lexical_error",
+              "correction": "Add tɔ́lɔ̀ 'person', ɾɔ̀ 'to', and pɔ́ɾɔ̀ 'give' to the lexicon with their categories and harmonic class, and add ɾɔ̀ to the function-item list if it is a function item.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1440,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new function item ɾɔ̀ 'to' is introduced as a fixed-vowel function item, but the specification does not list it among the function items and gives no basis for it beyond the preposition pattern. Its status as a closed-class item is asserted rather than established.",
+              "type": "lexical_error",
+              "correction": "Either mark ɾɔ̀ explicitly as a newly coined function item in the lexicon or express the recipient with an existing adposition (or a new item clearly flagged as an innovation), and note that it extends the function-item inventory.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence has no overt subject and no subject marker ní. The gloss and translation leave the giver unspecified, although the agreement suffix -lù indexes a 3SG agent. This is permitted by the spec but the rule commentary does not note it.",
+              "type": "glossing_error",
+              "correction": "Add a note in the gloss or rule explaining that the 3SG agent is unexpressed and recovered from the agreement suffix, so the 3SG.A slot is clearly tied to an unstated giver.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry for ɾɔ̀ says it 'precedes its noun phrase', but the justification states that ɾɔ̀ 'does not undergo vowel harmony' and is 'compatible' with back vowels. The explanation for why its back vowel is acceptable with back-class roots is circular, since fixed-vowel function items are exempt from harmony rather than compatible with it.",
+              "type": "grammatical_violation",
+              "correction": "Restate the justification: ɾɔ̀ is a free function word with a fixed back vowel and is exempt from harmony, so no compatibility condition applies.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1629,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The translation coins a new function item, the preposition ɾɔ̀ 'to'. The specification gives a closed function-item inventory and does not provide for new function items. The recipient could instead be marked with an existing adposition such as mɔ́ 'LOC' or ɾí 'COM', or the grammar would need an explicit rule licensing new function items.",
+              "type": "grammatical_violation",
+              "correction": "Remove the invented function item ɾɔ̀ and mark the recipient with an existing postposition or preposition, or explicitly justify in the specification how new function items can be added.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification claims ɾɔ̀ is 'exempt from vowel harmony' because of its fixed back vowel. The specification only says function items keep their fixed vowels and do not undergo harmony. The 'exemption' is an ad hoc framing rather than a rule derived from the grammar.",
+              "type": "phonological_violation",
+              "correction": "Restate the justification using the spec's own rule: function items are separate phonological words that keep their fixed vowels and do not undergo harmony, without implying a special exemption.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line does not gloss the lexical items. ɾɔ̀ is glossed only in the new_words entry, and tɔ́lɔ̀ ('person') and pɔ́ɾɔ̀ ('give') are not glossed in the interlinear gloss. The gloss also uses 'to' and 'give' as English words without the morpheme-by-morpheme alignment expected for the other glossed items.",
+              "type": "glossing_error",
+              "correction": "Gloss each word in the interlinear line, for example 'to person water ACC PST give-3SG.A.3SG.O', with the new words shown with their glosses consistently (ɾɔ̀ = DAT or GOAL, tɔ́lɔ̀ = person, pɔ́ɾɔ̀ = give).",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical items tɔ́lɔ̀ 'person' and pɔ́ɾɔ̀ 'give' are not added to the lexicon in the specification, so the translation is not consistent with the stated lexicon. Their harmonic class and suffix behaviour are only asserted in the new_words field.",
+              "type": "consistency_error",
+              "correction": "Add entries for tɔ́lɔ̀ and pɔ́ɾɔ̀ (and ɾɔ̀ if retained) to the lexicon with their POS, harmonic class, and notes.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence omits the subject marker ní without comment, even though the grammar presents ní as a very frequent clause-initial subject marker. The rule that the giver is unexpressed does not state whether ní may be dropped with a recovered third-person subject.",
+              "type": "grammatical_violation",
+              "correction": "Either add a note that ní is omitted when the subject is an unexpressed third-person argument, citing the spec's rule on unexpressed third-person arguments, or confirm that the subject marker is obligatorily absent in this construction.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1972,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The recipient is marked with the locative postposition mɔ́, which the specification defines only as 'in; at'. Extending it to a goal/recipient sense is an undocumented grammatical innovation.",
+              "type": "grammatical_violation",
+              "correction": "Either describe mɔ́ with a goal/recipient sense in the lexicon and grammar, or use a dedicated recipient strategy consistent with the existing system and document it as a new rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss labels mɔ́ as LOC while the rule text says it is used 'with its goal sense'. The gloss does not match the intended function.",
+              "type": "glossing_error",
+              "correction": "Gloss the recipient marker with an appropriate label (e.g., GOAL or DAT) that matches the new rule, or remove the claim that it is the existing locative.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification says 'No new function item is introduced', yet the recipient construction is a new grammatical use of an existing item that the specification does not license.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to acknowledge that a new semantic function of mɔ́ is being introduced, or choose a construction already supported by the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The new roots tɔ́lɔ̀ 'person' and pɔ́ɾɔ̀ 'to give' are presented as new words, but the gloss and new_words entries do not indicate they are new items for the lexicon, and the lexicon was not updated for them.",
+              "type": "lexical_error",
+              "correction": "Mark these as new roots in the gloss and provide lexicon entries consistent with the existing format.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb form -lù encodes only agent and theme. The recipient is not indexed, and the translation does not note how a three-argument event is handled in an agreement system that covers only two arguments.",
+              "type": "grammatical_violation",
+              "correction": "Add a note describing how the recipient is licensed in the absence of agreement for it, or confirm that the recipient is expressed only by the postpositional phrase.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1752,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The recipient is marked with mɔ́, which the lexicon defines only as a locative ('in; at'). Extending it to goal or recipient marking is an invented grammatical rule that the specification does not license. The translation flags it, but the sentence still depends on an unsanctioned function.",
+              "type": "grammatical_violation",
+              "correction": "Either restrict the translation to existing functions (for example, express the recipient in a way the grammar already supports and note that the ditransitive construction is not described), or treat the mɔ́ extension as a proposed lexicon/grammar update that is explicitly marked as unvalidated, without presenting it as a settled rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses 'GOAL' for mɔ́, a label not in the specification's gloss conventions. The lexicon and grammar gloss mɔ́ as LOC.",
+              "type": "glossing_error",
+              "correction": "Gloss mɔ́ as LOC (or, if the new extension is kept, as LOC/GOAL with an explicit note that GOAL is a proposed gloss not in the existing inventory).",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are given as word-to-gloss dictionaries with ad hoc descriptions, and they lack the lexicon's required fields (pos, harmonic class, frequency, notes). The new roots tɔ́lɔ̀ and pɔ́ɾɔ̀ are also not formally added to the lexicon.",
+              "type": "consistency_error",
+              "correction": "Provide new lexicon entries in the lexicon's format (word, translation, pos, notes, with harmonic set and frequency), and use a consistent structure for new_words.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification asserts that the recipient is expressed only by the postpositional phrase and that the verb agrees only with agent and theme. This is consistent with the spec's two-argument agreement, but the claim that a 'goal of motion' motivates the recipient extension is a speculative rationale rather than a grounded grammatical fact in the specification.",
+              "type": "semantic_error",
+              "correction": "Reword the justification as a proposal, or remove the speculative motivation, so the translation does not present an invented construction as an established part of the language.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1955,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The sentence encodes the recipient as a locative phrase (mɔ́ tɔ́lɔ̀, 'at/in person'). The specification has no ditransitive or recipient construction, and the lexicon gives mɔ́ only as 'in; at', so the recipient role is not expressed in a way the grammar supports. The translator acknowledges this in the gloss.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid the recipient role, or add a documented grammar rule for recipients (e.g., a new function item or a dative-type marker) in new_grammar_rules, and gloss it accordingly. Alternatively, rephrase the clause so it does not require a recipient argument.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'LOC person' and the translation's apparent meaning ('gave water to a person') do not match. A locative 'at person' does not mean 'to a person', so the semantic content of the recipient is lost or misrepresented.",
+              "type": "semantic_error",
+              "correction": "Revise the gloss and translation to match the actual grammatical function of mɔ́, or use a construction that conveys the intended recipient meaning within the documented grammar.",
+              "priority": 1
+            },
+            {
+              "issue": "The new_grammar_rules field is empty even though the translation depends on an undocumented argument structure for 'give' (a three-argument verb with recipient marked by a locative). This is an unjustified inference.",
+              "type": "consistency_error",
+              "correction": "Either document the recipient construction as a new grammar rule, or revise the translation so it uses only documented constructions.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for the verb says 'give(NEW)-3SG.A.3SG.O' with 'giver unexpressed'. This is permitted for third-person arguments, but the gloss relies on the unsupported recipient analysis and does not clearly map the three roles (giver, recipient, theme) onto the morphology.",
+              "type": "glossing_error",
+              "correction": "Gloss the sentence with each argument role explicitly tied to its marker, and note that the recipient has no documented marking if it remains unsupported.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 876,
+        "amended": false
+      }
+    ]
+  }
+}

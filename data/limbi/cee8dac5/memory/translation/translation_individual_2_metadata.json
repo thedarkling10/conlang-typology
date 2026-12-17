@@ -1,0 +1,46 @@
+{
+  "input_sentence": "Where is my book?",
+  "lexicon_available": true,
+  "sentence_index": 2,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "comments": "The translation correctly follows the grammar rule for interrogative locative copular constructions, utilizing the cleft strategy with the copula/nominalization marker '-ka' attached to the locative phrase 'xu', and correctly marks possession on the head noun 'kõtu-nu'."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The possessive suffix '-nu' is glossed as POSS.1SG, but the grammar specification explicitly defines `-nu` as POSS.3SG ('his dog').",
+              "type": "glossing_error",
+              "correction": "Change the gloss of '-nu' to POSS.3SG, or use the correct 1SG possessive suffix if one exists.",
+              "priority": 1
+            },
+            {
+              "issue": "Content questions in this language rely on a cleft-heavy strategy using a nominalized copula (e.g., '-ka'), but the sentence 'kõtu-nu zowã xu' lacks a copular or predicative marker for the interrogative structure.",
+              "type": "grammatical_violation",
+              "correction": "Incorporate the copular/nominalization suffix (such as '-ka') to adhere to the language's interrogative cleft strategy.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 697,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "comments": "The translation correctly follows the grammar rule for interrogative locative copular constructions, utilizing the cleft strategy with the copula/nominalization marker '-ka' attached to the locative phrase 'xu', and correctly marks possession on the head noun 'kõtu-nu'."
+        },
+        "content_length": 587,
+        "amended": false
+      }
+    ]
+  }
+}

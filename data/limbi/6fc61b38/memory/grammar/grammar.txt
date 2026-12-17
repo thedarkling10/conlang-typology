@@ -1,0 +1,51 @@
+# Grammar
+
+## Morphology
+
+The language is moderately synthetic (level 3) and relies heavily on agglutinative processes, utilizing infixation and templatic prosodic modifications. As a head-final language (level 5), inflectional markers are realized as infixes or templatic prosodic modifications. A defining feature is "Tonal Inflection," where grammatical categories like aspect or case are realized by overriding the underlying tone of the root with a specific melody, often in tandem with vocalic or consonantal infixes.
+
+*   **Phonological Constraints:** All syllables follow a CVC structure, where the onset is mandatory and the coda is optional. Empty onsets are disallowed. Clusters (sequences of two or more consonants) are strictly forbidden. When morphological processes necessitate an addition that would create a cluster, a buffer vowel (an echo of the syllable nucleus) is inserted to split the consonants, effectively creating a new syllable. Permissible coda consonants are limited to /m, n, ŋ, l, ʔ/. All words are limited to a maximum of two syllables; processes that would result in three syllables must involve elision of the original final vowel to maintain the bisyllabic constraint.
+
+*   **Active-Stative Inflection:** The semantic role of the argument (agent vs. patient) determines inflection. Agents of active verbs take a High-level tone pattern across the root, while patients of stative/passive verbs take a High-falling pattern across the root.
+    *   Example: Root */kǎlǎn/* ('run'). Agentive: */kálán/* (he/she runs). Patientive: */kâlân/* (he/she is run/chased).
+
+*   **Noun Classes:** Gender is marked by infixing a glottal stop /ʔ/ or a nasal /n/ into the noun root, categorizing nouns by animacy and spiritual potency. This process triggers the elision of the final vowel of the root; to maintain the bisyllabic constraint and correct CVC structure, a buffer vowel is inserted.
+    *   Example: */tûkì/* (root: 'stone' - inanimate). *tûʔ-ìk* (inanimate/earthly). *tûn-ìk* (animate/spirit-infused).
+
+*   **Possession (Consonant-Resonance System):** Possession is expressed by the "closeness" of the relationship between the possessor and possessed. The root of the possessed noun is modified by infixing the *first consonant* of the possessor root. To maintain syllable structure (CVC) and the bisyllabic limit, the infix replaces the existing onset of the second syllable. If the possessor is a patient/inanimate, the glottal stop /ʔ/ is infixed as the onset of the second syllable.
+    *   Example: *Root:* /tûkì/. *Possessor:* /kǎlǎn/. *tû-kì* (The runner's stone - the /k/ of the possessor replaces the original onset).
+    *   Example: *Root:* /mã̀tù/. *Possessor:* /lùpǐŋ/. *mã̀-lù*: "The person's house."
+
+*   **Negation:** Negation is achieved through a total morpho-prosodic shift combined with a grammatical infix. To negate, apply Tonal Inversion: underlying Low-rising tone becomes High-falling, and High-level tone becomes a High-falling + Low-level sequence. In monosyllabic roots, the tone becomes a High-falling contour. Simultaneously, apply Nasal Harmonic Assimilation (the final vowel becomes phonetically nasalized).
+    *   Example: Root verb: /lùpǐŋ/ (sees) [Low-rising]. Negated: /lû-pĩŋ/ (does not see).
+
+*   **Tense and Aspect:** Temporal marking is realized by manipulating the coda of the verb root.
+    *   Past Tense: If the root has a coda, replace it with /l/. If the root is vowel-final, append /l/ to create a CVC syllable. Example: Root /pàŋ/ (to strike) -> Past: /pàl/ (struck). Root /tûkì/ (stone) -> Past: /tûkìl/.
+    *   Future/Hypothetical: Replace the final coda with /ŋ/. If the root is vowel-final, append /ŋ/. (Note: If the root ends in the same consonant, the tense is marked purely by tone shift).
+
+## Syntax
+
+The syntax is strictly head-final (level 5) with a rigid SOV word order. Information structure is handled via post-positional clitics/particles.
+
+*   **SOV Structure & Particles:** The Subject precedes the Object, which precedes the Verb. A particle */mì/* acts as a Topic marker, while */kì/* marks the focus.
+    *   Example: *kálán (S) mã̀tù (O) kì (Foc) lùpǐŋ (V).* ("The runner sees the house.")
+
+*   **Nominalization:** When embedding a verb phrase as an argument, the verb is nominalized by changing the tone to Low-level and replacing the onset of the second syllable with an /l/.
+    *   Example: *tûkì (S) [lù-pìŋ] (O: nominalized seeing) nû (V: exists).* ("The stone is being seen," lit: "The stone, the-seeing exists.")
+
+*   **Glottal Bridging:** When a verb ends in a glottal stop /ʔ/ and the subsequent object begins with a voiced plosive (/b, d, g/), the bridging rule forces a phonological fusion across word boundaries, retaining the stop.
+    *   Example: *pàʔâ (S) dàm (O) ...* -> realized as *pàʔndàm*.
+
+*   **Evidentiality (Echo-Particle):** To indicate reliability, the final syllable of the verb is attached to the end of the sentence as a clitic. For hearsay, the clitic is prefixed with /ʔ/.
+    *   Direct Evidence: *kálán mã̀tù lùpǐŋ-pǐŋ.* ("I saw the runner seeing the house.")
+    *   Hearsay: *kálán mã̀tù lùpǐŋ-ʔ-pǐŋ.* ("I heard that the runner sees the house.")
+
+### Summary Table of Morphological Processes
+
+| Category | Process | Example (on root /tûkì/) |
+| :--- | :--- | :--- |
+| **Agentive** | Infix High-level tone | /túkí/ |
+| **Possession (Agent)** | Replace 2nd syllable onset | /tû-kì/ |
+| **Negation** | Tonal Inversion + NHA | /tû-kĩ̀/ |
+| **Past Tense** | Coda replacement/addition (/l/) | /tûkìl/ |
+| **Hearsay** | Prefix /ʔ/ + Echo-verb | /tûkì-ʔ-kì/ |

@@ -1,0 +1,14 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "mɔ́ tɔ́lɔ̀ xɔ́lɔ̀ kà ħà pɔ́ɾɔ̀-lù",
+            "gloss": "LOC person(NEW) water ACC PST give(NEW)-3SG.A.3SG.O [recipient 'person' is marked only by the locative mɔ́ 'at' in its attested sense; the specification does not describe a ditransitive or recipient construction, so this rendering is provisional; giver unexpressed, recovered from 3SG.A of -lù]",
+            "new_words": [
+                {"tɔ́lɔ̀": "person (noun, back harmonic set; new lexicon entry required)"},
+                {"xɔ́lɔ̀": "water (noun, back harmonic set; new lexicon entry required)"},
+                {"pɔ́ɾɔ̀": "to give (verb, back harmonic set; new lexicon entry required; takes agreement suffix -lù, where 3SG.A indexes the giver and 3SG.O indexes the theme)"}
+            ],
+            "new_grammar_rules": []
+        }
+    ]
+}

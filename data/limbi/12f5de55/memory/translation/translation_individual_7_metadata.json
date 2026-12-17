@@ -1,0 +1,318 @@
+{
+  "input_sentence": "The woman and the man are talking.",
+  "lexicon_available": true,
+  "sentence_index": 7,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 8,
+      "issues": [
+        {
+          "issue": "The new_words field is formatted as objects mapping each word to its description, not as word-gloss-definition entries. This makes the lexicon entries harder to parse and is inconsistent with how the lexicon is structured.",
+          "type": "consistency_error",
+          "correction": "Restructure new_words as objects with explicit fields, e.g. {\"form\": \"ktʃàlù\", \"gloss\": \"woman\", \"class\": \"animate noun\", \"status\": \"provisional\", \"note\": \"...\"}.",
+          "priority": 3
+        },
+        {
+          "issue": "The gloss for the verb does not indicate that the stem is intransitive or that it is a low-tone verb. The spec says verbs are low-toned in citation form and take the subject prefix and optional object suffix, so the coinage could be checked against that pattern.",
+          "type": "glossing_error",
+          "correction": "Add a note that xɾùtù is coined with low tone, matching the citation-form pattern of verbs in the lexicon, and that it is provisionally intransitive.",
+          "priority": 3
+        },
+        {
+          "issue": "Both new coinages are provisional and lack lexicon support, and 'woman' is only partly covered by the existing 'mother' (tjùwa). The coinage is flagged, but the sentence depends on unapproved forms.",
+          "type": "lexical_error",
+          "correction": "Mark the sentence as dependent on approval of ktʃàlù and xɾùtù, or substitute existing words where possible. No existing lexicon entry covers 'woman' or 'talk', so the coinages are acceptable as flagged.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb 'xɾùla' has a tone mark on only its first syllable. The grammar states that tone is assigned per syllable and that each syllable carries one of two contrastive tones, so the tone of the final syllable 'la' is unspecified.",
+              "type": "phonological_violation",
+              "correction": "Mark the tone of every syllable explicitly, for example 'xɾùlà' with the final syllable's tone stated, and make the citation form consistent with the low-toned verbs in the lexicon.",
+              "priority": 2
+            },
+            {
+              "issue": "The new nouns 'ktʃàlu' (woman) and the verb 'xɾùla' (talk) are coined without being flagged as provisional new lexicon entries. Their status differs from the inferred items in the lexicon, which are marked as provisional.",
+              "type": "consistency_error",
+              "correction": "Mark 'ktʃàlu' and 'xɾùla' as newly coined, not attested, and provisional, consistent with how other inferred items are documented.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that the verb is read as progressive ('are talking') privileges one reading of an unmarked verb. The English rendering commits to an aspect that the source sentence does not specify.",
+              "type": "semantic_error",
+              "correction": "Present the verb's reading as one of several possible readings ('talk / are talking / talked'), or keep the gloss neutral, consistent with the grammar's statement that aspect is not marked.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1281,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The coined verb form 'xɾùlà' ends in '-là', which is identical to the 3rd-person animate object suffix. The verb therefore reads as 'talk to him/her (animate)' rather than a bare 'talk', and the translation's gloss omits this object suffix.",
+              "type": "lexical_error",
+              "correction": "Coin a root that does not end in a bound suffix form (e.g., avoid the -là ending, or choose a root whose final syllable is not identical to an affix), and gloss the verb with its stem and any affixes accurately.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'wà-xɾùlà' is given as '3ANIM.S/A-talk' with no segmentation of the final syllable, so the reader cannot tell whether '-là' is part of the root or the object suffix, leaving the glossing internally inconsistent with the stated verb entry.",
+              "type": "glossing_error",
+              "correction": "Segment the verb clearly (e.g., wà-xɾùl-à or equivalent) and gloss any object suffix separately, or use a root without the suffix form.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entries are presented as one-key objects that merge the form and its definition, and the 'woman' entry's justification is 'provisional, newly coined, not attested' without explaining its animacy, which is needed to motivate the wà- agreement with the coordinated subject.",
+              "type": "consistency_error",
+              "correction": "State the animacy of 'ktʃàlù' explicitly in the lexical entry so the coordinated-subject agreement (wà- because at least one conjunct is animate) is justified.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1448,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The justification for the coordinated-subject rule cites a 'suffix-identical syllable' and object-suffix reading. The grammar has no such condition, so the justification is not grounded in the specification.",
+              "type": "consistency_error",
+              "correction": "Rewrite the justification to state only that the coordinated subject includes an animate conjunct (ktʃàlù 'woman'), so the subject prefix is wà-. Remove the unsupported suffix-identity reasoning.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb xɾùtu 'talk' is a newly coined, unattested word. Its meaning and valency are assumed rather than drawn from the source, and the translation's gloss for it ('talk, speak') is not verifiable against the lexicon.",
+              "type": "lexical_error",
+              "correction": "Flag the translation as provisional, or check whether an existing lexicon verb (e.g., a speech-related term) could be used. If the coinage is kept, state clearly that the root and its meaning are invented and unverified.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for ktʃàlù 'woman' is a new coinage and is labeled as 'animate noun; provisional, newly coined, not attested'. Its presence is justified, but the translation does not check that the coinage is needed, since no source word is given for 'woman' in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Keep the flag, but confirm in the output that the coinage is intentional and that no existing lexicon item expresses 'woman'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field uses a nonstandard structure, with each entry as a single-key object mapping a word to a description string, and the gloss string mixes meaning and provisional status.",
+              "type": "glossing_error",
+              "correction": "Use a consistent structure with separate fields for form, gloss, part of speech, and status (e.g., {\"form\": ..., \"gloss\": ..., \"class\": ..., \"status\": ...}).",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1945,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The noun 'woman' (ktʃàlù) is not in the lexicon. It is coined as a new word, which the translation flags as provisional and unverified, but the spec provides no 'woman' entry to check it against.",
+              "type": "lexical_error",
+              "correction": "Use an existing lexicon item if one fits, or add 'ktʃàlù' to the lexicon as a new entry with its animacy and provenance documented.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb 'xɾùtu' ('talk, speak') is not in the lexicon. Its stated valency (takes subject prefix and optional object suffix) is asserted without support from the source, and the gloss presents it as established grammar.",
+              "type": "lexical_error",
+              "correction": "Mark the verb's valency as unverified, as other inferred entries do, or add it to the lexicon with a clear provisional status.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation adds a rule that noun phrases are rendered without an article, and it asserts that ì is 'unverified' as a definite marker. The lexicon instead lists ì as a very common function word, so the justification for omitting it is weaker than the rule text implies.",
+              "type": "consistency_error",
+              "correction": "Note that ì's status is inferred only, and state that the omission is a choice made because its grammatical role is undocumented.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1806,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The third new grammar rule (animate-conjunct coordination takes wà-) is labelled as inferred and unconfirmed, but the specification explicitly states that the verb takes wà- if at least one conjunct is animate. The justification misrepresents the source.",
+              "type": "consistency_error",
+              "correction": "Cite the coordination rule from the Syntax section as stated in the grammar, and remove the claim that it is inferred and needs confirmation.",
+              "priority": 3
+            },
+            {
+              "issue": "The words ktʃàlù 'woman' and xɾùtu 'talk' are not in the supplied lexicon. They are flagged as coinages, but the lexicon contains no existing 'woman' entry (tjùwa is 'mother') and no 'talk' verb, so the new forms add undocumented vocabulary. This is acceptable only if the coinages are explicitly approved.",
+              "type": "lexical_error",
+              "correction": "Note that both words are new coinages requiring approval, or reuse documented lexicon items where a close equivalent exists. For 'woman', a documented term is not available, so the coinage is needed.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for xɾùtu carries lengthy commentary about valency and object suffixes inside the gloss field, which is not standard interlinear glossing and clutters the morpheme breakdown.",
+              "type": "glossing_error",
+              "correction": "Keep the gloss to morpheme-level labels and move valency and status notes to a separate annotation field.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2235,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_grammar_rules entry for coordination restates an existing grammar rule from the Syntax section rather than introducing a new one.",
+              "type": "consistency_error",
+              "correction": "Remove the coordination entry from new_grammar_rules or relabel it as a citation of an existing rule, reserving new_grammar_rules for rules not already in the specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field uses a list of single-key objects that map the word to its definition, which is an inconsistent structure for lexical entries.",
+              "type": "consistency_error",
+              "correction": "Represent each new word with explicit fields such as form, gloss, class, and approval status in a uniform object structure.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'woman.ANIM' and 'talk' lack a clear part-of-speech or morpheme boundary convention, and the new coinages are not marked in the gloss line itself.",
+              "type": "glossing_error",
+              "correction": "Gloss the coinages with a distinct marker, for example with an asterisk, so that provisional forms are identifiable in the interlinear line.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1663,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new_grammar_rules entry states 'Definiteness is not overtly marked' as a grammatical rule, but its own justification calls it a translation choice, not a confirmed rule. The spec does not establish this, so the entry is internally inconsistent and overstates what is known.",
+              "type": "consistency_error",
+              "correction": "Remove the entry from new_grammar_rules, or reword it as a translator's note that definiteness in the source is left unmarked because the grammatical role of ì is undocumented, and do not present it as a language rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The definiteness of the source noun phrases is dropped without evidence that the source is indefinite. If the source has 'the woman and the man', the translation loses that meaning.",
+              "type": "semantic_error",
+              "correction": "Verify whether the source sentence is definite or indefinite. If definite, consider using ì (flagged as unverified) or note the loss of definiteness explicitly in the output.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb 'xɾùtu' ('talk, speak') and noun 'ktʃàlù' ('woman') are coined without checking whether the lexicon offers a suitable existing item. The coinages are marked for approval, which is acceptable, but the verb's valency (subject prefix only, no object suffix) is asserted without support.",
+              "type": "lexical_error",
+              "correction": "State that the verb's valency is unverified and that it is assumed intransitive, or mark it as provisional alongside the other coinages.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 824,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The coined noun 'ktʃàlù' ('woman') and the coined verb 'xɾùtu' ('talk') are not in the lexicon. They are flagged as provisional, which is appropriate, but the translation does not justify why these forms were coined rather than using an existing lexicon item.",
+              "type": "lexical_error",
+              "correction": "Keep the provisional flags, and note in the new_words entries that no existing lexicon item covers 'woman' or 'talk' so the coinage is justified.",
+              "priority": 3
+            },
+            {
+              "issue": "Tone marking is inconsistent within the coined verb. 'xɾùtu' has a low tone on the first vowel but leaves the final vowel unmarked. The spec says every syllable carries one of two tones, so the final syllable should also be marked.",
+              "type": "phonological_violation",
+              "correction": "Mark the tone on every syllable of 'xɾùtu' (for example, 'xɾùtù' if low), and check 'ktʃàlù' for the same issue.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses an asterisk convention ('woman*', 'talk*') that is not defined in the specification or the translation output.",
+              "type": "glossing_error",
+              "correction": "Define the asterisk in the gloss line or replace it with a standard provisional-coinage marker explained in the output.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 555,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss adds a '.ANIM' suffix to the nouns ('woman.ANIM', 'man.ANIM'). The specification does not gloss nouns this way; animacy is a lexical class, not a marked affix on nouns.",
+              "type": "glossing_error",
+              "correction": "Gloss the nouns as 'woman' and 'man' and, if animacy needs marking, note it separately (e.g., in a comment) rather than as a noun suffix.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are formatted as single-key objects in which the coined word is the key and the definition is the value. This is an unusual structure and makes the lexical entries harder to parse consistently.",
+              "type": "consistency_error",
+              "correction": "Use a uniform structure such as {\"form\": \"ktʃàlù\", \"gloss\": \"woman\", \"class\": \"animate noun\", \"status\": \"provisional\"} for each new item.",
+              "priority": 3
+            },
+            {
+              "issue": "The coinage 'ktʃàlù' for 'woman' and 'xɾùtù' for 'talk' are not covered by the lexicon. The translation flags them as provisional, which is appropriate, but the verb is treated as intransitive without any attested valency, and the gloss does not indicate that the verb's valency is unverified.",
+              "type": "lexical_error",
+              "correction": "Keep the provisional flags and also mark the 'talk' gloss as unverified in the gloss line, or leave a note so reviewers know the intransitive treatment is an assumption.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 598,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_words field is formatted as objects mapping each word to its description, not as word-gloss-definition entries. This makes the lexicon entries harder to parse and is inconsistent with how the lexicon is structured.",
+              "type": "consistency_error",
+              "correction": "Restructure new_words as objects with explicit fields, e.g. {\"form\": \"ktʃàlù\", \"gloss\": \"woman\", \"class\": \"animate noun\", \"status\": \"provisional\", \"note\": \"...\"}.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the verb does not indicate that the stem is intransitive or that it is a low-tone verb. The spec says verbs are low-toned in citation form and take the subject prefix and optional object suffix, so the coinage could be checked against that pattern.",
+              "type": "glossing_error",
+              "correction": "Add a note that xɾùtù is coined with low tone, matching the citation-form pattern of verbs in the lexicon, and that it is provisionally intransitive.",
+              "priority": 3
+            },
+            {
+              "issue": "Both new coinages are provisional and lack lexicon support, and 'woman' is only partly covered by the existing 'mother' (tjùwa). The coinage is flagged, but the sentence depends on unapproved forms.",
+              "type": "lexical_error",
+              "correction": "Mark the sentence as dependent on approval of ktʃàlù and xɾùtù, or substitute existing words where possible. No existing lexicon entry covers 'woman' or 'talk', so the coinages are acceptable as flagged.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 609,
+        "amended": false
+      }
+    ]
+  }
+}

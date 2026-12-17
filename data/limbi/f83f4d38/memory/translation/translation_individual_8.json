@@ -1,0 +1,26 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ɲa˧ ta˧ θaː˧ɣu˩ pu˧ɲi˩ ʔu˩ ɣa˩ʒa˧mi˩ ŋi˧",
+            "gloss": "PRON.CLI[ext.] SUBJ NUM 'three' cat.CLI[ext.] OBJ NEG-see NPST.CLI | Free translation: 'Someone does not see three cats.'",
+            "new_words": [
+                {"ɲa˧": "someone (indefinite pronoun, assigned Class I [ext.]; does not pluralize)"},
+                {"pu˧ɲi˩": "cat (animate noun, assigned Class I [ext.]; full lexicon entry required)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "[ext.] Finite verbs take a nonpast suffix that agrees with the class of the subject. For Class I subjects the suffix is ŋi˧ (NPST.CLI).",
+                    "justification": "The source grammar requires a tense and class suffix on every finite verb in running text. Assigning the subject to Class I gives a concrete suffix from the existing paradigm, so the verb is no longer a bare citation stem and the sentence is complete."
+                },
+                {
+                    "rule": "[ext.] Unclassed pronouns and nouns of animate reference are assigned to Class I for agreement purposes. The indefinite pronoun ɲa˧ and the noun pu˧ɲi˩ 'cat' are both Class I.",
+                    "justification": "The grammar defines agreement only by class and gives no default for unclassed subjects. Assigning Class I to the animate subject and the animate noun provides a consistent basis for agreement and removes the need for withheld or invented suffixes."
+                },
+                {
+                    "rule": "[ext.] Numerals are uninflected modifiers that precede the bare noun they count. θaː˧ɣu˩ 'three' modifies pu˧ɲi˩ 'cat' within the object noun phrase, which is followed by the object marker ʔu˩.",
+                    "justification": "The numeral's position inside the object NP before ʔu˩ follows from its role as a modifier of the object head. The rule is marked [ext.] because the source grammar does not state numeral placement explicitly."
+                }
+            ]
+        }
+    ]
+}

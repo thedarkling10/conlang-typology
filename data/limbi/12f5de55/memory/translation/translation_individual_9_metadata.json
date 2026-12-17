@@ -1,0 +1,318 @@
+{
+  "input_sentence": "There is a black mountain.",
+  "lexicon_available": true,
+  "sentence_index": 9,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The new adjective pìtù is glossed as 'black' with a claimed low-low tone, but the translation does not show that the form is an adjective by distribution or explain its stress placement. Stress falls on the initial syllable because no heavy syllable is present, which the gloss does not mention.",
+          "type": "glossing_error",
+          "correction": "Optionally note that pìtù carries initial stress by default (no heavy syllable), and that its adjectival class is provisional, inferred from its preposed position before kwàn.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new verb ɾìwa 'exist, be present' and the new adjective tʃìku 'black' are not added to the lexicon, and the translation does not flag them as provisional or unverified.",
+              "type": "lexical_error",
+              "correction": "Add ɾìwa and tʃìku to the lexicon as new entries, marked as newly coined, with their valency and tone recorded, or flag them as provisional coinages pending approval.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule claims existence is 'consistent with how the verb is the only inflected category,' but the justification asserts intransitivity and subject-only agreement for ɾìwa without any lexicon entry or attested example supporting that valency.",
+              "type": "consistency_error",
+              "correction": "State that ɾìwa's valency is a new assumption, and note that it is intransitive and takes only a subject prefix, consistent with the lexicon's convention for other low-toned verbs.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule states that the indefinite 'a' is dropped because the language 'relies on context and word order rather than articles', yet the grammar documents ì as a possible definite marker. The justification's reference to 'the unverified ì' is confusing and does not clearly explain why ì is not used for the indefinite.",
+              "type": "semantic_error",
+              "correction": "Clarify that ì is a definite marker, so omitting it is correct for an indefinite NP, and avoid implying that ì is a general article system.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss does not include a gloss for the adjective's tone or the new word ɾìwa's status, and the new_words entries use a non-standard format with single-key objects that does not reflect the lexicon's conventions.",
+              "type": "glossing_error",
+              "correction": "Format new_words as consistent objects with word, gloss, class, and tone fields, matching the lexicon style.",
+              "priority": 3
+            },
+            {
+              "issue": "The adjective rule cites xàsu 'old' as an example of attributive ordering, but the lexicon lists xàsu as a noun-preceding adjective without providing an example phrase, so the cited pattern is only partly documented.",
+              "type": "consistency_error",
+              "correction": "Cite only documented examples, such as hàn ʃmáŋ 'big man', or note that xàsu's ordering is inferred from its lexicon entry.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1769,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The justification for omitting the indefinite article relies on the definite marker ì, which the lexicon explicitly says is unverified ('do not use as an established fact'). The rule therefore rests on an unconfirmed grammatical claim.",
+              "type": "consistency_error",
+              "correction": "Note in the rule that the absence of a marker is a provisional assumption tied to the unverified status of ì, or reword the justification so it does not present ì as an established definite marker.",
+              "priority": 3
+            },
+            {
+              "issue": "The tone marking is inconsistent with the spec's statement that every syllable carries a tone. The form tʃìku marks only the first vowel, yet the entry gives a single 'low tone' for the whole word, and ɾìwa is handled the same way. The tone of the second syllable is not represented.",
+              "type": "phonological_violation",
+              "correction": "Either mark the tone of every syllable explicitly or state the tonal convention used for disyllabic coinages, so the tone pattern of tʃìku and ɾìwa is unambiguous.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'exist.PROV' uses a non-standard abbreviation that is not defined in the grammar's glossing conventions, and the verb's status is marked only in the gloss rather than in the morpheme breakdown.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as 'exist' with a separate provisional note, or define PROV in a gloss key so the abbreviation is interpretable.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1744,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The rule describing the unmarked noun phrase as indefinite is weakly grounded. An unmarked NP in this language could be definite or indefinite, and the translation's claim that it is 'treated as indefinite' rests on an assumption about the definiteness system.",
+              "type": "semantic_error",
+              "correction": "Present the bare noun phrase as underspecified for definiteness, or gloss it neutrally, rather than asserting indefiniteness, unless the source clearly indicates 'a'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb ɾìwà is given a valency restricted to subject prefix only. The specification states that verbs generally take an optional object suffix, so this restriction departs from the general verb pattern without attested evidence.",
+              "type": "grammatical_violation",
+              "correction": "Either align the valency with the general intransitive/transitive verb pattern or explicitly mark that the restriction is a provisional assumption in the new_words entry as well as the rule.",
+              "priority": 3
+            },
+            {
+              "issue": "Two new lexical items (tʃìkù 'black' and ɾìwà 'exist') are coined without any source evidence, and the output includes them in new_words as established-looking translations. Their adoption as lexicon entries is provisional but not flagged as such in the gloss itself.",
+              "type": "lexical_error",
+              "correction": "Mark the coinages as provisional in the gloss or add a note that they require lexicon approval before use in further text.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses 3INAN.S, while the specification's grammar labels the agreement category with animacy and role, e.g., 3ANIM.S/A. The label is not inconsistent, but it does not match the specification's notation for the inanimate third-person prefix.",
+              "type": "glossing_error",
+              "correction": "Gloss hà- as 3INAN.S/A or 3INAN.S to match the spec's convention for the subject/agent prefix series.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2070,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The existential verb ɾìwà 'exist, be present' is an invented coinage. The lexicon has no existential or copular element, and the grammar does not describe existential predication, so the core meaning rests on unattested vocabulary.",
+              "type": "lexical_error",
+              "correction": "Flag the verb as a required new lexicon entry in the output, or render the sentence with an attested construction. Keep the provisional status visible in the gloss and do not present the existential rule as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on existential predication is an invented extension of the grammar. The specification describes non-verbal predication with no copula, but it does not license a new existential construction, and the rule's valency claims are admitted to be unverified.",
+              "type": "grammatical_violation",
+              "correction": "Mark the new rule explicitly as a proposed extension, not an established grammar rule, and state that it is not licensed by the existing specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'mountain(def-unspecified)' uses a non-standard gloss label that is not defined in the specification, and it leaves the noun's definiteness unresolved without a clear basis in the source.",
+              "type": "glossing_error",
+              "correction": "Gloss the noun as a bare noun 'mountain' with no definiteness label, or define the label convention used for all unmarked noun phrases.",
+              "priority": 3
+            },
+            {
+              "issue": "The semantic content of the source sentence is not established. The translation supplies an existential reading ('there is a black mountain') that the source text does not specify, so meaning preservation cannot be verified.",
+              "type": "semantic_error",
+              "correction": "Confirm the intended meaning of the source sentence before finalizing, and adjust the translation if the source is not existential.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2123,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The output is a bare noun phrase with no predicate, and the source sentence's meaning is unconfirmed. Its clause-level meaning therefore cannot be verified, and the translation may not convey the intended sentence.",
+              "type": "semantic_error",
+              "correction": "Confirm the source sentence's meaning and provide a full clause. If the source is predicative (e.g., 'the mountain is black'), use the spec's copula-free predication order, with the predicate following the subject, and state that order explicitly.",
+              "priority": 2
+            },
+            {
+              "issue": "The entry for kwàn says its lexicon status is 'to be confirmed', but kwàn is already listed in the lexicon as an inanimate noun meaning 'mountain'.",
+              "type": "consistency_error",
+              "correction": "Remove the 'to be confirmed' note for kwàn and cite the existing lexicon entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The 'new_grammar_rules' entry restates an existing rule (modifiers precede nouns, as with hàn ʃmáŋ), so it is not a new rule.",
+              "type": "consistency_error",
+              "correction": "Remove the entry from new_grammar_rules or cite it as a reference to the existing modifier-order rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'black.ADJ' uses a grammatical label that the specification does not define for adjectives.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'black' (or 'black.ADJ' with a note that ADJ is a category label, not a morpheme), consistent with the spec's unglossed adjective examples.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1101,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new adjective 'tʃìkù' is coined without any stated grammatical justification, and the 'new_words' entry omits its part of speech and tone-class details, which the lexicon format requires.",
+              "type": "consistency_error",
+              "correction": "Record the coinage with its part of speech (adjective, preceding its noun), its tone pattern (low-low), and an explicit note that it is provisional, consistent with the lexicon's other provisional entries.",
+              "priority": 3
+            },
+            {
+              "issue": "The coined form 'tʃìkù' is phonetically close to the existing adjective 'çìkí' ('small') and the noun 'çìkɾa' ('snow'), which may cause confusion in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Check the coinage against the existing 'çìkí' and 'çìkɾa' entries and consider a more distinct form if the lexicon review requires it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 304,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 3,
+          "issues": [
+            {
+              "issue": "The onset /d/ is not in the consonant inventory. The language has no voicing contrast and all obstruents are voiceless, so /d/ cannot occur.",
+              "type": "phonological_violation",
+              "correction": "Replace /d/ with a voiceless consonant from the inventory (e.g., /t/, /p/, /k/) and coin a new form such as 'takmi' or similar, using only permitted segments.",
+              "priority": 1
+            },
+            {
+              "issue": "The vowel /o/ is not in the vowel inventory, which consists only of /i/, /u/, and /a/.",
+              "type": "phonological_violation",
+              "correction": "Replace the vowel /o/ with /i/, /u/, or /a/ in 'dàmo' and in any corrected form.",
+              "priority": 1
+            },
+            {
+              "issue": "Tone is inconsistently marked. Only the first syllable carries a grave accent, leaving the second syllable unmarked, yet the gloss asserts 'low-low tone'. Every syllable in the specification carries an explicit high or low tone mark.",
+              "type": "consistency_error",
+              "correction": "Mark both syllables with the low-tone grave accent (e.g., 'màmà'-type notation with explicit low marking on each syllable) so the written form matches the stated low-low tone.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence has no free English translation. The gloss gives 'black mountain' only implicitly through the morpheme labels, so the intended meaning is not stated as a whole.",
+              "type": "glossing_error",
+              "correction": "Add a free translation line such as 'black mountain' to the sentence output.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word 'dàmo' is listed as a provisional coinage, but it is an entry in new_words without a derivation or any note on why a new adjective is needed. The word is also not checked against the phonotactic constraints on adjectives or the lexicon.",
+              "type": "lexical_error",
+              "correction": "Coin a new adjective that obeys the phonological inventory and note that it is pending lexicon approval, or verify that 'black' is not already covered by an existing word.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 395,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new grammar rule claims that all adjectives carry a low tone on every syllable. This contradicts the existing lexicon, where adjectives have mixed tone patterns, such as çìkí 'small' (low-high), ɬukán 'heavy' (high-high), and ŋàpí 'dry' (low-high). The rule is therefore inconsistent with the established lexicon.",
+              "type": "grammatical_violation",
+              "correction": "Do not introduce a general tone rule for adjectives. Describe the tone of pìtù as a lexical property of that specific word, noting that adjective tone is not uniform in the existing lexicon.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule overgeneralizes from a single new word to a grammatical category-wide rule without any basis in the specification, which says nothing about adjective tone and only states that modifiers precede nouns.",
+              "type": "consistency_error",
+              "correction": "Limit the justification to the documented fact that modifiers precede their nouns. Present the low-low tone as a property of the word pìtù alone, or flag the tone as provisional pending lexicon approval.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss labels pìtù as 'ADJ.black (low-low tone; ...)' and builds an adjective class around tone, but the specification does not establish tone as a marker of adjectives. Tone is only documented as a lexical distinction and as the mechanism for tone-derived nouns.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'black (ADJ)' and note the tone as a lexical feature of the item, without implying a grammatical tone class for adjectives.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for kwàn ('N.mountain') omits its inanimate status, which the lexicon specifies and which is relevant for the agreement system, though it has no effect on this noun phrase.",
+              "type": "glossing_error",
+              "correction": "Optionally add that kwàn is an inanimate noun, for completeness.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 909,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss 'pìtù-ADJ' uses a hyphen, which suggests a morpheme boundary, but ADJ is a word-class label for a free-standing adjective, not an affix.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'pìtù ADJ' or 'pìtù (adj.) black' to show that pìtù is a free word with adjective class, not a bound morpheme.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 410,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new adjective pìtù is glossed as 'black' with a claimed low-low tone, but the translation does not show that the form is an adjective by distribution or explain its stress placement. Stress falls on the initial syllable because no heavy syllable is present, which the gloss does not mention.",
+              "type": "glossing_error",
+              "correction": "Optionally note that pìtù carries initial stress by default (no heavy syllable), and that its adjectival class is provisional, inferred from its preposed position before kwàn.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 411,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "input_sentence": "The woman and the man are talking.",
+  "lexicon_available": true,
+  "sentence_index": 7,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 5,
+      "issues": [
+        {
+          "issue": "The verb suffix -lỳ is documented only as 3SG.A.3SG.O (agent and object agreement). The translation uses it on an intransitive verb, 'talk', which has no object. The gloss 'talk-3SG(front)' hides this and does not match the documented 3SG.A.3SG.O gloss.",
+          "type": "grammatical_violation",
+          "correction": "Either gloss the suffix as 3SG.A.3SG.O and flag the object-less use as unverified, or rephrase so the verb takes a documented transitive frame (for example, a transitive verb with an overt object marked by kà). Do not present the intransitive use as established.",
+          "priority": 1
+        },
+        {
+          "issue": "The justification claims that 'every verb documented with a morphological frame takes an agreement suffix, so the bare root is unsupported.' The specification does not state this rule. The translator has invented a grammatical generalisation to justify the suffix choice.",
+          "type": "grammatical_violation",
+          "correction": "Remove the unsupported generalisation. Note that the bare root form for intransitive verbs is undocumented and that the suffix choice is a guess.",
+          "priority": 2
+        },
+        {
+          "issue": "The new words ɾɛ́mɛ̀ 'woman', pɛ́lɛ̀ 'man' and wɛ́kɛ̀ 'to talk' are not in the lexicon, but they are not marked as '(new)' in the gloss, unlike the convention used in the specification.",
+          "type": "glossing_error",
+          "correction": "Mark the new items as '(new)' in the gloss line and the new_words list, following the specification's convention.",
+          "priority": 3
+        },
+        {
+          "issue": "The conjunction ʂɛ̀n is documented as 'and; with' in the lexicon, and the translation's rule calls it provisional. The gloss 'CONJ' is accurate, but the translation's note that it should be confirmed means the coordination is not fully supported by the specification.",
+          "type": "lexical_error",
+          "correction": "Keep ʂɛ̀n as the documented coordinator and state that its use with two nouns follows the example 'wɛ́ɲɛ̀ ʂɛ̀n kùlɔ́', which is attested.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule 'Content words share the front-class harmonic pattern' is not a grammatical rule but a restatement of harmony. The sentence itself does not contain a problem here, so this is unnecessary commentary rather than an error.",
+          "type": "consistency_error",
+          "correction": "Remove or simplify this rule, since harmony is already enforced by the phonology and it adds no grammatical content.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new progressive particle wà is introduced as a free pre-verbal function word, but it is not added to the lexicon or function-item list, so its status as a function item is not formally recorded.",
+              "type": "consistency_error",
+              "correction": "Add wà to the function items list and lexicon with its tone, fixed vowel, and PROG gloss, and note its position relative to ní and ħà.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words ɾɛ́mɛ̀ 'woman', tɛ̀lɛ́ 'man', and wɛ́kɛ̀ 'to talk' are used but not entered into the lexicon, although the translation labels them as new items.",
+              "type": "consistency_error",
+              "correction": "Add entries for ɾɛ́mɛ̀, tɛ̀lɛ́, and wɛ́kɛ̀ to the lexicon with their POS, harmonic class, and frequency notes.",
+              "priority": 3
+            },
+            {
+              "issue": "The plural particle lɔ́m is extended to follow a conjoined NP, although the specification defines it as a dependent that follows a single noun. The extension is justified but not reconciled with the stated rule for plural marking.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state in the grammar that lɔ́m may scope over a conjoined noun phrase, or restrict plurality marking to a single noun and use another strategy for coordinated subjects.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2600,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The plural particle lɔ́m is made to scope over a coordinated NP [N1 ʂɛ̀n N2]. The specification says lɔ́m follows the noun it modifies, and the coordination example has no plural marking. The new scope rule is an invented extension motivated by English 'are' rather than by the existing grammar.",
+              "type": "grammatical_violation",
+              "correction": "Mark plurality on each conjunct (e.g., ɾɛ́mɛ̀ lɔ́m ʂɛ̀n tɛ̀lɛ́ lɔ́m), or avoid plural marking on a coordinated NP and treat the sentence as a singular-subject form, or explicitly flag the scope rule as a proposed extension that needs grammar approval."
+            },
+            {
+              "issue": "The rule that intransitive verbs take bare roots with third-person subjects is not supported by the specification. The documented agreement suffixes are transitive forms, and the spec does not say what intransitive verbs look like. The sentence depends on this unsupported morphology.",
+              "type": "grammatical_violation",
+              "correction": "Flag this as a provisional extension, or base the intransitive form on an attested pattern (for example, a documented intransitive example in the lexicon). Do not present it as established grammar."
+            },
+            {
+              "issue": "The progressive particle wà is a new function item. It is consistent with the 'free word' principle and does not conflict with ħà, but it is not in the function-item inventory and the spec gives no progressive. The translation presents it as established grammar.",
+              "type": "consistency_error",
+              "correction": "Note that wà is a newly coined function item, and check that it is not already covered by habitual reduplication or other aspect expressions. Keep the lexicon and function-item entries consistent with the new rule."
+            },
+            {
+              "issue": "The gloss 'NOM [woman CONJ man]=PL' presents plural marking on a bracketed conjunction. This is a non-standard notation for a rule the spec does not sanction, so the gloss obscures which constituent the plural attaches to.",
+              "type": "glossing_error",
+              "correction": "Gloss the plural as a separate morpheme on the conjunction phrase, e.g., NOM woman CONJ man PL PROG talk, or align the gloss line one-to-one with the Conlang words."
+            },
+            {
+              "issue": "The new word tɛ̀lɛ́ ('man') is phonologically very close to the existing verb ʈɛ́lɛ̀ ('to dig'), differing only in the retroflex/coronal stop and tone. This raises the risk of confusion within the lexicon.",
+              "type": "lexical_error",
+              "correction": "Consider a more distinct root for 'man' or note the minimal pair in the lexicon entry."
+            }
+          ]
+        },
+        "content_length": 3090,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "The new word gɛ̀bɛ́ contains the consonants g and b, which are not in the language's consonant inventory (p, t, ʈ, c, k, q, ʔ, f, s, ʂ, ç, x, ħ, m, n, ɲ, w, l, ɾ, j).",
+              "type": "phonological_violation",
+              "correction": "Create 'man' from inventory consonants only, for example with a front-class disyllable such as pɛ́lɛ̀ or another unused form, and check it against the existing lexicon for collisions.",
+              "priority": 1
+            },
+            {
+              "issue": "The progressive particle wà is newly coined as a function item. Function items are a closed, specified inventory, and the grammar does not define a progressive marker. Aspect is only specified as habitual reduplication, and other aspect is expressed by free words the grammar does not list.",
+              "type": "grammatical_violation",
+              "correction": "Express the meaning with an existing mechanism, such as habitual reduplication if it fits, or leave the aspect unmarked. Do not add a new function item to the inventory.",
+              "priority": 2
+            },
+            {
+              "issue": "The translation adds a progressive aspect that may not be in the source meaning. The gloss PROG introduces tense/aspect information the grammar does not establish.",
+              "type": "semantic_error",
+              "correction": "Verify the source sentence. If it has no progressive meaning, remove wà. If it does, express it with a grammar-supported form and document the choice.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that intransitive verbs appear as bare roots is an invented extension. The grammar specifies only transitive agreement suffixes and gives no intransitive pattern.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the bare-root form from the grammar or avoid relying on an unspecified verbal pattern. Mark it as unverified in the translation output.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule extending the plural particle lɔ́m to each conjunct of a coordinated subject is a new scope claim. The grammar only shows lɔ́m following single nouns and gives no coordination-plural example.",
+              "type": "grammatical_violation",
+              "correction": "Note this as an extension of the postposed plural rule, or confirm it against the full grammar before treating it as established.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry for gɛ̀bɛ́ says it replaces tɛ̀lɛ́ to avoid confusion with ʈɛ́lɛ̀. The lexicon does not contain tɛ̀lɛ́, so the replacement note refers to a non-existent entry and is inconsistent with the lexicon.",
+              "type": "consistency_error",
+              "correction": "Remove the reference to tɛ̀lɛ́ or document it correctly. Ensure every new word entry matches the lexicon and phonology.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3203,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The coordination construction places the plural particle lɔ́m on each conjunct ([N1 lɔ́m ʂɛ̀n N2 lɔ́m]). The specification only shows ʂɛ̀n linking bare noun phrases ('the child and the dog'), and lɔ́m is documented only after single nouns. This is an invented extension.",
+              "type": "grammatical_violation",
+              "correction": "Use the documented coordination pattern, [N1 ʂɛ̀n N2], with a single lɔ́m after the coordinated phrase if plurality must be marked, or flag the plural-on-each-conjunct rule as unverified in the gloss and notes.",
+              "priority": 2
+            },
+            {
+              "issue": "The intransitive verb wɛ́kɛ̀ 'talk' is given as a bare root with no agreement suffix. The specification defines no intransitive agreement pattern, so this is an unsupported grammatical rule presented as the simplest option.",
+              "type": "grammatical_violation",
+              "correction": "Mark the intransitive status as unspecified in the gloss, or avoid the issue by using an agreement-free construction the specification actually supports; do not present the bare-root form as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the aspect choice refers to 'omitting wà', a particle that does not exist in the specified inventory. This is an inconsistent reference.",
+              "type": "consistency_error",
+              "correction": "Remove the reference to wà from the justification; state only that no aspect marker is used because none is specified for the progressive.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are written as descriptive strings in a mixed format ('noun, front-class disyllable, lexicon entry added'), not as proper lexicon entries with word, translation, POS, and notes fields matching the lexicon format. The entries also lack the full specification of the new roots.",
+              "type": "glossing_error",
+              "correction": "Provide new words in the same format as the lexicon (word, translation, pos, notes), e.g. ɾɛ́mɛ̀,noun,woman,'Disyllabic; front harmonic set'.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'NOM woman PL CONJ man PL talk' omits any indication of whether the English source is a definite or generic subject, and the translation does not specify tense, which the gloss leaves implicit. Meaning is only partly determined.",
+              "type": "semantic_error",
+              "correction": "Add a note on the intended reading (e.g., 'the women and the men talk' or 'women and men talk') so the gloss and free translation are aligned.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2417,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The plural particle lɔ́m is placed after the second conjunct (pɛ́lɛ̀), not after the whole coordinated phrase. This contradicts the translation's own stated rule that lɔ́m is placed once after the coordinated phrase, and the spec says lɔ́m follows the noun it modifies.",
+              "type": "grammatical_violation",
+              "correction": "Either place lɔ́m after the full coordinated phrase, i.e. ní ɾɛ́mɛ̀ ʂɛ̀n pɛ́lɛ̀ lɔ́m is replaced by a construction that makes clear it scopes over the whole group, or revise the rule to match the chosen placement and avoid implying it modifies only 'man'.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'NOM woman CONJ man PL talk' attaches PL to 'man' only, while the free translation 'women and men' treats the plural as applying to the whole group. The gloss does not represent the intended scope of the plural.",
+              "type": "glossing_error",
+              "correction": "Revise the gloss so that the plural's scope is explicit, e.g. bracket the coordinated phrase: NOM [woman CONJ man] PL talk, and align the rule description with this.",
+              "priority": 2
+            },
+            {
+              "issue": "The intransitive verb wɛ́kɛ̀ is given as a bare root with no agreement suffix. The spec describes verbs only with transitive agreement suffixes, so this form is an invented, unverified pattern, even though it is flagged as provisional.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid introducing an unattested intransitive verb form or mark the verb with a documented pattern. The translation should not rely on an unverified intransitive paradigm for a core clause.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexical items ɾɛ́mɛ̀ 'woman', pɛ́lɛ̀ 'man' and wɛ́kɛ̀ 'to talk' are not added to the lexicon with the required harmony, POS and notes fields, so the new vocabulary is not formally integrated.",
+              "type": "consistency_error",
+              "correction": "Provide lexicon entries for the new words (with harmonic class, POS, and any uncertainty notes) so they can be checked against the existing inventory.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2403,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The coordination rule bracketing [N1 ʂɛ̀n N2] followed by lɔ́m applying to the whole phrase is an invented scope convention. The specification shows lɔ́m only after a single noun it modifies and gives no example of plural scope over a coordinated phrase.",
+              "type": "grammatical_violation",
+              "correction": "Either attach lɔ́m to a single noun (e.g., pɛ́lɛ̀ lɔ́m) with an explicit plural interpretation, or flag the scope rule as an unattested extension. The bracketed gloss should not present this scope as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification claims the rule 'removes the mismatch between the rule text and the sentence', but the specification's rule for lɔ́m already says it follows the noun it modifies. Moving it after a coordinated phrase creates the mismatch rather than resolving one.",
+              "type": "consistency_error",
+              "correction": "Revise the justification to state that the scope over a coordinated phrase is an assumption not supported by the specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The intransitive verb wɛ́kɛ̀ is given as a bare root with no subject agreement. The specification gives agreement only for transitive verbs and does not describe intransitive agreement, so the form is unverified.",
+              "type": "grammatical_violation",
+              "correction": "Keep the flag, or avoid the unverified form by choosing a verb whose intransitive use is attested, or note that the bare form is an unconfirmed assumption.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words ɾɛ́mɛ̀, pɛ́lɛ̀, and wɛ́kɛ̀ are not added to the lexicon and their roots are presented without a tone or frequency basis. The sentence is phonologically well-formed, but the new items are not integrated into the language's lexicon.",
+              "type": "lexical_error",
+              "correction": "Add the three new items to the lexicon with their harmonic class, tone, and frequency, to keep the lexicon consistent with the translation.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2402,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The verb wɛ́kɛ̀ 'to talk' is given as a bare root with no agreement suffix. The specification documents agreement suffixes for transitive verbs only, so the intransitive form is unverified and rests on an invented pattern.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the bare intransitive form more prominently as a grammatical gap, or choose a verb form that the specification supports. Confirm the intransitive agreement pattern before treating the sentence as valid.",
+              "priority": 2
+            },
+            {
+              "issue": "The plural particle lɔ́m is attached only to the second conjunct pɛ́lɛ̀, which yields an asymmetric reading in which only the men are plural. The gloss 'woman and men' reflects this choice, but the rule is an invented analysis of the scope of plural marking in coordination.",
+              "type": "semantic_error",
+              "correction": "Note in the justification that the plural reading covers only the second conjunct, or place the plural in a form that does not imply a particular scope for coordinated phrases.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss gives 'talk' without any verbal tense, aspect, or agreement information, and the gloss line does not indicate that the verb is unagreed or that the intransitive form is provisional.",
+              "type": "glossing_error",
+              "correction": "Mark the verb in the gloss as an unagreed intransitive root (for example 'talk.INTR') so that the provisional status is visible in the gloss itself.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2318,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The content words ɾɛ́mɛ̀ 'woman', pɛ́lɛ̀ 'man' and wɛ́kɛ̀ 'to talk' are not in the lexicon and are not marked as '(new)' as the grammar's conventions require for invented items.",
+              "type": "lexical_error",
+              "correction": "Mark each new root as '(new)' in the gloss and add entries for ɾɛ́mɛ̀, pɛ́lɛ̀ and wɛ́kɛ̀ to the lexicon, or use existing lexicon items such as wɛ́ɲɛ̀ 'child' where appropriate.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses '.INTR', a suffix-style gloss that is not defined in the grammar's gloss conventions. The verb is also given as a bare root, while the specification documents only transitive agreement suffixes for verbs.",
+              "type": "glossing_error",
+              "correction": "Either gloss the verb as a bare root without an undefined '.INTR' tag, or mark it explicitly as an unattested form and note that the intransitive pattern is not in the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that the plural particle lɔ́m marks only the second conjunct, leaving the first conjunct unpluralised, is an invented asymmetric pattern. The specification says only that lɔ́m follows a noun and precedes kà, and it gives no coordination-scope rule.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid lɔ́m in a coordinated phrase, or document the asymmetric plural as a new, explicitly provisional rule and note that it is not attested in the specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation's meaning ('woman and men talk') is not supported by the source, and the new lexical items are invented without confirmation. The translation therefore cannot be verified against the intended meaning.",
+              "type": "semantic_error",
+              "correction": "Verify the intended source meaning and confirm that the chosen nouns and verb match it, or flag the translation as provisional.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2656,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb wɛ́kɛ̀ 'to talk' is given as a bare root with no agreement suffix. Every verb in the lexicon that is documented with a morphological frame takes an agreement suffix (-lù/-ɲù or -lỳ/-ɲỳ), so the bare form is unsupported by the specification and the 'intransitive bare root' rule is an invented pattern.",
+              "type": "grammatical_violation",
+              "correction": "Either attach a documented agreement suffix (e.g., the 3SG form matching the front class, -lỳ, if the verb is treated as transitive-compatible) or explicitly note that no intransitive agreement pattern is attested and keep the root unmarked without presenting it as a verified form.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon-style entries for the new words are presented in a dictionary format that does not match the source specification's lexicon fields, and the description 'uses only inventory consonants p, l' is an irrelevant and unverifiable note that adds nothing to the lexical entry.",
+              "type": "glossing_error",
+              "correction": "Present new lexical entries in the same format as the specification lexicon (word, translation, POS, harmonic class, notes) and remove unnecessary descriptive remarks.",
+              "priority": 3
+            },
+            {
+              "issue": "No source sentence is provided, and the gloss 'talk(new)' and the implied meaning 'the woman and the man talk' cannot be verified against any original. The translation's meaning is therefore unconfirmed and the claim that coordination yields no plurality is an unsupported interpretive choice.",
+              "type": "semantic_error",
+              "correction": "Provide the source sentence and tense/aspect information so the meaning can be verified, and note that the unmarked plural reading of the coordinated subject is a provisional interpretation.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2021,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The verb suffix -lỳ is documented only as 3SG.A.3SG.O (agent and object agreement). The translation uses it on an intransitive verb, 'talk', which has no object. The gloss 'talk-3SG(front)' hides this and does not match the documented 3SG.A.3SG.O gloss.",
+              "type": "grammatical_violation",
+              "correction": "Either gloss the suffix as 3SG.A.3SG.O and flag the object-less use as unverified, or rephrase so the verb takes a documented transitive frame (for example, a transitive verb with an overt object marked by kà). Do not present the intransitive use as established.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification claims that 'every verb documented with a morphological frame takes an agreement suffix, so the bare root is unsupported.' The specification does not state this rule. The translator has invented a grammatical generalisation to justify the suffix choice.",
+              "type": "grammatical_violation",
+              "correction": "Remove the unsupported generalisation. Note that the bare root form for intransitive verbs is undocumented and that the suffix choice is a guess.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words ɾɛ́mɛ̀ 'woman', pɛ́lɛ̀ 'man' and wɛ́kɛ̀ 'to talk' are not in the lexicon, but they are not marked as '(new)' in the gloss, unlike the convention used in the specification.",
+              "type": "glossing_error",
+              "correction": "Mark the new items as '(new)' in the gloss line and the new_words list, following the specification's convention.",
+              "priority": 3
+            },
+            {
+              "issue": "The conjunction ʂɛ̀n is documented as 'and; with' in the lexicon, and the translation's rule calls it provisional. The gloss 'CONJ' is accurate, but the translation's note that it should be confirmed means the coordination is not fully supported by the specification.",
+              "type": "lexical_error",
+              "correction": "Keep ʂɛ̀n as the documented coordinator and state that its use with two nouns follows the example 'wɛ́ɲɛ̀ ʂɛ̀n kùlɔ́', which is attested.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule 'Content words share the front-class harmonic pattern' is not a grammatical rule but a restatement of harmony. The sentence itself does not contain a problem here, so this is unnecessary commentary rather than an error.",
+              "type": "consistency_error",
+              "correction": "Remove or simplify this rule, since harmony is already enforced by the phonology and it adds no grammatical content.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1986,
+        "amended": false
+      }
+    ]
+  }
+}

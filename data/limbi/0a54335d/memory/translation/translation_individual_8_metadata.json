@@ -1,0 +1,240 @@
+{
+  "input_sentence": "I do not see three cats.",
+  "lexicon_available": true,
+  "sentence_index": 8,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The new word entry for 'cat' is stored as a free-form description string, not in the structured format used by the lexicon (word, translation, pos, notes). Its frequency note also conflicts with the lexicon's convention of assigning a frequency category.",
+          "type": "consistency_error",
+          "correction": "Add the entry to the lexicon as kɛ́ʈɛ̀, noun, 'cat', with notes 'Disyllabic; front harmonic set; provisional', and assign a frequency category consistent with the other entries.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_words entries for 'cat' and 'three' give only a gloss and a note. They do not state a part of speech consistently with the lexicon format (pos, notes), and they are not added to the lexicon table.",
+              "type": "consistency_error",
+              "correction": "Add kɛ́ʈɛ̀ (noun, cat) and ʂɛ̀ɾɛ́ (numeral, three) to the lexicon with pos, harmonic class, and frequency fields, matching the existing entry format.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence has no free English translation, and the gloss alone does not show whether 'three cats' is definite or indefinite or how the negated numeral phrase is scoped. The intended meaning ('I do not see three cats' versus 'I do not see any of three cats') is therefore not fully specified.",
+              "type": "semantic_error",
+              "correction": "Provide an explicit English translation, such as 'I do not see three cats', and clarify the scope of negation over the numeral phrase.",
+              "priority": 3
+            },
+            {
+              "issue": "The new rule that a numeral excludes the plural particle lɔ́m is an invented grammatical extension. The justification relies on an analogy to lɔ́m and is not supported by any existing example in the specification.",
+              "type": "grammatical_violation",
+              "correction": "Mark the numeral rule explicitly as a new, provisional rule, and check it against the rest of the number system, since the spec shows lɔ́m only with bare nouns.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1613,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new numeral rule that lɔ́m is not used with cardinal numerals is an unsupported extension of the grammar. The specification gives no evidence for it, and the translation relies on it.",
+              "type": "grammatical_violation",
+              "correction": "Mark the rule as unverified in the grammar notes, or remove the dependence on it. Do not treat it as established grammar until attested examples or a full number system are provided.",
+              "priority": 3
+            },
+            {
+              "issue": "The new numeral rule places cardinal numerals among the postposed dependents, which changes the stated typology (the spec lists only kà and lɔ́m as noun-final dependents). The change is not reconciled with the existing description.",
+              "type": "grammatical_violation",
+              "correction": "Either state explicitly that the typology is extended to numerals and update the Postposed dependents section, or justify the placement against the existing system.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexicon entries use a 'frequency = low' label, which does not match the specification's frequency categories (very frequent, frequent, common, uncommon, rare). The entries also do not follow the word,translation,pos,notes lexicon format.",
+              "type": "consistency_error",
+              "correction": "Use the specification's frequency terms (e.g., 'uncommon' or 'rare') and record the entries in the lexicon's word,translation,pos,notes format.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the negation rule claims 'no new rule is strictly needed' but the translation's scope note ('negation scopes over the whole object numeral phrase') is a semantic claim not supported by the negation description, which only states placement.",
+              "type": "glossing_error",
+              "correction": "Remove the scope annotation or support it with the negation rules in the grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2167,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The placement of the cardinal numeral ʂɛ̀ɾɛ́ after the noun and before kà is a new grammatical rule that the specification does not license. The specification lists only kà and lɔ́m as postposed noun-final dependents. The translation flags this as provisional, but it is still an unverified extension presented as usable.",
+              "type": "grammatical_violation",
+              "correction": "Either remove the numeral rule and express the count in a way the specification supports, or mark the sentence as dependent on an unverified rule and reconcile the numeral with the plural particle lɔ́m system before treating it as settled.",
+              "priority": 2
+            },
+            {
+              "issue": "The new numeral ʂɛ̀ɾɛ́ is introduced without any specification of how numerals interact with the plural particle lɔ́m or with verbal agreement. The verb takes a 3SG object agreement suffix (-ɲù is 1SG.A.3SG.O) even though the object is a counted plural, and no rule covers this.",
+              "type": "grammatical_violation",
+              "correction": "Document how a numeral-quantified object is marked for number and agreement, or avoid numerals and use lɔ́m with the noun to mark plurality within the existing system.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1555,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The 'new_grammar_rule' restates an existing rule. The specification already states that lɔ́m is a postposed plural particle that follows the noun and precedes kà, so this is not a new rule.",
+              "type": "consistency_error",
+              "correction": "Remove the new_grammar_rule entry, or replace it with a rule that is actually new. If no new rule is needed, return an empty list.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification cites an 'unlicensed numeral extension' that appears nowhere in the specification. It also presents the existing plural-marking rule as a novel choice, which misrepresents the grammar.",
+              "type": "consistency_error",
+              "correction": "Delete the justification or rewrite it to reference the existing specification for lɔ́m (Number section and lexicon entry). Do not invent constraints that are not in the specification.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun kɛ́ʈɛ̀ 'cat' is not marked as new in the gloss or sentence, and the lexicon convention for invented items calls for a '(new)' marker. The word is not otherwise flagged as invented in the gloss.",
+              "type": "glossing_error",
+              "correction": "Mark the new item as '(new)' in the gloss or new_words field, consistent with the conventions for invented items.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 865,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new word kɛ́ʈɛ̀ 'cat' is documented only as a key-value pair within new_words, with the part of speech, harmonic class, and frequency packed into the value string. It is not formatted as a complete lexicon entry (word, translation, pos, notes).",
+              "type": "consistency_error",
+              "correction": "Record kɛ́ʈɛ̀ as a full lexicon-style entry with separate fields for word, translation, part of speech, and notes (disyllabic, front harmonic set, uncommon), consistent with the existing lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 388,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new noun kɛ́ʈɛ̀ 'cat' is not marked as new in the gloss, although the grammar's conventions mark new items as '(new)' in examples.",
+              "type": "glossing_error",
+              "correction": "Mark the item as new in the gloss or example notation, e.g. 'cat (new)', consistent with the grammar's conventions.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry uses a nested key-value structure that does not match the lexicon's word, translation, pos, notes format, and the notes lack a justification for the 'uncommon' frequency.",
+              "type": "consistency_error",
+              "correction": "Format the new entry as a lexicon row (word, translation, pos, notes) with a notes field that states its harmonic class and syllable structure, matching the existing lexicon entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 412,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new noun kɛ́ʈɛ̀ 'cat' is listed only in new_words and is not given a lexicon entry with part of speech, harmonic class, or frequency, unlike the other content items.",
+              "type": "consistency_error",
+              "correction": "Add kɛ́ʈɛ̀ to the lexicon as a disyllabic noun with a front harmonic set (ɛ vowels), and optionally note its frequency class.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 292,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new noun kɛ́ʈɛ̀ 'cat' is not marked as '(new)' in the gloss line, although the specification says invented items in examples should be marked as new.",
+              "type": "glossing_error",
+              "correction": "Mark the item in the gloss, for example 'cat (new)', to follow the documented convention for invented items.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry stores a free-text description ('noun; disyllabic; front harmonic set, ɛ vowels; common frequency') in place of the lexicon's structured fields (word, translation, pos, notes). The entry is also missing a tone-marked citation form in the lexicon format.",
+              "type": "consistency_error",
+              "correction": "Format the new entry to match the lexicon columns: word, translation 'cat', pos 'noun', and notes such as 'Disyllabic; front harmonic set'. Keep the description in the notes field.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 353,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new word kɛ́ʈɛ̀ 'cat' is assigned a 'common' frequency label without any justification, although newly coined words have no attested frequency.",
+              "type": "consistency_error",
+              "correction": "Remove the frequency label from the new-word entry, or mark it as provisional, so the lexical metadata does not assert an unsupported frequency.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 377,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new word entry for 'cat' is stored as a free-form description string, not in the structured format used by the lexicon (word, translation, pos, notes). Its frequency note also conflicts with the lexicon's convention of assigning a frequency category.",
+              "type": "consistency_error",
+              "correction": "Add the entry to the lexicon as kɛ́ʈɛ̀, noun, 'cat', with notes 'Disyllabic; front harmonic set; provisional', and assign a frequency category consistent with the other entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 385,
+        "amended": false
+      }
+    ]
+  }
+}

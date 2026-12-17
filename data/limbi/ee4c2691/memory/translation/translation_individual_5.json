@@ -1,0 +1,19 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "mopsi",
+            "gloss": "mop-si (hunger-DIR)",
+            "new_words": [
+                {
+                    "mop": "hunger (root; allophonic variant of 'map' via assimilation to peripheral /m/)"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Vowel assimilation: The root vowel /a/ shifts to [o] when preceded by a peripheral consonant (bilabial or velar).",
+                    "justification": "This rule ensures phonological consistency by triggering the shift of /a/ to [o] in the presence of the bilabial consonant /m/, correcting the previous error."
+                }
+            ]
+        }
+    ]
+}

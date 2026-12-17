@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "gopo bilo-a",
+            "gloss": "mountain black-PAT.PRS",
+            "new_words": [],
+            "new_grammar_rules": [
+                {
+                    "rule": "Intransitive stative predication uses the patientive present suffix (-a) for quality attribution in existential/copular contexts.",
+                    "justification": "Consistent with the split-S active-stative alignment where states/involuntary predicates take patientive marking (e.g., [sekə-a] 'sleeps')."
+                }
+            ]
+        }
+    ]
+}

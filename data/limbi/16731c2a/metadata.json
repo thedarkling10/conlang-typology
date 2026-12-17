@@ -1,0 +1,13 @@
+{
+  "language_id": "16731c2a",
+  "created_at": "2026-12-17 12:06:48",
+  "model": "gemini-3.1-flash-lite",
+  "steps": [
+    "translation"
+  ],
+  "custom_constraints": "word order must be SOV (subject-object-verb)",
+  "parameters": {
+    "temperature": 1.0,
+    "max_tokens": null
+  }
+}

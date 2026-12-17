@@ -1,0 +1,27 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ní ɾɛ́mɛ̀ ʂɛ̀n pɛ́lɛ̀ wɛ́kɛ̀lỳ",
+            "gloss": "NOM woman CONJ man talk-3SG(front)",
+            "new_words": [
+                {"ɾɛ́mɛ̀": "woman (noun, front-class disyllable, high-low tone)"},
+                {"pɛ́lɛ̀": "man (noun, front-class disyllable, high-low tone)"},
+                {"wɛ́kɛ̀": "to talk (verb root, front-class disyllable, high-low tone)"}
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "The coordinator ʂɛ̀n joins two nouns as 'X and Y'. The plural particle lɔ́m is not used in this coordinated phrase, so no plurality is marked.",
+                    "justification": "The specification attests lɔ́m only as a postposed particle after a noun and gives no coordination-scope rule. Omitting it avoids inventing an asymmetric plural pattern. ʂɛ̀n is provisional and should be confirmed against the full grammar."
+                },
+                {
+                    "rule": "The verb wɛ́kɛ̀ takes the documented 3SG front-class agreement suffix -lỳ, forming wɛ́kɛ̀lỳ.",
+                    "justification": "Every verb documented with a morphological frame in the specification takes an agreement suffix, so the bare root is unsupported. The -lỳ form is taken from the documented agreement suffixes (-lù/-lỳ) and matches the front harmonic class of the sentence. Its use with an intransitive verb is an extension that should be verified against the full grammar."
+                },
+                {
+                    "rule": "Content words ɾɛ́mɛ̀, pɛ́lɛ̀ and wɛ́kɛ̀lỳ share the front-class harmonic pattern, and no aspect marker is added.",
+                    "justification": "Shared harmonic class keeps the sentence internally consistent. No aspect form is specified for this construction, so none is invented. The translation's source meaning remains provisional until verified."
+                }
+            ]
+        }
+    ]
+}

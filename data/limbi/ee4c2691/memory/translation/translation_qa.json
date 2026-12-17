@@ -1,0 +1,290 @@
+{
+  "final_qa": {
+    "overall_score": 10,
+    "issues": []
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Phonotactic violation: The word 'golt' contains a final cluster 'lt'.",
+            "type": "phonological_violation",
+            "correction": "The language only permits final clusters consisting of Nasal+Oral Stop, Fricative+Oral Stop, Oral Stop+Oral Stop, Fricative+Fricative, or Oral Stop+Ejective. 'l' is a liquid and is not permitted in a final cluster. The word should be changed to a valid structure, such as 'gok' or 'got'.",
+            "priority": 1
+          },
+          {
+            "issue": "Grammatical inconsistency: The language is described as head-marking and relies on verbal morphology. Using a free-standing preposition 'bo' (derived from the article 'ba') for locative framing is a deviation from the expected morphological strategy of the language.",
+            "type": "grammatical_violation",
+            "correction": "Consider using a locative verbal suffix or an incorporated noun construction rather than introducing an adposition.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical creation: 'xap' is used as the verb 'to play', but it is not in the provided lexicon. While inventing new words is necessary, it should ideally follow root creation patterns (e.g., compounding or deriving).",
+            "type": "lexical_error",
+            "correction": "Ensure newly coined words are consistent with the phonological constraints and existing word shapes.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 866,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The use of a locative case suffix (-ok) directly contradicts the language specification stating that the language has 'no nominal case system'.",
+            "type": "grammatical_violation",
+            "correction": "Use a prepositional particle or a dedicated spatial verb to indicate location instead of a case suffix.",
+            "priority": 1
+          },
+          {
+            "issue": "The plural reduplication (ne-nuk) is redundant when used in conjunction with the numeral 't'u' (two).",
+            "type": "grammatical_violation",
+            "correction": "Use the singular form 'nuk' when a numeral is present, or omit the numeral if plural reduplication is preferred for stylistic emphasis.",
+            "priority": 3
+          },
+          {
+            "issue": "The sentence structure assumes an SOV-like pattern, but the inclusion of a location without a preposition or clear syntactic marker makes the relationship between 'children' and 'garden' ambiguous given the language's head-marking nature.",
+            "type": "grammatical_violation",
+            "correction": "Ensure the location is integrated via a verb or a valid particle consistent with the head-marking system.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 869,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Phonological violation: The root 'xap' must undergo an allophonic vowel shift. Since 'x' is a peripheral consonant, '/a/' must be realized as '[o]'. The word should be 'xop-si'.",
+            "type": "phonological_violation",
+            "correction": "Change 'xap-si' to 'xop-si'.",
+            "priority": 1
+          },
+          {
+            "issue": "Grammatical violation: The pluralization rule requires 'Echo-Reduplication' for plural nouns ('nu-nuk'). The user unilaterally disabled this rule for numerals, which contradicts the provided grammar specification.",
+            "type": "grammatical_violation",
+            "correction": "Use the pluralized form 'nu-nuk' (or 'no-nuk' depending on the shift) or define the exemption for numerals as an official grammar update.",
+            "priority": 2
+          },
+          {
+            "issue": "Consistency error: The justification for using 'bo' as a locative particle claims it replaces a 'locative suffix' which does not exist in the provided grammar specification. The specification explicitly states the language has 'no nominal case system'.",
+            "type": "consistency_error",
+            "correction": "Remove the claim that a locative suffix was removed, as the language never had one to begin with.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 1418,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Phonological vowel shift not applied correctly to 'xop'. The root 'xap' has a peripheral 'x'. The rule states: 'When the preceding consonant is peripheral, /a/ shifts to [o].' 'xap' becomes 'xop'. However, the root 'xap' does not exist in the provided lexicon. The user invented a new root 'xop' (derived from 'xap'), but failed to verify if 'xap' exists or is valid. Furthermore, the vowel shift rule was applied to the *new word* rather than following the language's established morphology of roots.",
+            "type": "phonological_violation",
+            "correction": "Ensure that root invention is based on valid existing lexical items. Use a valid root from the lexicon if possible.",
+            "priority": 2
+          },
+          {
+            "issue": "Grammatical inconsistency regarding Pluralization. The noun 'child' is not in the lexicon. The rules state that pluralization uses Echo-Reduplication (repeating the initial cluster/consonant + vowel /a/). For 'nuk' (if it were a root), the plural should be 'nu-nuk'. However, the grammar rule says: 'Echo-reduplication is the standard grammatical marker for pluralization... maintained even when a numeral is present.' This suggests 't'u nu-nuk' is correct, but 'nuk' itself was not verified against the lexicon as a word for 'child'.",
+            "type": "grammatical_violation",
+            "correction": "Verify that all nouns used (like 'nuk') exist in the provided lexicon. If they do not, use existing lexicon items or document the addition of new roots clearly within the lexicon section.",
+            "priority": 2
+          },
+          {
+            "issue": "Locative particle 'bo' is not in the lexicon. The lexicon contains 'ba' (particle, the/specific), but 'bo' is not defined. The grammar states that all particles/markers are subject to the allophonic shift, but there is no mention of a locative particle 'bo' existing. If it is a new word, it must be declared in the lexicon section.",
+            "type": "lexical_error",
+            "correction": "Add 'bo' to the lexicon and clarify if it is a variant of an existing particle or a new function word.",
+            "priority": 2
+          },
+          {
+            "issue": "Syntactic violation: The grammar specifies SOV order. 't'u nu-nuk bo got xop-si' (Subject 'two children' - Prepositional Phrase 'at garden' - Verb 'play') puts the PP before the Verb. However, standard SOV implies Subject-Object-Verb. A locative phrase usually functions as an adverbial adjunct. While the language specifies SOV, it does not explicitly define where adverbial/locative phrases go. Assuming standard SOV, the PP is usually placed before the object or after the subject.",
+            "type": "grammatical_violation",
+            "correction": "Ensure PP placement adheres to the language's head-marking and SOV structure. Typically, PP placement might need to be clarified or consistent with S-PP-O-V or similar structures.",
+            "priority": 3
+          },
+          {
+            "issue": "The root 'got' for 'garden' is not in the lexicon. The translation uses a root that does not exist in the provided language specification.",
+            "type": "lexical_error",
+            "correction": "Use an existing word for 'garden' or update the lexicon with 'got'.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 1634,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Incorrect vowel shift application on 'gat'.",
+            "type": "phonological_violation",
+            "correction": "The root 'gat' starts with a coronal consonant /g/ (Wait, 'g' is listed as peripheral). Per rules: Peripheral /g/ + /a/ -> [o]. Therefore, 'gat' should be realized as 'got'.",
+            "priority": 1
+          },
+          {
+            "issue": "Incorrect vowel shift application on 'xap'.",
+            "type": "phonological_violation",
+            "correction": "The root 'xap' starts with a peripheral consonant /x/. Per rules: Peripheral /x/ + /a/ -> [o]. Therefore, the verb should be realized as 'xop-si', not 'xap-si'.",
+            "priority": 1
+          },
+          {
+            "issue": "Redundant/Incorrect Plural Echo-Reduplication.",
+            "type": "grammatical_violation",
+            "correction": "The grammar specifies Echo-Reduplication for plurality (nak -> nu-nak). However, adding a numeral 't'u' (two) already indicates plural. While the rule says 'This is required even when a numeral is present,' it creates semantic redundancy. More importantly, 'nu-nak' violates the phonology: 'n' is coronal. Coronal + /a/ -> [e]. If the root is 'nak', the echo should be 'nek-nak'. The user used 'nu-nak', which incorrectly used /u/ instead of the shifted /a/.",
+            "priority": 2
+          },
+          {
+            "issue": "The root 'gat' is not in the lexicon.",
+            "type": "lexical_error",
+            "correction": "The lexicon contains 'glat' (river), but not 'gat'. If 'gat' is intended as a new word, it should be marked as such in the lexicon. If it is meant to be derived from an existing word, it is not clear.",
+            "priority": 3
+          },
+          {
+            "issue": "Inconsistent phonological vowel shift explanation.",
+            "type": "consistency_error",
+            "correction": "The justification for the vowel shift in the 'new_grammar_rules' section claims: 'The vowel /a/ shifts to [o] *only* in roots containing a peripheral consonant. Since the root is 'xap', if it were to shift, it would apply to the root itself, but 'xap' is the base form; consistency requires using the base form'. This contradicts the Grammar section which explicitly states: 'Whenever a suffix is attached, the root undergoes the standard allophonic vowel shift'. The grammar rules section in the submission incorrectly overrides the explicit grammar specification.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 1838,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The root 'got' is not in the lexicon. The specification for 'garden' is not found in the provided lexicon, making this an invented word without derivation from existing roots.",
+            "type": "lexical_error",
+            "correction": "Use an existing word or construct one from existing roots. If 'garden' is 'gat', it should shift to [got] because 'g' is peripheral. The derivation is plausible, but the word must be verified against the provided lexicon which does not contain 'gat'.",
+            "priority": 2
+          },
+          {
+            "issue": "The root 'nak' (child) is not in the lexicon. While it follows derivation rules, it uses a root not provided in the lexicon list.",
+            "type": "lexical_error",
+            "correction": "Ensure all roots used in translation exist in the provided Lexicon or are validly derived from them.",
+            "priority": 2
+          },
+          {
+            "issue": "Phonological inconsistency in suffixation. The gloss states 'xop-si' (play). The root 'xap' shifts to 'xop' because 'x' is a peripheral consonant. However, the lexicon does not define 'xap' as 'to play'.",
+            "type": "lexical_error",
+            "correction": "Ensure the root for 'play' exists in the lexicon (e.g., perhaps use a synonym like 'xa' (to soar) if appropriate, or define a new root 'xap').",
+            "priority": 2
+          },
+          {
+            "issue": "The plural rule specifies: 'Plurality is marked by repeating the initial CV structure of the root... followed by the vowel /a/'. For 'nak', this would be 'na-nak' (/n/ is coronal, /a/ becomes /e/ -> 'ne-nak'). This rule was applied correctly, but the derivation 'nak' is not in the lexicon.",
+            "type": "consistency_error",
+            "correction": "Verify if the noun exists in the source lexicon. If not, include it.",
+            "priority": 3
+          },
+          {
+            "issue": "The syntactic analysis of 'bo got xop-si' (at garden play). The lexicon specifies SOV order. 'bo' (locative) is a particle. The structure follows the 'Subject-Adjunct-Verb' rule mentioned, but the lexicon does not explicitly define 'bo' as the locative particle (it is not in the lexicon list).",
+            "type": "lexical_error",
+            "correction": "Add 'bo' to the lexicon list or use an existing locative marker if one is implied.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 1817,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The use of a locative prefix 'go-' on the noun 'gat' effectively creates a nominal case system, which explicitly violates the grammatical rule stating the language has 'no nominal case system'.",
+            "type": "grammatical_violation",
+            "correction": "Locative relations should be expressed through postpositions or syntactic word order, not by affixing cases to nouns.",
+            "priority": 1
+          },
+          {
+            "issue": "The words 'nak', 'gat', and 'xap' are not present in the provided lexicon. While some neologisms are expected in conlang translation, they should ideally be consistent with the provided root database.",
+            "type": "lexical_error",
+            "correction": "Use existing roots from the lexicon where possible or define new roots clearly within the provided lexical constraints.",
+            "priority": 2
+          },
+          {
+            "issue": "The locative particle 'bo' is used, but the provided lexicon only contains 'ba' (the/specific). There is no defined particle for 'at/in'.",
+            "type": "lexical_error",
+            "correction": "Use appropriate prepositions or existing particles if available, or define new function words consistent with the phonotactics.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 2154,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Failure to apply phonological vowel shift to the root of the pluralized noun.",
+            "type": "phonological_violation",
+            "correction": "The root 'nak' has a coronal initial consonant 'n', requiring the vowel 'a' to shift to 'e' in all forms. The plural 'ne-nak' should be 'ne-nek'.",
+            "priority": 1
+          },
+          {
+            "issue": "Failure to apply phonological vowel shift to the particle 'ba'.",
+            "type": "phonological_violation",
+            "correction": "The particle 'ba' starts with a peripheral consonant 'b', requiring the vowel 'a' to shift to 'o'. It should be 'bo'.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 1966,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "Phonological vowel shift violation in 'gat'",
+            "type": "phonological_violation",
+            "correction": "The noun 'gat' (garden) must be realized as 'got' because 'g' is a peripheral consonant, which triggers the allophonic shift /a/ -> [o].",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 2090,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 10,
+        "issues": []
+      },
+      "content_length": 2270,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "{\n    \"sentences\": [\n        {\n            \"conlang_sentence\": \"t'u ne-nuk bo golt xop-si\",\n            \"gloss\": \"two REDUP-child LOC.DEF garden play-DIR.OBS\",\n            \"new_words\": [\n                {\"t'u\": \"two (numeral)\"},\n                {\"nuk\": \"child\"},\n                {\"golt\": \"garden\"},\n                {\"xap\": \"to play\"}\n            ],\n            \"new_grammar_rules\": [\n                {\n                    \"rule\": \"Locative Spatial Marker\",\n                    \"justification\": \"The language lacks a designated locative case or preposition. Following the established pattern where particles like 'ba' function as markers, 'ba' (which shifts to 'bo' when preceding a peripheral consonant) is utilized as a general locative preposition 'in/at' to satisfy the syntactic requirement of locative framing.\"\n                }\n            ]\n        }\n    ]\n}",
+  "content_after_qa": "{\n    \"sentences\": [\n        {\n            \"conlang_sentence\": \"t'u ne-nek got bo xop-si\",\n            \"gloss\": \"two PL-child garden.LOC at play.SHIFT-DIR.OBS\",\n            \"new_words\": [\n                {\n                    \"t'u\": \"two (numeral)\"\n                },\n                {\n                    \"nak\": \"child (base root)\"\n                },\n                {\n                    \"ne-nek\": \"children (plural of 'nak' via echo-reduplication + coronal shift 'a'->'e'; 'n' is coronal)\"\n                },\n                {\n                    \"gat\": \"garden (base root)\"\n                },\n                {\n                    \"got\": \"garden (inflected form: 'gat' + locative-trigger; 'g' is a peripheral consonant, triggering 'a'->'o' shift)\"\n                },\n                {\n                    \"bo\": \"at/in (locative particle; repurposed from 'the/specific' to serve as a postpositional marker; root 'ba' shifts to 'bo' due to peripheral 'b')\"\n                },\n                {\n                    \"xap\": \"to play (base root)\"\n                },\n                {\n                    \"xop-si\": \"play (inflected form: root 'xap' + observational direct suffix; 'x' is peripheral, triggering 'a'->'o' shift)\"\n                }\n            ],\n            \"new_grammar_rules\": [\n                {\n                    \"rule\": \"Standard Vowel Shift\",\n                    \"justification\": \"Roots undergo allophonic vowel shifts when suffixed, reduplicated, or assigned a case role: Peripheral consonants (b, g, k, x) trigger /a/ -> [o]; Coronal consonants (n, t, d, s) trigger /a/ -> [e].\"\n                },\n                {\n                    \"rule\": \"Postpositional Locatives\",\n                    \"justification\": \"To avoid nominal case systems, locative meaning is achieved by applying a vowel shift to the noun and following it with the particle 'bo'. The shift on the noun indicates its role as a locative subject.\"\n                },\n                {\n                    \"rule\": \"Mandatory Plural Echo-Reduplication\",\n                    \"justification\": \"Plurality is marked by repeating the initial CV structure of the root, following the phonological shift rules, even when a numeral is present.\"\n                }\n            ]\n        }\n    ]\n}",
+  "content_changed": true
+}

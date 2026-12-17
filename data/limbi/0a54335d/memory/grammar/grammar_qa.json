@@ -1,0 +1,321 @@
+{
+  "final_qa": null,
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The rule for harmony in roots containing only the neutral vowel a is truncated mid-sentence ('The first non-neutral vowel of the resulting word' ends without completing the rule). The grammar also states that suffixes take the class of the root's first non-neutral vowel, which is undefined for a-only roots.",
+            "type": "error",
+            "correction": "Complete the rule: a root containing only a takes front-class suffixes by default, and the first non-neutral vowel of the resulting word (including those suffixes) then determines the harmonic class of any further suffixes. Add this default explicitly to the Vowel harmony in affixes subsection.",
+            "priority": 1
+          },
+          {
+            "issue": "The adpositions mɔ́ (locative) and ɾí (comitative) are described as prepositions preceding their noun phrase in the Head-initial phrases section, but the function-item list calls them 'postpositions' and says the function items are 'case-like postpositions and particles that follow their noun phrases'.",
+            "type": "inconsistency",
+            "correction": "Change the function-item list so mɔ́ and ɾí are described as prepositions (preceding their noun phrase), and revise the statement that function items are mainly postpositions that follow their noun phrases to match the head-initial system (only kà, lɔ́m, and similar particles follow nouns).",
+            "priority": 1
+          },
+          {
+            "issue": "The Object marker placement section says kà 'is the one dependent marker that follows its noun', but the plural particle lɔ́m also follows the noun it modifies, as shown in the Number section.",
+            "type": "inconsistency",
+            "correction": "Revise the claim so it does not say kà is the only dependent marker that follows its noun, for example: 'kà is the case marker that follows its noun, and the plural particle lɔ́m also follows its noun.' Alternatively, state the postposed-dependent set explicitly.",
+            "priority": 2
+          },
+          {
+            "issue": "The Conventions say suffixes are written with their tones in these notes, but the verbal suffixes (-lu, -ly, -ɲu) are written without tone marks. Every syllable is required to carry a tone according to the phonology.",
+            "type": "error",
+            "correction": "Add the tone marking to all suffixes in the examples and the text, for example -lú or -lù as the grammar specifies. Note the tone of each suffix in the morphology section.",
+            "priority": 2
+          },
+          {
+            "issue": "The gloss and translation for the 3SG.A.3SG.O form are inconsistent. The gloss is 3SG.A.3SG.O, but the translation given under Fusion is 'he/she sees it/him/her', which makes the object ambiguous between 'it' and 'him/her' while the gloss uses a single 3SG object.",
+            "type": "ambiguity",
+            "correction": "Standardise the translation to one object reading, for example 'he/she sees it' (3SG object), or explain that the 3SG object form is neutral for animacy and gender and gloss it accordingly.",
+            "priority": 3
+          },
+          {
+            "issue": "The habitual reduplication rule copies 'the root's initial CV'. It does not say what happens with a complex-onset root (for example kwɔ́nɔ̀ or plɨ̀m, where the first CV would be CCV) or a vowel-initial root.",
+            "type": "ambiguity",
+            "correction": "Specify the reduplicant shape for complex-onset roots (for example copy C1 only, or copy the whole onset) and for vowel-initial roots (for example copy V only, or no reduplication).",
+            "priority": 3
+          },
+          {
+            "issue": "The grammar's morphology statement that most content words are built from 'a root and a single fused verbal or nominal suffix' refers to nominal suffixes, but no nominal suffixes are described anywhere in the grammar. Nominal number and case are handled by free words.",
+            "type": "ambiguity",
+            "correction": "Either describe any nominal suffixes or remove the reference to nominal suffixes, stating that content words are built from a root and a single verbal suffix or are non-derived forms.",
+            "priority": 3
+          },
+          {
+            "issue": "The order of the pre-verbal free words is not stated when both the past marker ħà and the negation jɛ́ʔ (both pre-verbal) could occur in the same clause.",
+            "type": "ambiguity",
+            "correction": "Add a statement of the relative order of ħà (PST) and jɛ́ʔ (NEG) when both occur, or state that they cannot co-occur.",
+            "priority": 3
+          },
+          {
+            "issue": "The example 'mɔ́ sɔ́lɔ̀ xɔ́lɔ̀ kà' is ambiguous about whether the locative phrase modifies the object 'water' or the verb, since the locative adjunct is placed between the subject and the object.",
+            "type": "ambiguity",
+            "correction": "Clarify the attachment in the text, for example by stating that the adjunct modifies the verb phrase and the object is the water in the house or the water located in the house, and give a gloss that shows the intended reading.",
+            "priority": 3
+          },
+          {
+            "issue": "The grammar says 'Monosyllabic content words are uncommon' and lists monosyllabic content items, but the Word Shapes section does not reconcile this with the note that derived forms such as the intensive and diminutive are uncommon. This is a minor point, and the wording is not otherwise contradicted.",
+            "type": "ambiguity",
+            "correction": "No change is strictly required. For clarity, note whether the derived forms of monosyllabic roots (for example ħħɛ̀l) count as monosyllabic words.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 6424,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": null,
+      "error": "json_parse_failed",
+      "raw_response": "```json\n{\n  \"overall_score\": 6,\n  \"issues\": [\n    {\n      \"issue\": \"The locative mɔ́ and comitative ɾí are called prepositions that precede their noun phrase in the Syntax section. The Function items list calls them 'locative postposition' and 'comitative postposition'. The Function items introduction also says function items are 'mainly case-like postpositions ... that follow their noun phrases'.\",\n      \"type\": \"inconsistency\",\n      \"correction\": \"",
+      "amended": false
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The diminutive example llɨ̀m ('small plɨm') geminates C₂ (l) rather than C₁ (p). The accompanying gloss says 'C₁ geminated, C₂ deleted', and the Phonology section says the diminutive geminates C₁ and deletes C₂, so the example contradicts its own gloss and the stated rule.",
+            "type": "error",
+            "correction": "Change the example to ppɨ̀m (DIM-plɨm, 'small plɨm'), so that the geminated consonant is C₁ (p) and C₂ (l) is deleted.",
+            "priority": 1
+          },
+          {
+            "issue": "Adpositions mɔ́ and ɾí are called prepositions and said to precede their noun phrase in the Syntax section, but the Function items list calls them 'locative postposition' and 'comitative postposition'.",
+            "type": "inconsistency",
+            "correction": "Make the terminology consistent. Since the examples (mɔ́ sɔ́lɔ̀, ɾí wɛ́ɲɛ̀) and the head-initial description show them preceding their noun phrase, change 'postposition' to 'preposition' in the Function items list for mɔ́ and ɾí.",
+            "priority": 2
+          },
+          {
+            "issue": "The Phonology section states that the intensive is the only morphological process that applies to ħ-initial roots. However, habitual reduplication (C₁V copy, or V for vowel-initial roots) is a general morphological process and should apply to ħ-initial roots such as ħɔ̀ɾɔ̀, giving a form like ħɔ́-ħɔ̀ɾɔ̀. The grammar does not address this.",
+            "type": "inconsistency",
+            "correction": "Revise the Phonology statement so that the intensive is the only gemination-based or derivational process for ħ-initial roots, and state explicitly that habitual reduplication applies to ħ-initial roots, or give an example of the habitual form of a ħ-initial root.",
+            "priority": 2
+          },
+          {
+            "issue": "The relative clause example 'kùlɔ́ ní wɛ́ɲɛ̀ sɔ́ɾɔ̀-lù' gives the head noun without the object marker kà, even though the gap is the object. The grammar does not say whether the head noun of a relative clause takes kà, or how the head's case is marked. This leaves the relative clause construction ambiguous.",
+            "type": "ambiguity",
+            "correction": "Add a statement on how the head noun of a relative clause is case-marked, and clarify whether the example with no kà is the intended form, perhaps by giving a parallel example with the head in object role.",
+            "priority": 3
+          },
+          {
+            "issue": "The subject marker ní precedes its noun phrase, while the object marker kà follows its noun phrase. The Case section presents them as a parallel nominative-accusative system, but they are positioned asymmetrically, and the Syntax section does not explain this.",
+            "type": "ambiguity",
+            "correction": "Add an explanation of the placement of ní (pre-nominal) relative to kà (post-nominal), for example by noting that ní is a clause-initial subject marker and kà is a postposed object marker, so the asymmetry is intended.",
+            "priority": 3
+          },
+          {
+            "issue": "The Morphology section says other aspect and mood are expressed by bound affixes on the verb, but the only verbal affixes described are agreement suffixes and the reduplicative habitual. No other aspect or mood affixes are given.",
+            "type": "ambiguity",
+            "correction": "Either list the bound aspect and mood affixes with examples, or state that the only bound aspect marker is habitual reduplication and that other aspect and mood meanings are expressed by free words.",
+            "priority": 3
+          },
+          {
+            "issue": "The relative order of the past marker ħà and the negation jɛ́ʔ is left unspecified. This is a gap rather than a contradiction, but it is an unresolved point in the grammar.",
+            "type": "ambiguity",
+            "correction": "Specify the relative order of ħà and jɛ́ʔ, or give an example combining them.",
+            "priority": 3
+          },
+          {
+            "issue": "The Phonology section says that ʈɾɤ̀ɲ shows 'the most marked shape in the lexicon', but ʂjɛ̀ʔ also has a complex onset with a coda and is equally or arguably more marked in some respects. The claim is not clearly supported.",
+            "type": "ambiguity",
+            "correction": "Either justify the claim that ʈɾɤ̀ɲ is the most marked shape (for example, by noting the palatal nasal coda), or soften the wording to say it is one of the most marked shapes.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 7255,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The grammar says habitual reduplication applies to all roots, including ħ-initial roots, and gives ħɔ́-ħɔ̀ɾɔ̀ as an example. The phonology says the intensive is 'the only morphological process that applies to ħ-initial roots.' These statements contradict each other.",
+            "type": "inconsistency",
+            "correction": "Revise the phonology's statement, or the grammar's habitual section, so they agree. Since the grammar's habitual example (ħɔ́-ħɔ̀ɾɔ̀) is the more specific claim, the phonology's 'only morphological process' sentence should be changed to say that the intensive is the only gemination-based process for ħ-initial roots, with habitual reduplication also applying to them.",
+            "priority": 1
+          },
+          {
+            "issue": "The trisyllabic word mɔʔɔ̀lɔ́ is written with no tone mark on its first syllable (mɔ). The grammar states that every syllable carries a tone, so this form is malformed.",
+            "type": "error",
+            "correction": "Add a tone mark to the first syllable of mɔʔɔ̀lɔ́ (for example mɔ́ʔɔ̀lɔ́ or mɔ̀ʔɔ̀lɔ́), and make the chosen form consistent wherever the word appears in the grammar and phonology.",
+            "priority": 2
+          },
+          {
+            "issue": "The description of word structure says words contain 'a root plus a single fused verbal suffix, or a root alone.' The habitual reduplicant is an additional bound prefix, and the habitual example kɔ́-kwɔ́nɔ̀ applies to a non-verbal content word. The statement is therefore incomplete.",
+            "type": "ambiguity",
+            "correction": "Amend the morphemes-per-word statement to say that a word may also carry a habitual reduplicant prefix, and clarify whether reduplication applies to non-verbal roots.",
+            "priority": 3
+          },
+          {
+            "issue": "The claim that pronouns are always overt is not clearly separated from the third-person examples, which show verbs with agreement only (e.g., 'he/she sees it'). It is unclear whether third-person or non-pronominal arguments may be omitted.",
+            "type": "ambiguity",
+            "correction": "State explicitly that the overtness requirement applies to pronouns, and say whether a third-person argument realised as a full noun phrase or as zero is permitted.",
+            "priority": 3
+          },
+          {
+            "issue": "The relative order of the past marker ħà and the negation jɛ́ʔ is left unspecified, so it is unclear how a sentence containing both should be formed.",
+            "type": "ambiguity",
+            "correction": "Either specify the order of ħà and jɛ́ʔ, or state explicitly that the two cannot co-occur and what form a past negative takes.",
+            "priority": 3
+          },
+          {
+            "issue": "The gloss list omits person and number glosses (1SG, 3SG) that appear in the examples, and it does not define the 'A' and 'O' abbreviations used with them. Only NOM, ACC and similar case and category glosses are defined.",
+            "type": "error",
+            "correction": "Add 1SG and 3SG (and any other person/number abbreviations used) to the glossing conventions, with their meanings.",
+            "priority": 3
+          },
+          {
+            "issue": "The diminutive rule is stated in the phonology as applying only to roots with a non-ʔ, non-ħ consonant onset, but the grammar's Derivation section does not mention that vowel-initial and ħ-initial roots are excluded.",
+            "type": "ambiguity",
+            "correction": "Add to the grammar's diminutive description that vowel-initial roots form no diminutive and that ħ-initial roots take only the intensive.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 8131,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The locative and comitative markers are described as prepositions that precede their noun phrase (in the 'Head-initial phrases' section), but the function-item list calls mɔ́ and ɾí 'postpositions', and the same list says the function items are 'mainly case-like postpositions ... that follow their noun phrases, consistent with SOV order'.",
+            "type": "inconsistency",
+            "correction": "Choose one analysis and make it consistent throughout. Since the example phrases (mɔ́ sɔ́lɔ̀ 'in the house', ɾí wɛ́ɲɛ̀ 'with the child') and the head-initial statements both show the marker first, change the function-item list entries for mɔ́ and ɾí from 'postposition' to 'preposition', and revise the sentence 'mainly case-like postpositions and particles that follow their noun phrases' so that it no longer applies to mɔ́ and ɾí.",
+            "priority": 1
+          },
+          {
+            "issue": "The Syntax section says subject and object pronouns are always overt and that this applies to pronouns only, but the grammar then treats third-person arguments as droppable, glossing 'sɔ́ɾɔ̀-lù' as 'he/she sees it'. Third-person pronouns are pronouns, so the rule and the examples contradict each other. No third-person pronoun is given in the grammar, so it is unclear whether 'he/she' is a pronoun or a non-pronominal argument.",
+            "type": "inconsistency",
+            "correction": "State explicitly whether third-person pronouns are overt. If they are pronouns that must be overt, correct the 'he/she sees it' gloss and add an example with an overt third-person pronoun. If third-person pronouns may be dropped, amend the overtness rule so it covers only first- and second-person pronouns, and give a third-person pronoun form for the reader.",
+            "priority": 2
+          },
+          {
+            "issue": "The trisyllabic content word is written 'mɔʔɔ̀lɔ́' in the content-item list, but in the phonology section it is written 'mɔ́ʔɔ̀lɔ́' with a High tone on the first syllable. The tone on the first syllable differs between the two entries.",
+            "type": "inconsistency",
+            "correction": "Make the content-item entry match the phonology section by writing it as 'mɔ́ʔɔ̀lɔ́' with a High tone on the first vowel (or, if the lexical tone is actually Low, correct the phonology example to match).",
+            "priority": 2
+          },
+          {
+            "issue": "The 'Default for a-only roots' rule is stated, but no example of an a-only root is given, so the default cannot be checked against the data. Its interaction with the Lowering rule and with the 'first non-neutral vowel' rule is also not illustrated.",
+            "type": "ambiguity",
+            "correction": "Add at least one worked example of an a-only root with a suffix, showing the front-class suffix form and the harmony of any further suffix.",
+            "priority": 3
+          },
+          {
+            "issue": "The 'Postposed dependents' paragraph says that the plural particle lɔ́m and object marker kà are postposed and create a 'split' with the head-initial system. Relative clauses, which follow the head noun, are also head-initial in the same sense, so the sentence on noun-final dependents is unclear about how relative clauses and possessors (which follow the head) fit into the typology.",
+            "type": "ambiguity",
+            "correction": "Clarify the typology by stating which dependents are head-initial (genitive possessor, relative clause) and which are noun-final (plural, object marker), so that the 'split' is explicitly defined.",
+            "priority": 3
+          },
+          {
+            "issue": "The vowel-initial habitual reduplication rule (reduplicant V) is stated, but no vowel-initial root is given as an example, so the rule cannot be checked against the data.",
+            "type": "ambiguity",
+            "correction": "Add an example of habitual reduplication on a vowel-initial root (for example, a glossed form showing the V reduplicant) to illustrate the rule.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 9082,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The Phonology section states that the intensive is 'the only morphological process that applies to ħ-initial roots.' The Grammar section states that habitual reduplication 'applies to all roots, including ħ-initial roots,' and gives the example ħɔ́-ħɔ̀ɾɔ̀ 'keeps (being) (content word)'.",
+            "type": "inconsistency",
+            "correction": "Revise the Phonology statement so that it says the intensive is the only gemination-based process applying to ħ-initial roots, or that it is the only derivational process, and that habitual reduplication also applies to ħ-initial roots. Make the Phonology and Grammar descriptions match.",
+            "priority": 1
+          },
+          {
+            "issue": "The locative mɔ́ and comitative ɾí are described as prepositions that precede their noun phrase in the Syntax section ('Prepositions'), and the Syntax section says adpositions are head-initial. The Function items list calls mɔ́ a 'locative postposition' and ɾí a 'comitative postposition.'",
+            "type": "inconsistency",
+            "correction": "In the Function items list, change 'postposition' to 'preposition' for both mɔ́ and ɾí, so that the list agrees with the head-initial description in Syntax.",
+            "priority": 2
+          },
+          {
+            "issue": "The word for 'ill-formed' trisyllabic root is given inconsistently. The Phonology/Grammar examples give the word as mɔ́ʔɔ̀lɔ́ (High tone on the first syllable), but the Content items list gives mɔʔɔ̀lɔ́ with no tone mark on the first syllable.",
+            "type": "inconsistency",
+            "correction": "Correct the Content items entry to mɔ́ʔɔ̀lɔ́ so that it matches the tone of the example in the Phonology section and the Grammar's glottal-stop example.",
+            "priority": 2
+          },
+          {
+            "issue": "The relative clause construction says the head noun bears no case marker and that kà is 'not used on it.' The grammar does not say what happens when the relative-modified noun phrase is the object of the matrix clause (whether kà is attached after the whole relative-containing NP or omitted).",
+            "type": "ambiguity",
+            "correction": "Add a statement and an example showing how a relative-modified noun phrase is marked when it is the object of the matrix clause, including the position of kà relative to the relative clause.",
+            "priority": 3
+          },
+          {
+            "issue": "The grammar says first- and second-person pronouns are always overt and that agreement with second-person arguments exists, but no second-person pronoun or agreement suffix is described.",
+            "type": "ambiguity",
+            "correction": "Either provide the second-person pronoun and the second-person agreement forms, or state explicitly that second-person forms are not described in this grammar.",
+            "priority": 3
+          },
+          {
+            "issue": "The Morphology section says habitual reduplicants are 'a separate bound syllable' and that they do not change the harmonic class of the root. It does not say whether the reduplicant's vowel is required to match the root's harmonic class, or how the reduplicant interacts with the default front class for a-only roots (for example, whether a reduplicated a-only root takes front or back suffixes).",
+            "type": "ambiguity",
+            "correction": "Add a sentence clarifying that the reduplicant is ignored for harmony and that suffix harmony is determined by the root alone, with an example using an a-only root with a habitual reduplicant.",
+            "priority": 3
+          },
+          {
+            "issue": "The Grammar says the pronoun ɲɛ́ 'I' is a free content word that obeys harmony, but the grammar does not say whether pronouns are counted as content items for the purpose of the Phonology's description of function items. This is not contradictory, but the status of the pronoun is unclear.",
+            "type": "ambiguity",
+            "correction": "Add a note on pronoun status (content vs. function) to the Pronouns subsection and the Function items list so the harmony and lowering treatment of pronouns is explicit.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 9930,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": null,
+      "error": "json_parse_failed",
+      "raw_response": "{\n  \"overall_score\": 6,\n  \"issues\": [\n    {\n      \"issue\": \"The grammar states that habitual reduplication applies to all roots, including ħ-initial roots (e.g., ħɔ́-ħɔ̀ɾɔ̀). The phonology states that the intensive is 'the only morphological process that applies to ħ-initial roots' and that ħ-initial roots 'take only the intensive.'\",\n      \"type\": \"inconsistency\",\n      \"correction\": \"Reconcile the two descriptions. Either revise the phonology's statement so that habitual reduplication is also permitted on ħ-initial roots (the grammar's examples require this), or revise the grammar's examples and text so that ħ-initial roots take only the intensive. Because the phonology cannot be changed, the grammar should retain the habitual ħɔ́-ħɔ̀ɾɔ̀ example and explicitly state that the intensive is the only derivational process for ħ-initial roots, while habitual reduplication is an inflectional process that still applies to them.\",\n      \"priority\": 1\n    },\n    {\n      \"issue\": \"The phonology's word-shape section describes function items as 'case-like postpositions and particles that follow their noun phrases.' The grammar, however, states that the locative mɔ́ and comitative ɾí are prepositions that precede their noun phrase, and that adpositions are head-initial.\",\n      \"type\": \"inconsistency\",\n      \"correction\": \"Correct the phonology's word-shape description so that it does not say all function items are postpositions. It should say that case-marking function items include the postposed kà and lɔ́m and that mɔ́ and ɾí are prepositions preceding their noun phrase. The grammar should keep its prepositional analysis. Since the phonology cannot be edited, the grammar should explicitly state that the function-item classes are prepositions (mɔ́, ɾí), postpositions/particles (kà, lɔ́m, wɨ̀ as a linker), and clause-level particles.\",\n      \"priority\": 2\n    },\n    {\n      \"issue\": \"The lexicon entry for the trisyllabic content word is written mɔʔɔ̀lɔ́ with no tone on its first syllable. The phonology gives the same word as mɔ́ʔɔ̀lɔ́ with a High tone on the first syllable. The phonology also states that every syllable carries a tone.\",\n      \"type\": \"error\",\n      \"correction\": \"Change the lexicon entry to mɔ́ʔɔ̀lɔ́ so that it matches the phonology's example and so that every syllable carries a tone.\",\n      \"priority\": 2\n    },\n    {\n      \"issue\": \"The grammar says third-person pronouns are 'not described in this grammar,' yet the same section discusses third-person arguments and pronouns that may be left unexpressed, and the phonology's examples rely on them.\",\n      \"type\": \"ambiguity\",\n      \"correction\": \"Clarify that third-person pronouns are not given as separate lexical items, but that third-person arguments may be overt as full noun phrases or dropped with agreement alone. Remove the statement that third-person pronouns are not described, or restate it as a limit on the lexicon.\",\n      \"priority\": 3\n    },\n    {\n      \"issue\": \"The grammar says first-person subject and object pronouns are always overt, but it gives no 1SG object form or any example of a 1SG object (e.g., a 3SG.A.1SG.O verb form). The only first-person example has 1SG as subject.\",\n      \"type\": \"ambiguity\",\n      \"correction\": \"Add a 3SG.A.1SG.O example with its verb form and a gloss, and state whether the 1SG object pronoun is ɲɛ́ or a separate form. Otherwise the claim that first-person object pronouns are overt cannot be checked.\",\n      \"priority\": 3\n    },\n    {\n      \"issue\": \"The first-person pronoun ɲɛ́ is said to be a pronoun that is treated as a content word for harmony, but it does not appear in the content-item lexicon.\",\n      \"type\": \"error\",\n      \"correction\": \"Add ɲɛ́ (pronoun, 'I', front) to the content-item list so that the lex",
+      "amended": false
+    },
+    {
+      "iteration": 8,
+      "qa_data": null,
+      "error": "json_parse_failed",
+      "raw_response": "",
+      "amended": false
+    },
+    {
+      "iteration": 9,
+      "qa_data": null,
+      "error": "json_parse_failed",
+      "raw_response": "",
+      "amended": false
+    },
+    {
+      "iteration": 10,
+      "qa_data": null,
+      "error": "json_parse_failed",
+      "raw_response": "{\"overall_score\": 6, \"issues\": [{\"issue\": \"Adpositions are classified inconsistently. The Syntax section says mɔ́ (LOC) and ɾí (COM) are prepositions that precede their noun phrase, and the examples agree. The Function items list describes mɔ́ and ɾí as postpositions. The Word shapes text also says the function items are 'case-like postpositions and particles that follow their noun phrases'.\", \"type\": \"inconsistency\", \"correction\": \"Make the Function items list and the Word shapes paragraph match the Syntax section: mɔ́ and ɾí are prepositions that precede their noun phrase. Remove the 'postposition' label and the claim that these items follow their noun phrases. Keep kà, lɔ́m and wɨ̀ as the noun-final items.\", \"priority\": 1}, {\"issue\": \"The tone marking of the trisyllabic content word is inconsistent. The Phonology section gives it as mɔ́ʔɔ̀lɔ́ with a High tone on the first syllable, but the Content items list gives mɔʔɔ̀lɔ́ with no tone mark on the first syllable. This violates the rule that every syllable carries a tone.\", \"type\": \"error\", \"correction\": \"Change the Content items entry to mɔ́ʔɔ̀lɔ́ so that it matches the phonology example and the rule that every syllable is toned.\", \"priority\": 2}, {\"issue\": \"The Suprasegmentals section says the intensive is 'the only morphological process that applies to ħ-initial roots'. The Aspect section says habitual reduplication 'applies to all roots, including ħ-initial roots', with examples such as ħɔ́-ħɔ̀ɾɔ̀. The two statements contradict each other.\", \"",
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Grammar\n\n## Morphology\n\n### Conventions\n\n- **Tone:** High tone is marked with an acute accent (´), and Low tone with a grave accent (`). Every syllable carries a tone. Tone is lexically contrastive and also marks some inflectional distinctions, such as the High tone of the habitual reduplicant shown below. Suffixes are written with their tones in these notes, which the summary examples omitted.\n- **Glosses:** NOM = nominative, ACC = accusative, LOC = locative, COM = comitative, GEN = genitive, PL = plural, PST = past, NEG = negation, Q = interrogative, CONJ = conjunction, HAB = habitual, INT = intensive, DIM = diminutive, A = agent, O = object.\n- **Invented items:** Some examples use new roots, marked as \"(new)\". They are consistent with the phonology.\n\n### Phonology\n\n**Syllable structure:** Syllables are (C)(C)V(C). A complex onset must have a liquid or glide second member (l, ɾ, j, w). Codas are restricted to m, n, ɲ, and ʔ. Complex onsets are mostly found in content words:\n\n  kwɔ́nɔ̀\n  '(content word)'\n\n  ʈɾɤ̀ɲ\n  '(content word)'\n\nA monosyllable with a complex onset and a palatal nasal coda, ʈɾɤ̀ɲ, shows the most marked shape in the lexicon.\n\n**The glottal stop:** ʔ cannot begin a word. Word-medially it can be an onset or a coda, so it sits at syllable boundaries:\n\n  mɔʔɔ̀lɔ́\n  mɔ.ʔɔ̀.lɔ́ (ʔ as onset of syllable 2; a coda parse mɔʔ.ɔ̀.lɔ́ is also possible)\n  '(content word, trisyllabic)'\n\nWord-final ʔ is a coda:\n\n  sø̀ʔ\n  '(content word, monosyllabic)'\n\n**Backness harmony:** Every non-neutral vowel in a word must share a backness class.\n\n- **Front:** i, y, e, ø, ɛ, œ\n- **Back:** ɨ, ɤ, u, o, ɔ\n- **Neutral:** a\n\nRounding follows automatically: front rounded vowels occur only in front words, and back rounded vowels only in back words.\n\n  ʈœ́ɾœ̀-ly\n  pull-3SG.A.3SG.O\n  '(he/she) pulls it'\n\nHere the front root ʈœ́ɾœ̀ selects the front form of the suffix, -ly, not -lu.\n\n  sɔ́ɾɔ̀-lu\n  see-3SG.A.3SG.O\n  '(he/she) sees it'\n\nThe back root sɔ́ɾɔ̀ selects -lu.\n\n**Default for a-only roots:** A root containing only a takes front suffixes. The first non-neutral vowel of the resulting word\n\n### Word structure\n\n**Morphemes per word:** Words typically contain a root plus one or two affixes. Most content words are built from a root and a single fused verbal or nominal suffix, and function words are free forms.\n\n**Fusion:** Verbal suffixes are highly fusional. A single suffix can encode both the subject and the object, so the boundary between the agreement marker and the vowel harmony vowel is not always separable:\n\n  sɔ́ɾɔ̀-lu\n  see-3SG.A.3SG.O\n  'he/she sees it/him/her'\n\n**Vowel harmony in affixes:** Suffixes take the backness class of the root's first non-neutral vowel. The 1SG subject variant of the same agreement slot is therefore back-harmonic:\n\n  sɔ́ɾɔ̀-ɲu\n  see-1SG.A.3SG.O\n  'I see him/her/it'\n\n**Pronouns:** Pronouns are free content words that obey harmony. The first-person pronoun is ɲɛ́ 'I'.\n\n### Case\n\nCase is expressed by free function words, not affixes. The subject marker ní (nominative) and the object marker kà (accusative) form a nominative-accusative system:\n\n  ní wɛ́ɲɛ̀ kùlɔ́ kà sɔ́ɾɔ̀-lu\n  NOM child dog ACC see-3SG.A.3SG.O\n  'The child sees the dog.'\n\n### Derivation\n\nDerivation is uncommon and mostly done by gemination. The intensive doubles a root-initial ħ, and the diminutive geminates a simple onset (or C₁ of a complex onset):\n\n  kkùlɔ́\n  DIM-dog\n  'puppy' (from kùlɔ́ 'dog')\n\n  llɨ̀m\n  DIM-plɨm\n  'small plɨm' (C₁ geminated, C₂ deleted, from plɨ̀m)\n\n  ħħɛ̀l\n  INT-big\n  'very big' (from ħɛ̀l 'big')\n\n### Aspect, tense, and mood\n\n**Reduplication for aspect:** Reduplication marks habitual aspect by copying the root's initial CV as a High-toned prefix. The reduplicant is a separate syllable and does not change the harmonic class of the root:\n\n  sɔ́-sɔ́ɾɔ̀-lu\n  HAB-see-3SG.A.3SG.O\n  'he/she keeps seeing it'\n\n**Other aspect and mood:** Aspect and mood are expressed by bound affixes on the verb. Past tense is the main exception, because it is a free pre-verbal word:\n\n  ní wɛ́ɲɛ̀ kùlɔ́ kà ħà sɔ́ɾɔ̀-lu\n  NOM child dog ACC PST see-3SG.A.3SG.O\n  'The child saw the dog.'\n\n## Syntax\n\n**Basic word order:** The language is SOV. Subject, object, and verb follow this order in the clause. Subject and object markers stand in the positions described under Case above:\n\n  ní ɲɛ́ kùlɔ́ kà sɔ́ɾɔ̀-ɲu\n  NOM 1SG dog ACC see-1SG.A.3SG.O\n  'I see the dog.'\n\n**Argument overtness:** Subject and object pronouns are always overt, even though the verb agrees with both. Agreement does not license omission:\n\n  ní ɲɛ́ kùlɔ́ kà sɔ́ɾɔ̀-ɲu\n  NOM 1SG dog ACC see-1SG.A.3SG.O\n  'I see the dog.' (The pronoun ɲɛ́ cannot be dropped.)\n\n**Head-initial phrases:** Adpositions, possessives, and relative clauses all place the head first, which is unusual in an SOV language.\n\n- **Prepositions:** mɔ́ is a locative preposition and ɾí a comitative preposition, both preceding their noun phrase:\n\n  mɔ́ sɔ́lɔ̀\n  LOC house\n  'in the house'\n\n  ɾí wɛ́ɲɛ̀\n  COM child\n  'with the child'\n\n- **Possessives:** The genitive particle wɨ̀ sits between the possessed noun and the possessor:\n\n  sɔ́lɔ̀ wɨ̀ wɛ́ɲɛ̀\n  house GEN child\n  'the child's house'\n\n- **Relative clauses:** These follow the head noun, and the gap is the object:\n\n  kùlɔ́ ní wɛ́ɲɛ̀ sɔ́ɾɔ̀-lu\n  dog NOM child see-3SG.A.3SG.O\n  'the dog that the child sees'\n\n**Object marker placement:** The object marker kà is the one dependent marker that follows its noun. This gives a split between the head-initial adpositional system and the postposed object case. The adjunct phrase mɔ́ sɔ́lɔ̀ can appear before the object:\n\n  ní wɛ́ɲɛ̀ mɔ́ sɔ́lɔ̀ xɔ́lɔ̀ kà sɔ́ɾɔ̀-lu\n  NOM child LOC house water ACC see-3SG.A.3SG.O\n  'The child sees the water in the house.'\n\n**Number:** The plural particle lɔ́m follows the noun it modifies and precedes the object marker:\n\n  ní ɲɛ́ kùlɔ́ lɔ́m kà sɔ́ɾɔ̀-ɲu\n  NOM 1SG dog PL ACC see-1SG.A.3SG.O\n  'I see the dogs.'\n\n**Coordination:** The conjunction ʂɛ̀n links noun phrases:\n\n  wɛ́ɲɛ̀ ʂɛ̀n kùlɔ́\n  child CONJ dog\n  'the child and the dog'\n\n**Negation:** The negation word jɛ́ʔ is pre-verbal and follows the object marker:\n\n  ní ɲɛ́ kùlɔ́ kà jɛ́ʔ sɔ́ɾɔ̀-ɲu\n  NOM 1SG dog ACC NEG see-1SG.A.3SG.O\n  'I do not see the dog.'\n\n**Yes/no questions:** The interrogative qɤ́ is clause-final, after the verb:\n\n  ní wɛ́ɲɛ̀ kùlɔ́ kà sɔ́ɾɔ̀-lu qɤ́\n  NOM child dog ACC see-3SG.A.3SG.O Q\n  'Does the child see the dog?'",
+  "content_after_qa": "# Grammar\n\n## Morphology\n\n### Conventions\n\n- **Tone:** High tone is marked with an acute accent (´), and Low tone with a grave accent (`). Every syllable carries a tone. Tone is lexically contrastive and also marks some inflectional distinctions, such as the High tone of the habitual reduplicant shown below. Suffixes are written with their tones in these notes.\n- **Glosses:** NOM = nominative, ACC = accusative, LOC = locative, COM = comitative, GEN = genitive, PL = plural, PST = past, NEG = negation, Q = interrogative, CONJ = conjunction, HAB = habitual, INT = intensive, DIM = diminutive, A = agent, O = object, 1SG = first person singular, 3SG = third person singular. Agreement glosses are written as subject and object markers, so 3SG.A.3SG.O means third-person singular agent acting on a third-person singular object.\n- **Invented items:** Some examples use new roots, marked as \"(new)\". They are consistent with the phonology.\n\n### Phonology\n\n**Syllable structure:** Syllables are (C)(C)V(C). A complex onset must have a liquid or glide second member (l, ɾ, j, w). Codas are restricted to m, n, ɲ, and ʔ. Complex onsets are mostly found in content words:\n\n  kwɔ́nɔ̀\n  '(content word)'\n\n  ʈɾɤ̀ɲ\n  '(content word)'\n\nA monosyllable with a complex onset and a palatal nasal coda, ʈɾɤ̀ɲ, is one of the most marked shapes in the lexicon.\n\n**The glottal stop:** ʔ cannot begin a word. Word-medially it can be an onset or a coda, so it sits at syllable boundaries:\n\n  mɔ́ʔɔ̀lɔ́\n  mɔ.ʔɔ̀.lɔ́ (ʔ as onset of syllable 2; a coda parse mɔʔ.ɔ̀.lɔ́ is also possible)\n  '(content word, trisyllabic)'\n\nWord-final ʔ is a coda:\n\n  sø̀ʔ\n  '(content word, monosyllabic)'\n\n**Backness harmony:** Every non-neutral vowel in a word must share a backness class.\n\n- **Front:** i, y, e, ø, ɛ, œ\n- **Back:** ɨ, ɤ, u, o, ɔ\n- **Neutral:** a\n\nRounding follows automatically: front rounded vowels occur only in front words, and back rounded vowels only in back words.\n\n  ʈœ́ɾœ̀-lỳ\n  pull-3SG.A.3SG.O\n  '(he/she) pulls it'\n\nHere the front root ʈœ́ɾœ̀ selects the front form of the suffix, -lỳ, not -lù.\n\n  sɔ́ɾɔ̀-lù\n  see-3SG.A.3SG.O\n  '(he/she) sees it'\n\nThe back root sɔ́ɾɔ̀ selects -lù.\n\n**Default for a-only roots:** A root containing only the neutral vowel a takes front-class suffixes by default. The first non-neutral vowel of the resulting word (including the suffixes) then determines the harmonic class of any further suffixes. For example, the a-only root tàrà (new, 'carry') takes the front forms of the suffixes:\n\n  tàrà-lỳ (new)\n  carry-3SG.A.3SG.O\n  '(he/she) carries it'\n\n  tàrà-ɲỳ (new)\n  carry-1SG.A.3SG.O\n  'I carry it'\n\n### Word structure\n\n**Morphemes per word:** Words typically contain a root plus a single fused verbal suffix, or a root alone. A word may also carry a habitual reduplicant prefix (see Aspect, tense, and mood), which is a separate bound syllable and may attach to verbal and non-verbal roots alike. Function words are free forms.\n\n**Fusion:** Verbal suffixes are highly fusional. A single suffix can encode both the subject and the object, so the boundary between the agreement marker and the vowel harmony vowel is not always separable:\n\n  sɔ́ɾɔ̀-lù\n  see-3SG.A.3SG.O\n  'he/she sees it'\n\n**Vowel harmony in affixes:** Suffixes take the backness class of the root's first non-neutral vowel. For a-only roots, the default front class applies (see above). The 1SG subject variant of the same agreement slot is therefore back-harmonic with back roots:\n\n  sɔ́ɾɔ̀-ɲù\n  see-1SG.A.3SG.O\n  'I see it'\n\n**Pronouns:** Pronouns are free content words that obey harmony. They are treated as content words for harmony purposes, and they take harmonic suffixes like other content words. The first-person pronoun is ɲɛ́ 'I', a front word.\n\n### Case\n\nCase is expressed by free function words, not affixes. The subject marker ní (nominative) and the object marker kà (accusative) form a nominative-accusative system. The two markers are positioned asymmetrically: ní is a clause-initial subject marker that precedes the subject noun phrase, while kà is a postposed object marker that follows the object noun phrase (see Postposed dependents under Syntax):\n\n  ní wɛ́ɲɛ̀ kùlɔ́ kà sɔ́ɾɔ̀-lù\n  NOM child dog ACC see-3SG.A.3SG.O\n  'The child sees the dog.'\n\n### Derivation\n\nDerivation is uncommon and mostly done by gemination. The intensive doubles a root-initial ħ, and the diminutive geminates a simple onset (or C₁ of a complex onset). In the diminutive of a complex-onset root, C₂ is deleted. Vowel-initial roots form no diminutive, and the diminutive does not apply to ħ-initial roots, which take only the intensive:\n\n  kkùlɔ́\n  DIM-dog\n  'puppy' (from kùlɔ́ 'dog')\n\n  ppɨ̀m\n  DIM-plɨm\n  'small plɨm' (C₁ geminated, C₂ deleted, from plɨ̀m)\n\n  ħħɛ̀l\n  INT-big\n  'very big' (from ħɛ̀l 'big')\n\n### Aspect, tense, and mood\n\n**Reduplication for aspect:** Reduplication marks habitual aspect by prefixing a High-toned copy of the root's initial segments:\n\n- For a root with a simple onset, the reduplicant copies the onset consonant and the vowel (CV).\n- For a root with a complex onset, the reduplicant copies only the first consonant and the following vowel (C₁V), so the complex onset is not copied.\n- For a vowel-initial root, the reduplicant is the initial vowel alone (V).\n\nThe reduplicant is a separate syllable and does not change the harmonic class of the root. Harmony is determined by the root alone: the reduplicant's vowel is ignored for harmony, and suffixes take the class of the root's first non-neutral vowel, or the default front class for a-only roots. Habitual reduplication is a general process and applies to all roots, including ħ-initial roots and non-verbal content words. The intensive gemination of ħ is a separate derivational process and does not replace habitual reduplication:\n\n  sɔ́-sɔ́ɾɔ̀-lù\n  HAB-see-3SG.A.3SG.O\n  'he/she keeps seeing it'\n\n  tá-tàrà-lỳ (new)\n  HAB-carry-3SG.A.3SG.O\n  'he/she keeps carrying it'\n\n  kɔ́-kwɔ́nɔ̀ (new)\n  HAB-(content word)\n  'keeps (being) (content word)'\n\n  ħɔ́-ħɔ̀ɾɔ̀ (new)\n  HAB-(content word, ħ-initial)\n  'keeps (being) (content word)'\n\n  ɔ́-ɔ̀lɔ̀ (new)\n  HAB-(content word, vowel-initial)\n  'keeps (being) (content word)'\n\n**Other aspect and mood:** Apart from habitual reduplication, no other bound aspect or mood affixes are described in this grammar. Other aspect and mood meanings are expressed by free words. Past tense is a free pre-verbal word, and the interrogative is a free clause-final word:\n\n  ní wɛ́ɲɛ̀ kùlɔ́ kà ħà sɔ́ɾɔ̀-lù\n  NOM child dog ACC PST see-3SG.A.3SG.O\n  'The child saw the dog.'\n\n## Syntax\n\n**Basic word order:** The language is SOV. Subject, object, and verb follow this order in the clause. Subject and object markers stand in the positions described under Case above:\n\n  ní ɲɛ́ kùlɔ́ kà sɔ́ɾɔ̀-ɲù\n  NOM 1SG dog ACC see-1SG.A.3SG.O\n  'I see the dog.'\n\n**Argument overtness:** First-person subject and object pronouns are always overt, even though the verb agrees with them. Agreement does not license omission of these pronouns:\n\n  ní ɲɛ́ kùlɔ́ kà sɔ́ɾɔ̀-ɲù\n  NOM 1SG dog ACC see-1SG.A.3SG.O\n  'I see the dog.' (The pronoun ɲɛ́ cannot be dropped.)\n\nSecond-person pronouns and second-person agreement forms are not described in this grammar.\n\nThird-person arguments, including third-person pronouns, may be realised as full noun phrases, as in the examples above, or may be left unexpressed, in which case the verb's agreement marker alone indicates them, as in sɔ́ɾɔ̀-lù 'he/she/it sees it'. Third-person pronouns are not described in this grammar.\n\n**Head-initial phrases:** Adpositions and possessives place the head first, which is unusual in an SOV language. Relative clauses follow their head noun.\n\n- **Prepositions:** mɔ́ is a locative preposition and ɾí a comitative preposition, both preceding their noun phrase:\n\n  mɔ́ sɔ́lɔ̀\n  LOC house\n  'in the house'\n\n  ɾí wɛ́ɲɛ̀\n  COM child\n  'with the child'\n\n- **Possessives:** The genitive particle wɨ̀ sits between the possessed noun and the possessor. The possessed noun comes first, so the possessor follows it:\n\n  sɔ́lɔ̀ wɨ̀ wɛ́ɲɛ̀\n  house GEN child\n  'the child's house'\n\n- **Relative clauses:** These follow the head noun, and the gap is the object. The head noun of a relative clause bears no case marker in this construction; the head is understood as the object of the embedded clause, and the kà marker is not used on it. The embedded clause otherwise follows the normal clause order, with the subject marker ní beginning the embedded clause:\n\n  kùlɔ́ ní wɛ́ɲɛ̀ sɔ́ɾɔ̀-lù\n  dog NOM child see-3SG.A.3SG.O\n  'the dog that the child sees'\n\n  When a relative-modified noun phrase is the object of the matrix clause, the kà marker follows the whole noun phrase, including the relative clause:\n\n  ní ɲɛ́ kùlɔ́ ní wɛ́ɲɛ̀ sɔ́ɾɔ̀-lù kà sɔ́ɾɔ̀-ɲù\n  NOM 1SG dog NOM child see-3SG.A.3SG.O ACC see-1SG.A.3SG.O\n  'I see the dog that the child sees.'\n\n**Postposed dependents:** Two dependent markers follow the noun they modify: the object marker kà, which is the case marker of the object, and the plural particle lɔ́m. Because these markers follow the noun, they are noun-final dependents. Relative clauses also follow the head noun, but they are clausal modifiers and not case or number markers. The typology is therefore as follows: adpositions (mɔ́, ɾí) and the possessed noun in a possessive construction are head-initial; the object marker kà and the plural lɔ́m are noun-final; relative clauses are postnominal. This gives a split between the head-initial adpositional and possessive system and the postposed noun-final dependents.\n\n**Locative adjuncts:** A locative phrase such as mɔ́ sɔ́lɔ̀ may appear as a clause-level adjunct before the object. It locates the event of the clause and does not attach to the object noun:\n\n  ní wɛ́ɲɛ̀ mɔ́ sɔ́lɔ̀ xɔ́lɔ̀ kà sɔ́ɾɔ̀-lù\n  NOM child LOC house water ACC see-3SG.A.3SG.O\n  'In the house, the child sees the water.'\n\n**Number:** The plural particle lɔ́m follows the noun it modifies and precedes the object marker:\n\n  ní ɲɛ́ kùlɔ́ lɔ́m kà sɔ́ɾɔ̀-ɲù\n  NOM 1SG dog PL ACC see-1SG.A.3SG.O\n  'I see the dogs.'\n\n**Coordination:** The conjunction ʂɛ̀n links noun phrases:\n\n  wɛ́ɲɛ̀ ʂɛ̀n kùlɔ́\n  child CONJ dog\n  'the child and the dog'\n\n**Negation:** The negation word jɛ́ʔ is pre-verbal and follows the object marker:\n\n  ní ɲɛ́ kùlɔ́ kà jɛ́ʔ sɔ́ɾɔ̀-ɲù\n  NOM 1SG dog ACC NEG see-1SG.A.3SG.O\n  'I do not see the dog.'\n\nThe past marker ħà and the negation jɛ́ʔ are not combined in the data described here. Their relative order is not specified, and this grammar does not describe a past negative form.\n\n**Yes/no questions:** The interrogative qɤ́ is clause-final, after the verb:\n\n  ní wɛ́ɲɛ̀ kùlɔ́ kà sɔ́ɾɔ̀-lù qɤ́\n  NOM child dog ACC see-3SG.A.3SG.O Q\n  'Does the child see the dog?'",
+  "content_changed": true
+}

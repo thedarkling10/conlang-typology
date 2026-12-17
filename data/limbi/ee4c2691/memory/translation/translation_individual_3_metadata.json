@@ -1,0 +1,150 @@
+{
+  "input_sentence": "She will give him water.",
+  "lexicon_available": true,
+  "sentence_index": 3,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": []
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The suffix '-te' violates the language's phonological rules for allophonic vowel shifts. The suffix is attached to the root 'gop', which ends in a peripheral consonant ('p'). According to the language specification, peripheral consonants trigger an /a/ to [o] shift. Therefore, the suffix should have been realized as '-to-si', not '-te-si'.",
+              "type": "phonological_violation",
+              "correction": "The suffix should be realized as '-to-si' (e.g., 'gop-to-si') because the preceding consonant 'p' is peripheral.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule regarding the future tense implies a restriction ('post-coronal /t/') that contradicts the language's general vowel shift rules, which apply to all particles and markers regardless of the specific consonant (the shift is determined by the class of the preceding consonant, not just /t/).",
+              "type": "consistency_error",
+              "correction": "Apply the general category-based vowel shift rule to the new suffix rather than creating a specific phonological trigger condition that ignores existing categories.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1086,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "Incorrect application of vowel shift rule for the future tense suffix '-ta'.",
+              "type": "phonological_violation",
+              "correction": "The specification states that vowel shifts for /a/ are determined by the consonant immediately preceding it within the same syllable (the onset). The suffix '-ta' has an onset 't' (coronal), which triggers a shift to [e], not [o]. The suffix should be '-te-si', not '-to-si'.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1170,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Misapplication of phonological vowel shift rules for the pronoun 'pa'.",
+              "type": "phonological_violation",
+              "correction": "The phonology specification states that /a/ shifts based on the preceding consonant, not the following one. The pronoun should be 'pa', not 'po'.",
+              "priority": 1
+            },
+            {
+              "issue": "Modification of the verb root 'gap' to 'gop' without justification.",
+              "type": "lexical_error",
+              "correction": "Use the root 'gap' as listed in the lexicon. The shift to 'o' is unsupported by the provided rules for the verb root itself in this context.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the new pronoun 'pa' incorrectly cites assimilation with the following word.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim of assimilation with the following word, as it contradicts the defined phonological rules.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1088,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Failure to apply mandatory allophonic vowel shifts to roots and particles.",
+              "type": "phonological_violation",
+              "correction": "The vowel /a/ shifts to [o] after peripheral consonants (/p/, /g/) and to [e] after coronal consonants (/t/). Therefore, 'pa' becomes 'po', the root 'gap' becomes 'gop', and the suffix '-ta' becomes '-te'. The correct form is 'po t'ut gop-te-si'.",
+              "priority": 1
+            },
+            {
+              "issue": "Inconsistency regarding the application of vowel harmony to newly introduced grammar markers.",
+              "type": "consistency_error",
+              "correction": "The user introduced the suffix '-ta' but ignored the grammar specification stating 'All particles and markers are subject to this shift unless otherwise specified.' It must be realized as '-te' following the coronal consonant /t/.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 865,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The 3rd person pronoun 'po' violates the phonology rules. The specification does not define a 3rd person pronoun, and 'po' introduces a new phoneme 'o' which is not in the vowel set (/i, u, a/).",
+              "type": "phonological_violation",
+              "correction": "The language relies on context or specific nouns for 3rd person reference. If a pronoun is strictly necessary, it should utilize the existing vowel system (e.g., 'pa' or 'pi').",
+              "priority": 1
+            },
+            {
+              "issue": "The grammatical rule for 'Future Tense' is hallucinated. The specification states: 'The primary suffixes on the verb indicate evidentiality.' It mentions no future tense.",
+              "type": "grammatical_violation",
+              "correction": "Remove the future tense suffix '-te' as it is not supported by the grammar. Use context or temporal adverbs if time reference is needed.",
+              "priority": 1
+            },
+            {
+              "issue": "In the word 'gop-te-si', the verb root is 'gap' (to give). The derivation 'gop' assumes an 'o' vowel exists, which is not phonemic (only /i, u, a/ exist). 'a' following a peripheral 'g' shifts to [o] phonetically, but the underlying root remains 'gap'.",
+              "type": "phonological_violation",
+              "correction": "Use 'gap-te-si' or 'gap-si'. Given the peripheral consonant 'g', 'gap' is realized as [gop]. However, the glossing and orthography should reflect the underlying root.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss '3.SG' is used in the sentence, but no such pronoun exists in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Either omit the pronoun (as is standard for pro-drop languages) or create a valid lexical item following existing phonotactics.",
+              "priority": 2
+            },
+            {
+              "issue": "The 'Vowel Harmony/Shift Rule' is applied as a justification for a new grammar rule, but the shift is actually a standard allophonic process defined in the core phonology. Treating allophony as a novel grammatical rule is redundant.",
+              "type": "consistency_error",
+              "correction": "Acknowledge the existing allophonic rule rather than inventing a new 'Future Tense' grammar rule that relies on an nonexistent suffix.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1187,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": []
+        },
+        "content_length": 826,
+        "amended": false
+      }
+    ]
+  }
+}

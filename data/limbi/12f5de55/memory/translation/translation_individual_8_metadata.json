@@ -1,0 +1,320 @@
+{
+  "input_sentence": "I do not see three cats.",
+  "lexicon_available": true,
+  "sentence_index": 8,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The new grammar rule declares a 'preferred reading' of negation scope (sentential over object) and says other readings 'would require a different construction.' The specification gives no scope rules for mú and does not describe any preferred reading, so this is an invented grammatical claim presented as established.",
+          "type": "grammatical_violation",
+          "correction": "Remove the claim about preferred negation scope and the alternative-reading statements, or mark them explicitly as a translator's assumption pending a specification decision. The sentence itself only needs the attested order: ŋàn nɲàkwí mú tì-tsktʃà.",
+          "priority": 2
+        },
+        {
+          "issue": "The word nɲàkwí 'cat' is a new coinage with no source in the lexicon. Its animacy is assigned by analogy to hjàmí and hwáli, which is a weak basis. The entry is flagged for review, but the translation still uses it in the sentence as if it were usable.",
+          "type": "lexical_error",
+          "correction": "Either use an existing lexicon item if one fits, or present the coinage as a clearly provisional proposal and keep it out of the attested sentence. Confirm the animacy assignment against the source before relying on it.",
+          "priority": 3
+        },
+        {
+          "issue": "The justification calls the animacy of nɲàkwí irrelevant to grammaticality here, but the rule also says the object is 'not indexed' without giving a reason beyond the sentence. The rule text is more elaborate than the spec supports, which makes the analysis harder to verify.",
+          "type": "consistency_error",
+          "correction": "Shorten the rule to the attested facts: the object is unindexed, which is allowed for animate objects because indexation is optional, and the subject prefix is obligatory.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new rule that a numeral phrase counts as plural is an invented extension. The grammar states that plurality is expressed only by the preceding function word ŋàn, so treating a numeral as a plurality marker creates an inconsistency with the established plural system.",
+              "type": "grammatical_violation",
+              "correction": "Restate the numeral rule without implying plurality. Either treat the numeral as a standalone modifier that precedes the noun, or add ŋàn-style plurality only where the grammar specifies it, and note explicitly that this is a new, unattested extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for retaining the independent pronoun ú cites the non-verbal predication example 'ú kwá ká', which is a locative predicate and does not license a pronominal subject alongside a verbal subject prefix. The stated support for ú is therefore misapplied.",
+              "type": "grammatical_violation",
+              "correction": "Correct the justification to note that independent pronouns are optional with agreement affixes and that the verbal sentence is licensed by the general pronoun system and the obligatory subject prefix, not by the copula-less predication example.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss for the new noun 'cat' is marked as animate, but the animacy class is assigned without any basis in the specification or a documented lexical source. This is presented as an established fact.",
+              "type": "lexical_error",
+              "correction": "Flag 'nɲàkwi' as a provisional coinage whose animacy is assumed, consistent with how other inferred items are marked in the lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1596,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb 'see' is coined as tʃà, but the lexicon already has tsktʃà 'see, look at'. The translation claims tʃà is a 'simplified' form of an earlier stem, but no such stem is documented, and the grammar's examples use tsktʃà.",
+              "type": "lexical_error",
+              "correction": "Use the attested verb stem tsktʃà: 'ú kɾàm nɲàkwi mú tì-tsktʃà', with the gloss '1SG three cat NEG 1SG.S/A-see' (or 'look.at'). Remove the invented tʃà and its justification.",
+              "priority": 1
+            },
+            {
+              "issue": "The cardinal numeral system is invented, and the translation admits it is an unattested extension. The grammar specifies only ŋàn as the plurality marker and describes no numerals, so the numeral is a significant addition to the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Either flag the numeral as a clearly provisional grammatical extension outside the specified grammar, or express the count with the attested system (e.g., ŋàn 'many' or a description without an exact count) if fidelity to the spec is required.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule justifying retention of the independent pronoun ú is weakly argued. It cites a 'copula-less locative example', which does not bear on a verbal subject, so the justification does not support the choice.",
+              "type": "consistency_error",
+              "correction": "Either remove the optional pronoun ú (the agreement prefix tì- already encodes the subject) or give a valid justification based on the grammar's statement that independent pronouns are optional.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2027,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The numeral system is invented. The grammar specifies no cardinal numerals, and ŋàn 'many' is the only attested quantity/plurality marker. The translation adds an unattested numeral modifier class, which goes beyond the specified grammar.",
+              "type": "grammatical_violation",
+              "correction": "Avoid inventing a numeral system. Express 'three cats' with an attested construction, such as ŋàn 'many' or a periphrasis, or flag the numeral as a clearly unattested gap rather than presenting it as a grammar rule.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule claims the numeral does not conflict with the plural system, but a numeral quantifying an uninflected noun functions as a quantity/plurality marker. The justification overlooks this overlap with the attested ŋàn system.",
+              "type": "grammatical_violation",
+              "correction": "Acknowledge the overlap with ŋàn 'many' in the justification, or replace the numeral with ŋàn-based marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The new noun nɲàkwi 'cat' is assigned an assumed animacy with no basis in the grammar. Nouns are classified as animate or inanimate, and this class should be documented consistently rather than assumed.",
+              "type": "lexical_error",
+              "correction": "Mark the animacy of nɲàkwi as unverified in the lexicon entry, or choose a class consistent with the animal nouns in the lexicon (e.g., animate like hwáli 'dog').",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2068,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new word nɲàkwi 'cat' is an invented coinage with no lexicon entry. It is flagged as provisional, but its animacy is left unassigned, which leaves the sentence's agreement profile incomplete.",
+              "type": "lexical_error",
+              "correction": "Either assign nɲàkwi an animacy class consistent with the grammar (cats are most naturally animate, like pɾàm 'fish' and hjàmí 'bird') and document it in the lexicon, or avoid a new coinage by using an existing animate noun if one fits. Note that the object is not indexed, so the sentence remains grammatical either way."
+            },
+            {
+              "issue": "The gloss 'PL.many' labels ŋàn as a plural marker, but the specification treats ŋàn as a quantifier function word meaning 'many' that is not a number category. The gloss should reflect the lexical item.",
+              "type": "glossing_error",
+              "correction": "Gloss ŋàn as 'many' (or 'many.PL' if the plural function is intended) rather than 'PL.many', to match the source lexicon entry."
+            },
+            {
+              "issue": "The translation's new_grammar_rules describe ŋàn as 'the only attested plural marker', but the grammar only states that ŋàn expresses plurality through the quantifier 'many'. The rule overstates the grammatical status of the word.",
+              "type": "consistency_error",
+              "correction": "Reword the justification to say that ŋàn is the attested quantifier used to express plurality, without claiming it is a dedicated plural marker."
+            },
+            {
+              "issue": "The gloss for the verb, '1SG.S/A-see.look.at', splits the single lexical item tsktʃà 'see, look at' into three separate English glosses, which obscures that it is one verb root.",
+              "type": "glossing_error",
+              "correction": "Use a single gloss such as 'see/look.at' so the gloss reflects one lexical verb."
+            }
+          ]
+        },
+        "content_length": 1787,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The justification for the coinage nɲàkwi claims it is 'documented in lexicon as animate', but no such entry exists in the provided lexicon. This is a fabricated citation.",
+              "type": "consistency_error",
+              "correction": "Remove the claim that the word is documented in the lexicon. Mark nɲàkwi as a provisional coinage whose animacy is assigned by the translator and not yet attested, and add it to the lexicon if it is to be used.",
+              "priority": 2
+            },
+            {
+              "issue": "The new-word entry for nɲàkwi is formatted as a gloss string rather than as a standard lexicon entry, and it gives no tone specification, although every syllable in the language carries a contrastive tone.",
+              "type": "lexical_error",
+              "correction": "Provide a full lexicon-style entry for nɲàkwi that includes tone for each syllable, word class, and animacy, following the format of the existing lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule description for ŋàn says it sits in the 'same modifier slot as adjectives' and calls it a quantifier, while the lexicon classifies it as a plurality marker. The rule and lexicon are inconsistent in how they describe ŋàn.",
+              "type": "consistency_error",
+              "correction": "Align the description of ŋàn across the rule and the lexicon, using one term (for example, quantifier with plural function), and cite it consistently.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2013,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new noun nɲàkwi is assigned animate status by the translator. This is a provisional decision that is not grounded in the lexicon, and it is not reflected in the gloss or the lexicon entry format.",
+              "type": "lexical_error",
+              "correction": "Mark the animacy assignment as provisional in the new-word entry, or note that the coinage should be checked against the animacy conventions before it is added to the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'many cat' does not show that the noun is a provisional coinage, and the slash gloss 'see/look.at' blurs the single lexical verb tsktʃà, which the lexicon lists only as 'see, look at'.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as 'see' or 'look.at' consistently with the lexicon, and mark nɲàkwi as a provisional coinage in the gloss line.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field pairs the word with a long descriptive string rather than structured fields (form, gloss, class), which makes it hard to check against the lexicon format.",
+              "type": "consistency_error",
+              "correction": "Restructure the new-word entry into separate fields for form, gloss, word class, and animacy, following the lexicon's column layout.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1980,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The tone of the new coinage nɲàkwi is only marked on its first syllable, leaving the second syllable 'kwi' without a tone. The grammar states that every syllable carries one of two contrastive tones, so the word is underspecified.",
+              "type": "phonological_violation",
+              "correction": "Assign an explicit tone to each syllable of nɲàkwi (e.g., nɲàkwí or nɲàkwì) and record the full tonal form in the new-word entry.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule justification says the grammar gives ŋàn as a quantifier, but the lexicon classifies ŋàn as a 'function word'. The rule text also describes it as a quantifier, so the stated grounding is inconsistent with the lexicon entry.",
+              "type": "consistency_error",
+              "correction": "Describe ŋàn as the function word 'many' (plurality word), matching the lexicon entry and grammar text, and remove the claim that the grammar explicitly calls it a quantifier.",
+              "priority": 3
+            },
+            {
+              "issue": "The new-word entry for nɲàkwi is recorded as a dictionary whose gloss contains a complex metadata string, and the animacy is left provisional even though the rule depends on it. This is not a grammatical error, but the entry is not formatted consistently with the lexicon's fields (word, class, meaning, notes).",
+              "type": "glossing_error",
+              "correction": "Restate the new-word entry in the lexicon's standard fields (form, word class, gloss, animacy, notes) so it can be added directly to the lexicon.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2059,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new word nɲàkwí is a coinage for 'cat', but the lexicon has no entry for it, and the new_words entry is not in the lexicon's format. It is a string-valued pseudo-record with embedded notes rather than a proper word entry with separate fields.",
+              "type": "lexical_error",
+              "correction": "Restate the new word as a structured lexicon entry (form, word class, gloss, animacy, provisional status) in the same format as the existing lexicon, and move the provisional-status note into a proper field.",
+              "priority": 3
+            },
+            {
+              "issue": "The animacy of nɲàkwí is assigned as 'provisional, assigned by translator' without any justification from the grammar or lexicon. Animacy is a core noun class in this language, so the choice should be justified or flagged more clearly.",
+              "type": "lexical_error",
+              "correction": "Justify the animacy assignment from the language's animacy patterns (e.g., comparison with fish, bird, or mouse) or flag it explicitly as an unverified assumption in the lexicon entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule text states that the subject prefix is obligatory and that the verb is 'retained as a single lexical item glossed as one unit,' which is accurate, but the gloss line does not indicate the stem tsktʃ- separately from the 1SG prefix tì-. The gloss 'see' is consistent with the lexicon, but the translation does not show the morpheme boundary clearly.",
+              "type": "glossing_error",
+              "correction": "Gloss the verb as tì-tsktʃà with the morpheme boundary shown (1SG.S/A-see), which is already close to correct; ensure the rule text and gloss use the same notation consistently.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules state that the object 'is placed preverbally in the default SOV order' and that the subject prefix is obligatory. The sentence itself is grammatical, but the translation does not show whether the source sentence was meant as negative 'I do not see many cats' versus 'many cats are not seen' (object-focused). The negation scope is not discussed.",
+              "type": "semantic_error",
+              "correction": "Add a note on the intended reading of the negated sentence (first-person negative scope over the object), so the semantic interpretation is explicit.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2131,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The glossed noun 'cat.PROV' is marked as provisional, but the gloss does not indicate that the plural meaning comes solely from the function word ŋàn, so the morpheme-by-morpheme breakdown is less transparent than it could be.",
+              "type": "glossing_error",
+              "correction": "Gloss ŋàn explicitly as 'many (PL)' and keep 'cat.PROV' as the noun gloss, so the plurality source is visible in the gloss line.",
+              "priority": 3
+            },
+            {
+              "issue": "The new coinage nɲàkwí is provisionally animate, but the lexicon and grammar give no basis for this choice. The rule text acknowledges this is pending review, so it is not a violation, but the coinage is unsupported by the source material.",
+              "type": "lexical_error",
+              "correction": "Either keep the provisional animacy note and flag it for lexicon review, or assign animacy based on the existing animate/inanimate pattern for comparable referents (for example, animals such as hjàmí 'bird', hwáli 'dog').",
+              "priority": 3
+            },
+            {
+              "issue": "The negator mú takes scope over the object NP. Because ŋàn 'many' is inside the object NP, the sentence can be read as 'not many cats' rather than 'many cats are not seen'. The justification asserts sentential scope without marking this ambiguity in the translation itself.",
+              "type": "semantic_error",
+              "correction": "Note in the rule that the translation prefers the 'not (see many cats)' reading, and provide a disambiguating alternative if the source intends 'not many' or 'many not-seen'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2319,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new grammar rule declares a 'preferred reading' of negation scope (sentential over object) and says other readings 'would require a different construction.' The specification gives no scope rules for mú and does not describe any preferred reading, so this is an invented grammatical claim presented as established.",
+              "type": "grammatical_violation",
+              "correction": "Remove the claim about preferred negation scope and the alternative-reading statements, or mark them explicitly as a translator's assumption pending a specification decision. The sentence itself only needs the attested order: ŋàn nɲàkwí mú tì-tsktʃà.",
+              "priority": 2
+            },
+            {
+              "issue": "The word nɲàkwí 'cat' is a new coinage with no source in the lexicon. Its animacy is assigned by analogy to hjàmí and hwáli, which is a weak basis. The entry is flagged for review, but the translation still uses it in the sentence as if it were usable.",
+              "type": "lexical_error",
+              "correction": "Either use an existing lexicon item if one fits, or present the coinage as a clearly provisional proposal and keep it out of the attested sentence. Confirm the animacy assignment against the source before relying on it.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification calls the animacy of nɲàkwí irrelevant to grammaticality here, but the rule also says the object is 'not indexed' without giving a reason beyond the sentence. The rule text is more elaborate than the spec supports, which makes the analysis harder to verify.",
+              "type": "consistency_error",
+              "correction": "Shorten the rule to the attested facts: the object is unindexed, which is allowed for animate objects because indexation is optional, and the subject prefix is obligatory.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2527,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "input_sentence": "This child walked to that house yesterday.",
+  "lexicon_available": true,
+  "sentence_index": 4,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The new words (tirsi, ʃukun, druʃa, ʃulaf, xal) are defined in new_words but are not added to the lexicon, so the lexicon no longer covers the sentence's vocabulary.",
+          "type": "consistency_error",
+          "correction": "Add entries for tirsi, ʃukun, druʃa, ʃulaf and xal to the lexicon with POS, shape, harmonizing locative or agreement forms where relevant, and '(ext.)' flags.",
+          "priority": 2
+        },
+        {
+          "issue": "The verb gloss uses '3Ø', which is not in the fixed abbreviation list. The grammar defines the zero-marked third person as '3'.",
+          "type": "glossing_error",
+          "correction": "Replace '3Ø' with '3' in the gloss line, consistent with the grammar's abbreviation list.",
+          "priority": 3
+        },
+        {
+          "issue": "The clitic /in/ is written as a separate word, which departs from its described status as a proclitic. The new rule that treats it as a separate word is justified only loosely, and the spec's own examples show the same spacing, so the rule is not fully reconciled with the proclitic description.",
+          "type": "grammatical_violation",
+          "correction": "Note in the rule that the spacing follows the spec's examples as a convention for orthographic and glossing purposes, while the clitic remains a proclitic phonologically and syntactically.",
+          "priority": 3
+        },
+        {
+          "issue": "The allative phrase is placed between the agent phrase and the verb. The spec states that locative phrases come before the object, and no position is given for directional adjuncts in object-less clauses. The placement is flagged as provisional, but the justification relies on a position not attested in the spec.",
+          "type": "grammatical_violation",
+          "correction": "Keep the extension flag, and state more clearly that the placement is an unattested extension whose only attested basis is the locative-before-object pattern.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The allative particle /xal/ is a new grammatical element, but it is not marked as a proposed extension with '(ext.)' in the gloss line, as the specification requires for extension items.",
+              "type": "consistency_error",
+              "correction": "Mark the allative particle as an extension in the gloss, e.g. 'xal (ext.)' or 'ALL (ext.)', and label it as '(ext.)' in the lexicon and new_words entry.",
+              "priority": 2
+            },
+            {
+              "issue": "The demonstrative /tamu/ is a particle in the lexicon, but it is placed before its head noun. The specification says particles follow the element they modify, and the translation's own justification relies on that rule for /xal/ and /ɡa/. This creates an internal inconsistency in how particles are placed.",
+              "type": "grammatical_violation",
+              "correction": "Either reclassify /tamu/ as a modifier (not a particle) in the lexicon and state this explicitly in the rules, or revise the justification so that the placement of demonstratives relative to particles is consistent with the stated 'particles follow' principle.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the abbreviation ALL, which is not in the grammar's list of abbreviations.",
+              "type": "glossing_error",
+              "correction": "Add ALL to the abbreviations list if it is intended as a new category, or use an existing convention. Mark it as an extension if it is new.",
+              "priority": 3
+            },
+            {
+              "issue": "In the surface order 'tirsi tamu ʃukun', the demonstrative sits between 'child' and 'house', and the interlinear gloss 'child that house' could be read as 'that child' rather than 'that house'. The gloss does not make the modifier-head relation clear.",
+              "type": "glossing_error",
+              "correction": "Gloss the demonstrative with a bracket or subscript linking it to 'house', or add a note that /tamu/ modifies /ʃukun/, so the modifier-head relation is explicit.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words (/tirsi/, /ʃukun/, /druʃa/, /ʃulaf/, /xal/) are not added to the lexicon with the status markers used for other proposed items, and /tirsi/ and /ʃukun/ share no marked status such as 'Translation proposed; not given in source.'",
+              "type": "consistency_error",
+              "correction": "Add each new word to the lexicon with a POS, locative or verbal-agreement note where relevant, and mark it as a proposed translation, as other invented items are marked.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2046,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "/tamu/ is listed in the lexicon as a function item with POS 'particle' ('that (distal demonstrative)'), but the translation lists it as a new word and reclassifies it as a modifier. The lexicon entry is not updated, so the word's class is inconsistent across the translation and the specification.",
+              "type": "consistency_error",
+              "correction": "Keep /tamu/ as the existing lexical item and resolve the class conflict explicitly in the grammar. Either justify it as an existing demonstrative with modifier distribution and update the lexicon entry, or gloss it consistently with its listed class. Do not present it as a new proposed word.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for placing the time adverbial /ʃulaf/ before the agent says it is parallel to locative placement 'before the core arguments'. In the specification's own example, the locative follows the agent and precedes the object (in pluma ɡaːrun-us kati taːlis ta). The stated parallel is therefore misrepresented, and the new rule places an adjunct before the agent, which the spec does not show.",
+              "type": "grammatical_violation",
+              "correction": "Either place the time adverbial after the agent phrase, parallel to the attested locative pattern, or rewrite the justification to acknowledge that this is a new ordering not attested in the specification and mark it as an extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that modifiers 'precede their heads' is supported by the example hulirir pluma, but the rule for /tamu/ as a modifier relies on a bracketed gloss rather than an attested modifier-demonstrative pattern. The rule is partly ad hoc, and it conflicts with the lexicon classification of /tamu/ as a particle that the spec says is in the 'peripheral' set of function items.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether demonstratives are modifiers or particles in the grammar. If /tamu/ is a particle, its placement must follow the particles-follow principle; if it is a modifier, the lexicon entry and function-item classification must be revised accordingly.",
+              "priority": 3
+            },
+            {
+              "issue": "The new content words (/tirsi/, /ʃukun/, /druʃa/, /ʃulaf/) are not marked as proposed in the gloss line, and the verb /druʃa/ has no lexicon entry or stated volitional class. The translation does not state whether the agent /in/ with a volitional verb is consistent with the 'walk' class.",
+              "type": "lexical_error",
+              "correction": "Add lexicon entries for /tirsi/, /ʃukun/, /druʃa/, and /ʃulaf/ with POS, volitional/stative class, and final-vowel harmony notes, consistent with the existing lexicon format.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2575,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss line marks only 'ALL' as an extension, but the new lexical items 'tirsi', 'ʃukun', 'ʃulaf' and 'druʃa' are also proposed (not in the source lexicon). The grammar requires every example using extension items to carry '(ext.)' in the gloss line, and the time-adverbial placement is itself a proposed extension that is not marked in the gloss.",
+              "type": "glossing_error",
+              "correction": "Mark the proposed content words and the time-adverbial 'yesterday' with '(ext.)' in the gloss line, e.g., 'child (ext.)', 'yesterday (ext.)', consistent with the convention used for ALL.",
+              "priority": 3
+            },
+            {
+              "issue": "The time-adverbial placement rule (after the agent, before the locative phrase) is presented as a grammar rule but is not supported by any attested pattern in the specification. The justification cites 'attested agent-then-adjunct pattern', but the spec only attests locative phrases before the object, not time adverbials in this position.",
+              "type": "grammatical_violation",
+              "correction": "Acknowledge that the time-adverbial position is an unattested extension, or align it with the attested pattern (locative/adjunct phrases before the object and verb) and justify it explicitly as extension material.",
+              "priority": 3
+            },
+            {
+              "issue": "The allative 'xal' is a new adpositional particle that the spec does not license. The spec states that nouns carry locative marking via suffix and that particles follow their head; the rule is flagged as ext., but it introduces a directional category the spec explicitly does not have ('no directional case' in the justification is an assertion, not a spec fact).",
+              "type": "grammatical_violation",
+              "correction": "Keep the extension flag but note that it adds a directional category not present in the original grammar, or use an existing post-nominal particle such as /ɡa/ or a locative construction if a non-extension translation is desired.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2324,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The demonstrative rule places /tamu/ after its head noun and treats it as a particle, but the specification does not attest demonstrative placement. The rule is not flagged as an extension, even though the grammar requires extension status to be marked.",
+              "type": "grammatical_violation",
+              "correction": "Mark the demonstrative placement rule as (ext.) and note in its justification that post-nominal demonstrative order is unattested, or otherwise justify it from the attested particles-follow-head pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The time adverbial /ʃulaf/ is placed between the agent and the locative phrase. Although flagged as unattested, the sentence depends on an unattested clause-internal slot for an adverb class that the specification does not define.",
+              "type": "grammatical_violation",
+              "correction": "Either define adverbials as an extension word class explicitly, or place the time adverbial in a position supported by the specification (for example, clause-initially) and flag it consistently.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the abbreviations ALL and DIST, which are not in the grammar's list of glossing abbreviations.",
+              "type": "glossing_error",
+              "correction": "Add ALL and DIST to the abbreviation list as extensions, or gloss them with the spec's conventions (for example, a bare 'to' gloss for xal and 'that' for tamu).",
+              "priority": 3
+            },
+            {
+              "issue": "The new words druʃa, tirsi, ʃukun, and ʃulaf are not added to the lexicon table, and the lexicon does not record their word class, stress, or harmony behavior.",
+              "type": "consistency_error",
+              "correction": "Add entries for tirsi, ʃukun, druʃa, ʃulaf, and xal to the lexicon with pos, notes, and extension status, matching the format used for other proposed items.",
+              "priority": 3
+            },
+            {
+              "issue": "The allative 'to' is introduced as a new free particle, although a bound locative form with harmonizing suffix is available. The justification states that a non-extension alternative exists, but the translation does not use it. The choice is defensible only because the locative /-Vs/ means 'in/at' rather than 'to'.",
+              "type": "semantic_error",
+              "correction": "Keep the (ext.) flag on xal and state in the justification that the attested locative /-Vs/ cannot express directional 'to', so the extension is necessary.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2458,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The distal demonstrative 'tamu' is marked as an extension (ext.) and listed as a new word, but the specification already includes it as an attested common disyllabic function item glossed 'that'. Only its post-nominal placement is new.",
+              "type": "consistency_error",
+              "correction": "Do not mark 'tamu' as (ext.) in the gloss or new_words list. Keep it as an attested item and flag only the post-nominal demonstrative placement as the extension.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss omits the required morphemic segmentation line. The grammar specifies three lines (surface, segmentation, gloss), but only the surface and gloss lines are given.",
+              "type": "glossing_error",
+              "correction": "Add a segmentation line that spaces clitics and particles (e.g., 'ʃulaf in tirsi ʃukun tamu xal druʃa ta') with the matching gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses the full English labels 'to' and 'that' and the justification says ALL and DIST are not in the abbreviation list. The grammar's convention is to use its defined abbreviations, and 'to' and 'that' do not follow that convention.",
+              "type": "glossing_error",
+              "correction": "Use a consistent gloss label for the allative (e.g., ALL, flagged as a proposed abbreviation) and for the demonstrative (e.g., DIST), and add these to the abbreviation list in the justification.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical items tirsi, ʃukun, druʃa, ʃulaf, and xal are not added to the lexicon, and the grammar does not specify their locative or harmony forms. This makes the extensions incomplete.",
+              "type": "lexical_error",
+              "correction": "Add lexicon entries for all new items with POS, notes, and harmony or locative forms where relevant, and mark them as extensions.",
+              "priority": 3
+            },
+            {
+              "issue": "The placement of the allative phrase after the object and before the verb is not specified by the grammar, which covers locatives before the object. The translation does not justify this adjunct position.",
+              "type": "grammatical_violation",
+              "correction": "Justify the adjunct placement explicitly as an extension, or place the allative phrase before the object in line with the attested locative-before-object pattern.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2475,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The distal demonstrative /tamu/ is placed after its head noun ('ʃukun tamu'). The grammar states that modifiers precede the head noun, and the demonstrative /ʃi/ is listed as a pre-head modifier. Postnominal placement therefore contradicts the attested modifier order, and the cited 'particles-follow-head' analogy applies to adpositional particles such as /ɡa/, not to demonstratives.",
+              "type": "grammatical_violation",
+              "correction": "Place the demonstrative before the head noun ('tamu ʃukun xal'), or otherwise justify the postnominal placement with an attested demonstrative pattern. Update the rule and its justification to match the modifier-precedes-head rule, and revise the gloss order accordingly.",
+              "priority": 1
+            },
+            {
+              "issue": "The new lexical items (tirsi, ʃukun, druʃa, ʃulaf, xal) are not added to the lexicon, even though the translation relies on them and the grammar requires that they be flagged as extensions. The translation also claims that the abbreviations ALL and DIST were added, but no updated abbreviation list is provided.",
+              "type": "consistency_error",
+              "correction": "Add the five new items to the lexicon with word class, gloss, shape, and (ext.) status, and provide the updated abbreviation list including ALL and DIST.",
+              "priority": 3
+            },
+            {
+              "issue": "The new rule for the allative adjunct claims that the locative-before-verb pattern is attested for directional phrases. The specification only places locatives before the object; it does not place them before the verb in an object-less clause. The extension is flagged, but the justification overstates the existing pattern.",
+              "type": "grammatical_violation",
+              "correction": "Restate the justification to acknowledge that the placement before the verb in an object-less clause is an unattested extension of the locative-before-object pattern, not a direct continuation of it.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation states that /tamu/ is an attested item, but the lexicon lists it as a function particle with no placement info, and the specification does not define its syntax. The justification that 'only its placement is new' is therefore inconsistent with the spec's modifier rules.",
+              "type": "consistency_error",
+              "correction": "Either treat the placement of /tamu/ as a flagged extension consistent with the modifier rule, or drop the claim that only placement is new.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2664,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The shape label for the new time adverbial /ʃulaf/ is wrong. It is given as CVCC, but the word has two vowels and is disyllabic (ʃu.laf or ʃul.af), so its shape is CVCVC or CVC.VC.",
+              "type": "consistency_error",
+              "correction": "Relabel the shape of /ʃulaf/ as CVCVC (or disyllabic CV.CVC) and check that the syllabification and stress (penult) are stated consistently.",
+              "priority": 2
+            },
+            {
+              "issue": "The distal demonstrative /tamu/ is inserted before /ʃukun/ ('that house'). The source sentence is rendered as 'to that house', which adds a demonstrative meaning not motivated by the source, and the gloss does not mark that this placement is an extension.",
+              "type": "semantic_error",
+              "correction": "Either remove /tamu/ if the source does not specify 'that', or justify its inclusion. If it is kept, mark the placement as an extension in the gloss line (e.g., 'DIST (ext.)'), since the spec requires '(ext.)' on examples using extension placements.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for /tamu/ has no '(ext.)' marker even though the translation's own rule states that its placement before the head noun is an unattested extension. The spec requires extension status to appear in the gloss line.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss as 'DIST (ext.)' or otherwise flag the extended placement in the gloss line, consistent with the other extension items.",
+              "priority": 2
+            },
+            {
+              "issue": "The shape label for /druʃa/ is given as CVCV, but the initial cluster /dr/ makes the onset two consonants, so the shape is C₁C₂VCV.",
+              "type": "consistency_error",
+              "correction": "Relabel the shape of /druʃa/ as CCVCV, or describe it as CVCV with a complex onset, to match the syllable template.",
+              "priority": 3
+            },
+            {
+              "issue": "The allative adjunct is placed before the verb with no object present, which the translation admits is an unattested extension. The clause is therefore grammatically underdetermined by the spec. The translator flags this, but the sentence is still presented as fully glossed.",
+              "type": "grammatical_violation",
+              "correction": "Flag the adjunct placement as an extension in the gloss line (e.g., with '(ext.)') so that it is clearly marked as provisional, as the spec requires for extension items and placements.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2907,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The shape label for 'tirsi' is incorrect. It is syllabified tir.si (CVC.CV) because /rs/ cannot be an onset, so it is not CVCV as declared.",
+              "type": "lexical_error",
+              "correction": "Change the declared shape of 'tirsi' to CVCCV, or CVC.CV, and note the syllabification tir.si.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation adds 'ALL' to the gloss abbreviation list, but the grammar's abbreviation list is fixed and the addition is not sanctioned by the specification.",
+              "type": "consistency_error",
+              "correction": "Gloss the allative particle with a non-conflicting label marked (ext.), and flag the abbreviation addition as a proposal outside the given list.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss's segmentation line repeats the surface form without marking the separate particles and clitics the specification requires, and the three-line format is only partly followed.",
+              "type": "glossing_error",
+              "correction": "Produce a proper three-line gloss: surface, segmented morphemes with spaces for clitics and particles, and the gloss line, using the segmentation convention in the grammar.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2320,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The clitic agent marker is segmented with '=' ('in=tirsi', 'AGT=child(ext.)'). The grammar's glossing convention specifies spaces for clitics and particles, and hyphens only for suffixes.",
+              "type": "glossing_error",
+              "correction": "Segment the clitic with a space in the morphemic line (e.g., 'ʃulaf in tirsi ʃukun xal dru-ʃa ta') and gloss it as 'AGT child(ext.) house(ext.) to(ext.) walk(ext.) PST' without '='.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words are listed in a nonstandard format, with the lexical description used as a dictionary key. They are also not recorded in the LEXICON format (word, translation, pos, notes), so they cannot be checked against the lexicon in the same way as existing items.",
+              "type": "consistency_error",
+              "correction": "Record each new item (tirsi, ʃukun, druʃa, ʃulaf, xal) as a LEXICON-style entry with word, translation, POS, and notes, marked '(ext.)' consistently with the spec's extension convention.",
+              "priority": 3
+            },
+            {
+              "issue": "The allative particle 'xal' and the time adverbial 'ʃulaf' are new extension items. The stated placement of the allative adjunct before the verb in an object-less clause is an unattested extension. The translation flags this, but it rests on an analogy the specification does not directly support.",
+              "type": "grammatical_violation",
+              "correction": "Keep the extension flagged, but state explicitly that it is a provisional choice. Alternatively, place the allative phrase after the agent and before the verb, which is the position closest to the attested locative-before-verb pattern, and mark the placement as provisional.",
+              "priority": 3
+            },
+            {
+              "issue": "The surface line for the verb 'druʃa' omits the zero 3rd-person marking. The spec does not require it, but the verb carries no agreement suffix, so the gloss should show the zero-marked third-person agent for completeness.",
+              "type": "glossing_error",
+              "correction": "Add a note in the gloss line, such as 'walk(ext.) 3' or an explicit comment that agreement is zero-marked, to make clear that no suffix is omitted.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2473,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new words (tirsi, ʃukun, druʃa, ʃulaf, xal) are defined in new_words but are not added to the lexicon, so the lexicon no longer covers the sentence's vocabulary.",
+              "type": "consistency_error",
+              "correction": "Add entries for tirsi, ʃukun, druʃa, ʃulaf and xal to the lexicon with POS, shape, harmonizing locative or agreement forms where relevant, and '(ext.)' flags.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb gloss uses '3Ø', which is not in the fixed abbreviation list. The grammar defines the zero-marked third person as '3'.",
+              "type": "glossing_error",
+              "correction": "Replace '3Ø' with '3' in the gloss line, consistent with the grammar's abbreviation list.",
+              "priority": 3
+            },
+            {
+              "issue": "The clitic /in/ is written as a separate word, which departs from its described status as a proclitic. The new rule that treats it as a separate word is justified only loosely, and the spec's own examples show the same spacing, so the rule is not fully reconciled with the proclitic description.",
+              "type": "grammatical_violation",
+              "correction": "Note in the rule that the spacing follows the spec's examples as a convention for orthographic and glossing purposes, while the clitic remains a proclitic phonologically and syntactically.",
+              "priority": 3
+            },
+            {
+              "issue": "The allative phrase is placed between the agent phrase and the verb. The spec states that locative phrases come before the object, and no position is given for directional adjuncts in object-less clauses. The placement is flagged as provisional, but the justification relies on a position not attested in the spec.",
+              "type": "grammatical_violation",
+              "correction": "Keep the extension flag, and state more clearly that the placement is an unattested extension whose only attested basis is the locative-before-object pattern.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3085,
+        "amended": false
+      }
+    ]
+  }
+}

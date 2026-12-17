@@ -1,0 +1,352 @@
+{
+  "final_qa": {
+    "overall_score": 8,
+    "issues": [
+      {
+        "issue": "The Deictic system contains a logical contradiction. Both 'This' and 'That' are defined with the underlying form [ka], but the grammar claims they surface as [ke] and [ko] respectively. Given that the underlying consonant is 'k' (a peripheral consonant), the allophonic shift rule dictates that both must surface as [ko].",
+        "type": "inconsistency",
+        "correction": "Assign distinct underlying forms to 'This' and 'That' (e.g., [ta] for 'This' to trigger the coronal shift to [te], and [ka] for 'That' to trigger the peripheral shift to [ko]), or clarify that these are lexical exceptions to the allophonic shift rule.",
+        "priority": 1
+      },
+      {
+        "issue": "The description of the reflexive reduction rule is contradictory when applied to the provided example. The rule states the root 'loses its final coda consonant', yet the example verb root [t'a] contains no coda consonant, making the rule inapplicable or poorly defined for CV roots.",
+        "type": "ambiguity",
+        "correction": "Clarify that the reflexive coda reduction only applies to CVC roots, and perhaps provide an example using a CVC root (e.g., [plak] -> [pla] + reflexive marker) to demonstrate the rule clearly.",
+        "priority": 2
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Contradiction in possession suffix rule vs example",
+            "type": "inconsistency",
+            "correction": "The root /faks/ ends in /s/, which is a coronal consonant according to the phonology. The rule states coronal consonants take '-in', but the example provides '-um'. Change the example to /faks-in/ or adjust the classification of /s/.",
+            "priority": 1
+          },
+          {
+            "issue": "Final cluster phonotactic violation",
+            "type": "inconsistency",
+            "correction": "The word /faks/ ends in the cluster /ks/. The phonotactics list includes 'Fricative + Oral Stop', but /ks/ is 'Oral Stop + Fricative', which is not a permitted combination. Either allow 'Oral Stop + Fricative' in the phonology or change the example root to one that follows permitted patterns.",
+            "priority": 1
+          },
+          {
+            "issue": "Infix vowel shift contradicts phonology",
+            "type": "inconsistency",
+            "correction": "The grammar claims the accidental infix '-x-' forces the surrounding vowel to shift to [o], as seen in /t'oxut/. The phonology explicitly states that only /a/ undergoes shifts and that /u/ and /i/ are stable. The grammar should specify that this shift only applies when the root vowel is /a/.",
+            "priority": 2
+          },
+          {
+            "issue": "Pluralization formula is malformed for CVC roots",
+            "type": "ambiguity",
+            "correction": "The formula $C_1V_1(C_2)V_2$ implies the root always contains a second vowel, which excludes the provided example /plak/. Rewrite the rule to $C_1V_1(C_2)(V_2)$ or similar to accommodate monosyllabic CVC structures.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5624,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The rule for the 'Accidental Form' infix conflicts with the language's established phonological allophony rules.",
+            "type": "inconsistency",
+            "correction": "Change the accidental infix rule to: 'To explicitly mark an action as accidental, speakers insert the infix -x- into the verb root. This forces the root vowel to shift to [e] if the original vowel is [a] and the preceding consonant is coronal, or to [o] if the preceding consonant is peripheral.'",
+            "priority": 1
+          },
+          {
+            "issue": "The lexical item /faks/ (15) violates the word-final cluster constraints.",
+            "type": "inconsistency",
+            "correction": "Update the lexical item /faks/ to a valid structure, such as /fas/, or modify the phonotactic constraints to include 'Oral Stop + Fricative' as a valid word-final cluster.",
+            "priority": 2
+          },
+          {
+            "issue": "The echo-reduplication example '[pla-plak]' appears to conflict with its own transcription '/plo-plok/'.",
+            "type": "ambiguity",
+            "correction": "Adjust the orthographic example to '[plo-plok]' to align with the provided phonemic transcription and the harmonization rule.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5670,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The interrogative marker [ə] (represented as 'y') contradicts the definition of a stable three-vowel system (/i/, /u/, /a/).",
+            "type": "inconsistency",
+            "correction": "Revise the phonology section to clarify that [ə] is a restricted, non-phonemic, morphophonological marker only used for interrogatives, explicitly labeling it as an exception to the three-vowel stability.",
+            "priority": 2
+          },
+          {
+            "issue": "The pronouns [ni] (1st person) and [tu] (2nd person) are used in the grammar but are absent from the provided lexicon.",
+            "type": "error",
+            "correction": "Add [ni] and [tu] to the Lexical Items list to ensure consistency between the grammatical description and the provided lexicon.",
+            "priority": 2
+          },
+          {
+            "issue": "The example [k'o plak] contains the form [k'o], which is not in the lexicon and likely a typo for [ko].",
+            "type": "error",
+            "correction": "Change the example to [ko plak] to match the deictic pronoun [ko] defined in the lexicon.",
+            "priority": 3
+          },
+          {
+            "issue": "The particle [si] is listed as a 'Function word' in the lexicon, yet described as a 'suffix on the verb' in the morphology section.",
+            "type": "ambiguity",
+            "correction": "Clarify whether [si] is a clitic that functions as a suffix, or explicitly list it in the grammar as a bound verbal affix rather than a free function word.",
+            "priority": 3
+          },
+          {
+            "issue": "The formula for pluralization ($C_1V_1(C_2)(V_2)$) does not clearly account for roots with initial consonant clusters (CCVC), which are permitted by the phonotactics.",
+            "type": "ambiguity",
+            "correction": "Update the pluralization rule to refer to the 'initial syllable' rather than using a formula that implies a CV(C) structure, or define the formula to account for onset clusters.",
+            "priority": 3
+          },
+          {
+            "issue": "The accidental infix rule for -x- is only specified for roots with the vowel /a/. It is unclear how roots with vowels /i/ or /u/ behave when marked for accidental action.",
+            "type": "ambiguity",
+            "correction": "Define the phonological behavior of /i/ and /u/ when the accidental infix -x- is inserted (e.g., whether they remain unchanged, or undergo a different shift).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 5865,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "The possession example 'fas-um' violates the stated rule that coronal consonants take the '-in' suffix. 'fas' ends in 's', which is listed as a coronal consonant in the phonology.",
+            "type": "inconsistency",
+            "correction": "Change the example to 'fas-in' to align with the provided rule that coronal consonants take the '-in' suffix.",
+            "priority": 1
+          },
+          {
+            "issue": "There is a contradiction regarding the non-volitional infix 't-x-ek'. The grammar states this occurs for coronal root starts, but the phonology mandates that the vowel shift is determined by the consonant *immediately preceding* it (the 'x'). Since 'x' is peripheral, it should trigger an 'o' shift (resulting in 't-x-ok'), not an 'e' shift.",
+            "type": "inconsistency",
+            "correction": "Update the grammar to reflect that the accidental form for coronal roots is 't-x-ok', or clarify that the allophonic rule for this specific construction is determined by the original root onset rather than the infix consonant, despite the phonology rules.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 6448,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The example for 'Direct Observation' uses the root 'dap'-si' but phonologically 'dap'' contains /a/ preceded by a peripheral consonant /d/, which is not possible per the phonology rules (Coronal: /t, d, n, s, z, l, t'/). Wait, /d/ is coronal. The phonology says: Coronal: /t, d, n, s, z, l, t'/. Peripheral: /p, b, m, f, v, k, g, ŋ, x, p', k'/. /d/ is coronal, so /a/ should be [e]. The example [dap'-si] uses [a] which contradicts the allophonic rules.",
+            "type": "inconsistency",
+            "correction": "The example [dap'-si] should be transcribed or rendered as [dep'-si] to align with the rule that /a/ after a coronal consonant becomes [e].",
+            "priority": 1
+          },
+          {
+            "issue": "The 'Non-Volitional Infix' section states: 'for roots with vowels /i/ or /u/, the vowel remains unchanged'. However, the phonology states that /a/ shifts based on the preceding consonant. It does not mention whether the infix vowels themselves are immune to the surrounding environment or if the *entire* root needs to be re-evaluated for vowel harmony after infixation.",
+            "type": "ambiguity",
+            "correction": "Clarify whether the harmony rule for /a/ applies to the *newly formed* root containing the infix -x-.",
+            "priority": 3
+          },
+          {
+            "issue": "The 'Possession' rule says if the possessor ends in a coronal consonant (/n/, /t/, /s/), the suffix is -in. But the example [fas-in] uses [fas] which ends in /s/ (coronal), which is correct. However, [k'in-in] uses [k'in] which ends in /n/ (coronal). The rule seems consistent, but the phonology table lists /n/ as coronal. This is fine, but the suffix -in creates a consonant cluster /n-n/ or /s-n/ at the morpheme boundary. The phonotactics do not explicitly restrict these clusters, but it should be clarified.",
+            "type": "ambiguity",
+            "correction": "Clarify that the suffixation of -in and -um is allowed to violate standard syllable-final cluster restrictions (if they do) or define them as exceptions.",
+            "priority": 3
+          },
+          {
+            "issue": "The 'Non-Volitional Infix' rule states: 'forces the root vowel to shift to [e] if the original vowel is [a] and the root's initial consonant is coronal, or to [o] if the original vowel is [a] and the root's initial consonant is peripheral'. The example [tak] (coronal start) -> [t-x-ek] is consistent. But [k-x-ok] (peripheral start) -> [k-x-ok] is consistent. However, the rule uses /a/ as the trigger. The infix is -x-. In [t-x-ek], the vowel /a/ shifts to [e] because of the *initial* consonant /t/. This works, but it's ambiguous if the infix *itself* acts as the onset for the vowel or if the *root's* original onset remains the governor.",
+            "type": "ambiguity",
+            "correction": "Explicitly state that vowel harmony for /a/ in the infix form is governed by the original root-initial consonant, not the consonant immediately preceding the vowel (which would be 'x' in the infix forms).",
+            "priority": 2
+          },
+          {
+            "issue": "The 'Pluralization' rule claims the initial syllable is repeated. Example: [plok] -> [plo-plok]. This violates the phonotactic rule that syllables must be consonant-initial. [plo-plok] creates a second syllable [plok] which is valid, but the first syllable [plo] ends in a vowel. This contradicts the 'consonant-initial' rule.",
+            "type": "inconsistency",
+            "correction": "Revise the pluralization rule to ensure the resulting form adheres to the CV(C) syllable structure, perhaps by allowing the initial vowel to be dropped or modified, or explicitly exempting reduplication from the consonant-initial constraint.",
+            "priority": 1
+          },
+          {
+            "issue": "The example [t'ut] [dap'-si] is provided for 'Direct Observation'. The phonology states 'a' preceded by coronal consonant (t, d, s...) becomes [e]. [dap'] has a coronal onset /d/, so [dap'] should be [dep']. But [t'ut] also has a coronal onset /t'/, so [t'ut] should arguably be [t'et] if /a/ were the vowel, but the root is /u/, which is stable. However, [dap'] is used as the base. If the root is /dap'/, the allophone is [dep']. The example incorrectly uses the phonemic /a/ in the orthographic/surface realization.",
+            "type": "inconsistency",
+            "correction": "Ensure all examples reflect the surface phonology (e.g., changing 'dap'-si' to 'dep'-si') to avoid contradicting the phonological allophony rules.",
+            "priority": 1
+          }
+        ]
+      },
+      "content_length": 6458,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 3,
+        "issues": [
+          {
+            "issue": "Contradiction in allophonic vowel shift for peripheral consonants.",
+            "type": "inconsistency",
+            "correction": "The grammar states that /a/ is realized as [a] after a peripheral consonant, whereas the phonology explicitly states that /a/ shifts to [o] in this context. The grammar should be amended to state that /a/ is realized as [o] after peripheral consonants to match the phonological description.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical items contain the non-phonemic vowel /o/.",
+            "type": "error",
+            "correction": "The phonology defines the phonemic inventory as /i/, /u/, /a/. The grammar lists 'ko' (That) and implies 'plo-plok' as lexical/morphological forms. Since /o/ is an allophone of /a/ and not a phoneme, the lexical forms should be listed as /ka/ and /pla-plak/ (or similar), relying on the phonological rules to generate the surface [o] sound.",
+            "priority": 1
+          },
+          {
+            "issue": "The 'Non-Volitional Infix' rule relies on the incorrect allophonic rule.",
+            "type": "inconsistency",
+            "correction": "The rule for the accidental infix states that the vowel shifts to [a] (retained) if the initial consonant is peripheral. This contradicts the phonology's requirement that peripheral consonants trigger an /o/ shift. This rule should be corrected to align with the phonology (shifting to [o] if the original vowel is /a/).",
+            "priority": 2
+          },
+          {
+            "issue": "Echo-Reduplication rule introduces a non-phonemic vowel.",
+            "type": "error",
+            "correction": "The grammar states that the echo vowel is /o/. As /o/ is not in the phonemic inventory, the echo vowel should be defined as /a/, which will then be realized as [o] via the established allophonic rule after peripheral consonants.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 6993,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The reflexive marker particle '[ma]' is listed as an underlying form, but the grammar does not clarify if it undergoes the standard allophonic shift (i.e., becoming '[mo]' when following/appearing in isolation as a peripheral-consonant-initial word). In the provided example, it remains '[ma]', which contradicts the rule that /a/ following a peripheral consonant must shift.",
+            "type": "inconsistency",
+            "correction": "Clarify that the reflexive particle 'ma' (underlying /ma/) is subject to the allophonic vowel shift, resulting in surface form [mo], or define it as an invariant particle exempt from the vowel shift rules.",
+            "priority": 2
+          },
+          {
+            "issue": "There is an inconsistency regarding the lexical root for 'to hit'. The grammar defines '[t'ut]' as a content word (common), but the reflexive example utilizes '[t'a]' as the verb root. It is unclear if '[t'a]' is a distinct lexical item or a morphological variant not explained by the rules.",
+            "type": "inconsistency",
+            "correction": "Standardize the verbal root for 'hit' in the examples. If '[t'a]' is the intended root, update the Lexical Items list. If it is a derived form, explain the derivation.",
+            "priority": 2
+          },
+          {
+            "issue": "The description of pluralization as an 'exception to the standard allophonic vowel shift rules' is incorrect. The shift applied to the echo syllable (e.g., 'pla-' -> 'plo-') is a direct application of the phonology's peripheral consonant rule, not an exception.",
+            "type": "error",
+            "correction": "Rephrase the section to state that the echo-syllable is subject to the standard allophonic vowel shift, confirming that the reduplication pattern naturally respects the phonological harmony rules.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 7278,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The reflexive/relative particle 'ma' exhibits an inconsistency in the provided relative clause example '[t'uŋ me xok]'. The preceding word '[t'uŋ]' ends in the peripheral consonant /ŋ/, which should trigger the allophonic shift to '[mo]' according to the grammar rules, yet the example uses '[me]'.",
+            "type": "inconsistency",
+            "correction": "The example should be updated to '[t'uŋ mo xok]' to align with the rule that peripheral consonants trigger an /a/ to [o] shift, or the phonotactic context of the relative marker should be clarified.",
+            "priority": 2
+          },
+          {
+            "issue": "The verbal root example '[dep'-si]' uses the form '[dep']', but the phonology section lists the content word as '[dap']'. While the allophonic shift explains the 'e' (d is coronal), the grammar does not explicitly link the underlying root to the shifted forms in the examples, leading to ambiguity for the reader regarding the underlying lexical forms versus surface forms.",
+            "type": "ambiguity",
+            "correction": "Explicitly state in the Morphology section that verbal roots undergo allophonic vowel shifts based on their initial consonant whenever a suffix is added, and clarify that '[dep'-si]' is the surface form of the underlying root '[dap']'.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 7591,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "The 'Non-Volitional Infix' rule uses an example [tak] becoming [tek] with an infix -x-. However, the infix -x- placed in [tak] yields [t-x-ak], which breaks the phonetic realization rules described.",
+            "type": "inconsistency",
+            "correction": "The infixation rule must clarify the surface phonology. If the root is /tak/, the infix -x- creates /t-x-ak/. Since 't' is coronal, the vowel 'a' should shift to [e]. However, the infixation example shows [t-x-ek], which implies the infix somehow creates a new syllable structure or acts as the trigger. The grammar should specify: 'The infix -x- is placed between the initial consonant and the vowel (C-x-V), and the vowel shift applies to the vowel following the x, influenced by the original root-initial consonant.'",
+            "priority": 1
+          },
+          {
+            "issue": "The rule for pluralization (Echo-Reduplication) says the echo syllable vowel is /a/ which shifts based on the root's initial consonant. The example [pla-plak] -> [plo-plok] involves a cluster. Phonologically, the grammar states initial clusters must be Oral Stop + Liquid/Fricative. A cluster like 'pl' starts with 'p' (peripheral), but the echo syllable 'pla-' has 'p' as the onset. The shift of 'a' to 'o' after 'p' is consistent, but the grammar does not define how the pluralization applies to complex clusters (e.g., does it reduplicate the full cluster or just the first consonant?).",
+            "type": "ambiguity",
+            "correction": "Clarify if the echo syllable duplicates the entire initial cluster or only the first consonant. If [plak] becomes [pla-plak], it implies the full cluster is copied. Ensure the phonology allows for the resulting vowel shift (e.g., /p/ in 'pla' triggers 'o').",
+            "priority": 2
+          },
+          {
+            "issue": "The possession rule examples `[k'in-in]` and `[fas-in]` conflict with the defined phonology regarding final clusters. The phonology states final clusters are restricted to specific combinations (Nasal+Stop, Fricative+Stop, etc.). The suffix `-in` or `-um` added to a root like `/k'in/` creates `/k'in-in/`, which is fine, but the rule says 'These suffixes are treated as exceptions to standard syllable-final cluster constraints.' The phonology does not mention exceptions to its phonotactic rules, and the grammatical note contradicts the phonotactic constraints.",
+            "type": "inconsistency",
+            "correction": "Revise the possession rule to align with phonology or explicitly state that these suffixes are morphological exceptions that generate illegal coda clusters, noting the deviation from the established phonotactic constraints provided in the phonology section.",
+            "priority": 2
+          },
+          {
+            "issue": "The grammar states: 'Glottal consonants /ʔ/ and /h/ do not trigger allophonic shifts' in the phonology section, but the grammar's allophonic shift rules in the 'Phonology and Phonotactics' section only list Coronal and Peripheral consonants. It implies a 'Third Category' (Glottal) exists but does not provide a realization rule for /a/ after /ʔ/ or /h/.",
+            "type": "ambiguity",
+            "correction": "Explicitly state the realization of /a/ when following /ʔ/ or /h/ (e.g., 'remains [a]').",
+            "priority": 3
+          },
+          {
+            "issue": "In the example [k'in-in] [plak], the suffix -in is added to k'in (a coronal ending). But in the Possessive rule definition, it says: 'If the possessor ends in a peripheral consonant... the suffix is -um; if it ends in a coronal consonant... the suffix is -in'. The example [k'in-in] uses /n/ which is coronal. However, the rule itself says 'Rare-thing's' (k'in-in). This works, but the example [fas-in] [t'e] is confusing because 'fas' ends in 's' (coronal), so '-in' is correct. The prompt text is slightly unclear on whether these are examples of the rule or separate cases.",
+            "type": "ambiguity",
+            "correction": "Clarify that the suffix is determined by the final consonant of the root, and ensure all examples strictly adhere to the coronal/peripheral distinction.",
+            "priority": 3
+          },
+          {
+            "issue": "The reflexive/relative marker 'ma' is listed as shifting to [mo] when isolated or post-peripheral, and [me] when post-coronal. However, the phonology rules say /a/ shifts to [o] after peripheral and [e] after coronal. If 'ma' is isolated, there is no 'preceding consonant' to trigger the shift, yet the grammar rule asserts it shifts to [mo].",
+            "type": "inconsistency",
+            "correction": "Correct the rule for the isolated state. If it is isolated, it should likely remain [ma] or have a specific rule for vowel-initial/isolated forms, as 'peripheral' implies a preceding consonant.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 7920,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The Deictic system contains a logical contradiction. Both 'This' and 'That' are defined with the underlying form [ka], but the grammar claims they surface as [ke] and [ko] respectively. Given that the underlying consonant is 'k' (a peripheral consonant), the allophonic shift rule dictates that both must surface as [ko].",
+            "type": "inconsistency",
+            "correction": "Assign distinct underlying forms to 'This' and 'That' (e.g., [ta] for 'This' to trigger the coronal shift to [te], and [ka] for 'That' to trigger the peripheral shift to [ko]), or clarify that these are lexical exceptions to the allophonic shift rule.",
+            "priority": 1
+          },
+          {
+            "issue": "The description of the reflexive reduction rule is contradictory when applied to the provided example. The rule states the root 'loses its final coda consonant', yet the example verb root [t'a] contains no coda consonant, making the rule inapplicable or poorly defined for CV roots.",
+            "type": "ambiguity",
+            "correction": "Clarify that the reflexive coda reduction only applies to CVC roots, and perhaps provide an example using a CVC root (e.g., [plak] -> [pla] + reflexive marker) to demonstrate the rule clearly.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 5772,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Grammar\n\n## Morphology\n\nThe language is mildly agglutinating, combining roots with fusional mood suffixes. It relies heavily on verbal morphology to indicate argument structure, consistent with its head-marking typology. Nouns are relatively static compared to the highly inflectional verbs.\n\n**Split-S Alignment:**\nThe language employs a volitional Split-S system. Intransitive subjects are marked as either Agents (volitional) or Patients (non-volitional/stative). Agents trigger specific agreement morphology on the verb stem, whereas Patients utilize a neutral form.\n\n*   **Example (Agentive):** `[k'o plak] [xok-ni]`  \n    /k'o plak/ /xok-ni/  \n    (The object `[k'o plak]`) (The actor `[xok-ni]` - *is moving purposefully*)  \n    *The [k'o plak] moves (purposely).*\n\n*   **Example (Patientive/Stative):** `[k'o plak] [xok]`  \n    /k'o plak/ /xok/  \n    (The object `[k'o plak]`) (is currently in a state of `[xok]`)  \n    *The [k'o plak] is moved (is in a state of motion).*\n\n**Person Marking and Mood:**\nPerson agreement is exclusively on the verb. The primary suffixes on the verb indicate evidentiality (the source of the information) rather than tense. The suffix `-si` indicates direct observation, while `-nu` indicates hearsay.\n\n*   **Example:** `[t'ut] [dap'-si]`  \n    /t'ut/ /dep'-si/  \n    ([t'ut]) (is seen to hit [dep'-si])  \n    *I see that it hits.*\n\n**Nominal Morphology and Pluralization:**\nPlurality is not marked through affixation on the noun itself, but through a strategy of \"Echo-Reduplication\" where the initial syllable of the noun is repeated. The vowel in the echo must harmonize with the original root vowel. The rule is: for a noun $C_1V_1(C_2)V_2$, the plural is $C_1V_1\\text{-}C_1V_1(C_2)V_2$.\n\n*   **Example (Singular):** `[plak]` (/plok/ - object/thing)\n*   **Example (Plural):** `[pla-plak]` (/plo-plok/ - objects/things)\n\n**Pronouns and Deictic Systems:**\nPersonal pronouns are organized by a \"Proximity-Agency\" axis. Pronouns are only used for emphasis or when the referent is non-human; if the subject is a human agent, the pronoun is typically dropped.\n*   **1st Person:** `[ni]` (Neutral/I)\n*   **2nd Person:** `[tu]` (Neutral/You)\n*   **Non-human/Deictic:** `[ka]` (This) / `[ko]` (That)\n\n*   **Example (Subject Emphasis):** `[ni] [plak] [t'ut-si]`  \n    /ni/ /plok/ /t'ut-si/  \n    (I) (thing) (hit-DIRECT)  \n    *I am the one hitting the thing.*\n\n**Possession:**\nPossession is indicated by a suffix on the possessor. If the possessor ends in a peripheral consonant, the suffix is `-um`; if it ends in a coronal consonant, the suffix is `-in`.\n\n*   **Example:** `[k'in-in] [plak]`  \n    /k'in-in/ /plok/  \n    (Rare-thing's) (object)  \n    *The rare thing's object.*\n\n*   **Example:** `[faks-um] [t'ut]`  \n    /foks-um/ /t'ut/  \n    (Content's) (hit)  \n    *The content's hit.*\n\n**Complex Argument Linking (Reflexivity):**\nWhen an agent acts upon itself, the language utilizes the particle `[ma]` (which also functions as a relative clause marker) as a reflexive pronoun. It triggers a phonological reduction where the verb loses its final consonant.\n\n*   **Example:** `[plak] [ma] [t'u]`  \n    /plok/ /ma/ /t'u/  \n    (thing) (reflexive marker) (hit-REFL)  \n    *The thing hits itself.*\n\n**Non-Volitional Infix:**\nTo explicitly mark an action as accidental, speakers insert the infix `-x-` into the verb root. This often forces the surrounding vowel to shift to [o].\n\n*   **Example:** `[t'ut]` (to hit/strike)\n*   **Accidental Form:** `[t'o-x-ut]` (to accidentally strike)\n\n*   **Example (Sentence):** `[ni] [plak] [t'o-x-ut-si]`  \n    /ni/ /plok/ /t'o-x-ut-si/  \n    (I) (thing) (accidentally-hit-DIRECT)  \n    *I accidentally hit the thing.*\n\n## Syntax\n\nThe language follows a strict SOV (Subject-Object-Verb) order. As a head-marking language with no nominal case system, the syntactic relationship between nouns is determined by the verb's agreement markers and position.\n\n**Noun Phrase Modification:**\nModifiers, including adjectives and relative clauses, must strictly precede the head noun.\n\n*   **Example:** `[k'in plak] [t'ut] [xok-ni]`  \n    /k'in plak/ /t'ut/ /xok-ni/  \n    ([Rare-kind] [Common-thing]) [Patient] [moves-purposely]  \n    *The rare thing moves the object.*\n\n**Relative Clauses:**\nRelative clauses are pre-nominal, linked by the particle `ma`.\n\n*   **Example:** `[t'uŋ ma xok] [plak] [t'ut] [xok-ni]`  \n    /t'uŋ ma xok/ /plok/ /t'ut/ /xok-ni/  \n    ([That which moves] [thing]) [object] [verb-root] [verb-suffix]  \n    *The thing that moves [verb-root]s the object.*\n\n**Negation Prosody:**\nThere is no grammatical negative particle. Negation is achieved by doubling the duration of the initial vowel of the verb root.\n\n*   **Declarative:** `[plok] [dap'-si]` (It hits.)\n*   **Negative:** `[plok] [de:p'-si]` (It does not hit.)\n\n**Interrogative Structure:**\nQuestions are formed by replacing the root vowel of the verb with a sustained, breathy central vowel [ə] (represented as 'y').\n\n*   **Declarative:** `[plok] [dap'-si]` (It hits.)\n*   **Interrogative:** `[plok] [dyp'-si]` (Does it hit?)\n\n**Summary Table of Unusual Features**\n\n| Feature | Mechanism | Surprise Factor |\n| :--- | :--- | :--- |\n| **Pluralization** | Echo-Reduplication | The echo vowel ignores local phonotactics to preserve the root template. |\n| **Negation** | Vowel Lengthening | A prosodic shift overrides the standard harmonic vowel qualities. |\n| **Interrogative**| Non-phonemic Vowel | Speakers use a forbidden central vowel [ə] to signal questions. |\n| **Reflexivity** | Morphological Deletion | The verb loses its coda when marked with the reflexive particle `[ma]`. |",
+  "content_after_qa": "# Grammar\n\n## Phonology and Phonotactics\nThe language operates on a stable three-vowel system consisting of /i/, /u/, and /a/.\n\n**Allophonic Vowel Shift:**\nThe vowel /a/ undergoes an allophonic shift based on the preceding consonant's place of articulation:\n1.  **Coronal consonants** (/t, d, n, s, z, l, t'/): /a/ is realized as [e].\n2.  **Peripheral consonants** (/p, b, m, f, v, k, g, ŋ, x, p', k'/): /a/ is realized as [o].\n3.  **Glottal consonants** (/ʔ, h/): /a/ remains [a].\n\nAll particles and markers are subject to this shift unless otherwise specified. The vowels /i/ and /u/ remain stable in all contexts.\n\n**Note on Non-Phonemic Vowels:** The language utilizes a central, breathy vowel [ə] (represented in orthography as 'y'). This vowel is non-phonemic and is restricted exclusively to interrogative constructions; it functions as a morphophonological marker and is exempt from the standard vowel stability rules.\n\n## Lexical Items\n*   **1st Person Pronoun:** `[ni]`\n*   **2nd Person Pronoun:** `[tu]`\n*   **Deictic (This):** `[ka]` (Surface form [ke] via allophonic shift)\n*   **Deictic (That):** `[ka]` (Surface form [ko] via allophonic shift)\n*   **Reflexive/Relative Marker:** `[ma]` (Surface form [mo] post-peripheral, [me] post-coronal; remains [ma] when isolated)\n*   **Direct Observation Suffix:** `-si` (bound verbal suffix)\n*   **Hearsay Suffix:** `-nu` (bound verbal suffix)\n*   **Verb Root (to hit):** `[t'a]` (Surface form [t'e])\n\n## Morphology\n\nThe language is mildly agglutinating, combining roots with fusional mood suffixes. It relies heavily on verbal morphology to indicate argument structure, consistent with its head-marking typology. Nouns are relatively static compared to the highly inflectional verbs.\n\n**Note on Verbal Roots:** Verbal roots are underlyingly stored with the vowel /a/ (e.g., /dap'/). Whenever a suffix is attached, the root undergoes the standard allophonic vowel shift based on its initial consonant. Thus, /dap'/ becomes [dep'-si] when the suffix is added, as 'd' is a coronal consonant.\n\n**Split-S Alignment:**\nThe language employs a volitional Split-S system. Intransitive subjects are marked as either Agents (volitional) or Patients (non-volitional/stative). Agents trigger specific agreement morphology on the verb stem, whereas Patients utilize a neutral form.\n\n*   **Example (Agentive):** `[ko plak] [xok-ni]`\n    /ka plak/ /xok-ni/ -> [ko plak] [xok-ni]\n    (The object `[ko plak]`) (The actor `[xok-ni]` - *is moving purposefully*)\n*   **Example (Patientive/Stative):** `[ko plak] [xok]`\n    /ka plak/ /xok/ -> [ko plak] [xok]\n    (The object `[ko plak]`) (is currently in a state of `[xok]`)\n\n**Person Marking and Mood:**\nPerson agreement is exclusively on the verb. The primary suffixes on the verb indicate evidentiality. The suffix `-si` indicates direct observation, while `-nu` indicates hearsay.\n\n**Nominal Morphology and Pluralization:**\nPlurality is marked through \"Echo-Reduplication\" where the initial consonant cluster (or single consonant) of the noun is repeated as a syllable, followed by the vowel /a/. The echo syllable’s vowel /a/ then follows the standard allophonic shift rules based on the root's initial consonant.\n\n*   **Example (Singular):** `[plak]` (/plak/ -> [plok])\n*   **Example (Plural):** `[pla-plak]` (/pla-plak/ -> [plo-plok])\n\n**Pronouns and Deictic Systems:**\nPersonal pronouns are organized by a \"Proximity-Agency\" axis. Pronouns are used for emphasis or when the referent is non-human; if the subject is a human agent, the pronoun is typically dropped.\n\n**Possession:**\nPossession is indicated by a suffix on the possessor. If the possessor ends in a peripheral consonant, the suffix is `-um`; if it ends in a coronal consonant, the suffix is `-in`. These suffixes are treated as morphological exceptions that override standard syllable-final cluster constraints.\n\n*   **Example:** `[k'in-in] [plak]`\n    /k'in-in/ /plak/ (Rare-thing's object)\n\n**Complex Argument Linking (Reflexivity):**\nWhen an agent acts upon itself, the language utilizes the particle `[ma]` as a reflexive pronoun. It triggers a phonological reduction where the verb root loses its final coda consonant.\n\n*   **Example:** `[plak] [mo] [t'e]`\n    /plak/ /ma/ /t'a/ -> [plok] [mo] [t'e] (The thing hits itself.)\n\n**Non-Volitional Infix:**\nTo mark an action as accidental, speakers insert the infix `-x-` into the verb root, placed immediately between the root-initial consonant and the root vowel (C-x-V). The root vowel then shifts based on the original root-initial consonant.\n\n*   **Example:** `[tak]` (to strike, coronal start) -> `[t-x-ek]` (to accidentally strike)\n*   **Example:** `[kak]` (to strike, peripheral start) -> `[k-x-ok]` (to accidentally strike)\n\n## Syntax\n\nThe language follows a strict SOV (Subject-Object-Verb) order. As a head-marking language with no nominal case system, the syntactic relationship between nouns is determined by the verb's agreement markers and position.\n\n**Noun Phrase Modification:**\nModifiers, including adjectives and relative clauses, must strictly precede the head noun.\n\n**Relative Clauses:**\nRelative clauses are pre-nominal, linked by the particle `[ma]` (which shifts according to the preceding noun's final consonant).\n\n**Negation Prosody:**\nThere is no grammatical negative particle. Negation is achieved by doubling the duration of the initial vowel of the verb root.\n\n*   **Declarative:** `[plak] [dep'-si]` (It hits.)\n*   **Negative:** `[plak] [de:p'-si]` (It does not hit.)\n\n**Interrogative Structure:**\nQuestions are formed by replacing the root vowel of the verb with the sustained, breathy central vowel [ə] (represented as 'y').\n\n*   **Declarative:** `[plak] [dep'-si]` (It hits.)\n*   **Interrogative:** `[plak] [dyp'-si]` (Does it hit?)",
+  "content_changed": true
+}

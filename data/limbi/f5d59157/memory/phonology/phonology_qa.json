@@ -1,0 +1,970 @@
+{
+  "final_qa": {
+    "overall_score": 7,
+    "issues": [
+      {
+        "issue": "Uvular fricatives word-initial restrictions contradiction",
+        "type": "inconsistency",
+        "correction": "The phonotactics state 'uvular fricatives (/χ/, /ʁ/) cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially; uvular stops and fricatives are permitted as word-initial singletons only.' This is redundant and confusing. Clarify: uvular fricatives may ONLY appear as word-initial singletons, while uvular stops may appear as singletons OR in clusters with other stops.",
+        "priority": 2
+      },
+      {
+        "issue": "Nasal vowel definition vs. nasalization assimilation contradiction",
+        "type": "inconsistency",
+        "correction": "The description states nasal vowels are 'phonologically distinct from nasalized consonants' and that 'The nasal quality of nasal vowels is an inherent feature of the vowel itself and remains distinct from any nasalization effects that may occur through phonetic assimilation to adjacent nasal consonants.' However, it's unclear if oral vowels become nasalized before nasal consonants phonetically, or if only the nasal vowel phonemes are truly nasal. The relationship between /ĩ/ as a phoneme and [ĩ] as the phonetic realization of /i/ before /n/ needs clarification.",
+        "priority": 2
+      },
+      {
+        "issue": "Medial onset cluster rule contradicts word-initial rule",
+        "type": "inconsistency",
+        "correction": "Word-initial phonotactics state 'Stops other than labials may precede uvular stops (/q/, /ɢ/) word-initially (e.g., /tq-/, /kq-/)'. However, medial position states 'stops other than labials may precede uvular stops in medial position' as an exception to word-initial rules. This suggests the rule is the same in both positions, so the phrasing as an 'exception' is misleading.",
+        "priority": 2
+      },
+      {
+        "issue": "Ambiguity in what 'homorganic' means for uvular position",
+        "type": "ambiguity",
+        "correction": "The coda clusters section states 'Coda clusters are strictly limited to nasal + homorganic stop combinations' and lists five specific clusters, then states 'Uvular stops /q/ and /ɢ/ do not form nasal + stop coda clusters in productive phonotactic patterns.' This implies there is no uvular nasal /ɴ/ in the inventory, but it's not explicitly stated. Clarify whether uvular nasals exist and if so, why they don't form coda clusters.",
+        "priority": 2
+      },
+      {
+        "issue": "Contradiction regarding fricatives in coda position",
+        "type": "inconsistency",
+        "correction": "Under 'Single consonants are permitted word-finally', it states 'Among fricatives, only /s/ and /z/ may appear word-finally in a small set of lexicalized forms'. However, under 'Medial Position', it states 'Fricatives other than /s/ and /z/ may not occupy coda position in medial syllables'. These statements describe the same constraint but use different phrasing. The medial rule is clearer (fricatives except /s/ and /z/ cannot be in coda), so the word-final rule should be reworded to match: 'Other fricatives... do not appear word-finally in productive phonotactic patterns.'",
+        "priority": 2
+      },
+      {
+        "issue": "Affricates word-final status unclear",
+        "type": "ambiguity",
+        "correction": "The word-final section states 'Affricates do not appear word-finally in productive phonotactic patterns.' The qualifier 'productive' mirrors the phrasing used for /s/, /z/ and fricatives generally, but affricates are listed as singletons word-initially. Clarify whether affricates can appear word-finally in any circumstances or are absolutely prohibited.",
+        "priority": 3
+      },
+      {
+        "issue": "Tone marking on monosyllabic nasal vowels",
+        "type": "ambiguity",
+        "correction": "The suprasegmentals section states 'Tone is obligatory on the final syllable of each word' and 'The language exhibits a two-tone system (high and low) that is lexically contrastive on the final syllable'. However, for monosyllabic words that consist entirely of a nasal vowel (e.g., /ɑ̃˥/), it's unclear if the tone is marked on the vowel itself or as a separate suprasegmental. This is a minor clarification needed in the transcription conventions.",
+        "priority": 3
+      },
+      {
+        "issue": "Lexical example contradicts phonotactic rules",
+        "type": "error",
+        "correction": "The example /qɑ.ɹɑ̃˥/ (noun, rare) contains /q/ word-initially in a cluster context. However, the phonotactics state 'uvular stops and fricatives are permitted as word-initial singletons only'. This word appears to have /q/ as a singleton word-initially followed by /ɑ/, so it should be acceptable, but the transcription is ambiguous about whether /qɑ/ is CVC or if there's a cluster.",
+        "priority": 1
+      },
+      {
+        "issue": "Lexical examples may violate coda constraints",
+        "type": "ambiguity",
+        "correction": "/tə̃nt˥/ contains the cluster /nt̃/ (dental nasal + alveolar nasal?). The coda clusters section lists only homorganic nasal + stop pairs. If /nt̃/ is meant to be /n̪t̪/, this should be clarified. If the nasal vowel /ə̃/ is followed by /nt/, this would be a nasal vowel + consonant + consonant sequence, which may violate the constraint that 'Nasal vowels may precede both single consonant codas and nasal + homorganic stop coda clusters without restriction'.",
+        "priority": 2
+      },
+      {
+        "issue": "Medial coda-onset splits description is unclear",
+        "type": "ambiguity",
+        "correction": "The medial position section states 'Coda nasal + homorganic stop clusters may be followed by an onset consonant at the syllable boundary (e.g., /tʃoŋ.kɑ/, /vɑ̃nt.mɑ/)'. The notation is ambiguous: does /tʃoŋ.kɑ/ mean the coda is /ŋk/ and the following onset is nothing (so /ŋk/ ends the first syllable)? Or is the dot placement indicating syllable boundaries correctly? Clarify syllabification rules.",
+        "priority": 2
+      },
+      {
+        "issue": "Contradiction in approximant word-initial cluster permissions",
+        "type": "inconsistency",
+        "correction": "The word-initial clusters section states 'Non-alveolar fricatives... may precede stops and other approximants (e.g., /fw-/, /tj-/, /kj-/)' and separately 'Stops may precede approximants and other stops (e.g., /tj-/, /kj-/, /pw-/)' and 'Approximants /w/ and /j/ can appear as word-initial singletons or in clusters with stops, fricatives, and other approximants'. This suggests /tj/, /kj/, /fw/ are all valid, but it's unclear if /j/ can precede a stop (e.g., /jk/) based on the descriptions. Clarify bidirectionality.",
+        "priority": 2
+      },
+      {
+        "issue": "Lexical item /pɹæ˥/ may violate phonotactics",
+        "type": "error",
+        "correction": "The word /pɹæ˥/ contains the cluster /pɹ/. Word-initial phonotactics state 'Stops may precede approximants... (e.g., /tj-/, /kj-/, /pw-/)' but /ɹ/ (alveolar approximant) is not explicitly listed as permitted after stops. Only /w/ and /j/ are mentioned as approximants that can follow stops. If /ɹ/ cannot follow stops word-initially, this word violates phonotactic constraints.",
+        "priority": 1
+      },
+      {
+        "issue": "Uvular fricative restrictions stated twice with different clarity",
+        "type": "ambiguity",
+        "correction": "The word-initial section states 'uvular fricatives (/χ/, /ʁ/) cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially' and then later 'uvular fricatives remain restricted to singleton position medially'. These should be consolidated into a single statement: 'uvular fricatives may only appear as word-initial and medial singletons and cannot cluster with other consonants in any position.'",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Uvular stops /q/ and /ɢ/ are listed in the consonant inventory but phonotactics state 'uvulars cannot cluster', creating ambiguity about whether uvulars can appear word-initially at all or only cannot cluster with other consonants",
+            "type": "ambiguity",
+            "correction": "Clarify whether uvulars are permitted word-initially as singletons, or if the constraint extends to all word-initial positions. The phonotactics should explicitly state: 'uvulars cannot appear in word-initial clusters' rather than the broader 'uvulars cannot cluster'",
+            "priority": 2
+          },
+          {
+            "issue": "The example /ˈ(H)qɑ̃ɲc/ contains the coda cluster -ɲc (palatal nasal + palatal stop), which should be homorganic according to phonotactics ('nasal + homorganic stop'). Palatal nasal + palatal stop appears correct, but the inventory lists ɲ as palatal and c as palatal, making this acceptable. However, the coda constraint examples only list -ŋk, -nt, -ɲc without clarifying all permitted nasal-stop pairs.",
+            "type": "ambiguity",
+            "correction": "Explicitly list all permitted nasal-homorganic stop coda clusters: -mp, -nt̪, -nt, -ɲc, -ŋk to avoid ambiguity about which combinations are allowed",
+            "priority": 2
+          },
+          {
+            "issue": "The example /ˈ(L)fʝæ̃ts/ ends in -ts (affricate-like cluster), but phonotactics state that word-final fricatives and affricates are 'rare outside of a small set of lexicalized forms'. This example should either be marked as lexicalized or violates the stated constraint.",
+            "type": "inconsistency",
+            "correction": "Either remove this example, mark it as a lexicalized exception, or revise the phonotactic constraint to explicitly permit affricates in coda position",
+            "priority": 1
+          },
+          {
+            "issue": "The example /ˈ(L)ɲɑɹ/ ends in -ɹ (approximant), but phonotactics only permit single consonants or nasal-homorganic stop clusters word-finally. This violates the stated coda constraint.",
+            "type": "inconsistency",
+            "correction": "Either remove this example, change the final consonant to a permissible coda, or revise phonotactics to explicitly permit approximants in coda position",
+            "priority": 1
+          },
+          {
+            "issue": "The example /ˈ(L)kwɑx/ contains the word-initial cluster -kw-, but phonotactics state 'labials cannot precede alveolars'. While -kw- involves a velar and labial (not an alveolar), the phonotactic rule does not explicitly permit velar + labial clusters. The rule should clarify which clusters are permitted.",
+            "type": "ambiguity",
+            "correction": "Provide a complete list of permissible word-initial clusters or clarify the rule more precisely. The current rule only states forbidden patterns (labials preceding alveolars, uvulars clustering) but leaves other combinations ambiguous.",
+            "priority": 2
+          },
+          {
+            "issue": "The example /stæˈ(H)ɣɑ/ contains the word-initial cluster -st- (alveolar stop + alveolar fricative). The phonotactic rule states 'stops + fricatives or approximants' are permitted, which should allow this, but the rule does not specify that both elements must have the same place of articulation. This creates potential ambiguity.",
+            "type": "ambiguity",
+            "correction": "Clarify whether stops + fricatives clusters have any place-of-articulation restrictions beyond the stated 'labials cannot precede alveolars' constraint",
+            "priority": 2
+          },
+          {
+            "issue": "The example /pʁɑˈ(L)θɑŋ/ contains the word-initial cluster -pʁ- (labial stop + uvular fricative). The phonotactics state 'uvulars cannot cluster', but this appears to be a labial + uvular cluster, not a uvular clustering with another consonant. It's unclear if this violates the constraint.",
+            "type": "ambiguity",
+            "correction": "Clarify whether 'uvulars cannot cluster' means uvulars cannot appear in any cluster (permitting /pʁ-/) or only cannot cluster with other uvulars. If the former, remove /pʁɑˈ(L)θɑŋ/; if the latter, the constraint should state 'uvulars cannot cluster with other uvulars'",
+            "priority": 2
+          },
+          {
+            "issue": "The phonotactics state word-initial clusters are limited to 'stops + fricatives or approximants', but the examples include /stæˈ(H)ɣɑ/ (stop + fricative) and /tʃoˈ(L)ŋɑ̃/ (which appears to have no initial cluster). The example /tʃoˈ(L)ŋɑ̃/ contains an affricate /tʃ/ word-initially. Affricates are listed separately in the consonant inventory, so it's unclear if they count as 'stops' for the purpose of the phonotactic rule.",
+            "type": "ambiguity",
+            "correction": "Clarify whether affricates are considered as stops for phonotactic purposes, or whether affricates can appear alone word-initially. Update the phonotactic constraint to explicitly address affricate behavior in clusters.",
+            "priority": 2
+          },
+          {
+            "issue": "The example /ðæ̃ˈ(L)tsɑ/ contains -ts- (fricative + affricate) across a syllable boundary. Phonotactics constrain only word-initial and word-final clusters, leaving medial consonant clusters completely unspecified.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether medial consonant clusters follow the same constraints as word-initial clusters or if different rules apply",
+            "priority": 2
+          },
+          {
+            "issue": "The suprasegmentals section states 'stress is entirely absent' and 'prominence is signaled exclusively through tonal contrasts', but the lexical items use IPA stress marks (ˈ and ˌ) for primary and secondary stress notation. This directly contradicts the stated absence of stress.",
+            "type": "inconsistency",
+            "correction": "Either remove all stress marks from the lexical examples and use only tone notation (H/L), or revise the suprasegmentals description to acknowledge that stress is present in the phonological system",
+            "priority": 1
+          },
+          {
+            "issue": "The suprasegmentals section describes a 'two-tone system (high and low)' but the lexical examples include tones marked as (H) and (L). Some longer words like /tʃoˈ(L)ŋɑ̃/ appear to have tones only on certain syllables, leaving it unclear whether every syllable carries a tone specification or only some syllables.",
+            "type": "ambiguity",
+            "correction": "Clarify whether tone is obligatory on every syllable or only appears on certain syllables (e.g., stressed/final syllables). Provide examples showing complete tonal specifications for all syllables in multi-syllabic words.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /ɑ̃ˈ(H)/ is listed as a function item but contains only a nasal vowel with no consonant skeleton. This violates typical phonotactic expectations and seems unusually minimal even for a function word.",
+            "type": "ambiguity",
+            "correction": "Verify this is intentional or clarify the syllable structure. Consider whether this should be /ɑ̃ŋ/ or another consonant-final form.",
+            "priority": 3
+          },
+          {
+            "issue": "The example /tə̃ˈ(H)/ listed as an emphatic particle ends only in a nasal vowel with no final consonant. This contradicts the description that 'word-final fricatives and affricates are rare outside of a small set of lexicalized forms' and function items 'almost universally respect the coda restrictions'. A nasal vowel without consonant coda is an unusual function word form.",
+            "type": "ambiguity",
+            "correction": "Verify whether this is a true lexical exception or whether it should be /tə̃nˈ(H)/ or similar. Clarify the status of nasal vowels at word boundaries.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics describe coda constraints but do not address whether word-initial approximants /w/ and /j/ can appear solo or only in clusters. The examples include /ˈ(H)we/ and /ˈ(L)mo/ which may have /w/ word-initially, suggesting approximants can appear solo, but this is not explicitly stated.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether approximants can appear in word-initial singleton position or only in clusters with stops",
+            "priority": 3
+          },
+          {
+            "issue": "The vowel inventory lists both oral and nasal versions (e.g., i/ĩ, e/ẽ, etc.), and the description states nasal vowels function as 'phonologically independent from nasalization processes'. However, it's unclear whether nasalization is phonemic (contrastive) or merely allophonic. The statement 'creating pervasive oral/nasal pairs throughout the vowel inventory' suggests phonemic nasalization, but this should be more explicit.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether nasal vowels are phonemic or allophonic, and clarify the exact relationship between nasal vowels and the nasalization process",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 5416,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Affricate phonotactic contradiction: /tʃ/ and /ts/ are stated to 'function as single units for phonotactic purposes and can appear word-initially as singletons but cannot cluster with other consonants', yet /tʃoŋɑ̃/ is listed as a valid word with what appears to be /tʃ/ followed by /oŋ/, not demonstrating a cluster violation but creating ambiguity about whether /tʃ/ itself counts as a permissible onset",
+            "type": "ambiguity",
+            "correction": "Clarify whether /tʃ/ and /ts/ are considered atomic units that cannot be preceded or followed by other consonants in clusters, or whether they can appear in word-initial position and be followed by vowels without restriction",
+            "priority": 2
+          },
+          {
+            "issue": "Medial consonant cluster rules are stated to 'follow the same constraints as word-initial clusters', but the examples include /ðæ̃tsɑ/ which appears to have /ðæ̃/ followed by /ts/, suggesting /ts/ appears medially. If /ts/ cannot cluster with other consonants word-initially, the same should apply medially, making this form potentially invalid",
+            "type": "inconsistency",
+            "correction": "Either revise the medial cluster constraints to explicitly permit fricative + affricate combinations, or remove /ðæ̃tsɑ/ and /fʝæ̃tsH/ from the example lexicon",
+            "priority": 2
+          },
+          {
+            "issue": "/fʝæ̃tsH/ is marked as a 'lexicalized exception' for word-final affricates, but it also contains a medial /ts/ cluster after /ʝ/, which appears to violate the stated constraint that affricates 'cannot cluster with other consonants'. The form violates phonotactics in multiple ways",
+            "type": "inconsistency",
+            "correction": "Either clarify that lexicalized exceptions apply to multiple positions, or remove this form as it violates both coda and clustering constraints",
+            "priority": 2
+          },
+          {
+            "issue": "/pʁɑθɑŋ/ contains a word-initial /pʁ/ cluster, but the phonotactic rules state 'Labial stops cannot precede alveolar consonants' and do not explicitly permit labial stops before uvular fricatives. While /ʁ/ is uvular, not alveolar, the rule set is silent on labial + uvular clusters",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether labial stops can precede uvular consonants, or if /pʁ/ should be considered a lexicalized exception",
+            "priority": 2
+          },
+          {
+            "issue": "The constraint 'Labial stops cannot precede alveolar consonants' creates an asymmetry: /sp-/ and /st-/ are explicitly listed as permitted clusters, but these have alveolar stops preceding alveolar fricatives/stops, not labial stops preceding alveolars. This is consistent, but the phrasing could be clearer about what 'alveolar consonants' the rule excludes",
+            "type": "ambiguity",
+            "correction": "Clarify whether labial stops can precede alveolar fricatives (like /s/, /z/) or only alveolar stops and nasals, since the examples given (sp-, st-) do not contain labial stops",
+            "priority": 3
+          },
+          {
+            "issue": "Word-final fricatives are stated as 'lexicalized exceptions and do not appear in productive phonotactic patterns', yet no word-final fricatives are shown in the example lexicon. The only word-final non-permissible segment shown is /fʝæ̃tsH/ (which is an affricate). No actual examples of lexicalized word-final fricatives are provided to validate this claim",
+            "type": "ambiguity",
+            "correction": "Either provide examples of lexicalized word-final fricatives, or clarify the status of this rule more precisely",
+            "priority": 3
+          },
+          {
+            "issue": "/ɑ̃ŋH/ is listed as a function item with apparent word shape /ɑ̃ŋ/, which ends in /ŋ/ (a velar nasal). According to the coda constraints, only nasal + homorganic stop clusters are permitted, or single consonants. A word-final nasal alone should be permissible, so this is consistent, but it's worth noting",
+            "type": "ambiguity",
+            "correction": "Confirm that single nasals are permitted word-finally. If so, /ɑ̃ŋH/ is valid; if not, this form is invalid",
+            "priority": 3
+          },
+          {
+            "issue": "The word /tə̃nH/ appears to have a word shape of /tə̃n/, ending in a single alveolar nasal. This should be permissible as a single consonant coda, but the example is presented with tone, so this is consistent with the rules",
+            "type": "ambiguity",
+            "correction": "Confirm that single nasals word-finally are indeed permitted. The rules state 'Single consonants (stops, fricatives, nasals, and approximants) are permitted word-finally', which should include /tə̃n/, making this consistent",
+            "priority": 3
+          },
+          {
+            "issue": "The medial consonant cluster constraint states that medial clusters 'follow the same constraints as word-initial clusters', but word-internal medial consonants in multisyllabic words may occur in different prosodic contexts (coda of one syllable vs. onset of the next). The statement does not account for whether both consonants can function as a cluster at a syllable boundary",
+            "type": "ambiguity",
+            "correction": "Clarify whether medial clusters follow the onset constraints (second consonant is in the onset of the following syllable), the coda constraints (first consonant is in the coda of the preceding syllable), or some combination. This affects the interpretation of words like /tʃoŋɑ̃/",
+            "priority": 2
+          },
+          {
+            "issue": "/stæɣɑH/ contains a word-initial /st/ cluster followed by /æ/, and later a /ɣɑ/ sequence. This appears valid, but the structure suggests the word is /st-æ-ɣa/, with /ɣ/ appearing as an intervocalic singleton, which is consistent",
+            "type": "ambiguity",
+            "correction": "No correction needed if the syllabification is /stæ-ɣɑ/, as this respects all constraints. The ambiguity is merely about syllable boundaries",
+            "priority": 3
+          },
+          {
+            "issue": "The rule 'Stops may precede fricatives or approximants' is stated as a general principle, but /tʃ/ (affricate) is not explicitly mentioned as a fricative or approximant, so it's unclear whether a stop can precede /tʃ/ in a word-initial cluster. Since /tʃ/ 'functions as a single unit' and 'cannot cluster with other consonants', this appears to be a gap in the rules",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether stops can precede affricates in word-initial position, or reaffirm that affricates are atomic units that do not participate in clusters",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 6216,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Inconsistency in coda cluster constraints: Affricates are stated to not appear word-finally in productive patterns, yet /ts/ and /z/ are permitted word-finally in lexicalized forms. However, the affricate /tʃ/ is not mentioned as permitted word-finally, creating an asymmetry.",
+            "type": "ambiguity",
+            "correction": "Clarify whether /tʃ/ can appear word-finally in lexicalized forms, or explicitly state that only /ts/ and /z/ (non-affricate fricatives) are permitted among fricatives word-finally.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /qɑ̃ɲcH/ violates the stated uvular consonant constraint. The rule states 'Uvular consonants cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially.' However, this rule does not explicitly address medial or final positions. The appearance of /ɲc/ immediately after /ɑ̃/ creates ambiguity about whether uvular consonants can appear in coda clusters or following other consonants medially.",
+            "type": "ambiguity",
+            "correction": "Clarify whether uvular consonants can appear in coda clusters (like -ɲc) or if they can only appear as word-initial singletons and in other medial/final positions. The /qɑ̃ɲc/ example suggests uvulars might have special restrictions beyond word-initial position.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /stæɣɑH/ contains a medial cluster /tæ/ followed by /ɣ/. According to the phonotactics, medial clusters should follow word-initial constraints, with stops preceding fricatives. However, the placement suggests /tæ/ is part of the coda of the first syllable and /ɣɑ/ begins the second. This requires the dental stop /t̪/ vs alveolar stop /t/ distinction to be clearly applied, but the transcription uses /t/ without the dental diacritic, creating ambiguity about whether this violates phonotactic constraints.",
+            "type": "ambiguity",
+            "correction": "Clarify whether /stæ/ represents a valid onset cluster, or if this word should be syllabified as /sta.ɣɑ/ where /t/ is in the coda. Also clarify the /t/ vs /t̪/ distinction in this context.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /tə̃nH/ appears to end with /-nH/ (alveolar nasal). According to coda constraints, single consonants including nasals are permitted word-finally. However, the description states coda clusters are limited to nasal + homorganic stop combinations, implying single nasals should be allowed. This example is consistent, but it highlights that the rule about single consonants being permitted could be more explicitly stated in the coda section.",
+            "type": "ambiguity",
+            "correction": "The description could be clearer that single nasals (and other single consonants) are permitted word-finally, distinct from nasal + stop clusters. Consider rephrasing to: 'Single consonants... and nasal + homorganic stop clusters... are permitted in coda position.'",
+            "priority": 3
+          },
+          {
+            "issue": "The word /kwɑxL/ contains the cluster /kw/. According to phonotactics, 'Stops may precede fricatives (excluding affricates) or approximants (e.g., /sp-/, /st-/, /sw-/, /sk-/)'. The /kw/ cluster is listed as an example (/sk-/), confirming it's valid. However, the word also shows /x/ in what appears to be a coda position (before the final vowel /ɑ/), which would make this /kwɑ.xL/ with /x/ in onset position. This is consistent but could be clearer in syllabification.",
+            "type": "ambiguity",
+            "correction": "Clarify syllabification patterns for words with fricatives that follow vowels, particularly for words like /kwɑxL/ where the internal structure could be ambiguous.",
+            "priority": 3
+          },
+          {
+            "issue": "The constraint 'Labial stops cannot precede alveolar stops, alveolar fricatives, or alveolar nasals' seems overly restrictive for word-initial position but may allow some patterns medially. However, no examples demonstrate labial-alveolar clusters, making it unclear if this constraint extends to all positions (word-initial, medial) or only word-initial.",
+            "type": "ambiguity",
+            "correction": "Clarify whether the constraint on labial stops preceding alveolar consonants applies word-initially only, or globally to all cluster positions.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /roʃɑ̃H/ contains the medial sequence /oʃ/. The /ʃ/ fricative would begin a new syllable (/ro.ʃɑ̃/). According to phonotactics, medial clusters follow word-initial rules, but a single fricative as an onset is unproblematic. This is consistent but highlights that single fricatives in medial onset position should be explicitly mentioned as permitted.",
+            "type": "ambiguity",
+            "correction": "Explicitly state that single fricatives, stops, nasals, and approximants are permitted as word-medial onsets, not just in clusters.",
+            "priority": 3
+          },
+          {
+            "issue": "The rule about affricates states they 'cannot precede or follow other consonants in clusters' and 'appear word-initially as singletons only.' However, the word /tʃoŋɑ̃L/ shows /ŋɑ̃/ in a coda cluster position (-ŋ before the final onset). This is consistent, but it's unclear if /tʃ/ followed by /oŋ/ means the /tʃ/ affricate is truly atomic in its behavior, or if there are edge cases.",
+            "type": "ambiguity",
+            "correction": "Confirm that affricates never appear in clusters and that words like /tʃoŋɑ̃/ represent the affricate as a pure singleton onset followed by a valid coda cluster.",
+            "priority": 3
+          },
+          {
+            "issue": "The vowel inventory lists nasal vowels as /ĩ, ẽ, æ̃, ə̃, ɑ̃, õ, ũ/, but the phonotactics section does not explicitly address how nasal vowels interact with coda clusters. For example, can a nasal vowel precede the -mp cluster? The word /tə̃nH/ shows a nasal vowel /ə̃/ followed by /n/, which is a single nasal coda, confirming this is allowed. However, interaction with nasal + stop clusters deserves explicit mention.",
+            "type": "ambiguity",
+            "correction": "Explicitly address whether nasal vowels can precede nasal + stop coda clusters (e.g., -ŋk, -nt), or if oral vowels are required before such clusters.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /sæntH/ ends with the cluster /-nt/, which is listed as a permitted coda cluster (-nt for alveolar nasal + alveolar stop). This is consistent. However, the word /vɑ̃ntL/ also ends with /-nt/ but has a nasal vowel /ɑ̃/ preceding it. This raises the question: can nasal vowels precede nasal + stop codas? No explicit constraint prohibits this, but it's worth clarifying.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether nasal vowels can precede nasal-homorganic stop coda clusters, or if such combinations are disallowed.",
+            "priority": 2
+          },
+          {
+            "issue": "The word /θɑŋkH/ ends with the cluster /-ŋk/, a velar nasal + velar stop coda cluster, which is permitted. However, /θ/ is a dental fricative. The /θɑ/ forms a valid first syllable, and /ŋk/ is a valid coda cluster, so this is phonotactically consistent. No issue here, but the example is valuable for confirming that dental fricatives are permitted word-initially.",
+            "type": "ambiguity",
+            "correction": "No correction needed; this is consistent, but it may help to explicitly confirm that all single fricatives (including dental fricatives like /θ/) are permitted word-initially as singletons.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 6352,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Inconsistency: /tʃoŋɑ̃/ contains coda cluster -ŋɑ̃ but ŋ is velar nasal and ɑ̃ is a vowel, not a stop. The word appears to end in nasal vowel + velar nasal, which violates the stated constraint that nasal vowels precede single consonants or nasal + homorganic stop clusters.",
+            "type": "inconsistency",
+            "correction": "Either reanalyze the word structure (e.g., /tʃoŋɑ̃/ as CCVCV with final nasal vowel), or change the final segment to a homorganic stop cluster like /tʃoŋkɑ̃/ to match the coda constraints.",
+            "priority": 1
+          },
+          {
+            "issue": "Inconsistency: /ʒetæ̃/ ends in nasal vowel æ̃. According to the phonotactics, nasal vowels should precede single consonants or nasal + homorganic stop clusters, but here the nasal vowel is word-final. This contradicts the stated constraint.",
+            "type": "inconsistency",
+            "correction": "Either permit nasal vowels word-finally (and explicitly state this as an exception to the coda cluster rule), or modify the example to include a following consonant (e.g., /ʒetæ̃nt/).",
+            "priority": 1
+          },
+          {
+            "issue": "Inconsistency: /vɑ̃ntL/ has coda cluster -nt with nasal vowel ɑ̃ preceding it. The phonotactics state 'Nasal vowels may precede both single consonant codas and nasal + homorganic stop coda clusters without restriction,' so this should be valid. However, the vowel is marked as nasal (ɑ̃) but is not in the final syllable where tone is obligatory—the final syllable is /tL/. The structure suggests the nasal vowel is in a non-final syllable, which is permitted, but the transcription may be unclear.",
+            "type": "ambiguity",
+            "correction": "Clarify whether /vɑ̃nt/ is one syllable (CṼC with nasal vowel + coda cluster) or two syllables. If one syllable, it should carry tone (e.g., /vɑ̃ntL/). The current notation with 'L' at the end is correct if this is a monosyllabic word.",
+            "priority": 2
+          },
+          {
+            "issue": "Inconsistency: /ɑ̃ŋH/ listed as a function item ends with velar nasal ŋ. The phonotactics state that coda clusters are limited to nasal + homorganic stop (e.g., -ŋk), and single nasals are permitted word-finally. So /-ŋ/ as a coda should be acceptable. However, the structure /ɑ̃ŋH/ appears to have nasal vowel ɑ̃ preceding nasal ŋ, which is a coda cluster of type vowel + nasal (not nasal + stop). This may violate the coda constraint unless single nasals word-finally are explicitly permitted independently of the nasal+stop cluster rule.",
+            "type": "ambiguity",
+            "correction": "Clarify in the coda section whether single nasals (m, n̪, n, ɲ, ŋ) are permitted as word-final codas independently, or only as part of nasal + homorganic stop clusters. The statement 'Single consonants (stops, fricatives, nasals, and approximants) are permitted word-finally' suggests single nasals are allowed, so /ɑ̃ŋH/ may be valid.",
+            "priority": 2
+          },
+          {
+            "issue": "Error: The statement 'Among fricatives, only /s/ and /z/ may appear word-finally in a small set of lexicalized forms; other fricatives do not appear word-finally' conflicts with the earlier statement 'Single consonants (stops, fricatives, nasals, and approximants) are permitted word-finally.' This creates ambiguity about whether fricatives other than /s/ and /z/ are truly prohibited word-finally or only disfavored.",
+            "type": "inconsistency",
+            "correction": "Revise the coda section to clarify: either (a) state that only /s/ and /z/ appear word-finally among fricatives, making the earlier 'all single fricatives' statement incorrect, or (b) reword the second statement to indicate that fricatives other than /s/ and /z/ are rare or non-productive word-finally.",
+            "priority": 2
+          },
+          {
+            "issue": "Ambiguity: The phonotactics state 'Labial stops cannot precede alveolar stops, alveolar fricatives, or alveolar nasals in word-initial position.' However, the word-initial cluster rule permits 'Stops may precede fricatives (excluding affricates) or approximants.' This seems to contradict, as it would permit /pz-/ (labial stop + alveolar fricative). The constraint is meant to override this, but it is not clearly stated that the specific constraints override the general rule.",
+            "type": "ambiguity",
+            "correction": "Reorder the constraints to make clear that specific restrictions (like 'Labial stops cannot precede alveolar...') override the general allowance for stops preceding fricatives. Alternatively, exclude alveolar fricatives from the general rule.",
+            "priority": 2
+          },
+          {
+            "issue": "Error: The example /stæɣɑH/ contains medial cluster -ɣɑ-, which appears to be fricative ɣ followed by vowel ɑ. This is not a cluster violation; however, the structure suggests /stæ.ɣɑH/ (two syllables). The initial cluster /st-/ is permitted (stop + fricative). But the word appears well-formed given the phonotactics. However, there is no actual error here unless the intent was different.",
+            "type": "ambiguity",
+            "correction": "No correction needed unless the syllabification or structure was intended to be different. Verify that /stæɣɑH/ is intended as /stæ.ɣɑ/ (stop-fricative onset, then fricative onset in second syllable) and that this is the intended analysis.",
+            "priority": 3
+          },
+          {
+            "issue": "Ambiguity: Nasal vowels are described as preceding single consonants or nasal + homorganic stop clusters 'without restriction.' However, word-final nasal vowels in /ʒetæ̃/ and /tʃoŋɑ̃/ appear to violate this, as they do not precede any consonant. It is unclear whether word-final nasal vowels are permitted as an exception.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether nasal vowels may appear word-finally (i.e., as the final segment of a word), or whether all word-final nasal vowels in examples are errors/should be corrected.",
+            "priority": 1
+          },
+          {
+            "issue": "Inconsistency: The affricates /ts/ and /tʃ/ are described as 'function as atomic units and appear word-initially as singletons only; they cannot precede or follow other consonants in clusters.' However, examples like /tʃoŋɑ̃/ show /tʃ/ word-initially. While this is consistent with 'appear word-initially as singletons,' it's worth noting that /tʃ/ is used frequently in the lexical examples, suggesting productive use. This is not a contradiction but confirms the constraint is being followed.",
+            "type": "ambiguity",
+            "correction": "No correction needed; this is consistent with the stated rules. The frequent use of /tʃ-/ as word-initial is permitted by the constraint.",
+            "priority": 3
+          },
+          {
+            "issue": "Ambiguity: The statement 'Uvular consonants cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially' is stated as a constraint, but earlier it says 'Uvular consonants cannot appear in word-initial clusters.' The second part ('must appear as singletons') is redundant and may suggest they cannot cluster, which is already stated. However, the phonotactics also say 'All single fricatives, stops, nasals, and approximants are permitted as word-initial singletons,' and uvular fricatives (χ, ʁ) and stops (q, ɢ) are listed in the consonant inventory. This is consistent but could be clearer.",
+            "type": "ambiguity",
+            "correction": "Clarify that uvular consonants are permitted as word-initial singletons but cannot appear in clusters. The current statement is correct but somewhat verbose.",
+            "priority": 3
+          },
+          {
+            "issue": "Error: The example /qɑɹɑ̃H/ (noun, rare) contains uvular stop q word-initially, which is permitted as a singleton. The word contains medial -ɹɑ-, suggesting the structure is /qɑ.ɹɑ̃/ (two syllables with approximant onset in second syllable). This is consistent with the phonotactics. However, if the structure were /qɑɹ.ɑ̃/, it would have a coda cluster -ɹ, which is not in the permitted coda clusters list. The correct syllabification should be /qɑ.ɹɑ̃/ to be valid.",
+            "type": "ambiguity",
+            "correction": "Confirm that /qɑɹɑ̃H/ is syllabified as /qɑ.ɹɑ̃H/ (with approximant ɹ as an onset, not a coda).",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 7022,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Word-initial cluster rule ambiguity: 'Stops may precede fricatives (excluding affricates and alveolar fricatives) or approximants' - unclear whether /sp-/ and /sk-/ are actually allowed since /s/ is an alveolar fricative",
+            "type": "inconsistency",
+            "correction": "Clarify whether alveolar fricatives are excluded from all stop+fricative clusters, or if the exclusion only applies to certain positions. The examples /sp-/ and /sk-/ contradict the stated exclusion of alveolar fricatives.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /tʃoŋkɑL/ violates stated phonotactics: contains medial cluster /ŋk/ which appears to be a coda cluster (nasal + homorganic stop), but the phonotactics state such clusters are limited to coda position, not medial position between syllables",
+            "type": "inconsistency",
+            "correction": "Either reanalyze the syllable boundaries (e.g., /tʃoŋ.kɑL/ with ŋk as a true coda-onset split), clarify that nasal+stop clusters can appear medially at syllable boundaries, or remove/correct the example.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /ʒetæntH/ contains medial cluster /tæn/ where /æn/ forms a nasal vowel + consonant sequence. The /nt/ appears word-final, but the structure raises questions about whether medial /nt/ clusters are permitted as described in phonotactics",
+            "type": "ambiguity",
+            "correction": "Clarify syllable boundaries for this word or confirm that /ɛnt/ represents a coda nasal+stop cluster, making the word structure /ʒe.tæntH/.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /roʃɑntH/ contains /ʃɑn/ where the nasal vowel /ɑ̃/ precedes /nt/. However, the word is transcribed with /ɑ/ (oral) not /ɑ̃/ (nasal). This is either a transcription error or the phonetics are unclear",
+            "type": "error",
+            "correction": "Either correct to /roʃɑ̃ntH/ if a nasal vowel precedes the coda cluster, or use /roʃɑntH/ if the vowel is oral, in which case /ɑnt/ is a coda cluster after an oral vowel.",
+            "priority": 2
+          },
+          {
+            "issue": "Medial Position section states 'Medial consonant clusters follow the same constraints as word-initial clusters' but this contradicts the coda cluster permissions, which allow nasal+stop clusters that are NOT permitted in word-initial position",
+            "type": "inconsistency",
+            "correction": "Clarify that medial clusters can appear as onset-coda pairs across syllable boundaries (e.g., coda nasal+stop followed by onset consonant), distinguishing them from true word-initial clusters which cannot contain coda clusters.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /stæɣɑH/ contains word-initial cluster /st/, but the phonotactics state 'Stops may precede fricatives (excluding... alveolar fricatives)' and /s/ is an alveolar fricative, making /st-/ disallowed",
+            "type": "inconsistency",
+            "correction": "Either correct the phonotactic rule to allow /st-/, or remove/change the lexical example.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /qɑ.ɹɑ̃H/ contains a uvular stop /q/ in word-initial position. The phonotactics state 'Uvular consonants cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially', suggesting /q/ alone is acceptable, but this should be explicitly confirmed",
+            "type": "ambiguity",
+            "correction": "The rule is actually clear that uvulars CAN appear as word-initial singletons; the transcription appears correct. No correction needed, but this could be stated more explicitly.",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics section on coda clusters states these are the ONLY permitted coda clusters, but then states 'Single consonants (stops, nasals, and approximants) are permitted word-finally' - this creates ambiguity about whether single consonants in coda position are exceptions or part of the overall system",
+            "type": "ambiguity",
+            "correction": "Restructure the coda section to clearly distinguish between: (1) permitted nasal+stop clusters, (2) permitted single consonants, and (3) the special case of /s/ and /z/.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /tə̃nH/ ends in /nH/ (nasal + tone). The tone marking shows only tone on the final syllable. However, /n/ at word-final is a single consonant coda, which should be allowed. This example appears correct but could be clearer about syllable boundaries.",
+            "type": "ambiguity",
+            "correction": "Confirm this is monosyllabic /tə̃nH/ or provide syllable breaks for clarity.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical example /ɑ̃ŋH/ ends in /ŋH/. The phonotactics state 'Single consonants (stops, nasals, and approximants) are permitted word-finally', and /ŋ/ is a nasal, so this should be allowed. However, the word appears to have only a nasal coda, not a nasal+stop cluster, which is inconsistent with /ŋk/ clusters described elsewhere.",
+            "type": "ambiguity",
+            "correction": "Clarify whether /ŋ/ alone is a permitted word-final consonant, or if /ŋ/ only appears as part of /-ŋk/ clusters. The current description suggests /ŋ/ alone is permitted, which contradicts the coda cluster restrictions.",
+            "priority": 2
+          },
+          {
+            "issue": "Affricates /ts/ and /tʃ/ are stated to 'function as atomic units and appear word-initially as singletons only', but no word-final examples are provided, and the phonotactics state 'Affricates do not appear word-finally in productive phonotactic patterns.' This is consistent, but the status of affricates in medial position is unclear.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether affricates can appear in medial position (e.g., as coda or onset at syllable boundaries).",
+            "priority": 3
+          },
+          {
+            "issue": "The rule 'Labial stops cannot precede alveolar stops, alveolar fricatives, or alveolar nasals in word-initial position' seems to contradict the allowance of /sp-/ and /sk-/ clusters if /s/ is considered an alveolar fricative",
+            "type": "inconsistency",
+            "correction": "Clarify whether /s/ is excluded from the 'alveolar fricatives' restriction or provide corrected word-initial cluster rules.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /kwɑxL/ contains /kw/, which is a stop+approximant cluster, stated as allowed ('Stops... or approximants'). However, /x/ is a velar fricative in word-final position. The phonotactics state only /s/ and /z/ appear word-finally among fricatives, making /x/ word-final disallowed.",
+            "type": "inconsistency",
+            "correction": "Change /kwɑxL/ to end in a permitted coda (e.g., /kwɑkL/ or /kwɑtL/), or clarify if /x/ is an exception to the fricative-final restriction.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /fɹæH/ contains word-initial cluster /fɹ/ (fricative + approximant). The phonotactics state 'Stops may precede fricatives... or approximants', but do not mention fricatives preceding approximants. This cluster type is not covered by stated rules.",
+            "type": "inconsistency",
+            "correction": "Either add /fɹ/ as an explicitly allowed word-initial cluster type, or change the example to conform to stated phonotactics.",
+            "priority": 1
+          },
+          {
+            "issue": "The medial consonant cluster section states 'When a stop precedes a fricative or approximant medially, the two consonants typically occupy onset and coda positions at a syllable boundary', but this rule is not mirrored in the description of which medial clusters are allowed overall",
+            "type": "ambiguity",
+            "correction": "Provide explicit examples or more detailed description of medial consonant cluster possibilities, including which combinations are permissible at syllable boundaries.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 7454,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Uvular consonants in word-initial position contradicts with lexical example",
+            "type": "inconsistency",
+            "correction": "The phonotactics section states 'Uvular consonants cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially', yet the lexical example /qɑ.ɹɑ̃H/ shows /q/ word-initially followed by /ɹ/. Either uvulars cannot appear word-initially at all, or the constraint needs clarification regarding singleton uvulars vs. clusters.",
+            "priority": 1
+          },
+          {
+            "issue": "Uvular fricatives word-finally contradicts with coda cluster prohibition",
+            "type": "inconsistency",
+            "correction": "The coda section states 'Uvular consonants may appear word-finally as singletons but cannot participate in coda clusters' and 'other fricatives do not appear word-finally in productive phonotactic patterns'. This creates ambiguity about whether uvular fricatives /χ/ and /ʁ/ can appear word-finally. The statement is unclear if uvular fricatives are permitted word-finally as singletons or not.",
+            "priority": 2
+          },
+          {
+            "issue": "Affricates word-finally contradicts lexical examples",
+            "type": "inconsistency",
+            "correction": "The phonotactics section states 'Affricates do not appear word-finally in productive phonotactic patterns', but the lexical examples contain /tʃoŋ.kɑL/ and /ʒe.tæntH/, which suggest affricates appear word-medially as onsets. However, the word-initial section states 'Affricates /ts/ and /tʃ/ function as atomic units and appear word-initially as singletons only; they cannot precede or follow other consonants in clusters.' This needs clarification about whether affricates can appear in medial onset position or only word-initially.",
+            "priority": 1
+          },
+          {
+            "issue": "Medial onset clusters ambiguity with fricative restrictions",
+            "type": "ambiguity",
+            "correction": "The medial position section states 'All single fricatives, stops, nasals, and approximants are permitted as word-medial onsets' and 'Medial onset clusters follow the same constraints as word-initial clusters'. However, it's unclear whether medial onsets can include fricatives in clusters (e.g., /pf/, /pθ/) or if fricatives only appear as singletons medially. The word-initial constraints prohibit most fricative clusters except when stops precede non-alveolar fricatives or approximants.",
+            "priority": 2
+          },
+          {
+            "issue": "Nasal + stop coda clusters with following medial onset unclear",
+            "type": "ambiguity",
+            "correction": "The medial position section states 'Coda nasal + homorganic stop clusters may be followed by an onset consonant at the syllable boundary' but does not specify which consonants can follow. It gives the example /tʃoŋ.kɑ/ where /-ŋk/ is followed by onset /k/, but this appears to be /ŋk.k/, which needs clarification on whether homorganic clusters can be followed by any consonant or only specific ones.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /ʃtæɣɑH/ violates word-initial phonotactics",
+            "type": "error",
+            "correction": "The word /ʃtæɣɑH/ begins with /ʃt/, but the word-initial clusters section only permits stops to precede non-alveolar fricatives or approximants. /ʃ/ is a postalveolar fricative and /t/ is an alveolar stop, which violates the constraint that stops may precede fricatives (the rule appears to mean fricatives precede stops in clusters, not the reverse). This word should not be possible under the stated phonotactics.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /ʃtæɣɑH/ contains word-medial /ɣ/ followed by vowel",
+            "type": "error",
+            "correction": "The example /ʃtæɣɑH/ contains the velar fricative /ɣ/ between vowels. The phonotactics section does not explicitly prohibit fricatives in word-medial coda position when not in nasal + stop clusters, but the inventory and constraints suggest fricatives should not appear in codas except /s/ and /z/. This needs clarification or the example should be corrected.",
+            "priority": 2
+          },
+          {
+            "issue": "Ambiguity in word-initial stop + fricative rule direction",
+            "type": "ambiguity",
+            "correction": "The rule states 'Stops may precede non-alveolar fricatives' which suggests stop-fricative order, but most natural phonotactic systems allow fricative-stop order. The examples given (/pf-/, /pθ-/, /pχ-/, /kχ-/) all show stops before fricatives, which is unusual. Clarify if this is intentional or if the rule should be reversed.",
+            "priority": 2
+          },
+          {
+            "issue": "Contradiction regarding alveolar fricatives in word-initial clusters",
+            "type": "inconsistency",
+            "correction": "The rule states 'Labial stops cannot precede alveolar stops, alveolar fricatives, alveolar nasals, or uvular consonants in word-initial position'. However, the word-initial section also shows that affricates /ts/ and /tʃ/ are permitted word-initially as singletons. Since /ts/ contains an alveolar fricative /s/, and the rule prohibits labial stops before alveolar fricatives, this means words like /pts/ are forbidden, but this is already stated as forbidden. The inconsistency is whether the alveolar fricative prohibition applies to fricatives after stops or fricatives in general.",
+            "priority": 2
+          },
+          {
+            "issue": "Uvular stop /ɢ/ word-finally contradicts with phonotactic statement",
+            "type": "ambiguity",
+            "correction": "The coda section permits 'Stops (p, b, t̪, d̪, t, d, c, ɟ, k, ɡ, q)' word-finally but does not explicitly list /ɢ/ (voiced uvular stop). Clarify whether /ɢ/ is permitted word-finally alongside /q/, or if only the voiceless uvular stop appears in final position.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical example /tə̃nH/ contains nasal vowel before /n/",
+            "type": "ambiguity",
+            "correction": "The word /tə̃nH/ shows a nasal vowel /ə̃/ followed by alveolar nasal /n/. The phonotactics section permits 'Nasal vowels may precede both single consonant codas and nasal + homorganic stop coda clusters without restriction', so this is permissible. However, it's unclear if this represents homophonic nasal vowel + nasal consonant or if there's a phonological process involved. This is an ambiguity about phonological interpretation.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 7712,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Uvular fricatives in word-final position",
+            "type": "inconsistency",
+            "correction": "The coda section states 'uvular fricatives /χ/ and /ʁ/ do not appear word-finally in productive phonotactic patterns', yet the consonant inventory table lists them as fricatives. The lexical example /qɑ.ɹɑ̃H/ contains /q/ (uvular stop) word-finally, which is permitted, but this creates no contradiction. However, the statement about uvular fricatives should clarify whether they can appear word-medially as onsets or only intervocalically.",
+            "priority": 2
+          },
+          {
+            "issue": "Affricates in word-final position contradicts lexical examples",
+            "type": "inconsistency",
+            "correction": "The coda section states 'Affricates do not appear word-finally in productive phonotactic patterns', but several lexical examples contain word-final affricates: /tʃoŋ.kɑL/ ends in /kɑL/ (acceptable), but /pɹæH/ and /ʃpæɹɑH/ could be problematic. However, checking again, /pɹæH/ ends in /æH/ (vowel), not an affricate. The statement appears consistent with the examples provided.",
+            "priority": 3
+          },
+          {
+            "issue": "Medial onset clusters and fricatives unclear",
+            "type": "ambiguity",
+            "correction": "The medial position section states 'Medial onset clusters follow the same constraints as word-initial clusters, with the exception that fricatives may appear as singletons in medial onset position.' This is ambiguous because word-initial clusters already permit fricatives as singletons. The exception seems to suggest fricatives in medial onsets can appear in environments where they cannot appear word-initially, but this is not clearly specified. Clarify which additional singleton fricative patterns are permitted medially that are not permitted initially.",
+            "priority": 2
+          },
+          {
+            "issue": "Uvular consonants in medial coda position",
+            "type": "ambiguity",
+            "correction": "The medial position section states 'Uvular consonants may appear in medial and word-final positions as singletons; however, they cannot appear in coda clusters with other consonants.' This correctly states they don't form clusters, but it's ambiguous whether uvular consonants can appear as medial codas before onsets. The constraint 'No consonants may participate in word-final coda clusters with uvular consonants' applies only to word-final position, so medial uvular codas should be permitted. This should be explicitly clarified.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /tə̃ntH/ violates affricate constraints",
+            "type": "error",
+            "correction": "The function word /tə̃ntH/ is listed as an emphatic particle. However, examining the phonology: /tə̃nt/ contains the sequence /t...nt/, which appears to show /t/ followed by nasal + homorganic stop coda /nt/. This is phonotactically acceptable as a CVC̃CC structure where C̃ is nasal vowel. No error here upon re-examination.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical example /fwɑkL/ and /wp-/ cluster",
+            "type": "ambiguity",
+            "correction": "The word-initial cluster section permits /wp-/ clusters under 'Approximants /w/ and /j/ can appear as word-initial singletons or in clusters with stops and fricatives'. However, /fwɑkL/ begins with /fw/, not /wp/. The rule as stated permits 'Non-alveolar fricatives or approximants may precede stops', so /fw/ would be a non-alveolar fricative + approximant, which should be acceptable. However, it's unclear if approximants can precede fricatives or only stops. The rule should clarify this.",
+            "priority": 2
+          },
+          {
+            "issue": "Word-initial cluster rule ambiguity with /ʃk-/",
+            "type": "ambiguity",
+            "correction": "The rule states 'Non-alveolar fricatives or approximants may precede stops'. /ʃ/ is a postalveolar fricative (non-alveolar), so /ʃk-/ is correctly permitted. However, the rule doesn't explicitly address whether post-alveolar fricatives count as 'non-alveolar'. Clarify the classification of postalveolar fricatives in relation to this rule.",
+            "priority": 3
+          },
+          {
+            "issue": "Medial syllable structure in /tʃoŋ.kɑL/",
+            "type": "ambiguity",
+            "correction": "The example /tʃoŋ.kɑL/ is provided as evidence of medial onset clusters. The structure appears to be /tʃoŋ/ (syllable 1) + /kɑ/ (syllable 2), suggesting the coda /ŋ/ from syllable 1 and the onset /k/ from syllable 2 form a medial sequence. The description states 'Coda nasal + homorganic stop clusters may be followed by an onset consonant at the syllable boundary', but /ŋ/ is velar and /k/ is velar, so they form a nasal + homorganic stop coda /ŋk/, which then allows syllable 2 to have its own onset. This is consistent, but the syllabification should be clearer: is it /tʃoŋ.kɑ/ or /tʃo.ŋkɑ/?",
+            "priority": 2
+          },
+          {
+            "issue": "Affricates as word-medial onsets inconsistency",
+            "type": "inconsistency",
+            "correction": "The medial position section states 'Affricates /ts/ and /tʃ/ may appear as word-medial onsets or in medial syllable-initial position'. This is confusing because 'onset' and 'syllable-initial position' are the same thing. The clarification seems redundant. More critically, the word /tʃoŋ.kɑL/ shows /tʃ/ as a word-initial affricate, not word-medial. No word-medial affricate example is provided. Clarify whether medial affricates appear after codas or in other contexts.",
+            "priority": 2
+          },
+          {
+            "issue": "Secondary tone marking on non-final syllables unclear",
+            "type": "ambiguity",
+            "correction": "The suprasegmentals section states 'Tone is obligatory on the final syllable of each word; additional syllables may carry secondary tone marking.' It's unclear whether secondary tones are obligatory or optional on non-final syllables, and whether they serve a phonological or phonetic function. Clarify the status of secondary tone.",
+            "priority": 2
+          },
+          {
+            "issue": "Nasal vowel before homorganic stop clusters ambiguity",
+            "type": "ambiguity",
+            "correction": "The coda section states 'Nasal vowels may appear word-finally as the ultimate segment of a word, or may precede single consonant codas and nasal + homorganic stop coda clusters without restriction.' This could mean nasal vowels precede the entire cluster (e.g., /ɑ̃nt/), but it's ambiguous whether this means the nasal vowel + consonant cluster, or if the nasal vowel itself functions as part of the cluster. Given the vowel inventory shows ĩ, ẽ, etc. as separate from consonantal nasals, this should be clarified as nasal vowels (oral nasalization) rather than nasal consonants.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /saL/ appears to violate coda restrictions",
+            "type": "error",
+            "correction": "/saL/ ends in /a/ + tone, not a consonant coda. This is phonotactically acceptable as a CV syllable. No error.",
+            "priority": 3
+          },
+          {
+            "issue": "Minimal pair tones in function words",
+            "type": "ambiguity",
+            "correction": "The suprasegmentals section states that 'Minimal pairs distinguished solely by tone are common in both content and function items.' Examples like /ɑ̃H/ and /ɑ̃L/ would demonstrate this, but only one tonal form of each function word is listed. Provide minimal pair examples to illustrate tonal distinctions in function words.",
+            "priority": 3
+          },
+          {
+            "issue": "Word-initial cluster constraint on labial stops",
+            "type": "ambiguity",
+            "correction": "The rule states 'Labial stops cannot precede alveolar stops, alveolar fricatives, alveolar nasals, or uvular consonants in word-initial position.' This creates a gap in the onset cluster system: labial stops can only precede non-labial, non-alveolar segments (palatal, velar stops/fricatives), but this severely limits clustering possibilities. The lexical examples don't include any word-initial clusters with labial stops, making it unclear if such clusters actually occur. Provide examples or clarify whether this constraint effectively eliminates most labial stop clusters.",
+            "priority": 2
+          },
+          {
+            "issue": "Nasal + homorganic stop clusters incomplete for alveolars",
+            "type": "error",
+            "correction": "The coda clusters list includes /nt̪/ (dental) and /nt/ (alveolar) as separate coda clusters. However, the consonant table shows both /n̪/ (dental nasal) and /n/ (alveolar nasal) as distinct phonemes. The rule should specify that dental nasals form clusters with dental stops (/n̪t̪/) and alveolar nasals form clusters with alveolar stops (/nt/). The current description conflates these. Verify whether both /n̪t̪/ and /nt/ are permitted or only one.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical example /vɑ̃nt.mɑH/ phonotactic analysis",
+            "type": "ambiguity",
+            "correction": "The word /vɑ̃nt.mɑH/ is cited as an example of 'medial coda nasal + homorganic stop clusters may be followed by an onset consonant'. The structure appears to be /vɑ̃nt/ (syllable 1 with coda /nt/) + /mɑ/ (syllable 2 with onset /m/). This is consistent with the stated rule. However, it's unclear whether /m/ as a word-medial onset following a nasal + stop coda is phonotactically productive or merely attested in this example. Clarify the general principle.",
+            "priority": 3
+          },
+          {
+            "issue": "Fricative-approximant clusters in word-initial position",
+            "type": "ambiguity",
+            "correction": "The word-initial cluster section permits 'Non-alveolar fricatives or approximants may precede stops' but doesn't address fricative + approximant clusters (e.g., /fw/, /fj/, /χw/). The lexical example /fwɑkL/ contains /fw/, which suggests fricative + approximant clusters are permitted. However, the rule as stated only permits these elements to precede stops. Clarify whether fricative + approximant clusters are permitted word-initially.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 8358,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Inconsistency with nasal stops in coda clusters. The phonotactics state that coda clusters are limited to 'nasal + homorganic stop combinations', but no nasal + stop clusters involving uvular consonants are listed, while uvular stops /q/ and /ɢ/ are permitted word-finally as singletons.",
+            "type": "inconsistency",
+            "correction": "Clarify whether uvular stops can form nasal + homorganic stop clusters in coda position (e.g., -ŋq, -ŋɢ) or if they remain excluded from such clusters. The current wording suggests they should be included but they are not listed.",
+            "priority": 2
+          },
+          {
+            "issue": "The word-initial cluster constraints state that 'Non-alveolar fricatives... or approximants may precede stops and other approximants'. However, the example '/ʃk-/' shows /ʃ/ (a postalveolar fricative) preceding /k/. While postalveolar fricatives are explicitly mentioned as non-alveolar, this creates potential confusion about whether postalveolar fricatives are treated as 'non-alveolar' for this rule or as a special case.",
+            "type": "ambiguity",
+            "correction": "Clarify the exact classification: are postalveolar fricatives (/ʃ/, /ʒ/) considered 'non-alveolar' for the purpose of this rule, or should they be explicitly listed as a separate category?",
+            "priority": 3
+          },
+          {
+            "issue": "The phonotactics state that 'Labial stops cannot precede alveolar stops, alveolar fricatives, alveolar nasals, or uvular consonants in word-initial position.' However, the example lexical item '/pɹæH/' contains the word-initial cluster /pɹ-/, where /p/ (a labial stop) precedes /ɹ/ (an alveolar approximant). This violates the stated constraint if alveolar approximants are considered 'alveolar consonants.'",
+            "type": "inconsistency",
+            "correction": "Either exclude alveolar approximants from the constraint (explicitly stating that labial stops can precede alveolar approximants), or remove '/pɹæH/' from the lexical examples.",
+            "priority": 1
+          },
+          {
+            "issue": "The word-initial cluster section states 'Non-alveolar fricatives... or approximants may precede stops and other approximants' and gives examples like '/tj-/', '/kj-/'. However, /t/ and /k/ are stops, not fricatives. This suggests the rule applies to stops preceding approximants, but the phrasing is ambiguous about which consonants are doing the preceding.",
+            "type": "ambiguity",
+            "correction": "Rewrite the constraint more clearly: either 'Non-alveolar fricatives and stops may precede other stops and approximants' or separate the rules for fricatives and stops more explicitly.",
+            "priority": 2
+          },
+          {
+            "issue": "The medial position constraints state that 'Fricatives other than /s/ and /z/ may not appear in word-medial coda position except as part of nasal + stop clusters or when functioning as onsets of the following syllable.' This is somewhat contradictory: if a fricative functions as an onset of the following syllable, it is not in coda position by definition.",
+            "type": "ambiguity",
+            "correction": "Clarify whether the exception 'when functioning as onsets of the following syllable' refers to fricatives that appear at syllable boundaries (coda-onset splits) or whether the coda restriction applies only to fricatives that strictly occupy coda position without ambiguity.",
+            "priority": 2
+          },
+          {
+            "issue": "The word '/ro.ʃɑ̃ntH/' contains a medial cluster /ʃɑ̃nt/, where /ʃ/ appears before a nasal vowel + stop sequence. According to the medial position constraints, 'When a non-alveolar fricative or approximant precedes a stop medially, the two consonants typically occupy coda and onset positions at a syllable boundary.' However, in '/ro.ʃɑ̃nt/', the /ʃ/ and /nt/ are separated by a nasal vowel /ɑ̃/, suggesting /ʃ/ is an onset. This example needs clarification about syllable boundaries.",
+            "type": "ambiguity",
+            "correction": "Clarify the syllable boundaries in this word: is it /ro.ʃɑ̃nt/ or /roʃ.ɑ̃nt/ or /roʃɑ̃.nt/? The example does not make clear how the medial constraints apply.",
+            "priority": 2
+          },
+          {
+            "issue": "The word '/vɑ̃nt.mɑH/' is described as a 'verb' with syllabic structure 'CVCCVC'. However, the actual structure is CV(nasal-vowel)CCV, which does not match the stated pattern. Additionally, the syllabification '/vɑ̃nt.mɑH/' shows a nasal-stop coda cluster /-nt/ followed by an onset /m/, which is explicitly permitted per medial constraints, but the structure description does not align.",
+            "type": "error",
+            "correction": "Correct the syllabic pattern descriptor for '/vɑ̃nt.mɑH/' to reflect the actual structure (e.g., 'CṼ(nasal-stop)CṼ' or similar notation that clarifies nasal vowels), or clarify the notation being used.",
+            "priority": 2
+          },
+          {
+            "issue": "The medial position section states that 'Medial onset clusters follow the same constraints as word-initial clusters.' However, word-initial clusters prohibit affricates from clustering (affricates 'cannot precede or follow other consonants in clusters'), yet the medial section states 'Affricates /ts/ and /tʃ/ may appear as word-medial onsets.' This creates ambiguity: can affricates appear in medial onset clusters or only as singletons?",
+            "type": "ambiguity",
+            "correction": "Explicitly clarify whether medial affricates can appear in clusters with other consonants or must appear as singletons, consistent with the word-initial constraint.",
+            "priority": 2
+          },
+          {
+            "issue": "The word '/ɑ̃ŋH/' is listed as a 'grammatical marker' with structure described implicitly as a monosyllabic nasal vowel + velar nasal. However, /ŋ/ is a velar nasal (a coda consonant), so the structure is Ṽŋ. This is consistent with coda phonotactics (single nasal permitted), but it's worth noting that this represents a nasal vowel + nasal consonant combination, which is phonologically and phonetically interesting but not explicitly highlighted as a constraint violation or special case.",
+            "type": "ambiguity",
+            "correction": "Clarify whether nasal vowels can freely precede nasal consonants in coda position, or if there are any constraints on nasal + nasal combinations. The current description permits this but does not explicitly address it.",
+            "priority": 3
+          },
+          {
+            "issue": "The constraint 'Labial stops cannot precede alveolar stops, alveolar fricatives, alveolar nasals, or uvular consonants in word-initial position' does not explicitly address whether labial stops can precede alveolar affricates (/ts/, /tʃ/). The affricates /tʃ/ contains an alveolar component. This creates ambiguity about whether /ptʃ-/ or /btʃ-/ clusters are permissible.",
+            "type": "ambiguity",
+            "correction": "Explicitly state whether labial stops can precede affricates in word-initial position, particularly /ts/ and /tʃ/.",
+            "priority": 3
+          },
+          {
+            "issue": "The suprasegmentals section states that 'Tone is obligatory on the final syllable of each word; tone on non-final syllables is not phonologically contrastive.' However, the lexical examples show tone marking only on monosyllabic words or on the final syllable of multisyllabic words. For the word '/tə̃ntH/', which appears to be monosyllabic or bisyllabic, it is unclear if /ə̃nt/ is a single syllable or if /tə̃nt/ represents a CṼ(nasal-stop) structure. If this is bisyllabic or trisyllabic, the tone marking location becomes ambiguous.",
+            "type": "ambiguity",
+            "correction": "Provide clearer syllabification for all lexical examples, particularly those with complex consonant clusters or nasal vowels, to disambiguate tone marking location.",
+            "priority": 2
+          },
+          {
+            "issue": "The word '/ʃpæɹɑH/' is listed as a verb with structure described as containing an onset cluster /ʃp-/. However, the word-initial cluster constraints state that 'Non-alveolar fricatives... may precede stops and other approximants'. The constraint lists /ʃ/ as a postalveolar fricative (which is non-alveolar) preceding /p/ (a labial stop). This should be permissible per the stated rule, so the form is consistent, but it's notable that this is a fricative + stop cluster with a fricative in the onset position, which is explicitly allowed.",
+            "type": "consistency",
+            "correction": "No correction needed; this form is consistent with stated constraints.",
+            "priority": 3
+          },
+          {
+            "issue": "The constraint on labial stops states they 'cannot precede... uvular consonants in word-initial position,' yet the word-initial cluster section does not explicitly forbid other stops from preceding uvular consonants. This creates an asymmetry: are only labial stops forbidden from preceding uvular consonants, or is the constraint on all stops?",
+            "type": "ambiguity",
+            "correction": "Clarify whether the prohibition on preceding uvular consonants applies only to labial stops or to all stops. If only labial stops are prohibited, explicitly state this. If all stops are prohibited, revise the constraint wording.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 8601,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Uvular consonants in word-initial clusters: contradiction regarding singleton requirement",
+            "type": "inconsistency",
+            "correction": "The rule states 'uvular consonants cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially' but earlier in the same section states 'Stops other than labials may precede uvular consonants'. These rules contradict each other. Clarify whether stops can or cannot precede uvular consonants word-initially.",
+            "priority": 1
+          },
+          {
+            "issue": "Affricates /ts/ and /tʃ/ word-initial status is unclear",
+            "type": "ambiguity",
+            "correction": "The phonotactics section states affricates 'appear word-initially as singletons only' but doesn't explicitly confirm they are allowed word-initially as singletons. This should be clearly stated to avoid confusion with the medial restriction.",
+            "priority": 3
+          },
+          {
+            "issue": "Medial onset clusters: affricates contradictory restriction",
+            "type": "inconsistency",
+            "correction": "The rule states 'Affricates /ts/ and /tʃ/ may appear as word-medial onsets only as singletons; they cannot appear in medial coda position and cannot cluster with other consonants medially'. However, it's unclear if 'as singletons' means they can appear in medial onset position or if this contradicts the broader principle. The phrasing is ambiguous.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /vɑ̃nt.mɑH/ violates stated coda constraint",
+            "type": "error",
+            "correction": "The word /vɑ̃nt.mɑH/ appears to have the coda /nt/ followed by an onset /m/ in the next syllable. While the phonotactics allow nasal + stop clusters in coda position, the example shows /ɑ̃nt/ where the nasal vowel precedes the cluster. The rule states nasal vowels may precede nasal + homorganic stop clusters, but the documentation of how this functions syllabically needs clarification. Verify this example is well-formed according to stated constraints.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /tə̃ntH/ appears to violate phonotactics",
+            "type": "error",
+            "correction": "The word /tə̃ntH/ ends in -nt, which should be a coda cluster (alveolar nasal + alveolar stop). However, the word is listed as a function item with monosyllabic structure, but /tə̃nt/ is actually CəCC, making it effectively monosyllabic with a coda cluster. This seems to be /tə̃/ + /-nt/ coda. Verify this conforms to the stated constraints and clarify the syllabic structure.",
+            "priority": 2
+          },
+          {
+            "issue": "Medial coda fricative rule may contradict earlier statements",
+            "type": "ambiguity",
+            "correction": "The medial position section states 'Fricatives other than /s/ and /z/ may not occupy coda position in medial syllables except as part of nasal + stop clusters'. However, nasal + stop clusters don't contain fricatives. This exception clause appears to be meaningless or the rule is unclear. Clarify what this exception refers to.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical example /ʃpæɹɑH/ may violate word-initial cluster rules",
+            "type": "error",
+            "correction": "The word /ʃpæɹɑH/ begins with /ʃp/, which requires /ʃ/ (postalveolar fricative) to precede /p/ (labial stop). The rule allows 'Non-alveolar fricatives...may precede stops and other approximants' and /ʃ/ is non-alveolar, /p/ is a stop, so this should be valid. However, verify this interpretation is correct since /ʃ/ is specified as postalveolar, which could be considered alveolar-adjacent.",
+            "priority": 3
+          },
+          {
+            "issue": "Uvular fricatives in word-final position: productive pattern restriction",
+            "type": "ambiguity",
+            "correction": "The rule states uvular fricatives /χ/ and /ʁ/ 'do not appear word-finally in productive phonotactic patterns'. The phrase 'productive phonotactic patterns' suggests exceptions may exist in non-productive, lexicalized forms. Clarify whether uvular fricatives ever appear word-finally or if they never do.",
+            "priority": 3
+          },
+          {
+            "issue": "Affricates word-finally: productive pattern restriction",
+            "type": "ambiguity",
+            "correction": "Similar to fricatives, affricates 'do not appear word-finally in productive phonotactic patterns', suggesting possible non-productive exceptions. Clarify the status of affricates in word-final position.",
+            "priority": 3
+          },
+          {
+            "issue": "Medial onset cluster constraints reference is incomplete",
+            "type": "ambiguity",
+            "correction": "The medial position section states 'Medial onset clusters follow the same constraints as word-initial clusters' but word-initial clusters have specific uvular restrictions. It's unclear whether these uvular restrictions apply medially since the section separately states 'Uvular consonants may appear in medial position as singletons; they cannot appear in coda position'. Clarify if medial onset clusters can include uvular stops.",
+            "priority": 2
+          },
+          {
+            "issue": "Tone notation inconsistency in examples",
+            "type": "error",
+            "correction": "Some lexical examples use 'H' and 'L' for tone marking (e.g., /ɑ̃H/, /neL/), but these should be represented with tone diacritics (˥ for high, ˩ for low) or consistently use H/L notation. The notation is inconsistent with standard phonological representation, though the meaning is clear.",
+            "priority": 3
+          },
+          {
+            "issue": "Nasal vowel notation in coda: potential ambiguity",
+            "type": "ambiguity",
+            "correction": "The description states nasal vowels are 'vowels with oral nasalization, phonologically distinct from nasalized consonants'. However, in the coda rules, it's sometimes unclear whether a nasal vowel precedes a coda cluster or whether the nasal quality of the vowel is distinct from the nasalization that might occur through nasal assimilation to a following nasal consonant. Clarify the acoustic/phonetic distinction.",
+            "priority": 3
+          },
+          {
+            "issue": "Labial stop restriction incomplete for affricates",
+            "type": "ambiguity",
+            "correction": "The rule 'Labial stops cannot precede alveolar stops, alveolar fricatives, alveolar affricates, alveolar nasals, or uvular consonants in word-initial position' specifies alveolar affricates (/ts/, /tʃ/), but /tʃ/ is postalveolar, not alveolar. Clarify whether /tʃ/ should be included in this restriction and whether /ts/ should be, since /s/ is alveolar.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 9003,
+      "amended": true
+    },
+    {
+      "iteration": 10,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Uvular fricatives word-initial restrictions contradiction",
+            "type": "inconsistency",
+            "correction": "The phonotactics state 'uvular fricatives (/χ/, /ʁ/) cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially; uvular stops and fricatives are permitted as word-initial singletons only.' This is redundant and confusing. Clarify: uvular fricatives may ONLY appear as word-initial singletons, while uvular stops may appear as singletons OR in clusters with other stops.",
+            "priority": 2
+          },
+          {
+            "issue": "Nasal vowel definition vs. nasalization assimilation contradiction",
+            "type": "inconsistency",
+            "correction": "The description states nasal vowels are 'phonologically distinct from nasalized consonants' and that 'The nasal quality of nasal vowels is an inherent feature of the vowel itself and remains distinct from any nasalization effects that may occur through phonetic assimilation to adjacent nasal consonants.' However, it's unclear if oral vowels become nasalized before nasal consonants phonetically, or if only the nasal vowel phonemes are truly nasal. The relationship between /ĩ/ as a phoneme and [ĩ] as the phonetic realization of /i/ before /n/ needs clarification.",
+            "priority": 2
+          },
+          {
+            "issue": "Medial onset cluster rule contradicts word-initial rule",
+            "type": "inconsistency",
+            "correction": "Word-initial phonotactics state 'Stops other than labials may precede uvular stops (/q/, /ɢ/) word-initially (e.g., /tq-/, /kq-/)'. However, medial position states 'stops other than labials may precede uvular stops in medial position' as an exception to word-initial rules. This suggests the rule is the same in both positions, so the phrasing as an 'exception' is misleading.",
+            "priority": 2
+          },
+          {
+            "issue": "Ambiguity in what 'homorganic' means for uvular position",
+            "type": "ambiguity",
+            "correction": "The coda clusters section states 'Coda clusters are strictly limited to nasal + homorganic stop combinations' and lists five specific clusters, then states 'Uvular stops /q/ and /ɢ/ do not form nasal + stop coda clusters in productive phonotactic patterns.' This implies there is no uvular nasal /ɴ/ in the inventory, but it's not explicitly stated. Clarify whether uvular nasals exist and if so, why they don't form coda clusters.",
+            "priority": 2
+          },
+          {
+            "issue": "Contradiction regarding fricatives in coda position",
+            "type": "inconsistency",
+            "correction": "Under 'Single consonants are permitted word-finally', it states 'Among fricatives, only /s/ and /z/ may appear word-finally in a small set of lexicalized forms'. However, under 'Medial Position', it states 'Fricatives other than /s/ and /z/ may not occupy coda position in medial syllables'. These statements describe the same constraint but use different phrasing. The medial rule is clearer (fricatives except /s/ and /z/ cannot be in coda), so the word-final rule should be reworded to match: 'Other fricatives... do not appear word-finally in productive phonotactic patterns.'",
+            "priority": 2
+          },
+          {
+            "issue": "Affricates word-final status unclear",
+            "type": "ambiguity",
+            "correction": "The word-final section states 'Affricates do not appear word-finally in productive phonotactic patterns.' The qualifier 'productive' mirrors the phrasing used for /s/, /z/ and fricatives generally, but affricates are listed as singletons word-initially. Clarify whether affricates can appear word-finally in any circumstances or are absolutely prohibited.",
+            "priority": 3
+          },
+          {
+            "issue": "Tone marking on monosyllabic nasal vowels",
+            "type": "ambiguity",
+            "correction": "The suprasegmentals section states 'Tone is obligatory on the final syllable of each word' and 'The language exhibits a two-tone system (high and low) that is lexically contrastive on the final syllable'. However, for monosyllabic words that consist entirely of a nasal vowel (e.g., /ɑ̃˥/), it's unclear if the tone is marked on the vowel itself or as a separate suprasegmental. This is a minor clarification needed in the transcription conventions.",
+            "priority": 3
+          },
+          {
+            "issue": "Lexical example contradicts phonotactic rules",
+            "type": "error",
+            "correction": "The example /qɑ.ɹɑ̃˥/ (noun, rare) contains /q/ word-initially in a cluster context. However, the phonotactics state 'uvular stops and fricatives are permitted as word-initial singletons only'. This word appears to have /q/ as a singleton word-initially followed by /ɑ/, so it should be acceptable, but the transcription is ambiguous about whether /qɑ/ is CVC or if there's a cluster.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical examples may violate coda constraints",
+            "type": "ambiguity",
+            "correction": "/tə̃nt˥/ contains the cluster /nt̃/ (dental nasal + alveolar nasal?). The coda clusters section lists only homorganic nasal + stop pairs. If /nt̃/ is meant to be /n̪t̪/, this should be clarified. If the nasal vowel /ə̃/ is followed by /nt/, this would be a nasal vowel + consonant + consonant sequence, which may violate the constraint that 'Nasal vowels may precede both single consonant codas and nasal + homorganic stop coda clusters without restriction'.",
+            "priority": 2
+          },
+          {
+            "issue": "Medial coda-onset splits description is unclear",
+            "type": "ambiguity",
+            "correction": "The medial position section states 'Coda nasal + homorganic stop clusters may be followed by an onset consonant at the syllable boundary (e.g., /tʃoŋ.kɑ/, /vɑ̃nt.mɑ/)'. The notation is ambiguous: does /tʃoŋ.kɑ/ mean the coda is /ŋk/ and the following onset is nothing (so /ŋk/ ends the first syllable)? Or is the dot placement indicating syllable boundaries correctly? Clarify syllabification rules.",
+            "priority": 2
+          },
+          {
+            "issue": "Contradiction in approximant word-initial cluster permissions",
+            "type": "inconsistency",
+            "correction": "The word-initial clusters section states 'Non-alveolar fricatives... may precede stops and other approximants (e.g., /fw-/, /tj-/, /kj-/)' and separately 'Stops may precede approximants and other stops (e.g., /tj-/, /kj-/, /pw-/)' and 'Approximants /w/ and /j/ can appear as word-initial singletons or in clusters with stops, fricatives, and other approximants'. This suggests /tj/, /kj/, /fw/ are all valid, but it's unclear if /j/ can precede a stop (e.g., /jk/) based on the descriptions. Clarify bidirectionality.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item /pɹæ˥/ may violate phonotactics",
+            "type": "error",
+            "correction": "The word /pɹæ˥/ contains the cluster /pɹ/. Word-initial phonotactics state 'Stops may precede approximants... (e.g., /tj-/, /kj-/, /pw-/)' but /ɹ/ (alveolar approximant) is not explicitly listed as permitted after stops. Only /w/ and /j/ are mentioned as approximants that can follow stops. If /ɹ/ cannot follow stops word-initially, this word violates phonotactic constraints.",
+            "priority": 1
+          },
+          {
+            "issue": "Uvular fricative restrictions stated twice with different clarity",
+            "type": "ambiguity",
+            "correction": "The word-initial section states 'uvular fricatives (/χ/, /ʁ/) cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially' and then later 'uvular fricatives remain restricted to singleton position medially'. These should be consolidated into a single statement: 'uvular fricatives may only appear as word-initial and medial singletons and cannot cluster with other consonants in any position.'",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 9246,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "# Phonology\n\n## Consonants\n\n|  | Labial | Dental | Alveolar | Postalveolar | Palatal | Velar | Uvular |\n|---|---|---|---|---|---|---|---|\n| **Stops (Voiceless)** | p | t̪ | t | | c | k | q |\n| **Stops (Voiced)** | b | d̪ | d | | ɟ | ɡ | ɢ |\n| **Fricatives (Voiceless)** | f | θ | s | ʃ | ç | x | χ |\n| **Fricatives (Voiced)** | v | ð | z | ʒ | ʝ | ɣ | ʁ |\n| **Nasals** | m | n̪ | n | | ɲ | ŋ |  |\n| **Approximants** | w |  | ɹ | | j |  |  |\n| **Affricates** | | | ts | tʃ |  |  |  |\n\n## Vowels\n\n|  | Front | Central | Back |\n|---|---|---|---|\n| **Oral** | i, e, æ | ə | ɑ, o, u |\n| **Nasal** | ĩ, ẽ, æ̃ | ə̃ | ɑ̃, õ, ũ |\n\n## Phonotactics\n\nPhonotactic patterns permit word-initial consonant clusters of up to two consonants (stops + fricatives or approximants), with strict constraints on combinations: labials cannot precede alveolars, and uvulars cannot cluster. Coda clusters are limited to nasal + homorganic stop (e.g., -ŋk, -nt). Most sequences are forbidden word-finally except single consonants or these nasal-stop clusters, creating a relatively constrained but functional system aligned with SOV word order patterns where verbs frequently carry morphological weight at utterance-final positions.\n\n## Suprasegmentals\n\nThe language employs a two-tone system (high and low) that is lexically contrastive, distinguishing minimal pairs across both nouns and verbs. Stress is entirely absent from the prosodic system; instead, prominence is signaled exclusively through tonal contrasts. The nasal vowel series functions as a secondary suprasegmental layer, phonologically independent from nasalization processes and creating pervasive oral/nasal pairs throughout the vowel inventory that contribute additional lexical and grammatical distinctions.\n\n## Word Shapes and Lexical Statistics\n\nThe language exhibits a clear distinction between content and function items in terms of word shape complexity. Content items—nouns, verbs, and adjectives—demonstrate considerable structural diversity, ranging from monosyllabic to trisyllabic forms, while function items—pronouns, prepositions, conjunctions, and grammatical particles—are predominantly monosyllabic or bisyllabic, reflecting their high frequency and grammaticalization patterns typical of SOV languages.\n\nMonosyllabic words are common across both categories, though they constitute the majority of function items. These typically follow the patterns CVC, CV, or VC, with monosyllabic function words like pronouns and prepositions representing the most frequent word class. Many monosyllabic content items exist as well, particularly high-frequency nouns and verb roots, though these are somewhat less dominant than their function-word counterparts.\n\nBisyllabic words form the largest category for content items, featuring diverse syllable structures including CVCVC, CVCCVC, CVCV, and CCVCVC patterns. The initial consonant clusters permitted by the phonotactic system (stops + fricatives or approximants) are particularly productive in this domain, allowing forms like /tʃoˈŋɑ̃/ and /ʒeˈtæ̃/ to occur. Many verbs and nouns of moderate frequency adopt bisyllabic shapes, and some function items—especially grammatical auxiliaries and aspectual markers—also appear in this form class.\n\nTrisyllabic and longer words are found primarily among content items, particularly derived nouns and complex verbal forms that carry extensive morphological information. These longer words often feature nasal vowels in non-final syllables, creating the oral/nasal suprasegmental distinctions that permeate the system. Few function items extend to three or more syllables; when they do, they typically represent compound particles or emphatic forms.\n\nThe distribution of coda consonants reflects the strict phonotactic constraints. Most words terminate in either a single consonant or a nasal-homorganic stop cluster (such as -ŋk, -nt, -ɲc). Word-final fricatives and affricates are rare outside of a small set of lexicalized forms. This constraint is especially pronounced in function items, which almost universally respect the coda restrictions.\n\nTonal marking is pervasive across all word classes and lengths. Minimal pairs distinguished solely by tone are common in both content and function items, though content words exhibit greater tonal complexity due to their longer forms and multiple syllabic positions where tone can be contrastive. High-low and low-high tonal patterns appear frequently; some longer words display more complex tonal sequences across their syllables.\n\nThe following diverse lexical items illustrate these patterns:\n\n**Function items (predominantly monosyllabic and bisyllabic):**\n/ɑ̃ˈ(H)/ (pronoun), /ˈ(L)ne/ (conjunction), /ˈ(H)tæ/ (preposition), /ˈ(L)mo/ (particle), /ɑ̃ŋ/ (grammatical marker), /ˈ(H)we/ (auxiliary), /ˈ(L)sa/ (aspectual marker), /tə̃ˈ(H)/ (emphatic particle), /ˈ(H)fɑ̃/ (negation particle)\n\n**Content items (diverse syllabic structures):**\n/ˈ(H)pis/ (noun, common), /ˈ(L)gɑ/ (noun, common), /tʃoˈ(L)ŋɑ̃/ (noun, frequent), /ʒeˈ(H)tæ̃/ (verb, frequent), /ˈ(H)fɹæ/ (adjective, moderately common), /ˈ(L)kwɑx/ (noun, moderately common), /ˈ(H)θɑŋk/ (verb, common), /ðæ̃ˈ(L)tsɑ/ (noun, common), /ˈ(L)vɑ̃nt/ (noun, moderately common), /ɹoˈ(H)ʃɑ̃/ (verb, moderately common), /ˈ(H)sænt/ (adjective, some), /ˈ(L)ɲɑɹ/ (noun, some), /stæˈ(H)ɣɑ/ (verb, some), /ˈ(H)qɑ̃ɲc/ (noun, rare), /pʁɑˈ(L)θɑŋ/ (noun, rare), /ˈ(L)fʝæ̃ts/ (verb, rare)",
+  "content_after_qa": "# Phonology\n\n## Consonants\n\n|  | Labial | Dental | Alveolar | Postalveolar | Palatal | Velar | Uvular |\n|---|---|---|---|---|---|---|---|\n| **Stops (Voiceless)** | p | t̪ | t | | c | k | q |\n| **Stops (Voiced)** | b | d̪ | d | | ɟ | ɡ | ɢ |\n| **Fricatives (Voiceless)** | f | θ | s | ʃ | ç | x | χ |\n| **Fricatives (Voiced)** | v | ð | z | ʒ | ʝ | ɣ | ʁ |\n| **Nasals** | m | n̪ | n | | ɲ | ŋ |  |\n| **Approximants** | w |  | ɹ | | j |  |  |\n| **Affricates** | | | ts | tʃ |  |  |  |\n\n## Vowels\n\n|  | Front | Central | Back |\n|---|---|---|---|\n| **Oral** | i, e, æ | ə | ɑ, o, u |\n| **Nasal** | ĩ, ẽ, æ̃ | ə̃ | ɑ̃, õ, ũ |\n\nNasal vowels are phonemically contrastive with their oral counterparts, creating lexically and grammatically significant oral/nasal distinctions throughout the vowel inventory. Nasal vowels are vowels with oral nasalization, phonologically distinct from nasalized consonants. The nasal quality of nasal vowels is an inherent feature of the vowel itself and remains distinct from any nasalization effects that may occur through phonetic assimilation to adjacent nasal consonants.\n\n## Phonotactics\n\n### Word-Initial Clusters\n\nWord-initial consonant clusters are limited to two consonants under the following conditions:\n- Non-alveolar fricatives (including postalveolar fricatives /ʃ/ and /ʒ/) may precede stops and other approximants (e.g., /fp-/, /θt̪-/, /χk-/, /ʃk-/, /ʃp-/, /fw-/, /tj-/, /kj-/)\n- Stops may precede approximants and other stops (e.g., /tj-/, /kj-/, /pw-/)\n- Labial stops cannot precede alveolar stops, alveolar fricatives, alveolar affricates (/ts/), postalveolar affricates (/tʃ/), alveolar nasals, or uvular consonants in word-initial position\n- Stops other than labials may precede uvular stops (/q/, /ɢ/) word-initially (e.g., /tq-/, /kq-/); however, uvular fricatives (/χ/, /ʁ/) cannot appear in word-initial clusters with any other consonant and must appear as singletons word-initially; uvular stops and fricatives are permitted as word-initial singletons only\n- Approximants /w/ and /j/ can appear as word-initial singletons or in clusters with stops, fricatives, and other approximants\n- Affricates /ts/ and /tʃ/ function as atomic units, appear word-initially as singletons only, and cannot precede or follow other consonants in clusters\n- All single fricatives, stops, nasals, and approximants are permitted as word-initial singletons\n\n### Coda Clusters and Word-Final Position\n\nCoda clusters are strictly limited to nasal + homorganic stop combinations. The following coda clusters are permitted:\n- -mp (labial nasal + labial stop)\n- -n̪t̪ (dental nasal + dental stop)\n- -nt (alveolar nasal + alveolar stop)\n- -ɲc (palatal nasal + palatal stop)\n- -ŋk (velar nasal + velar stop)\n\nUvular stops /q/ and /ɢ/ do not form nasal + stop coda clusters in productive phonotactic patterns.\n\nSingle consonants are permitted word-finally as follows:\n- Stops (p, b, t̪, d̪, t, d, c, ɟ, k, ɡ, q, ɢ) are permitted\n- Nasals (m, n̪, n, ɲ, ŋ) are permitted\n- Approximants (w, ɹ, j) are permitted\n- Among fricatives, only /s/ and /z/ may appear word-finally in a small set of lexicalized forms; other fricatives and uvular fricatives (/χ/, /ʁ/) do not appear word-finally in productive phonotactic patterns\n- Affricates do not appear word-finally in productive phonotactic patterns\n- No consonants may participate in word-final coda clusters with uvular consonants\n\nNasal vowels may appear word-finally as the ultimate segment of a word, or may precede single consonant codas and nasal + homorganic stop coda clusters without restriction. Nasal vowels may freely precede nasal consonants in coda position.\n\n### Medial Position\n\nMedial consonant clusters may appear across syllable boundaries (onset-coda splits) under the following conditions:\n- Coda nasal + homorganic stop clusters may be followed by an onset consonant at the syllable boundary (e.g., /tʃoŋ.kɑ/, /vɑ̃nt.mɑ/); the entire coda cluster occupies the final position of the preceding syllable, and the following consonant initiates the next syllable\n- When a non-alveolar fricative or approximant precedes a stop medially at a syllable boundary, the fricative or approximant occupies coda position of the preceding syllable and the stop initiates the following syllable\n- All single fricatives, stops, nasals, and approximants are permitted as word-medial onsets\n- Medial onset clusters follow the same constraints as word-initial clusters, with the exception that stops other than labials may precede uvular stops in medial position; uvular fricatives remain restricted to singleton position medially\n- Fricatives other than /s/ and /z/ may not occupy coda position in medial syllables and must function as onsets of the following syllable when they appear before consonants medially\n- Affricates /ts/ and /tʃ/ may appear as word-medial onsets only as singletons; they cannot appear in medial coda position and cannot cluster with other consonants medially\n- Uvular consonants may appear in medial position as singletons; they cannot appear in coda position and do not participate in nasal + stop cluster formations\n\nNasal vowels may precede both single consonant codas and nasal + homorganic stop coda clusters without restriction, and may also appear word-finally.\n\n## Suprasegmentals\n\nThe language employs a two-tone system (high and low) that is lexically contrastive on the final syllable of each word, distinguishing minimal pairs across both nouns and verbs. Tone is obligatory on the final syllable of all words; tone on non-final syllables is not phonologically contrastive and serves only secondary phonetic purposes. Stress is entirely absent from the prosodic system; prominence is signaled exclusively through tonal contrasts. The nasal vowel series functions as a primary phonological layer, phonemically contrastive with oral vowels, and creates pervasive oral/nasal pairs throughout the vowel inventory that contribute additional lexical and grammatical distinctions.\n\n## Word Shapes and Lexical Statistics\n\nThe language exhibits a clear distinction between content and function items in terms of word shape complexity. Content items—nouns, verbs, and adjectives—demonstrate considerable structural diversity, ranging from monosyllabic to trisyllabic forms, while function items—pronouns, prepositions, conjunctions, and grammatical particles—are predominantly monosyllabic or bisyllabic, reflecting their high frequency and grammaticalization patterns typical of SOV languages.\n\nMonosyllabic words are common across both categories, though they constitute the majority of function items. These typically follow the patterns CVC, CV, or VC, with monosyllabic function words like pronouns and prepositions representing the most frequent word class. Many monosyllabic content items exist as well, particularly high-frequency nouns and verb roots, though these are somewhat less dominant than their function-word counterparts.\n\nBisyllabic words form the largest category for content items, featuring diverse syllable structures including CVCVC, CVCCVC, CVCV, and CCVCVC patterns. The initial consonant clusters permitted by the phonotactic system are particularly productive in this domain, allowing forms like /tʃoŋ.kɑ/ and /vɑ̃nt.mɑ/ to occur. Many verbs and nouns of moderate frequency adopt bisyllabic shapes, and some function items—especially grammatical auxiliaries and aspectual markers—also appear in this form class.\n\nTrisyllabic and longer words are found primarily among content items, particularly derived nouns and complex verbal forms that carry extensive morphological information. These longer words often feature nasal vowels in non-final syllables, creating the oral/nasal suprasegmental distinctions that permeate the system. Few function items extend to three or more syllables; when they do, they typically represent compound particles or emphatic forms.\n\nThe distribution of coda consonants reflects the strict phonotactic constraints. Most words terminate in either a single consonant or a nasal-homorganic stop cluster (such as -ŋk, -nt, -ɲc, -n̪t̪, -mp). This constraint is especially pronounced in function items, which almost universally respect the coda restrictions.\n\nTonal marking is obligatory on the final syllable of all words and is pervasive across all word classes and lengths. Minimal pairs distinguished solely by tone are common in both content and function items. High-low and low-high tonal patterns appear frequently on final syllables.\n\nThe following diverse lexical items illustrate these patterns:\n\n**Function items (predominantly monosyllabic and bisyllabic):**\n/ɑ̃˥/ (pronoun), /ne˩/ (conjunction), /tæ˥/ (preposition), /mo˩/ (particle), /ɑ̃ŋ˥/ (grammatical marker), /we˥/ (auxiliary), /sa˩/ (aspectual marker), /tə̃nt˥/ (emphatic particle), /fɑ̃˥/ (negation particle)\n\n**Content items (diverse syllabic structures):**\n/pis˥/ (noun, common), /ɡɑ˩/ (noun, common), /tʃoŋ.kɑ˩/ (noun, frequent), /vɑ̃nt.mɑ˥/ (verb, frequent), /pɹæ˥/ (adjective, moderately common), /fwɑk˩/ (noun, moderately common), /θɑŋk˥/ (verb, common), /vɑ̃nt˩/ (noun, moderately common), /ro.ʃɑ̃nt˥/ (verb, moderately common), /sænt˥/ (adjective, some), /ɲɑŋ˩/ (noun, some), /ʃpæɹɑ˥/ (verb, some), /qɑ.ɹɑ̃˥/ (noun, rare)",
+  "content_changed": true
+}

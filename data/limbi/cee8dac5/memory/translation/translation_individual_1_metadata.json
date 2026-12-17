@@ -1,0 +1,24 @@
+{
+  "input_sentence": "The big dog is sleeping.",
+  "lexicon_available": true,
+  "sentence_index": 1,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "priority": 3
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "priority": 3
+        },
+        "content_length": 211,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+id,model,evaluabile,verb_final,rata_verb_final,sov_declarat,format_gloss,wals_81A,traduceri,verb_final_relaxat,rata_verb_final_relaxat
+0a54335d,claude-haiku-5-5,6,5,83.3,da,curatat,SOV,10,6,100.0
+12f5de55,claude-haiku-5-5,6,5,83.3,da,curatat,SOV,10,6,100.0
+16731c2a,gemini-3.1-flash-lite,0,0,,da,neevaluabil,SOV,0,0,
+6fc61b38,gemini-3.1-flash-lite,0,0,,da,neevaluabil,SOV,0,0,
+cee8dac5,gemini-3.5-flash-lite,8,8,100.0,da,curat,SOV,10,8,100.0
+e5b70699,claude-haiku-5-5,9,2,22.2,da,curatat,SOV,10,8,88.9
+ee4c2691,gemini-3.1-flash-lite,9,9,100.0,da,curatat,SOV,10,9,100.0
+f5d59157,claude-haiku-4-5,6,5,83.3,da,curatat,SOV,10,5,83.3
+f83f4d38,claude-haiku-5-5,10,9,90.0,da,curatat,SOV,10,10,100.0

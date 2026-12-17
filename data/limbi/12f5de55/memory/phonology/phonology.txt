@@ -1,0 +1,36 @@
+# Phonology
+
+## Consonants
+
+| | Labial | Alveolar | Postalveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| **Stop** | p | t | | | k | |
+| **Affricate** | | ts | tʃ | | | |
+| **Nasal** | m | n | | ɲ | ŋ | |
+| **Fricative** | f | s | ʃ | ç | x | h |
+| **Lateral fricative** | | ɬ | | | | |
+| **Tap / Lateral approximant** | | ɾ, l | | | | |
+| **Approximant** | | | | j | w | |
+
+## Vowels
+
+| | Front | Central | Back |
+|---|---|---|---|
+| **High** | i | | u |
+| **Low** | | a | |
+
+## Phonotactics
+
+Syllables are typically open (CV), but onsets may contain clusters of any length, with no restriction on consonant combinations, so words can begin with long strings such as /tsktʃa/. Codas are limited to a nasal (/n/, /m/, /ŋ/) and occur only at the end of a word. Vowels may appear alone as syllable nuclei only in word-initial position. Because the three vowels are short and the coda is restricted, the language has very few possible syllable shapes beyond CV(N), and it relies on dense consonant onsets for lexical variety.
+
+## Suprasegmentals
+
+Stress is mobile and falls on the heaviest syllable in the word. A syllable is heavy when it ends in a nasal coda, and light otherwise. When a word has no heavy syllable, stress falls on the initial syllable. Lexical tone has two contrastive levels, high and low, which distinguish otherwise identical syllables. Tone is assigned per syllable and is not affected by stress placement. Vowel harmony is absent, and all segments are produced with pulmonic egressive airflow, with no ejectives, implosives, or clicks. The language has no phonemic voicing contrast, so all obstruents are voiceless.
+
+## Word Shapes and Lexical Statistics
+
+Most words are built on a CV or CVN template, with some V-initial words and a substantial set of words with dense consonant onsets. Function items are mostly short, with monosyllabic CV, V, or CVN shapes, and they are very common in running speech. Many function items are very common, and a few are uncommon or rare. Content items are the main source of length and complexity: most are disyllabic or trisyllabic, many have consonant clusters in the onset, and some are heavy monosyllables ending in a nasal. Words of four or more syllables are uncommon, and words with the longest onset clusters are few but occur mostly in content vocabulary. Stress falls on the heaviest syllable (the one with a nasal coda) and otherwise on the initial syllable, and each syllable carries one of two contrastive tones. Word order is SOV, so content items typically precede the verb, which is usually a clause-final content item.
+
+Sample function items: /ú/ (very common, V-initial), /ì/ (very common, V-initial), /ká/ (common), /nà/ (common), /sù/ (common), /wí/ (common), /mú/ (common), /hàn/ (uncommon), /ŋàn/ (uncommon), /lìn/ (rare)
+
+Sample content items: /tsʃíkà/, /ɾjútsa/, /ɬàpí/, /ʃmáŋ/, /pɾàm/, /çwá/, /tsktʃà/, /hjàmí/, /ltsú/, /pʃìta/, /nɲúwa/, /xjàlí/, /fɬátu/, /mpìn/, /ʃtɾáŋ/, /kwà/, /çɾúmà/, /tʃàfútsa/, /sɬákì/, /wɾàpú/

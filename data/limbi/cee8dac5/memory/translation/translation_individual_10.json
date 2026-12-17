@@ -1,0 +1,10 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "pata-bu gata-xe zitu-pa",
+            "gloss": "child-PL garden-LOC play-PST",
+            "new_words": [{"gata": "garden"}],
+            "new_grammar_rules": [{"rule": "Plural suffix and postposition attachment with vowel harmony", "justification": "Plural marking and locative postpositions attach as suffixes directly to the noun. The locative suffix 'xu' undergoes vowel harmony triggered by the central vowel 'a' of the root 'gata', harmonizing to 'xe'."}]
+        }
+    ]
+}

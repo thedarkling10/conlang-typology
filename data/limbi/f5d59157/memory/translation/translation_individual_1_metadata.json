@@ -1,0 +1,420 @@
+{
+  "input_sentence": "The big dog is sleeping.",
+  "lexicon_available": true,
+  "sentence_index": 1,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 9,
+      "issues": [
+        {
+          "issue": "The gloss notation for the specificity marker is somewhat confusing. It shows '[i-SPEC]-(pɹæ˥ big pis˥ person)' which suggests the specificity marker applies to the entire nominal phrase, but according to grammar rules, the specificity marker i- attaches only to the noun pis, not to the adjective pɹæ. The glossing should clarify that i- attaches to pis specifically, while i- on pɹæ marks animate gender agreement.",
+          "type": "glossing_error",
+          "correction": "The gloss should be restructured to show: 'i-pɹæ˥ i-pis˥' (animate-big animate-person) or more explicitly '[i-SPEC-pis] [i-ANIM-pɹæ]' to distinguish the two homophonous i- morphemes.",
+          "priority": 2
+        },
+        {
+          "issue": "The rule description states 'Two functionally distinct i- morphemes appear homophonously in this construction: (1) the specificity marker i- on the nominal phrase indicating definite reference, and (2) the subject agreement marker i- on the verb encoding third person singular animate agreement.' However, the specificity marker i- attaches to the noun pis, not to the entire nominal phrase. The grammar documentation clarifies that the specificity marker appears on nouns specifically, not on the phrase level.",
+          "type": "glossing_error",
+          "correction": "Revise the justification to state: 'the specificity marker i- on the noun pis indicating indefinite specific reference' rather than 'on the nominal phrase.' This more accurately reflects the grammatical position of this morpheme.",
+          "priority": 2
+        },
+        {
+          "issue": "The sentence 'i-pɹæ˥ pis˥ i-we-ɡɑp˩' glossed as '[i-SPEC]-(pɹæ˥ big pis˥ person) i-3SG.ANIM-IMPF-ɡɑp˩ sleep' appears to have a bracketing inconsistency. The bracket notation '[i-SPEC]-(pɹæ˥ big pis˥ person)' groups the material in a way that doesn't match the morphological structure. The adjective pɹæ˥ should not be grouped inside brackets with the specificity marker since it carries separate animate gender marking i-pɹæ˥.",
+          "type": "glossing_error",
+          "correction": "Restructure the gloss as: 'i-pɹæ˥ i-pis˥ i-we-ɡɑp˩' where the first i- on pɹæ˥ marks animate gender agreement, the i- on pis˥ marks specificity, and the i- on the verb marks 3SG.ANIM subject agreement. Alternative grouping: '[i-ANIM-big] [i-SPEC-person] i-3SG.ANIM-IMPF-sleep'",
+          "priority": 2
+        },
+        {
+          "issue": "The rule correctly identifies that subject agreement marking is obligatory with nominal subjects, but the sentence structure suggests the subject NP is '[i-pɹæ˥ pis˥]' (adjective-noun), which is correct SOV word order for a nominal subject. However, the gloss presents '[i-SPEC]-(pɹæ˥ big pis˥ person)' in a way that might confuse whether the adjective also carries specificity marking. The grammar states that gender agreement appears on adjectives (through i- for animate), not specificity marking.",
+          "type": "glossing_error",
+          "correction": "Explicitly mark each morpheme with its own function in the gloss: 'i-pɹæ˥' (ANIM-big [gender agreement]), 'i-pis˥' (SPEC-person [specificity]), 'i-' (3SG.ANIM [subject agreement on verb]). This makes the three distinct i- morphemes and their functions clear.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new grammar rule for 'Stative/Progressive Interpretation in Unmarked Perfective Context' is overly complex and somewhat redundant with existing aspect system documentation",
+              "type": "grammatical_violation",
+              "correction": "The rule should be simplified to: 'State verbs like sleep (ɡɑp) receive present progressive interpretation when unmarked for aspect and tense in present-time context, due to their inherent durative semantics and the language's pragmatic aspect system.' This is already documented in the grammar under aspect and nominalization sections.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'ANIM-sleep.3SG.ANIM' is inconsistent with standard glossing conventions. The prefix i- on ɡɑp˩ should be analyzed as subject agreement, not gender agreement on the verb stem itself",
+              "type": "glossing_error",
+              "correction": "The gloss should be: 'i-ɡɑp˩' glossed as '3SG.ANIM-sleep' (subject agreement only) or 'ANIM.SBJ-sleep' to clarify this marks third person singular animate subject agreement, not a gender prefix on the verb stem. Per grammar, i- marks animate gender in subject agreement position on verbs.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'i-pɹæ˥ i-ɡɑp˩' lacks a main verb or complete clause structure. 'big' (adjective) and 'sleep' (verb) appear without proper coordination or subordination marking",
+              "type": "grammatical_violation",
+              "correction": "The sentence needs a coordinating conjunction (ne˩) or subordination marking to form a grammatical clause. Either: 'i-pɹæ˥ pis˥ i-ɡɑp˩' (animate-big person animate-sleep: the big person sleeps) or 'i-pɹæ˥ ne˩ i-ɡɑp˩' (big and sleep) with proper nominal structure.",
+              "priority": 1
+            },
+            {
+              "issue": "The noun 'i-ɡɑp˩' in the new_words entry is glossed as 'dog' but ɡɑp˩ is documented in the lexicon as a verb meaning 'sleep' with no dog-related semantics",
+              "type": "lexical_error",
+              "correction": "Either: (1) If intended as a noun meaning 'dog', a different root should be used that doesn't conflict with the verb ɡɑp˩, or (2) The gloss should be corrected to reflect that ɡɑp˩ is the sleep verb and the dog meaning is a semantic extension or new lexical entry. The current entry creates unresolvable homonymy between verb and noun.",
+              "priority": 1
+            },
+            {
+              "issue": "Subject agreement marking on adjectives is not clearly specified in the gloss. Per grammar, adjectives must carry gender/number agreement with their head noun. The adjective i-pɹæ˥ should mark agreement with the noun, but this is unclear in the sentence structure",
+              "type": "glossing_error",
+              "correction": "If this is meant to be a nominal phrase, it should be: 'i-pɹæ˥ pis˥' (animate-big person) where both adjective and noun carry animate gender marking. The standalone 'i-pɹæ˥' cannot function as a complete nominal without a head noun.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule justification cites 'stative contexts' and 'state verbs like sleep' but sleep verbs (ɡɑp) are documented as intransitive verbs without specific stative classification in the grammar",
+              "type": "consistency_error",
+              "correction": "The rule should either: (1) explicitly classify sleep-type verbs as stative in the grammar, or (2) rephrase the justification to reference 'durative/non-punctual verbs' which is already documented as a property of the aspect system. The current justification introduces terminology not established elsewhere.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule claims 'imperfective (we-) explicitly marks progressive' but this contradicts the grammar's statement that 'imperfective aspect...indicates ongoing/progressive action' and the aspect system description shows that progressive/imperfective is marked by prefix we-, not by zero marking",
+              "type": "consistency_error",
+              "correction": "Clarify: 'The unmarked perfective form can receive present progressive interpretation in present-time stative contexts, an extension of the existing imperfective system where we- explicitly marks progressive. Without aspect marking and without tense suffixes in present-time context, durative state verbs default to present progressive reading.'",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure 'i-pɹæ˥ i-ɡɑp˩' violates SOV word order if intended as a complete clause, as there is no verb following the object position",
+              "type": "grammatical_violation",
+              "correction": "Complete clause requires: [Subject] [Object] [Verb]. Current structure appears to have only a nominal adjective and an intransitive verb without clear subject-verb agreement. Should be restructured with proper subject NP and agreement marking.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1814,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Gloss notation inconsistency: 'ANIM.SBJ' should be '3SG.ANIM' or similar to match standard glossing conventions used elsewhere in the grammar",
+              "type": "glossing_error",
+              "correction": "Change 'ANIM.SBJ-big' to 'i-pɹæ˥' with gloss '3SG.ANIM-big' to match standard subject agreement notation used in grammar documentation",
+              "priority": 2
+            },
+            {
+              "issue": "The notation 'IMPF-sleep.3SG.ANIM' mixes prefix marking with agreement notation in a potentially confusing way. Standard practice would be 'we-ɡɑp˩' glossed as 'IMPF-sleep' with separate subject agreement marking",
+              "type": "glossing_error",
+              "correction": "Clarify that the imperfective prefix 'we-' combines with subject agreement. Full form should be 'we-i-ɡɑp˩' if subject agreement is marked, or the gloss should indicate this more clearly",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marker appears to be missing from the verb. According to grammar rules, when a nominal subject (pis˥) is present, subject agreement is obligatory on the verb. The form should include subject agreement prefix marking the gender/number of the subject",
+              "type": "grammatical_violation",
+              "correction": "Add subject agreement marker to reflect the animate gender of 'pis˥'. Form should be: 'we-i-ɡɑp˩' (IMPF-3SG.ANIM-sleep) since 'pis' is animate",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure appears incomplete or potentially missing required elements. According to SOV word order requirements, the clause has [Subject] [Object] [Verb] ordering, which is correct, but the lack of subject agreement on the verb is problematic",
+              "type": "grammatical_violation",
+              "correction": "Ensure subject agreement is marked on the verb: 'i-pɹæ˥ pis˥ we-i-ɡɑp˩' with full gloss showing subject agreement prefix",
+              "priority": 1
+            },
+            {
+              "issue": "New grammar rule provided appears to be documenting existing grammar rather than establishing a new rule. The rule states that the imperfective prefix marks progressive/ongoing action, which is explicitly documented in the grammar already (entry we-)",
+              "type": "consistency_error",
+              "correction": "The justification correctly notes this is not a new rule. Either remove this from 'new_grammar_rules' array or clarify that it's a reinforcement/application of existing rules rather than a novel rule",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1011,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Subject agreement marking inconsistency in gloss",
+              "type": "glossing_error",
+              "correction": "The gloss shows 'i-pɹæ˥' as '3SG.ANIM-big' but according to grammar rules, this should indicate both the gender marker and potentially a subject agreement function. The gloss format is correct for the morpheme itself, but the positioning and function should be clearly distinguished between the specificity marker on the noun and gender agreement on adjectives/verbs.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential aspectual ambiguity in verbal complex",
+              "type": "grammatical_violation",
+              "correction": "The form 'we-i-ɡɑp˩' shows imperfective prefix 'we-' followed by what appears to be subject agreement 'i-' (3SG.ANIM). According to the morpheme ordering template [Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement] [Stem], subject agreement should appear before the aspect prefixes, not after them. The correct ordering should be 'i-we-ɡɑp˩' (3SG.ANIM-IMPF-sleep).",
+              "priority": 1
+            },
+            {
+              "issue": "Gloss ordering does not reflect actual morpheme order",
+              "type": "glossing_error",
+              "correction": "The gloss 'IMPF-3SG.ANIM-sleep' suggests morpheme order [IMPF][3SG.ANIM][sleep], but the phonological form 'we-i-ɡɑp˩' shows [we-][i-][ɡɑp˩]. This should be reordered to 'i-we-ɡɑp˩' (3SG.ANIM-IMPF-sleep) to match the stated morpheme ordering template.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 234,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Morpheme ordering violation in verbal complex: The rule states that subject agreement should precede aspect prefixes, but the correction moves 'i-' (subject agreement) before 'we-' (imperfective). The language specification actually states the template as [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Stem], meaning subject agreement DOES precede aspect markers. The original 'i-we-ɡɑp' already follows this pattern correctly.",
+              "type": "grammatical_violation",
+              "correction": "The original ordering i-we-ɡɑp˩ actually IS correct according to the specified template. The 'rule' proposed appears to misunderstand the existing grammar. If the intended meaning is 'he/she was sleeping,' the form i-we-ɡɑp˩ correctly places subject agreement 'i-' before imperfective 'we-'.",
+              "priority": 1
+            },
+            {
+              "issue": "The justification claims this 'corrects' the morpheme order, but examination of the grammar specification shows the template [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Stem] already places subject agreement leftmost. The original form already complies with this ordering.",
+              "type": "consistency_error",
+              "correction": "Remove the proposed 'correction' or verify that the original form violates the stated grammar. The form i-we-ɡɑp˩ appears to be correctly formed according to the documented morpheme template.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss provided '3SG.ANIM-IMPF-sleep' suggests the morpheme order is 3SG.ANIM then IMPF, which is exactly what the form shows (i-we-ɡɑp). The rule justification contradicts what the form already demonstrates and what the gloss indicates.",
+              "type": "consistency_error",
+              "correction": "The gloss correctly reflects the morpheme order. Either the rule is unnecessary (the form already follows the stated template) or the original form in the sentence being corrected was actually in a different order (not shown in the correction data provided).",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure uses 'i-pɹæ˥ pis˥ i-we-ɡɑp˩' but according to the grammar, adjectives should precede nouns in prenominal position. The form 'i-pɹæ˥ pis˥' follows this rule correctly (adjective i-pɹæ˥ before noun pis˥), so this is not an issue, but the claim about a 'correction' is misleading.",
+              "type": "consistency_error",
+              "correction": "Clarify what original form is being corrected, as the provided sentence already appears to follow morphosyntactic rules correctly.",
+              "priority": 2
+            },
+            {
+              "issue": "The specificity marker 'i-' on the noun 'i-pis' (a certain person) and the animate gender marker 'i-' on the verb 'i-we-ɡɑp' are homophonous distinct morphemes. While both are present in this sentence, the glossing does not explicitly distinguish these, which could cause confusion about their different functions.",
+              "type": "glossing_error",
+              "correction": "Consider adding a note that the two instances of 'i-' in this sentence serve different functions: (1) specificity marker on the noun, (2) animate subject agreement marker on the verb.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 725,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Subject agreement marking optionality inconsistently applied",
+              "type": "grammatical_violation",
+              "correction": "According to grammar rules, subject agreement markers are obligatory when the subject is expressed nominally. In 'i-pɹæ˥ pis˥ i-we-ɡɑp˩', the subject 'i-pɹæ˥ pis˥' (big person) is a nominal phrase, so subject agreement should appear on the verb. The form should include a subject agreement prefix before 'we': 'i-pɹæ˥ pis˥ i-i-we-ɡɑp˩' (animate subject agreement 'i-' + imperfective 'we-' + sleep) or similar structure reflecting the nominal subject's grammatical values.",
+              "priority": 1
+            },
+            {
+              "issue": "Ambiguous specificity marking on noun 'pis'",
+              "type": "glossing_error",
+              "correction": "The gloss 'SPEC-big person' uses 'SPEC' for the specificity marker 'i-' on 'pis', which is accurate but potentially ambiguous since 'i-' also marks animate gender on adjectives/verbs. The gloss should clarify this is the specificity marker rather than gender marking (since gender agreement appears on the adjective 'pɹæ˥' as 'i-pɹæ˥'). Consider using 'INDEF.SPEC' or similar notation to distinguish from gender agreement.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential object agreement omission",
+              "type": "grammatical_violation",
+              "correction": "The verb 'i-we-ɡɑp˩' marks imperfective aspect ('we-') and subject agreement ('i-'), but no object agreement appears in the infix position despite 'ɡɑp' potentially being transitive (though the lexicon marks it as intransitive). Since 'ɡɑp' is intransitive (sleep), no object agreement is needed. However, verify that the aspect and subject agreement are correctly positioned according to template: [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement] [Stem]. The order 'i-we-ɡɑp˩' follows [Subject 'i-'] [Imperfective 'we-'] [Stem], which is correct for intransitive verbs with no object agreement.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 230,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Gloss notation inconsistency: The gloss uses '3SG.ANIM-3SG.ANIM' but according to the grammar, subject agreement should appear only once per verb. The second occurrence appears to be marking the object, but object agreement uses infixes (marked with hyphens in different positions), not stacked prefixes.",
+              "type": "glossing_error",
+              "correction": "The gloss should be '3SG.ANIM-IMPF-sleep' or if object agreement is intended, it should use infix notation. However, 'sleep' (ɡɑp˩) is an intransitive verb that takes no object agreement, so only subject agreement should appear: 'i-we-ɡɑp˩' glossed as '3SG.ANIM-IMPF-sleep'.",
+              "priority": 1
+            },
+            {
+              "issue": "Subject agreement marking requirement verification: The rule states 'Subject agreement markers are obligatory when the subject is expressed nominally.' The sentence has 'i-pɹæ˥ pis˥' (big person) as the nominal subject. The verb 'i-we-ɡɑp˩' correctly marks subject agreement with 'i-' matching the animate third person singular of the subject noun.",
+              "type": "grammatical_violation",
+              "correction": "No correction needed - the subject agreement marking is correct for a nominal subject. However, the gloss should clarify that the first 'i-' is subject agreement and 'we-' is the imperfective marker.",
+              "priority": 2
+            },
+            {
+              "issue": "Gloss structure error: The gloss 'SPEC-big person 3SG.ANIM-3SG.ANIM-IMPF-sleep' presents '3SG.ANIM-3SG.ANIM' as if there are two separate instances, but the verb form 'i-we-ɡɑp˩' contains only one 'i-' prefix. The gloss should show the morpheme boundaries more clearly and account for where each morpheme appears.",
+              "type": "glossing_error",
+              "correction": "The gloss should be: 'SPEC-big person 3SG.ANIM-IMPF-sleep' or if showing all morphemes: 'i-pɹæ˥ pis˥ i-we-ɡɑp˩' as 'SPEC-big person 3SG.ANIM-IMPF-sleep'. The doubled '3SG.ANIM' in the gloss is incorrect.",
+              "priority": 1
+            },
+            {
+              "issue": "New grammar rule accuracy: The rule states subject agreement must appear 'before aspectual markers,' following '[Subject Agreement]-[Aspect]-[Stem]' template. The form 'i-we-ɡɑp˩' follows this correctly with 'i-' (subject agreement), 'we-' (aspect), and 'ɡɑp˩' (stem). However, the template in the grammar section shows '[Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective]...' which lists subject agreement before inceptive but after causative/applicative. The rule description should reference this more specific ordering.",
+              "type": "consistency_error",
+              "correction": "The new rule should explicitly reference the full morpheme template from the grammar to avoid confusion. State: 'The subject agreement prefix must appear on the verb stem, positioned after any causative/applicative prefixes but before aspectual markers (inceptive, perfective/habitual, imperfective), following the template: [Causative/Applicative]-[Subject Agreement]-[Inceptive]-[Perfective/Habitual]-[Imperfective]-[Stem].'",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 796,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Subject agreement marker ordering in gloss may be ambiguous",
+              "type": "glossing_error",
+              "correction": "The gloss 'SPEC-big person 3SG.ANIM-IMPF-sleep' could more clearly show that 'i-' on 'i-pɹæ˥' is a specificity marker (not gender), while 'i-' in 'i-we-ɡɑp˩' is a gender/subject agreement marker. Consider: 'SPEC-big person ANIM.3SG-IMPF-sleep' or additional notation to distinguish homophonous morphemes.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule description could be more precise about morpheme ordering constraints",
+              "type": "consistency_error",
+              "correction": "The rule states subject agreement must appear 'after any causative/applicative prefixes but before aspectual markers,' yet the template shows [Causative/Applicative]-[Subject Agreement]-[Inceptive]-[Perfective/Habitual]-[Imperfective]. However, in the sentence 'i-we-ɡɑp˩', there is no causative/applicative present, and the ordering [subject agreement i-] [imperfective we-] [stem ɡɑp] is correct. The rule is accurate but could note that causative/applicative prefixes are optional (zero in this case).",
+              "priority": 2
+            },
+            {
+              "issue": "Potential ambiguity in nominal phrase agreement marking",
+              "type": "grammatical_violation",
+              "correction": "In 'i-pɹæ˥ pis˥', the gloss shows 'SPEC-big person' but according to the grammar, adjectives must carry gender agreement. Since this is a bare nominal without explicit gender marking on the adjective in the phonetic form shown, this may indicate: (1) gender marking is implicit/zero in this context, (2) the adjective form shown is already gender-neutral, or (3) gender marking should be explicit (i-pɹæ˥ should show animate agreement). Recommend clarifying whether 'pɹæ˥' implicitly carries animate gender or if the form should be 'i-pɹæ˥' with explicit gender prefix.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement terminology inconsistency",
+              "type": "consistency_error",
+              "correction": "The gloss uses '3SG.ANIM' for the subject agreement marker 'i-', but the grammar section consistently refers to this as 'animate gender' and distinguishes it from person/number marking. The marking 'i-' encodes both the gender (animate) and signals agreement with a 3rd singular subject, but the gloss could more clearly reflect that this is 'animate gender agreement marking 3SG subject' rather than a fused '3SG.ANIM' category, maintaining consistency with the grammar's description of gender markers as distinct from person/number.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential issue with obligatory subject agreement rule application",
+              "type": "consistency_error",
+              "correction": "The rule states 'Subject agreement markers are obligatory when the subject is expressed nominally.' In the sentence provided, the subject 'i-pɹæ˥ pis˥' is indeed a nominal phrase, and 'i-' appears on the verb 'i-we-ɡɑp˩' as required. However, the specificity marker 'i-' on the noun 'i-pɹæ˥' is distinct from the gender agreement marker. The sentence correctly applies the rule, but the gloss could more clearly distinguish these two homophonous morphemes to avoid confusion about whether agreement is properly marked.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 1090,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Subject agreement marking inconsistency in gloss annotation",
+              "type": "glossing_error",
+              "correction": "The gloss 'ANIM-IMPF-sleep' for 'i-we-ɡɑp˩' should explicitly mark the subject agreement. According to the grammar, 'i-' is the animate third person singular agreement marker, 'we-' is the imperfective aspect prefix, and 'ɡɑp˩' is the verb stem. The gloss should be 'ANIM-3SG-IMPF-sleep' or '3SG.ANIM-IMPF-sleep' to clearly indicate that the animate prefix marks third person singular subject agreement.",
+              "priority": 2
+            },
+            {
+              "issue": "Inconsistency in representing specificity vs. gender agreement markers",
+              "type": "consistency_error",
+              "correction": "The gloss correctly represents 'ɪ-pɹæ˥' as 'SPEC-big' (specificity marker on adjective), but according to the grammar, when an adjective modifies a specific noun like 'i-pis', the adjective should carry gender agreement 'i-' distinct from the noun's specificity marker. The example should show: 'i-pis˥ i-pɹæ˥' (SPEC-person ANIM-big), making clear that both 'i-' prefixes are present but serve different functions.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule annotation lacks necessary detail on morpheme positioning",
+              "type": "grammatical_violation",
+              "correction": "The rule states subject agreement prefixes appear 'after any causative/applicative prefixes but before aspectual markers,' but the actual ordering template from the grammar is: [Causative/Applicative]-[Gender.Agreement]-[Inceptive]-[Perfective/Habitual]-[Imperfective]-[Object Agreement Infix]-[Stem]. The rule correctly places subject agreement before aspectual markers, but the phrasing 'Gender.Agreement' may conflate gender with person/number agreement. The rule should clarify that subject agreement markers encode person, number, and (for 3rd person only) gender.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential phonotactic constraint violation in conlang sentence",
+              "type": "phonological_violation",
+              "correction": "The word 'ɪ-pɹæ˥' begins with 'ɪ' (a vowel), which violates the phonotactic constraint that only specific vowel-only morphemes (demonstratives 'e' and 'æ') are exceptions to phonotactic constraints. While 'ɪ-' is a prefix (not a word-initial position per se), the documentation should clarify whether prefixes to adjectives can violate standard word-initial constraints. As written, this appears consistent with the grammar (prefix + word), but the transcription should use standard IPA 'i' rather than 'ɪ' to maintain consistency with the vowel inventory.",
+              "priority": 1
+            },
+            {
+              "issue": "Transcription uses non-standard vowel symbol",
+              "type": "phonological_violation",
+              "correction": "The conlang sentence uses 'ɪ' (near-front close vowel) which does not appear in the phonology inventory. The phonology specifies front vowels as 'i, e, æ' (oral) and 'ĩ, ẽ, æ̃' (nasal). The form should use 'i-' (standard front close vowel) instead of 'ɪ-', making the form 'i-pɹæ˥' and 'i-we-ɡɑp˩'.",
+              "priority": 1
+            },
+            {
+              "issue": "Ambiguous representation of homophonous morphemes in justification",
+              "type": "glossing_error",
+              "correction": "The justification states 'The two homophonous 'i-' morphemes are functionally distinct' correctly, but the gloss 'SPEC-big person ANIM-IMPF-sleep' does not reflect this distinction clearly. The gloss should use different notation or additional labels to show: (1) SPEC-big (specificity marker on adjective) and (2) ANIM-IMPF-sleep (animate gender agreement + imperfective on verb). Consider: 'i[SPEC]-pɹæ˥ i[ANIM]-we-ɡɑp˩' or use subscripts to distinguish the morphemes.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marker representation may be incomplete",
+              "type": "grammatical_violation",
+              "correction": "According to the grammar, 'i-we-ɡɑp˩' should represent: subject agreement marker 'i-' (3SG.ANIM) + imperfective 'we-' + stem 'ɡɑp˩'. However, the template shows [Subject Agreement]-[Inceptive]-[Perfective/Habitual]-[Imperfective], meaning subject agreement should appear even more leftmost. The form appears correct, but the gloss should make clear this is '3SG.ANIM-IMPF-sleep' with subject agreement obligatorily present (since the subject is expressed nominally as 'pis˥').",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1361,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "Subject agreement marker positioning in gloss lacks clarity regarding relationship to specificity marker",
+              "type": "glossing_error",
+              "correction": "The gloss should more explicitly distinguish between the specificity marker 'i-' on the noun (marking indefinite specific reference) and the subject agreement marker 'i-' on the verb (marking 3SG.ANIM). Consider using different notation such as 'SPEC-' for specificity and '3SG.ANIM-' for subject agreement to avoid confusion, or add metalinguistic commentary clarifying the homophony.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule description could be more concise regarding the distinction between homophonous 'i-' morphemes",
+              "type": "consistency_error",
+              "correction": "While the rule correctly identifies both the specificity marker and subject agreement marker as homophonous distinct morphemes, the explanation could benefit from a clearer summary statement at the beginning: 'Two homophonous but functionally distinct 'i-' morphemes appear in this sentence: (1) specificity marker on the noun; (2) subject agreement marker on the verb.' This would improve readability.",
+              "priority": 3
+            },
+            {
+              "issue": "Potential ambiguity in gloss regarding which 'i-' modifies 'big' in the nominal phrase",
+              "type": "glossing_error",
+              "correction": "While the grammar rule justification addresses this, the original gloss 'i[SPEC]-big person' could be misinterpreted as the specificity marker applying to 'big' rather than 'person'. A clearer notation such as '[i-pɹæ˥] [pis˥]' or additional bracketing in the gloss would eliminate ambiguity: 'i[SPEC]-(pɹæ˥ pis˥)' or 'i[SPEC]-(big person)'.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1774,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss notation for the specificity marker is somewhat confusing. It shows '[i-SPEC]-(pɹæ˥ big pis˥ person)' which suggests the specificity marker applies to the entire nominal phrase, but according to grammar rules, the specificity marker i- attaches only to the noun pis, not to the adjective pɹæ. The glossing should clarify that i- attaches to pis specifically, while i- on pɹæ marks animate gender agreement.",
+              "type": "glossing_error",
+              "correction": "The gloss should be restructured to show: 'i-pɹæ˥ i-pis˥' (animate-big animate-person) or more explicitly '[i-SPEC-pis] [i-ANIM-pɹæ]' to distinguish the two homophonous i- morphemes.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states 'Two functionally distinct i- morphemes appear homophonously in this construction: (1) the specificity marker i- on the nominal phrase indicating definite reference, and (2) the subject agreement marker i- on the verb encoding third person singular animate agreement.' However, the specificity marker i- attaches to the noun pis, not to the entire nominal phrase. The grammar documentation clarifies that the specificity marker appears on nouns specifically, not on the phrase level.",
+              "type": "glossing_error",
+              "correction": "Revise the justification to state: 'the specificity marker i- on the noun pis indicating indefinite specific reference' rather than 'on the nominal phrase.' This more accurately reflects the grammatical position of this morpheme.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'i-pɹæ˥ pis˥ i-we-ɡɑp˩' glossed as '[i-SPEC]-(pɹæ˥ big pis˥ person) i-3SG.ANIM-IMPF-ɡɑp˩ sleep' appears to have a bracketing inconsistency. The bracket notation '[i-SPEC]-(pɹæ˥ big pis˥ person)' groups the material in a way that doesn't match the morphological structure. The adjective pɹæ˥ should not be grouped inside brackets with the specificity marker since it carries separate animate gender marking i-pɹæ˥.",
+              "type": "glossing_error",
+              "correction": "Restructure the gloss as: 'i-pɹæ˥ i-pis˥ i-we-ɡɑp˩' where the first i- on pɹæ˥ marks animate gender agreement, the i- on pis˥ marks specificity, and the i- on the verb marks 3SG.ANIM subject agreement. Alternative grouping: '[i-ANIM-big] [i-SPEC-person] i-3SG.ANIM-IMPF-sleep'",
+              "priority": 2
+            },
+            {
+              "issue": "The rule correctly identifies that subject agreement marking is obligatory with nominal subjects, but the sentence structure suggests the subject NP is '[i-pɹæ˥ pis˥]' (adjective-noun), which is correct SOV word order for a nominal subject. However, the gloss presents '[i-SPEC]-(pɹæ˥ big pis˥ person)' in a way that might confuse whether the adjective also carries specificity marking. The grammar states that gender agreement appears on adjectives (through i- for animate), not specificity marking.",
+              "type": "glossing_error",
+              "correction": "Explicitly mark each morpheme with its own function in the gloss: 'i-pɹæ˥' (ANIM-big [gender agreement]), 'i-pis˥' (SPEC-person [specificity]), 'i-' (3SG.ANIM [subject agreement on verb]). This makes the three distinct i- morphemes and their functions clear.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1884,
+        "amended": false
+      }
+    ]
+  }
+}

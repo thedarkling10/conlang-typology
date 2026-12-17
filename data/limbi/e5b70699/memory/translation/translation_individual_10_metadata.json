@@ -1,0 +1,372 @@
+{
+  "input_sentence": "Two children played in the garden.",
+  "lexicon_available": true,
+  "sentence_index": 10,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The morphemic line splits the monomorphemic roots 'kwapil' and 'pelu' into syllables ('kwa.pil', 'pe.lu') with hyphen-like segmentation, so 'pe.lu-Ø' implies a root plus zero suffix that is really a single root plus agreement.",
+          "type": "glossing_error",
+          "correction": "Segment only morphemes in the morphemic line: write 'pelu-Ø' without a syllable dot, and 'kwapil' without a syllable dot, or give syllabification separately from morpheme boundaries.",
+          "priority": 3
+        },
+        {
+          "issue": "The 'gloss' field combines the surface form, morphemic line, and gloss line into a single string, while the grammar specifies a three-line gloss format (surface, morphemic, gloss). The surface line is absent.",
+          "type": "glossing_error",
+          "correction": "Provide the surface form, morphemic segmentation, and interlinear gloss as three separate lines, as the grammar's glossing conventions require.",
+          "priority": 3
+        },
+        {
+          "issue": "'kwapil' is close in form to the attested 'kwaʃil' (run) and 'kwaɣil' (wind), which share the 'kwa-' onset and differ by one consonant in the coda or second syllable. This is a near-homophony risk that the justification does not address, although the translation did address a similar concern for 'pelu'.",
+          "type": "lexical_error",
+          "correction": "Either justify the choice of 'kwapil' against 'kwaʃil' and 'kwaɣil', or propose a root with a more distinct shape.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule justification refers to the imperative particle 'ʁu' as evidence for volitionality of 'pelu', but 'ʁu' is itself an extension item, and the lexicon's extension status for the imperative is not restated in the example. The example sentence does not include the imperative use.",
+          "type": "consistency_error",
+          "correction": "Note that the volitional classification of 'pelu' rests on the extension item 'ʁu', or add a non-extension purposive adverb test as independent support.",
+          "priority": 3
+        },
+        {
+          "issue": "The translation offers only one sentence, and the intended source meaning is not shown. The semantic correspondence ('child played in the garden') cannot be verified against any source English text.",
+          "type": "semantic_error",
+          "correction": "Include the source sentence in the output so the semantic fidelity of the translation can be checked against it.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The numeral 'fal' is a new word class (numeral) that the specification does not provide for. It is presented as an existing modifier type without an '(ext.)' marker, although the convention requires extension items to be marked.",
+              "type": "consistency_error",
+              "correction": "Mark 'fal' as an extension item (ext.) in the gloss line and in the lexicon/new_words entry, and state that numerals are a proposed extension rather than an existing category.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line for 'fal' reads 'two' with no '(ext.)' marker, even though the numeral system is new and the convention requires '(ext.)' on every example using an extension item.",
+              "type": "glossing_error",
+              "correction": "Gloss the example as 'AGT two(ext.) child garden-LOC play PST' or equivalent, consistent with the (ext.) convention.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule states that the volitional verb 'klamu' 'takes the agent marker /in/'. In the specification, /in/ is a proclitic on the agent noun phrase, not a marker on the verb. The rule therefore misdescribes the alignment system.",
+              "type": "grammatical_violation",
+              "correction": "Reword the rule: the agent NP ('fal kwapil') takes the proclitic /in/ because 'klamu' is a volitional predicate; the verb itself carries no /in/.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that numerals 'precede the head noun, as with other modifiers' and that numerals form a 'peripheral monosyllabic function item' places a new open-class-like modifier into the small, restricted function-item set. The specification says function items form a small set and that word classes are rigidly separated. A numeral is not attested in the lexicon, so this extends the system without marking or justification beyond the modifier analogy.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the numeral as a derived or modifier class within the existing rules, or flag the numeral system as an explicit extension and restrict it to the function-item set in the lexicon with a note on its status.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule claims 'Nouns carry no plural marking' and 'nouns never take number morphology'. The specification says nothing about number marking on nouns; this is asserted as a fact about the grammar rather than inferred from it.",
+              "type": "consistency_error",
+              "correction": "Present the absence of noun plural marking as a proposed analysis, and note it is inferred from the lack of attested plural morphology.",
+              "priority": 3
+            },
+            {
+              "issue": "The new content words 'kwapil' ('child') and 'klamu' ('play') are used but have no lexicon entries and no POS in the new_words list ('kwapil' has no POS). They are not marked as translation proposals or added to the lexicon.",
+              "type": "lexical_error",
+              "correction": "Add full lexicon entries for 'kwapil' (noun, child, with syllabification kwa.pil and locative /kwapil-is/) and 'klamu' (verb, play, volitional), and mark both as proposed translations.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1906,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The numeral 'fal' introduces a new word class (numerals) that has no morphological marking. The specification states that word classes are rigidly separated by morphology, so an unmarked numeral class sits uneasily with the existing grammar, even though it is flagged as an extension.",
+              "type": "grammatical_violation",
+              "correction": "Either give numerals a distinct morphological marker consistent with the existing class system, or justify explicitly that the proposed numeral class is an extension requiring its own morphology and note this as an open issue.",
+              "priority": 2
+            },
+            {
+              "issue": "The new content words 'kwapil' (child) and 'klamu' (play) are not marked as proposed or extension items in the gloss line, while 'fal' is. The inconsistency makes it unclear which parts of the sentence are attested and which are proposed.",
+              "type": "glossing_error",
+              "correction": "Mark new, unattested lexical items consistently in the gloss line (e.g., with a 'proposed' or '(ext.)' tag) so that all non-attested material is identified.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule that /in/ attaches to the whole agent NP 'fal kwapil' is an analytical extension. The specification only shows /in/ on a noun-headed phrase, and it does not state whether it attaches to the NP as a whole or to the head noun.",
+              "type": "grammatical_violation",
+              "correction": "Note that attachment of /in/ to a full NP with modifiers is a proposed analysis not attested in the specification, or ensure the analysis is consistent with the given examples.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2246,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The numeral 'fal' is introduced as a bare modifier word that precedes the noun. The specification gives no bare modifier class. Modifiers are formed by nominalizing stative verbs with /-Vr/ (e.g., 'hulirir pluma'), and word classes are said to be rigidly separated by morphology. The justification misreads the attested example, which is nominalized, not a bare modifier.",
+              "type": "grammatical_violation",
+              "correction": "Either derive the quantity expression through the existing nominalization mechanism, or explicitly flag 'fal' as an extension that creates a new unmarked modifier class, and justify it against the rigid class-separation rule. Correct the justification to describe the attested modifier mechanism accurately.",
+              "priority": 1
+            },
+            {
+              "issue": "The new items 'fal', 'kwapil', and 'klamu' are marked 'prop.' in the gloss line. The specification requires proposed extensions to be marked '(ext.)' in the gloss line, and every example using an extension item must carry '(ext.)'.",
+              "type": "glossing_error",
+              "correction": "Mark each new item in the gloss line as '(ext.)', e.g., 'two(MOD) (ext.)', 'child (ext.)', 'play(VOL) (ext.)', and use the spec's abbreviations.",
+              "priority": 2
+            },
+            {
+              "issue": "The new words 'fal', 'kwapil', and 'klamu' are not added to the lexicon, which is inconsistent with the treatment of other proposed items. The lexicon entries also do not carry the '(ext.)' status required for extension items.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'fal', 'kwapil', and 'klamu' to the lexicon with their POS, notes, and '(ext.)' status, including the derived locative of 'kwapil' if relevant.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule attaching the agent proclitic /in/ to the whole modified NP is an unattested analysis. The specification shows /in/ as a separate clitic before NPs, but it gives no evidence for attachment to multi-word modified NPs. The translation acknowledges this, but the sentence still relies on it.",
+              "type": "grammatical_violation",
+              "correction": "Either restrict the analysis to the attested pattern (/in/ as a free clitic before the agent NP) or present the NP-level attachment explicitly as an extension with '(ext.)' marking.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2502,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new_grammar_rules refer to a numeral 'fal' and a 'bare modifier class' that appear nowhere in the specification or in this sentence. The justification is therefore unrelated to the actual sentence, which makes the rule set internally confusing.",
+              "type": "consistency_error",
+              "correction": "Remove references to the non-existent 'fal' numeral and the bare modifier discussion. State only the rules actually used: the agent clitic /in/ before a bare NP, the locative /-us/ on 'ɡaːrun', and the clause order AGT NP, LOC, V, PST.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses abbreviations not defined in the specification's abbreviation list, namely 'N' in 'child(N, ext.)' and 'V.VOL' in 'play(V.VOL, ext.)'.",
+              "type": "glossing_error",
+              "correction": "Use only the specified abbreviations or spell out word-class information in the lexicon notes. For example, gloss as 'child (ext.)' and 'play (ext.)', with the volitional status recorded in the lexicon rather than the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The output does not follow the three-line glossing convention (surface form, morphemic segmentation, gloss). It gives a single conlang line and a gloss line with the segmentation mixed in.",
+              "type": "glossing_error",
+              "correction": "Provide separate surface, segmentation, and gloss lines. In the segmentation line, show 'in kwa.pil ɡaːrun-us kla.mu ta' with hyphens for suffixes and spaces for clitics and particles.",
+              "priority": 3
+            },
+            {
+              "issue": "The proposed verb 'klamu' is very close to the attested noun 'klaːmu' (lake). Dropping only the length contrast creates a near-minimal pair that is easy to confuse, even though the form is phonotactically legal.",
+              "type": "lexical_error",
+              "correction": "Choose a distinct root for 'play', or at least note the near-homophony with 'klaːmu' in the lexicon entry to avoid ambiguity.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexicon items 'kwapil' (child) and 'klamu' (play) are not recorded in the lexicon with POS and '(ext.)' status, even though the grammar rules say they are. The lexicon should be updated to match.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'kwapil' (noun, child, ext.) and 'klamu' (volitional verb, play, ext.) to the lexicon, with their final-vowel harmony and locative/agreement forms.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2455,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The new grammar rule describes /in/ as a 'free clitic', but the specification defines /in/ as a proclitic that attaches to the following noun phrase. The rule also adds a restriction (no attachment to modified NPs) that the specification does not state.",
+              "type": "grammatical_violation",
+              "correction": "Describe /in/ as the agent proclitic, as in the specification, and state any restriction on modified noun phrases as an explicit, flagged extension rather than presenting it as attested behaviour.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule text says the new lexical items are 'recorded in the lexicon', but neither 'kwapil' nor 'pelu' is added to the lexicon, and the lexicon entries are not shown.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'kwapil' (noun, child, ext.) and 'pelu' (verb, play, volitional, ext.) to the lexicon, with stems, harmonic suffix forms and locative forms, as the rule claims.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification describes both new items as 'CV-type syllable structure', but 'kwapil' has a closed syllable (pil) and an onset cluster (kw), so the claim is inaccurate.",
+              "type": "phonological_violation",
+              "correction": "Describe the items as conforming to the (C1)(C2)V(C3) template with an obstruent-plus-approximant onset and a permitted coda, rather than as CV-type.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification contains filler text about 'the unattested numeral and bare modifier discussion' that has no bearing on the sentence and makes the rule rationale unclear.",
+              "type": "consistency_error",
+              "correction": "Remove the irrelevant reference and state the rationale for the rule directly.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1893,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The proposed locative for 'kwapil' is given as 'kwapil-us', but the root's final vowel is /i/, so vowel harmony requires the locative /-is/ (kwapil-is).",
+              "type": "grammatical_violation",
+              "correction": "Change the locative form to 'kwapil-is' in the new_words entry and any related rule text.",
+              "priority": 2
+            },
+            {
+              "issue": "The new lexical items 'kwapil' (child) and 'pelu' (play) are not added to the lexicon table, even though the translation calls them proposed extensions recorded in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'kwapil' and 'pelu' to the lexicon with word, translation, POS, stem/harmony notes, and the '(ext.)' marking, following the existing table format.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words field uses an inconsistent structure (each word is a single-key object with a description string), and the descriptions mix paradigm and harmony information in a way that is hard to verify.",
+              "type": "glossing_error",
+              "correction": "Restructure new_words so each entry gives the form, gloss, part of speech, stem, and harmonic paradigm in consistent fields.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2028,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss field embeds the segmentation line after a newline inside the gloss string, which does not follow the required three-line format (surface form, morphemic segmentation, gloss) as separate lines.",
+              "type": "glossing_error",
+              "correction": "Present the surface form, the segmentation line (in kwa.pil ɡaːrun-us pe.lu ta), and the gloss line (AGT child(ext.) garden-LOC play(ext.) PST) as three distinct lines.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for the locative harmony misattributes the conditioning to the 'final consonant context'. Per the specification, suffix vowels harmonize with the root's final vowel, and the final vowel of ɡaːrun is /u/, not any consonant feature.",
+              "type": "grammatical_violation",
+              "correction": "Restate the justification: the locative suffix takes /-us/ because the root's final vowel is /u/ (ɡaːrun), with the long /aː/ in the non-final syllable ignored.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule claims the sentence follows an 'attested pattern' by citing 'in pluma ɡaːrun-us kati taːlis ta', but the example is a constructed analogue and the rule's wording suggests more grounding than exists. The verb 'pelu' is also described as taking 'no agent agreement', which is only consistent with the zero-marked third person; this is not stated explicitly.",
+              "type": "grammatical_violation",
+              "correction": "State that 'pelu' carries the zero-marked third-person agent index, and cite only the specification's own examples as the basis for the clause pattern.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entries are formatted as single key-value objects with the lexical gloss packed into a descriptive string, mixing stem, part of speech and locative information. This makes the lexical entries hard to parse and inconsistent with the lexicon's 'word,translation,pos,notes' structure.",
+              "type": "consistency_error",
+              "correction": "Record each new word in the lexicon format (word, translation, pos, notes) with the '(ext.)' marker and the harmonized locative stated in a separate field.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation lacks any indication of whether the source sentence was intended to specify the child's activity as volitional. 'Play' is classed as volitional without a stated test, though the specification requires a volitional predicate to be usable with a purposive adverb or imperative.",
+              "type": "semantic_error",
+              "correction": "Add a note confirming that 'pelu' passes the volitionality test (e.g., usable in an imperative), or justify its volitional classification explicitly.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2333,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The justification says 'pelu' passes the imperative test as bare 'pelu!'. The specification's imperative is marked by the particle /ʁu/ (e.g., 'kati taːlis ʁu'), so a bare 'pelu!' is not an attested imperative and does not establish volitionality.",
+              "type": "grammatical_violation",
+              "correction": "Demonstrate volitionality with the /ʁu/ imperative (e.g., 'pelu ʁu') or with a purposive adverb such as 'deliberately', as the specification describes.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2344,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss line omits the zero-marked third-person agent index on the verb 'pelu', even though the new-words entry and grammar rule say the verb carries it.",
+              "type": "glossing_error",
+              "correction": "Add an explicit zero-marker notation for the third-person agent, such as '3', in the morphemic and gloss lines, e.g., 'pe.lu-Ø' with '3' in the gloss.",
+              "priority": 3
+            },
+            {
+              "issue": "The justification for classing 'pelu' as volitional says the specification does not license a bare imperative. The specification states that the bare verb is the unmarked imperative default, with ʁu as the imperative particle, so this claim misrepresents the spec.",
+              "type": "consistency_error",
+              "correction": "Reword the justification to say that volitionality is supported by compatibility with the imperative particle ʁu and with purposive adverbs, without asserting that bare imperatives are unlicensed.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2551,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The morphemic line splits the monomorphemic roots 'kwapil' and 'pelu' into syllables ('kwa.pil', 'pe.lu') with hyphen-like segmentation, so 'pe.lu-Ø' implies a root plus zero suffix that is really a single root plus agreement.",
+              "type": "glossing_error",
+              "correction": "Segment only morphemes in the morphemic line: write 'pelu-Ø' without a syllable dot, and 'kwapil' without a syllable dot, or give syllabification separately from morpheme boundaries.",
+              "priority": 3
+            },
+            {
+              "issue": "The 'gloss' field combines the surface form, morphemic line, and gloss line into a single string, while the grammar specifies a three-line gloss format (surface, morphemic, gloss). The surface line is absent.",
+              "type": "glossing_error",
+              "correction": "Provide the surface form, morphemic segmentation, and interlinear gloss as three separate lines, as the grammar's glossing conventions require.",
+              "priority": 3
+            },
+            {
+              "issue": "'kwapil' is close in form to the attested 'kwaʃil' (run) and 'kwaɣil' (wind), which share the 'kwa-' onset and differ by one consonant in the coda or second syllable. This is a near-homophony risk that the justification does not address, although the translation did address a similar concern for 'pelu'.",
+              "type": "lexical_error",
+              "correction": "Either justify the choice of 'kwapil' against 'kwaʃil' and 'kwaɣil', or propose a root with a more distinct shape.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule justification refers to the imperative particle 'ʁu' as evidence for volitionality of 'pelu', but 'ʁu' is itself an extension item, and the lexicon's extension status for the imperative is not restated in the example. The example sentence does not include the imperative use.",
+              "type": "consistency_error",
+              "correction": "Note that the volitional classification of 'pelu' rests on the extension item 'ʁu', or add a non-extension purposive adverb test as independent support.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation offers only one sentence, and the intended source meaning is not shown. The semantic correspondence ('child played in the garden') cannot be verified against any source English text.",
+              "type": "semantic_error",
+              "correction": "Include the source sentence in the output so the semantic fidelity of the translation can be checked against it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2837,
+        "amended": false
+      }
+    ]
+  }
+}

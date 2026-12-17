@@ -1,0 +1,22 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "t'uŋ ka-si",
+            "gloss": "mountain be_black(root)-DIR.OBS",
+            "new_words": [
+                {
+                    "ka": "to be black (stative verb root; realizes as [ko] phonetically due to peripheral consonant shift)"
+                },
+                {
+                    "si": "to exist (used as an evidential marker indicating direct observation when suffixed to a predicate)"
+                }
+            ],
+            "new_grammar_rules": [
+                {
+                    "rule": "Evidential Predication: Evidential markers such as '-si' must be suffixed to a stative verb root acting as the main predicate.",
+                    "justification": "This enforces a standard predicate structure (Noun + Stative Verb + Evidential). Root forms are stored as /Ca/ (e.g., /ka/), with allophonic vowel shifts occurring automatically based on the initial consonant environment."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,244 @@
+{
+  "sentences": [
+    {
+      "conlang_sentence": "bo zam nax fak-si",
+      "gloss": "SPEC-the big cat sleep-DIR.OBS",
+      "new_words": [
+        {
+          "zam": "big"
+        },
+        {
+          "nax": "cat"
+        },
+        {
+          "fak": "sleep"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Peripheral and Coronal Vowel Shift",
+          "justification": "Underlying vowel /a/ undergoes allophonic shift. If preceded by a peripheral consonant /b, f, m, p/, /a/ becomes [o]. If preceded by a coronal consonant /n, z, s/, /a/ becomes [e]. 'ba' (SPEC) -> [bo] /b_/, 'zam' (big) -> [zem] /z_/, 'nax' (cat) -> [nex] /n_/, 'fak' (sleep) -> [fok] /f_/. The underlying forms are 'ba', 'zam', 'nax', and 'fak'."
+        }
+      ],
+      "english_sentence": "The big dog is sleeping.",
+      "sentence_index": 1
+    },
+    {
+      "conlang_sentence": "tux ni-in gyk-si",
+      "gloss": "book 1SG-POSS exist.at-INTERR-DIR",
+      "new_words": [
+        {
+          "tux": "book (noun)"
+        },
+        {
+          "gyk": "to be located/to exist (interrogative form of new verb 'gok')"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Possessive suffixation for pronouns",
+          "justification": "The provided possessive rule only defined behavior for consonant-final roots. Since the 1st-person pronoun 'ni' is vowel-final, it is phonologically linked to the coronal suffix '-in' because its root 'n' is coronal, providing consistency with the morphological exception handling."
+        },
+        {
+          "rule": "Existence Verb formation",
+          "justification": "The language lacked an existential verb ('to be'). 'Gok' (CVC root) was derived to fulfill the need for location and existence predicates, allowing the application of the specified Interrogative Structure."
+        }
+      ],
+      "english_sentence": "Where is my book?",
+      "sentence_index": 2
+    },
+    {
+      "conlang_sentence": "gap-si",
+      "gloss": "give-DIR.OBS",
+      "new_words": [],
+      "new_grammar_rules": [
+        {
+          "rule": "Pro-drop Sentence Structure",
+          "justification": "The language lacks a 3rd person pronoun, and subjects are commonly omitted (pro-drop) in the absence of explicit nouns."
+        },
+        {
+          "rule": "Peripheral Consonant Allophony",
+          "justification": "The root 'gap' (to give) is realized phonetically as [gop] due to the vowel shift rule where /a/ becomes [o] after peripheral consonants (g, p, etc.). The orthographic representation 'gap' maintains the underlying phonemic form."
+        }
+      ],
+      "english_sentence": "She will give him water.",
+      "sentence_index": 3
+    },
+    {
+      "conlang_sentence": "zux pok ko sest-la-si tek-ni-si",
+      "gloss": "yesterday child that house-LOC-be_at walk-3SG.AGT-EVID",
+      "new_words": [
+        {
+          "pok": "child (root 'pak'; peripheral 'p' and 'k' trigger 'a' to 'o' shift)"
+        },
+        {
+          "ko": "that (demonstrative pronoun; peripheral 'k' causes 'a' to 'o' shift)"
+        },
+        {
+          "sest": "house (root 'sast'; coronal 's' and 't' trigger 'a' to 'e' shift)"
+        },
+        {
+          "sest-la-si": "to be at the house (verb-serialized construction: 'sest' (house) + '-la' (locative verbalizer) + '-si' (evidential))"
+        },
+        {
+          "tek-ni-si": "walked (root 'tak'; coronal 't' and 'k' trigger 'a' to 'e' shift; '-ni' agentive agreement suffix; '-si' evidential)"
+        },
+        {
+          "zux": "yesterday (adverb of time)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Peripheral/Coronal Vowel Harmony",
+          "justification": "Peripheral phonemes (/m/, /p/, /k/) trigger /a/ -> [o]. Coronal phonemes (/t/, /s/, /n/, /l/) trigger /a/ -> [e]. If ambiguous, root vowel is retained."
+        },
+        {
+          "rule": "Split-S Alignment (Agentive Agreement)",
+          "justification": "Required for intransitive verbs of motion/volition. Suffix '-ni' added to the verb to indicate the subject is the agent of the walk."
+        },
+        {
+          "rule": "Locative Verbalizer '-la'",
+          "justification": "Morphological strategy to convert static nouns into locative predicates, necessitated by the lack of case marking."
+        },
+        {
+          "rule": "SOV Word Order",
+          "justification": "Strict SOV alignment requires temporal adverbs ('zux') to precede the subject or object in the sentence clause."
+        }
+      ],
+      "english_sentence": "This child walked to that house yesterday.",
+      "sentence_index": 4
+    },
+    {
+      "conlang_sentence": "mopsi",
+      "gloss": "mop-si (hunger-DIR)",
+      "new_words": [
+        {
+          "mop": "hunger (root; allophonic variant of 'map' via assimilation to peripheral /m/)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Vowel assimilation: The root vowel /a/ shifts to [o] when preceded by a peripheral consonant (bilabial or velar).",
+          "justification": "This rule ensures phonological consistency by triggering the shift of /a/ to [o] in the presence of the bilabial consonant /m/, correcting the previous error."
+        }
+      ],
+      "english_sentence": "Are you hungry?",
+      "sentence_index": 5
+    },
+    {
+      "conlang_sentence": "bo p'on fosk ni-un gopt",
+      "gloss": "DET.ADJ red bird 1SG-DAT give-IMP.[2SG]",
+      "new_words": [
+        {
+          "p'on": "red"
+        },
+        {
+          "gop": "give"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Imperative Mood: Marked by the suffix -t attached to the verb root, implying a 2SG subject.",
+          "justification": "Provides necessary subject clarity while maintaining efficient morphological structure."
+        },
+        {
+          "rule": "Dative Case Marking: Indirect objects are marked via the suffix -un attached to the pronoun base, ensuring distinction from the possessive suffix -in.",
+          "justification": "Resolves the identified morphological ambiguity where -in was previously overloaded with possessive semantics."
+        },
+        {
+          "rule": "Phonotactic Vowel Harmony: Root vowels shift from /a/ to /o/ when preceded by a peripheral ejective consonant (p', t', k') to satisfy phonological constraints.",
+          "justification": "Corrects the lexical realization of 'p'an' to 'p'on' to comply with established sound laws."
+        },
+        {
+          "rule": "SOV Syntactic Ordering: The direct object (The red bird) precedes the indirect object (to me), which precedes the imperative verb (give).",
+          "justification": "Resolves syntactic ambiguity by standardizing the constituent order for imperative transitive clauses."
+        }
+      ],
+      "english_sentence": "Give me the red bird!",
+      "sentence_index": 6
+    },
+    {
+      "conlang_sentence": "ba net li t'ep kok-si",
+      "gloss": "DET woman CONJ man speak-OBS",
+      "new_words": [
+        {
+          "net": "woman (neologism derived from root /nat/, realized as /net/ due to coronal harmony with /n/)"
+        },
+        {
+          "t'ep": "man (neologism derived from root /t'ap/, realized as /t'ep/ due to coronal harmony with /t'/)"
+        },
+        {
+          "li": "conjunction particle (standard function word used to connect nouns)"
+        },
+        {
+          "kok": "speak (realization of root /kak/ shifting to /kok/ due to peripheral consonant /k/)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Coronal-triggered Vowel Shift",
+          "justification": "Roots containing the phoneme /a/ shift to [e] when appearing with coronal consonants (like /n/ or /t'/) to maintain phonotactic constraints."
+        },
+        {
+          "rule": "Peripheral-triggered Vowel Shift",
+          "justification": "Verbal roots containing the underlying phoneme /a/ shift to [o] when followed by peripheral consonants (like /k/) to maintain phonotactic constraints."
+        },
+        {
+          "rule": "Noun Coordination via Particle",
+          "justification": "To maintain SOV structure while adhering to established grammatical standards, noun conjunction is handled by the particle 'li' rather than suffixation."
+        }
+      ],
+      "english_sentence": "The woman and the man are talking.",
+      "sentence_index": 7
+    },
+    {
+      "conlang_sentence": "p'op'is moka ze:k",
+      "gloss": "fish-PL water see:NEG",
+      "new_words": [
+        {
+          "moka": "water"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Plurality is marked through initial consonant reduplication followed by the vowel /a/, which shifts to /o/ when the root begins with a peripheral consonant. For 'p'is', this results in 'p'op'is'.",
+          "justification": "Maintains the established phonological rule regarding peripheral consonants."
+        },
+        {
+          "rule": "Transitive verbs require an explicit object. In an SOV language structure, the non-human subject (agent) precedes the object and the verb.",
+          "justification": "Addresses the syntactic incompleteness issue identified in the assessment."
+        },
+        {
+          "rule": "Non-human subjects are explicitly marked by their position at the head of the sentence structure. No additional particle is required; the sentence order S-O-V satisfies the requirement.",
+          "justification": "Clarifies the ambiguity regarding 'explicit marking' by defining positional marking as the syntactic mechanism."
+        }
+      ],
+      "english_sentence": "I do not see three cats.",
+      "sentence_index": 8
+    },
+    {
+      "conlang_sentence": "t'uŋ ka-si",
+      "gloss": "mountain be_black(root)-DIR.OBS",
+      "new_words": [
+        {
+          "ka": "to be black (stative verb root; realizes as [ko] phonetically due to peripheral consonant shift)"
+        },
+        {
+          "si": "to exist (used as an evidential marker indicating direct observation when suffixed to a predicate)"
+        }
+      ],
+      "new_grammar_rules": [
+        {
+          "rule": "Evidential Predication: Evidential markers such as '-si' must be suffixed to a stative verb root acting as the main predicate.",
+          "justification": "This enforces a standard predicate structure (Noun + Stative Verb + Evidential). Root forms are stored as /Ca/ (e.g., /ka/), with allophonic vowel shifts occurring automatically based on the initial consonant environment."
+        }
+      ],
+      "english_sentence": "There is a black mountain.",
+      "sentence_index": 9
+    }
+  ],
+  "progress": {
+    "completed": 9,
+    "total": 10
+  }
+}

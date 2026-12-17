@@ -1,0 +1,161 @@
+# Grammar
+
+## Morphology
+
+**Conventions.** Glosses use small capitals in the original, rendered here as upper case: SUBJ (subject marker ta˧), OBJ (object marker ʔu˩), GEN (genitive na˧˥), DAT (dative kin˩), NEG, PFV (perfective), NPST/PST (nonpast/past), CLI/CLII (subject Class I/II), OBJ.CLI/OBJ.CLII (object Class I/II), IO.ANIM (animate indirect object), PL (plural). Items marked **[ext.]** are proposed extensions that go beyond the source material, added so the grammar is usable. They are consistent with the stated rules but are not attested in the original description.
+
+### Sound System
+
+**Tone.** Every syllable carries one of the tones ˩, ˧, ˥ or a contour. Tone is the main way to distinguish words with identical segments. Tone must be written and pronounced correctly, since omitting it changes the word. The question word and an uncommon content word share a segmental shape but differ in tone:
+- /ʃuː˧/ "what" (interrogative; used in questions, see Syntax)
+- /ʃuː˩/ (uncommon monosyllabic content item)
+
+**Vowel length.** Length is contrastive for all three vowels, and length often comes with a more complex tone:
+- /ʃin˩/ (common, short) vs. /ʃiːn˥/ (uncommon, long)
+
+Long vowels often carry contours (rising, falling, dipping, rising-falling). In fast speech these are simplified, but written forms should keep the full contour, as in /ɣiː˩˥˩na˧/.
+
+**Stress.** Stress is always on the final syllable of a word and is not contrastive. For verbs, stress falls on the agreement suffix, because each suffix is a full syllable. This is why the perfective tone shift (see Tense, Aspect, and Mood) targets the stem-final syllable, not the word-final one.
+
+**Onsets and codas.** Permitted onset clusters are a stop or fricative plus /l, ɾ, r, j, w/, for example /kɾi˧na˥/. Heterosyllabic clusters are allowed where the first consonant is a legal coda and the second is a single onset:
+- /kaɾ˩ʃaː˧˥/ "run" (citation form; ɾ is a sonorant coda, so it may precede the obstruent onset ʃ)
+- /ʔat˩ma˧/ "(uncommon word)" (obstruent coda /t/ before sonorant onset /m/)
+
+Within a single word, obstruent codas may not precede obstruent onsets, so /*ʃaːk˩ti˧/ is ungrammatical. This restriction applies within morphological words only. Function items and other separate words are phonologically independent, so an obstruent coda may precede an obstruent onset across a word boundary, as in /ʃaːk˩ ta˧ θa˩ɭi˩ʃi˧/. The restriction governs the plural (see Plural).
+
+### Word Classes
+
+| Class | Inflection | Notes |
+|---|---|---|
+| Content nouns | Optional plural | Lexical gender; disyllabic or longer typically |
+| Function items | None | Case markers, postpositions, question word; never pluralize |
+| Verbs | Prefixes + stem + tense/gender suffix | Verb is always clause-final |
+| Modifiers (adjectives) | **[ext.]** Uninflected | Precede the noun they modify |
+
+Pronouns are not listed in the source. **[ext.]** Pronominal objects and indirect objects are expressed by verb prefixes alone. The subject suffix carries no person information, so pronominal subjects are expressed by a free pronoun, which is a function item that does not pluralize, or are left implicit in context. Person distinctions are not defined in this grammar.
+
+### Overall Type
+
+The language is mildly synthetic. Most words are built from a root plus a small number of affixes. Verbs carry the heaviest morphology, and nouns carry very little. Affixes are fused: one suffix often encodes tense and gender class together.
+
+### Nouns and Gender
+
+Every noun belongs to one of two genders, Class I (animate) or Class II (inanimate), assigned lexically. Nouns take no gender marking themselves. Gender surfaces on the verb through subject agreement.
+- /ʋar˥ti˥˩/ "bird" (Class I; verb agreement uses the CLI forms)
+- /ba˧la˧˥/ "fruit" (Class II; verb agreement uses the CLII forms)
+- /ʋu˧li˧/ "child" (Class I **[ext.]**: an animate noun, lexically assigned to Class I. Being Class I is a property of the noun itself, not a consequence of its use as an indirect object. Animate nouns used as indirect objects are indexed with the IO.ANIM prefix.)
+
+### Case
+
+The language is nominative–accusative. Case is marked by a separate function item placed after the noun phrase.
+
+| Marker | Function | Applies to |
+|---|---|---|
+| ta˧ | SUBJ | Subject of transitive **and** intransitive verbs |
+| ʔu˩ | OBJ | Object of transitive verbs only |
+| kin˩ | DAT | Recipient or goal (postposition) |
+| na˧˥ | GEN | Possessor marker |
+
+### Plural
+
+Plural marking is optional and rarely used. Bare nouns are unmarked for number and are the default. The plural suffix /-ti/ or /-tu/ is added only to content nouns when plurality must be stressed. Its vowel follows the root's harmony class (front /-ti/ if the root has only /a/ or its rightmost harmonizing vowel is /i/; back /-tu/ if it is /u/), and it always carries mid tone ˧. Function items never pluralize. Roots ending in an obstruent coda are invariant.
+- /ba˧la˧˥ ti˧/ "fruit-PL" (root has only /a/, so front /ti/)
+- /ʋar˥ti˥˩ ti˧/ "bird-PL" **[ext.]**: /ʋar˥ti˥˩/ is a monomorphemic root whose final /ti/ is part of the root, not a suffix. Its plural is formed by adding the plural suffix in the usual way. The rightmost harmonizing vowel is /i/, so the suffix is front /ti˧/.
+- /ʃaːk˩/ "ʃaːk (PL invariant)": roots ending in an obstruent coda do not take the plural suffix, as in /ʃaːk˩ ta˧ θa˩ɭi˩ʃi˧/ "the ʃaːk falls." The coda /k/ and the following subject marker /ta˧/ are separate words, so the coda restriction does not apply across the boundary.
+
+### Verb Template
+
+Verbs are built as follows:
+
+(NEG-)(IO-)(OBJ-)STEM-(TENSE + GENDER suffix)
+
+- **Negation prefix:** /ɣa˩-/
+- **Indirect-object prefix (animate):** /sa˧-/
+- **Object prefixes:** /θi˧-/ (OBJ Class I), /ɣu˧-/ (OBJ Class II)
+- **Tense + subject-gender suffixes** (vowel alternates by harmony):
+
+| | Nonpast | Past |
+|---|---|---|
+| Class I subject | -ŋu˧ / -ŋi˧ | -ɭu˧ / -ɭi˧ |
+| Class II subject | -ʃu˧ / -ʃi˧ | -ɬu˧ / -ɬi˧ |
+
+Each suffix fuses two meanings: tense and subject gender class. The gender class is the subject agreement, so the suffix expresses agreement with the subject's class. The vowel is fixed by the harmony class of the stem alone. Prefixes (NEG, IO, OBJ) do not count toward harmony. Stems containing only /a/ take the front alternant by default.
+- /tsi˩ɾu˩ŋu˧/ "eat-NPST.CLI" (root's rightmost harmonizing vowel is /u/, so back /-ŋu˧/)
+- /θa˩ɭi˩ʃi˧/ "fall-NPST.CLII" (root's rightmost harmonizing vowel is /i/, so front /-ʃi˧/)
+- /kaɾ˩ʃaː˧˥ŋi˧/ "run-NPST.CLI" **[ext.]** (stem has only /a/, so front /-ŋi˧/)
+
+Bare stems such as /tsi˩ɾu˩/ and /θa˩ɭi˩/ are citation forms. In running text a verb must carry its tense and gender suffix.
+
+**Object and indirect-object indexing.** Object and indirect-object prefixes are obligatory when the argument is dropped or pronominal. They are optional when the argument is expressed as an overt noun phrase. **[ext.]** Only animate indirect objects are indexed. An inanimate recipient or goal is not indexed on the verb. It is expressed only by an overt noun phrase followed by the dative kin˩.
+
+### Tense, Aspect, and Mood
+
+Tense is marked by the suffix. Perfective aspect is marked by a tonal change on the stem-final syllable. **[ext.]** The change is as follows:
+- Low ˩ shifts to high ˥.
+- Mid ˧ shifts to high ˥.
+- High ˥ is unchanged.
+- Contour tones are unchanged.
+
+This tone change is a verbal inflection and works alongside the suffix.
+- /tsi˩ɾu˥ɭu˧/ "eat-PFV-PST.CLI" (perfective stem with past suffix; the stem's final syllable has been raised from low ˩ to high ˥)
+- /sa˧ɣu˧ɾa˩ɣi˥ɭi˧/ "give-PFV-PST.CLI" **[ext.]** (the stem-final syllable /ɣi˧/ has been raised from mid ˧ to high ˥; the verb is ditransitive, with animate IO and Class II object indexed by prefixes)
+
+### Negation
+
+Negation is a verbal prefix, /ɣa˩-/, attached to the front of the verb.
+- /ɣa˩tsi˩ɾu˩ŋu˧/ "NEG-eat-NPST.CLI"
+
+### Question Words
+
+Question words are ordinary words. They are not verb-based. The interrogative /ʃuː˧/ "what" is a function item and does not pluralize. **[ext.]** When it is the subject, it triggers Class II agreement on the verb. The interrogative appears in examples under Syntax.
+
+## Syntax
+
+**Basic word order.** Clauses are strictly SOV, and the verb is final in every clause. Function items mark case.
+- /ʋar˥ti˥˩ ta˧ ba˧la˧˥ ʔu˩ tsi˩ɾu˩ŋu˧/
+  bird SUBJ fruit OBJ eat-NPST.CLI
+  "The bird eats the fruit."
+
+**Head-final phrases.** Modifiers precede the heads they modify. Adpositions are postpositions that follow their noun phrase. Possessors precede possessed nouns, with the genitive marker /na˧˥/ between them.
+- /dʑiː˥ɲu˥ ba˧la˧˥/
+  ripe fruit
+  "ripe fruit" (adjective precedes noun)
+- /ʋar˥ti˥˩ na˧˥ ba˧la˧˥/
+  bird GEN fruit
+  "the bird's fruit"
+- /ʋu˧li˧ kin˩/
+  child DAT
+  "to the child" (dative /kin˩/ follows its noun phrase)
+
+**Case alignment.** The subject marker /ta˧/ is used for the subject of both transitive and intransitive clauses. The object marker /ʔu˩/ is used only for objects of transitive clauses.
+- /ba˧la˧˥ ta˧ θa˩ɭi˩ʃi˧/
+  fruit SUBJ fall-NPST.CLII
+  "The fruit falls." (intransitive subject takes /ta˧/)
+
+**Verb agreement.** The verb indexes the subject through its suffix, which also encodes the subject's gender class. Objects and animate indirect objects are indexed by prefixes. In a ditransitive clause, the verb can index all three arguments.
+- /ʋar˥ti˥˩ ta˧ ba˧la˧˥ ʔu˩ ʋu˧li˧ kin˩ sa˧ɣu˧ɾa˩ɣi˧ŋi˧/
+  bird SUBJ fruit OBJ child DAT IO.ANIM-OBJ.CLII-give-NPST.CLI
+  "The bird gives the fruit to the child."
+
+**Questions.** Content questions use word-fronting. The question word, together with the case marker that belongs to it, moves to clause-initial position. The verb remains clause-final, and the rest of the clause is unchanged. **[ext.]** The fronted unit is the question word plus its own case marker, if any. When the question word is the subject, it is fronted with /ta˧/, and the verb takes Class II agreement.
+- /ʃuː˧ ʔu˩ ʋar˥ti˥˩ ta˧ tsi˩ɾu˩ŋu˧/
+  what OBJ bird SUBJ eat-NPST.CLI
+  "What does the bird eat?" (object question word /ʃuː˧ ʔu˩/ fronted together)
+- /ʃuː˧ ta˧ θa˩ɭi˩ʃi˧/
+  what SUBJ fall-NPST.CLII
+  "What falls?" (subject question word /ʃuː˧ ta˧/ fronted together)
+
+**Negation.** Negation is expressed by the verbal prefix /ɣa˩-/, and the negated verb stays in clause-final position.
+- /ʋar˥ti˥˩ ta˧ ba˧la˧˥ ʔu˩ ɣa˩tsi˩ɾu˩ŋu˧/
+  bird SUBJ fruit OBJ NEG-eat-NPST.CLI
+  "The bird does not eat the fruit."
+
+**Number in clauses.** Plural is marked only when a speaker wants to stress plurality. Otherwise, bare nouns are used even for multiple referents.
+- /ʋar˥ti˥˩ ta˧ ba˧la˧˥ ti˧ ʔu˩ tsi˩ɾu˩ŋu˧/
+  bird SUBJ fruit-PL OBJ eat-NPST.CLI
+  "The bird eats the fruits."
+
+**Past perfective clause.** Past tense combines the past suffix with the perfective tone shift on the stem.
+- /ʋar˥ti˥˩ ta˧ ba˧la˧˥ ʔu˩ tsi˩ɾu˥ɭu˧/
+  bird SUBJ fruit OBJ eat-PFV-PST.CLI
+  "The bird ate the fruit."

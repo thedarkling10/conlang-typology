@@ -1,0 +1,846 @@
+{
+  "input_sentence": "The woman and the man are talking.",
+  "lexicon_available": true,
+  "sentence_index": 7,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "Inconsistent morpheme glossing in subject agreement sequence: 'du-i-' is glossed as 'DU.SUBJ-ANIM.SUBJ' but should follow the established convention of treating du- and i- as separate morphemes. The rule states du- is 'dual number marker' and i- is 'subject agreement gender marker for animate', so glossing should be 'DU-ANIM.SUBJ' or 'DU.SUBJ-ANIM.SUBJ' consistently",
+          "type": "glossing_error",
+          "correction": "Use consistent feature bundling notation: either 'du- (DU) i- (ANIM.SUBJ)' in linear form or ensure parenthetical notation clearly separates the two morphemes: 'du (DUAL.NUMBER) i (ANIMATE.GENDER)'",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss 'ne˩ (CONJ-and)' uses the label 'CONJ-and' which mixes grammatical category with English translation. Standard glossing practice separates these",
+          "type": "glossing_error",
+          "correction": "Gloss should be 'ne˩ (CNJCT)' or 'ne˩ (AND)' but not combine category and translation. The 'and' meaning is implicit in the CNJCT label",
+          "priority": 3
+        },
+        {
+          "issue": "Object agreement prefix 'i-' in the gloss is labeled 'OBJ.3ANIM' which is inconsistent with the grammar section stating object agreement allomorphs are 'i-/ɑ-' conditioned by vowel harmony. The gloss should indicate this is the front vowel allomorph triggered by 'we-' (imperfective aspect with /e/)",
+          "type": "glossing_error",
+          "correction": "Clarify that this 'i-' is specifically the imperfective-conditioned allomorph: either gloss as 'OBJ.3ANIM.IMPF' or add a note that front vowel /i/ is selected due to vowel harmony with preceding 'we-'",
+          "priority": 2
+        },
+        {
+          "issue": "The rule stating 'du-i- sequence consists of du- (dual number) followed by i- (subject animate gender) as separate prefix morphemes in the linear stack' is correct, but the new_grammar_rules section (rule 1) could be clearer about this being two separate morphemes rather than a single complex morpheme. The gloss obscures this separation",
+          "type": "consistency_error",
+          "correction": "Ensure glossing consistently shows morpheme boundaries: 'ʃa-du-i-we-i-roʃɑ̃nt˥' should gloss with hyphens clearly demarcating each morpheme boundary: 'ʃa (RECP) du (DU) i (ANIM.SUBJ) we (IMPFV) i (OBJ.3ANIM) roʃɑ̃nt (speak)'",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss includes 'o˥ (each.other.EMPH)' but the grammar rules state this is an 'optional discourse-pragmatic emphasizer clarifying mutual relationship'. The gloss label 'each.other.EMPH' conflates the semantic meaning with the grammatical function. The word 'o˥' means 'each other/mutual' and carries emphatic/pragmatic function, but this should be clearer",
+          "type": "glossing_error",
+          "correction": "Gloss should be 'o˥ (RECP.EMPH)' or 'o˥ (EACH.OTHER)' with a note in the morpheme entry that it carries pragmatic emphasis function in reciprocal contexts. The 'each other' meaning is literal; the emphasis is pragmatic",
+          "priority": 2
+        },
+        {
+          "issue": "New grammar rule 2 (Phonological Conditioning of Object Agreement Prefix Allomorphs) correctly identifies vowel harmony conditioning but then states 'The reciprocal construction with imperfective aspect consistently shows we-i- sequence (not we-ɑ-)'. However, the previous version's claim about 'marked we-ɑ- variant' is not explicitly addressed in the translation itself—the translation only shows we-i-, so this correction may address a problem in earlier documentation but creates potential confusion about whether the we-ɑ- variant ever appears",
+          "type": "consistency_error",
+          "correction": "Clarify in the rule or add example showing the perfective (sa-ɑ-) sequence to make vowel harmony system clear. The rule is correct but would benefit from explicit contrastive examples: 'imperfective we-i- vs. perfective sa-ɑ-'",
+          "priority": 2
+        },
+        {
+          "issue": "The 'new_grammar_rules' section includes rule 11 (Morpheme Transparency in Glossing Standards) which provides meta-linguistic guidance about glossing but is not directly about the language grammar itself. This seems inappropriately placed in grammatical rules rather than in a separate section about annotation conventions",
+          "type": "consistency_error",
+          "correction": "Move rule 11 (Morpheme Transparency in Glossing Standards) to a separate section on 'Annotation and Representation Conventions' or 'Glossing Guidelines' rather than including it as a grammatical rule about the language itself",
+          "priority": 3
+        },
+        {
+          "issue": "The sentence 'i-pis˥ ne˩ i-o˥ ʃa-du-i-we-i-roʃɑ̃nt˥ o˥' presents a coordinate structure 'i-pis˥ ne˩ i-o˥' (a person and he/she) where the second conjunct is a pronoun. The grammar rule 10 (Reciprocal Coordinate Construction vs. Discourse Anaphora) addresses this but could be clearer about whether i-o˥ is functioning as a true coordinate conjunct or as an anaphoric pronoun. If truly coordinate, we expect a nominal; if anaphoric, it should follow the nominal, not appear as a formal coordinate conjunct",
+          "type": "semantic_error",
+          "correction": "Either: (1) explicitly justify i-o˥ as a pronominal conjunct in coordinate structures (treating pronouns as valid coordinate members), or (2) reframe the sentence to show clear coordination between nominals only, with the pronoun appearing elsewhere in the clause. Current analysis treats it as a genuine conjunct but this violates typical coordinate structure constraints",
+          "priority": 2
+        },
+        {
+          "issue": "New grammar rule 3 (Object Agreement Prefix Triggering in Reciprocal Constructions) states 'The reciprocal grammatical mechanism consists of three coordinated elements: (1) ʃa- reciprocal prefix marking the reciprocal relation, (2) object agreement prefix (i- with imperfective) marking the reciprocal patient participant, (3) optional postverbal correlate o˥ providing discourse emphasis.' This treats (3) as an element of the grammatical mechanism, but earlier states o˥ is 'optional discourse-pragmatic emphasizer' suggesting it's not core to the grammatical mechanism. This is inconsistent",
+          "type": "consistency_error",
+          "correction": "Clarify whether o˥ is part of the core grammatical mechanism (then it should be obligatory or systematically present) or if it's purely pragmatic/optional (then it shouldn't be listed as one of three 'coordinated elements'). The rule should state: 'The reciprocal grammatical mechanism consists of: (1) ʃa- reciprocal prefix, (2) object agreement prefix. The postverbal o˥ is an optional discourse-pragmatic clarifier that may enhance but does not constitute the core mechanism'",
+          "priority": 2
+        },
+        {
+          "issue": "The morpheme entry for 'ɑ̃' (1SG pronoun) states 'obligatory subject agreement marker ɑ̃- on verbs' but the grammar rules indicate subject agreement marking is 'optional in neutral discourse when pronominal subject is present, obligatory in emphatic/focused contexts'. These statements conflict",
+          "type": "consistency_error",
+          "correction": "Update the morpheme entry to read: 'subject agreement marker ɑ̃- on verbs (obligatory when subject is a nominal; optional in neutral discourse when subject is this pronominal, obligatory in emphatic/focused contexts)' to align with the documented optional/emphatic conditions",
+          "priority": 2
+        },
+        {
+          "issue": "New grammar rule 1 states the morpheme ordering template is '[ʃa- RECIPROCAL (optional in reciprocals)]' suggesting reciprocals are optional, but rule 3 and rule 4 indicate reciprocals are obligatory in coordinate constructions with imperfective aspect. This is contradictory",
+          "type": "consistency_error",
+          "correction": "Clarify: ʃa- is obligatory in reciprocal constructions (when reciprocal meaning is intended), but reciprocal constructions themselves are optional depending on whether the speaker intends reciprocal semantics. Rewrite as '[ʃa- RECIPROCAL (obligatory in reciprocal constructions)]'",
+          "priority": 2
+        },
+        {
+          "issue": "Rule 7 (Animate Gender and Specificity Marking on Nominals and Pronouns) correctly identifies i- as multifunctional but the glossing conventions suggested ('SPEC-person' vs. '3SG.ANIM' vs. 'DU.SUBJ-ANIM.SUBJ') are not consistently applied in the translation. The translation glosses 'i-pis˥' as 'SPEC-person' and 'i-o˥' as '3SG.ANIM' and 'du-i-' as 'DU.SUBJ-ANIM.SUBJ' but then later uses 'ANIM.SUBJ', creating inconsistency",
+          "type": "glossing_error",
+          "correction": "Standardize glossing notation: either always use 'SPEC' for specificity, '3SG.ANIM' for pronouns, 'DU.SUBJ' for dual subject agreement, etc. The current gloss mixes 'DU.SUBJ-ANIM.SUBJ' with 'OBJ.3ANIM' creating asymmetry in feature representation",
+          "priority": 2
+        },
+        {
+          "issue": "The sentence is stated to show reciprocal construction 'speaking to each other' but the verb 'roʃɑ̃nt˥' (speak) is listed in the lexicon as 'transitive verb' with 'takes object agreement'. However, in a true reciprocal construction where subject and object are the same entity pair, calling this a 'transitive' verb may be misleading. The reciprocal revalences the verb, making it effectively intransitive (no external object), though morphologically marked for object agreement",
+          "type": "semantic_error",
+          "correction": "Clarify in the lexicon or rule that 'transitive' verbs like 'roʃɑ̃nt˥' can appear in reciprocal constructions where they retain their transitive morphology (object agreement markers) but the object is interpreted as the reciprocal patient (the other members of the subject set). This is not a reclassification but a revalencing through reciprocal derivation",
+          "priority": 2
+        },
+        {
+          "issue": "New grammar rule 4 (Coordinate Subject Agreement in Reciprocal Constructions) states 'The aggregate grammatical number is determined by: singular + singular = dual number marking (du-)' but then states this is a 'grammatical rule, not mathematical calculation'. However, the rule itself appears to perform a calculation (singular + singular). The phrasing should clarify that the grammaticality rule is 'coordinate structures trigger aggregated number marking' rather than the aggregation itself being non-mathematical",
+          "type": "consistency_error",
+          "correction": "Rewrite to emphasize: 'When two singular entities are conjoined through coordination, grammatical rules require marking the resulting coordinate noun phrase with dual number (du-), regardless of mathematical aggregation. This is a grammatical requirement triggered by coordinate structure, not a computational process'",
+          "priority": 3
+        },
+        {
+          "issue": "The new_grammar_rules section contains 11 rules, but several (especially rules 1, 4, 10) are quite lengthy and repetitive. Rule 1 is duplicated/reworded in rules 4 and 10. This suggests the rules could be better consolidated",
+          "type": "consistency_error",
+          "correction": "Consolidate overlapping rules or clearly demarcate what distinguishes rule 1 (unified morpheme ordering), rule 4 (coordinate subject agreement), and rule 10 (reciprocal coordination vs. anaphora). Currently, all three address similar phenomena with considerable overlap",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Ambiguous gender/number agreement in coordinate structure. The translation marks i-o (3SG.ANIM) as subject agreement, but the sentence has a coordinate subject (i-pis˥ ne˩ i-o˥). According to the grammar, 'in coordinate structures with conjunctions ne˩ (and), the gender/number of the first conjunct determines subject agreement marking on the shared verb.' The first conjunct is i-pis (which appears to be animate from the specificity marker and adjective agreement patterns), so the verb should mark dual or plural agreement if both conjuncts are coordinate subjects, not singular.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) clarify whether i-o˥ is a second conjunct or a separate participant, (2) change subject agreement to reflect both coordinated participants (e.g., du-i- for dual if both are animate), or (3) restructure to make i-o˥ clearly non-subject (e.g., using object agreement or different case marking).",
+              "priority": 1
+            },
+            {
+              "issue": "Lack of explicit subject agreement on matrix verb. The gloss shows 'ro.ʃɑ̃nt˥' (speak.3SG.ANIM) but according to grammar rules, 'subject agreement is obligatory on all finite verbs when the subject is expressed nominally.' The subject (i-pis˥ ne˩ i-o˥) is expressed nominally, so the verb should carry an obligatory subject agreement prefix. The form 'ro.ʃɑ̃nt˥' appears to lack this prefix.",
+              "type": "grammatical_violation",
+              "correction": "Add subject agreement prefix to the verb matching the gender/number of the coordinate subject. If coordinate subjects with first conjunct gender determining agreement, the form should be something like 'i-ro.ʃɑ̃nt˥' or 'du-i-ro.ʃɑ̃nt˥' depending on whether the coordinate subjects are marked as singular or dual.",
+              "priority": 1
+            },
+            {
+              "issue": "Unclear status of i-pis˥ grammatical features. The gloss indicates 'i-pis˥' as (3SG.ANIM-person) using the i- prefix, but according to the grammar, 'i-' on nouns marks indefinite specific reference, NOT animate gender. The gloss conflates the specificity marker with animate gender agreement. The form should be glossed as (SPEC-person) where SPEC marks indefinite specific reference, with animate gender agreement appearing only on modifying adjectives.",
+              "type": "glossing_error",
+              "correction": "Regloss 'i-pis˥' as 'SPEC-person' or 'INDEF.SPEC-person' to reflect that i- marks specificity, not gender. If the noun is animate (which pis should be based on the lexicon), the animate gender agreement would appear on adjectives modifying it, not on the noun itself in this position.",
+              "priority": 1
+            },
+            {
+              "issue": "Inconsistency between the new grammar rule and the established case system. The proposed rule states 'The animate gender marker i- on the noun triggers coreferential animate gender agreement on the verb's subject agreement position.' However, according to the lexicon and case system, 'i-' on nouns marks SPECIFICITY, not gender. This directly contradicts the documented morphological system where gender is marked on adjectives/verbs, not on nouns themselves (except through the pronominal system).",
+              "type": "consistency_error",
+              "correction": "Revise the new grammar rule to correctly identify that i- marks specificity on nouns, and that animate gender agreement on the verb is triggered by the noun's inherent gender (pis is animate) combined with the nominal structure of the subject, not by the i- specificity marker itself. The specificity marker and gender agreement are orthogonal grammatical phenomena.",
+              "priority": 1
+            },
+            {
+              "issue": "Subject agreement determination in coordinate structures is underdetermined. The grammar states the gender/number of the first conjunct determines agreement, but doesn't specify whether a singular animate noun + singular animate pronoun creates singular or dual agreement, or whether both conjuncts' features combine. The sentence presents i-pis˥ (singular animate with specificity marker) ne˩ i-o˥ (3SG.ANIM pronoun), making the aggregate number ambiguous.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the number agreement rule: either (1) coordinate subjects trigger plural/dual agreement even if both are singular, or (2) agreement reflects only the first conjunct's number (singular + singular = singular). Apply the clarified rule consistently to this sentence.",
+              "priority": 1
+            },
+            {
+              "issue": "The new grammar rule presents specificity marking as a gender agreement phenomenon when it is actually a case-like nominal marking independent from gender. The rule 'Gender/Number Agreement with Existential Reference' mischaracterizes the linguistic phenomenon. The specificity marker i- and animate gender agreement i- are homophonous distinct morphemes serving different functions (as documented in lexicon entry 12 i-).",
+              "type": "consistency_error",
+              "correction": "Rename and reformulate the new grammar rule to properly distinguish specificity marking (a nominal prefix marking indefinite specific reference) from gender agreement (a verb/adjective system marking inherent gender of referents). The rule should explain how the animate gender of the nominal subject triggers gender agreement on the verb, independent of whether the noun carries a specificity marker.",
+              "priority": 1
+            },
+            {
+              "issue": "Missing tonal analysis of the form 'ro.ʃɑ̃nt˥'. The final syllable carries high tone marking (˥), consistent with the lexicon entry for ro.ʃɑ̃nt˥. However, if this verb were to receive subject agreement prefixes, the interaction between prefix morphology and tonal marking needs clarification. The gloss does not address whether prefix attachment affects the stem's tone.",
+              "type": "phonological_violation",
+              "correction": "Verify that subject agreement prefix addition (if implemented) does not violate phonological tone marking. Ensure the final syllable of the entire verb form retains high tone marking consistent with the lexicalized form.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential misanalysis of coordinate subject interpretation. The sentence could be interpreted as: (a) two separate subjects ('a person and he speak'), (b) a single coordinate subject ('a person and he [together] speak'), or (c) a speaker introducing two distinct topics. The gloss does not clarify which reading is intended, affecting which subject agreement rule applies.",
+              "type": "semantic_error",
+              "correction": "Provide explicit interpretation of the coordinate structure. If two agents perform a single speaking action together, use coordinate subject agreement (option b). If the sentence describes a person speaking and separately he speaking, use a different structure. The gloss should disambiguate the intended reading.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the new grammar rule relies on analogy to 'gender agreement patterns shown in the grammar (e.g., du-pis du-i-θɑŋk shows dual number agreement)' but this example involves NUMBER agreement, not gender agreement. The rule conflates number and gender agreement mechanisms, which are distinct morphological systems.",
+              "type": "consistency_error",
+              "correction": "Provide grammatically accurate justification distinguishing number agreement (du- marking on both noun and verb) from gender agreement (i-, o-, æ- marking on verbs based on noun gender). The rule should properly account for why gender agreement appears on the verb despite specificity marking on the noun.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'and 3SG.ANIM-he/she' treats 'ne˩' as part of the second conjunct's subject agreement, but the grammar shows 'ne˩' as an independent conjunction particle appearing between constituents. The gloss should separate the conjunction from the pronoun.",
+              "type": "glossing_error",
+              "correction": "Regloss as: 'i-pis˥ / and / i-o˥ / ro.ʃɑ̃nt˥' to show the conjunction as a separate morpheme. The conjunction 'ne˩' should be glossed independently as CONJ or AND, not absorbed into the pronoun gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "No explicit handling of object agreement. The verb 'ro.ʃɑ̃nt˥' (speak) is glossed as transitive (taking object agreement according to lexicon), but the sentence contains no overt object. According to the grammar, 'transitive verbs mark both subject and object agreement through infixes inserted into the verb complex.' The gloss should indicate whether object agreement is null/unmarked or whether an object is implied.",
+              "type": "glossing_error",
+              "correction": "Clarify whether ro.ʃɑ̃nt˥ in this context is functioning as an intransitive (they speak [period]) or transitive (they speak [something unspecified]). If transitive, mark the object agreement infix position. If intransitive, verify this interpretation aligns with lexicon entry for ro.ʃɑ̃nt˥.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon lists ro.ʃɑ̃nt˥ as 'transitive' and 'frequent root; forms ro.ʃɑ̃nt˥ (high tone final syllable); subject and object agreement markers attach.' The absence of overt object agreement marking in the provided form suggests either: (a) the verb is functioning intransitively in this context, (b) object agreement is zero/unmarked, or (c) the verb form is incomplete. The gloss does not clarify which case applies.",
+              "type": "glossing_error",
+              "correction": "Either add object agreement marking to the verb form (e.g., 'ro.ʃɑ̃nt˥' should become 'i-o-ro.ʃɑ̃nt˥' if object is 3SG.ANIM or similar based on grammar), or clarify that this is an intransitive usage. Update the gloss to reflect the actual grammatical structure.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 2047,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Inconsistent analysis of coordinate subject number agreement rule",
+              "type": "grammatical_violation",
+              "correction": "The rule states 'When two nominals are conjoined with the conjunction ne˩ (and), the resulting coordinate structure triggers plural or dual number agreement on the verb.' However, the example i-pis˥ ne˩ i-o˥ (a certain person and he/she) contains two singular nominals that should trigger dual agreement (du-i-) on the verb. The rule correctly identifies this, but the justification conflates the specificity marker i- on the noun with gender agreement i- on the verb. The specificity marker i- on i-pis˥ is distinct from gender agreement, as documented in the grammar (entry 12). The verb du-i-ro.ʃɑ̃nt˥ correctly carries du-i- (dual animate agreement), but the explanation should clarify that i-pis˥ is marked for specificity (not gender), while the verb's i- in du-i- marks animate gender agreement in the dual form.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing does not clearly separate specificity marking from gender marking",
+              "type": "glossing_error",
+              "correction": "The gloss 'INDEF.SPEC-person' correctly identifies the specificity marker but could be clearer about its distinction from gender agreement. The grammar documentation (entry 12) emphasizes that these are homophonous but distinct morphemes. The gloss should perhaps note: 'SPEC-person [where SPEC marks indefinite specific reference, distinct from animate gender agreement]' or use a footnote distinguishing specificity (on noun) from gender agreement (on verb/adjective).",
+              "priority": 3
+            },
+            {
+              "issue": "New grammar rule about coordinate subject agreement may overlap with existing inflectional dual system",
+              "type": "consistency_error",
+              "correction": "The grammar already specifies that du- is a dual number marker used in nominals and verbs. The new rule about coordinate subject agreement states that conjoining two singular animate nominals triggers du-i- on the verb. This appears consistent with existing rules, but the justification should explicitly state: 'The dual number agreement (du-i-) reflects the aggregate of two singular entities forming a dual pair, consistent with the language's inflectional dual system where du- marks dual number on both nominals and verbs.' This would strengthen the rule's grounding in existing morphology.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description could be more precise about subject vs. object agreement positioning",
+              "type": "grammatical_violation",
+              "correction": "The rule states that du-i- appears 'on the subject agreement position of the verb stem,' which is accurate but could be clearer. According to the grammar, the template is [Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement Infix] [Stem]. The du-i- should appear in the subject agreement position. The example ro.ʃɑ̃nt˥ shows du-i-ro.ʃɑ̃nt˥, which correctly places du-i- before the stem. This is correct, but the rule could specify 'in the subject agreement prefix position preceding all aspect markers' for complete accuracy.",
+              "priority": 3
+            },
+            {
+              "issue": "Potential ambiguity in coordinated subject interpretation with different genders",
+              "type": "semantic_error",
+              "correction": "The rule addresses coordinate subjects with two animate nominals, but the grammar documentation suggests the language distinguishes three genders (animate, inanimate, abstract). The rule should specify: 'When both conjuncts are animate, dual animate agreement (du-i-) is used. When conjuncts have mixed gender, gender resolution follows [language-specific rule not provided in current documentation].' Currently, the rule only covers the animate-animate case, leaving mixed-gender coordination unspecified.",
+              "priority": 2
+            },
+            {
+              "issue": "New lexical item 'ro.ʃɑ̃nt˥' (speak.DUAL) requires verification",
+              "type": "lexical_error",
+              "correction": "The example uses du-i-ro.ʃɑ̃nt˥ as 'DUAL-ANIM-speak.DUAL', suggesting ro.ʃɑ̃nt˥ is a verb meaning 'speak.' The lexicon (entry 50) lists ro.ʃɑ̃nt˥ as 'speak; say' (frequent root verb). However, the gloss marks this as '.DUAL' as if the stem itself carries dual marking. The stem ro.ʃɑ̃nt˥ should not carry intrinsic dual marking; du-i- is the subject agreement prefix marking dual. The gloss should be corrected to 'DUAL-ANIM-speak' (not 'DUAL-ANIM-speak.DUAL').",
+              "priority": 1
+            },
+            {
+              "issue": "Coordinate subject rule does not address subject ellipsis in coordinate structures",
+              "type": "grammatical_violation",
+              "correction": "The grammar documentation (Coordination section) explicitly states that subject ellipsis in coordinate structures is pragmatically determined and 'not grammatically required by the conjunction.' The new rule about coordinate subject agreement should acknowledge this: 'The coordination rule applies when both subjects are expressed nominally. When subject ellipsis occurs in the second conjunct (pragmatically determined), subject agreement marking may optionally remain on the verb or be elided, depending on discourse context.' This would prevent confusion about when the rule applies.",
+              "priority": 2
+            },
+            {
+              "issue": "Example sentence structure should be verified for SOV compliance",
+              "type": "grammatical_violation",
+              "correction": "The example 'i-pis˥ ne˩ i-o˥ du-i-ro.ʃɑ̃nt˥' follows SOV structure with two subjects (i-pis˥, i-o˥) and verb (du-i-ro.ʃɑ̃nt˥) with no overt object. This is grammatically correct. However, the grammar states that 'Clause-level particles (future mo˩, negation fɑ˥, evidentials tʃe˥ and fɑ˩) appear clause-initially, preceding the subject.' The example lacks such particles, which is acceptable but should note that in complete clauses with negation, evidentials, or future markers, they would appear before i-pis˥.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1890,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'SPEC-person and 3SG.ANIM-he/she DUAL-ANIM-speak' is misleading. The 'and' in the gloss appears between 'SPEC-person' and '3SG.ANIM-he/she', but according to the sentence structure, 'ne˩' (and) should be a separate conjunction linking two nominals in the clause, not part of the morphological breakdown of a single word.",
+              "type": "glossing_error",
+              "correction": "The gloss should be restructured to show 'ne˩' as an independent conjunction: 'i-pis˥ (SPEC-person) ne˩ (and) i-o˥ (3SG.ANIM-he/she) du-i-ro.ʃɑ̃nt˥ (DUAL-ANIM-speak)' to reflect the clause structure more accurately.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states that 'two singular animate entities (i-pis˥ 'a certain person' and i-o˥ 'he/she [animate]') combine to form a dual semantic aggregate' triggering 'du-i-' on the verb. However, the grammar specification indicates that subject agreement marking is 'typically omitted when a pronominal subject is present' in neutral discourse. The example presents a coordinate structure with a nominal (i-pis˥) and a pronominal (i-o˥), which creates ambiguity about whether subject agreement should obligatorily appear or only optionally.",
+              "type": "grammatical_violation",
+              "correction": "The rule should explicitly clarify the interaction between coordinate subject number agreement and the pronominal subject agreement omission rule. It should specify whether coordinate structures with mixed nominal/pronominal subjects require subject agreement marking (as the example suggests) or whether the neutral discourse omission rule applies.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule justification claims the language 'employs an obligatory subject agreement system' and states that 'The specificity marker i- on the noun i-pis˥ is distinct from and homophonous with the animate gender marker i- that appears as part of the du-i- dual animate agreement prefix on the verb.' However, this requires learners to distinguish two homophonous morphemes based solely on syntactic position, which creates potential for confusion in parsing.",
+              "type": "consistency_error",
+              "correction": "While the distinction is grammatically valid, the rule should include a note acknowledging this parsing ambiguity and providing explicit guidance for distinguishing the specificity marker i- (on nominal pis) from the gender marker i- (in verbal prefix du-i-). This would improve clarity without changing the grammatical content.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure 'i-pis˥ ne˩ i-o˥ du-i-ro.ʃɑ̃nt˥' uses 'ro.ʃɑ̃nt˥' (speak verb), but the morphological breakdown in the new_grammar_rules section describes the verb form as carrying 'du-i-' prefix with 'no intrinsic dual marking on the stem itself—the dual value is expressed solely through subject agreement.' However, 'ro.ʃɑ̃nt˥' appears to be a bare stem with high tone marking, and there is no visible indication of how the subject agreement prefix 'du-i-' attaches to form the complete verb.",
+              "type": "phonological_violation",
+              "correction": "The rule should clarify whether the verb form should be represented as 'du-i-ro.ʃɑ̃nt˥' (with the prefix visually attached) or whether 'ro.ʃɑ̃nt˥' is shorthand. If 'ro.ʃɑ̃nt˥' is the actual surface form, the morphological analysis in the rule should be updated to reflect actual morphophonological processes occurring at the prefix-stem boundary.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule states: 'When both conjuncts are animate singulars, they aggregate into a dual pair, triggering dual animate subject agreement marking (du-i-) on the verb in the subject agreement prefix position, preceding all aspect markers and the verb stem.' However, the sentence contains no overt aspect markers (no we-, sa-, or ç-), making it unclear whether the du-i- prefix is correctly positioned or whether the positioning rule is fully illustrated by this example.",
+              "type": "consistency_error",
+              "correction": "Consider providing an additional example showing du-i- positioned with explicit aspect marking (e.g., 'du-i-we-ro.ʃɑ̃nt˥' for dual animate imperfective speak) to fully illustrate the prefix ordering rule as stated.",
+              "priority": 3
+            },
+            {
+              "issue": "The new_words entry for 'i-pis˥' describes it as 'noun with indefinite specific reference marker i-; pis is an animate noun root meaning 'person''. However, this entry treats i-pis as a single lexical item, when according to the grammar, the specificity marker i- is a productive prefix that can attach to any noun. The entry should clarify whether i-pis is being listed as an illustration of productive morphology or as a fixed lexical item.",
+              "type": "lexical_error",
+              "correction": "Clarify in the entry that 'i-pis˥' is an example of productive specificity marking applied to the root noun 'pis˥', not a fixed lexical item. Alternatively, if treating it as a fixed entry for pedagogical purposes, note that it represents a productive pattern rather than an idiosyncratic form.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2070,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "In the gloss for 'du-i-we-ro.ʃɑ̃nt˥', the aspect prefix ordering appears to violate the stated template. The gloss shows 'DUAL-ANIM-IMPFV-speak', but according to the grammar (Aspect Prefix Ordering section), the template should be [Inceptive] [Perfective/Habitual] [Imperfective] [Stem]. The morpheme du-i-we-ro.ʃɑ̃nt˥ correctly places imperfective (we-) before the stem, but the breakdown should clarify that du-i is DUAL.ANIM subject agreement (not strictly an aspect marker) preceding the aspect marker we-.",
+              "type": "glossing_error",
+              "correction": "The gloss should more accurately represent the morpheme boundaries: du-i- (dual animate subject agreement) + we- (imperfective aspect) + ro.ʃɑ̃nt˥ (speak stem). The notation 'DUAL-ANIM-IMPFV-speak' is acceptable but could be clearer about which elements are agreement vs. aspect markers.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states 'Coordinate Subject Number Agreement in Mixed Nominal-Pronominal Structures' but the grammatical justification section discusses obligatory agreement marking in coordinate structures more broadly. The rule title is specific to 'mixed nominal-pronominal' structures, yet the broader principle applies to all coordinate subject structures. The title may be overly narrow.",
+              "type": "consistency_error",
+              "correction": "Consider whether the rule title should be more general ('Obligatory Subject Agreement in Coordinate Structures') or whether the rule description should be restricted to mixed coordinate structures only. The current grammar does support obligatory subject agreement in coordinate structures generally.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'i-pis˥ ne˩ i-o˥ du-i-we-ro.ʃɑ̃nt˥' contains a specificity marker i- on the nominal (i-pis˥, 'a certain person') and an animate gender marker i- on the pronoun (i-o˥, 'he/she'). The gloss correctly identifies these as homophonous distinct morphemes, but the new grammar rule does not explicitly address how specificity marking on nominals interacts with coordinate subject agreement and subject agreement marking on verbs. This interaction deserves explicit clarification.",
+              "type": "glossing_error",
+              "correction": "Add a note in the new_grammar_rules section explicitly stating that specificity marking (i-) on nominals in coordinate structures is distinct from animate gender markers on pronouns and verbs, and that both elements can appear in the same clause without confusion because they occupy different syntactic positions (noun prefix vs. pronoun/verb agreement position).",
+              "priority": 2
+            },
+            {
+              "issue": "The rule states that 'specificity marker i- (on nominal pis) is distinct from the animate gender marker i- (in the dual animate prefix du-i-), differentiated by syntactic position'. This is accurate, but the gloss notation could be clearer. The morpheme du-i- is described as 'dual animate subject agreement prefix,' but the breakdown in the justification treats du- and i- as potentially separate elements. The grammar section clarifies du-i- as a fused morpheme, which should be reflected in both the gloss and the morpheme boundary notation.",
+              "type": "glossing_error",
+              "correction": "Consider whether du-i- should be notated as a single fused morpheme (DU.ANIM) or as two separate elements (DU-ANIM). The grammar section suggests these are separate but ordered elements within subject agreement. Current gloss 'DUAL-ANIM-IMPFV-speak' treats them as separable, which is consistent with the morpheme ordering template.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule provides extensive detail about prefix ordering and morpheme positions but does not explicitly address whether subject agreement marking remains obligatory in coordinate structures even when both conjuncts share identical person/number/gender features. The rule states it overrides 'neutral discourse omission rule,' but the conditions under which the rule applies could be more precisely defined.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether obligatory subject agreement marking in coordinate structures applies regardless of whether the conjuncts have identical features, or whether special marking is only required when features differ between conjuncts. The example (i-pis˥ ne˩ i-o˥) shows aggregation of two singular animates into a dual, which is a feature change. Additional examples showing identical-feature coordination would strengthen the rule formulation.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure follows SOV word order correctly (Subject Object Verb: i-pis˥ ne˩ i-o˥ [subjects] du-i-we-ro.ʃɑ̃nt˥ [verb]), but no explicit object is present. The sentence is structurally equivalent to 'A person and he/she are speaking/spoke together.' The gloss description does not address whether ro.ʃɑ̃nt˥ (speak) is an intransitive or transitive verb in this context, or whether an implicit object (each other? a topic?) is understood.",
+              "type": "semantic_error",
+              "correction": "The lexicon entry for ro.ʃɑ̃nt˥ (entry in LEXICON section) states it is 'transitive; subject and object agreement.' In the example sentence, no overt object appears and no object agreement infix appears in the verb form (du-i-we-ro.ʃɑ̃nt˥ shows no -ɑ-/-o-/-u- object agreement markers). This is consistent with the grammar rule that object agreement is suppressed when no overt object nominal is present, but the meaning (speaking with whom/what?) remains unclear.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 2524,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Morpheme ordering violation in reciprocal construction: ʃa-du-i-o˥ appears to show reciprocal prefix before subject agreement, but the stated rule says reciprocal 'ʃa-' should precede subject agreement 'du-i-'. However, the glossing shows 'ʃa-du-i-o˥' which correctly reflects this ordering, making this internally consistent but requires verification against the prefix ordering template which states '[Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement] [Stem]'. The reciprocal marker placement appears to bypass this template entirely.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether reciprocal markers occupy a distinct morphological position in the prefix stack above subject agreement, or whether they should be integrated into the stated prefix ordering template. The current grammar (entry 16) shows: '[Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement] [Stem]' but reciprocal markers are not mentioned in this template.",
+              "priority": 1
+            },
+            {
+              "issue": "Object agreement infix position unclear in reciprocal construction: The form 'ʃa-du-i-we-ro.ʃɑ̃nt˥' should contain an object agreement infix according to grammar rules (object agreement infixes appear post-aspect, pre-stem). However, no infix appears between 'we-' (imperfective) and 'ro.ʃɑ̃nt˥' (stem). The object 'o˥' (each other) requires object agreement marking, but this appears absent from the verb complex.",
+              "type": "grammatical_violation",
+              "correction": "Insert appropriate object agreement infix for the pronominal object 'o˥' (each other). The form should likely be 'ʃa-du-i-we-[OBJ.AGR]-ro.ʃɑ̃nt˥' where [OBJ.AGR] represents the infix for animate third person object (either -ɑ- or -i- depending on phonological context). Without this infix, the verb lacks explicit object agreement despite taking a pronominal object.",
+              "priority": 1
+            },
+            {
+              "issue": "Tone marking on 'ro.ʃɑ̃nt˥' appears unexplained: The verb 'ro.ʃɑ̃nt˥' (speak) is listed in the lexicon (entry 76) as taking tone marking on the final syllable. However, in the sentence 'du-i-we-ro.ʃɑ̃nt˥', the tone is preserved on the stem despite prefixation. This is consistent with the stated rule that 'stem's tonal marking determines the word's phonological prosody' when attaching toneless prefixes, but the nasal vowel in 'ʃɑ̃' appears to shift the vowel quality, raising questions about whether this is proper nominalization or verbal inflection.",
+              "type": "phonological_violation",
+              "correction": "Verify that 'ro.ʃɑ̃nt˥' is the base verbal form and that the nasal vowel is inherent to the stem, not a nominalization marker. The grammar states that nominalization requires obligatory nasal vowel marking on the stem; if 'ʃɑ̃' (nasal) is inherent to the verb, this is consistent. However, if this is meant to be a nominal (which the new_grammar_rules section suggests by calling it a 'verb stem'), the morphological status should be clarified.",
+              "priority": 2
+            },
+            {
+              "issue": "Coordinate subject number agreement specification: The rule states that 'i-pis˥ ne˩ i-o˥' (a person and he/she) aggregates into 'semantic dual' triggering 'du-i-' agreement. However, the grammar's coordinate structure rules (under Coordination) state that 'coordinate subject number and gender' should be marked through dual agreement. The rule correctly identifies this as aggregating to dual, but the semantic mechanism for how two singular entities combine into dual (rather than remaining singular or becoming plural) requires clearer specification.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the semantic/grammatical rule governing number aggregation in coordinate structures: Does a singular noun + singular pronoun always form dual? Should this be explicitly stated as a grammatical rule rather than leaving it to semantic interpretation? The current formulation suggests automatic dual formation, but this should be explicitly confirmed in the number system documentation.",
+              "priority": 2
+            },
+            {
+              "issue": "Reciprocal object marking and obligatory subject agreement interaction: The new_grammar_rule states 'Obligatory Subject Agreement in Coordinate Structures' but the example shows both subject agreement (du-i-) AND reciprocal marking (ʃa-). The rule emphasizes that subject agreement is 'obligatory in coordinate structures regardless of whether overt nominal or pronominal subjects appear in discourse, overriding the neutral discourse omission rule'. However, the reciprocal construction appears to modify this by introducing additional complexity. The interaction between these two rules requires clarification: does the reciprocal marker trigger obligatory subject agreement independent of the coordinate structure rule?",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state whether reciprocal marking in coordinate structures interacts with or supersedes the obligatory subject agreement rule. Specifically, does reciprocal marking (ʃa-) independently obligate subject agreement, or does subject agreement only appear because of the coordinate structure? The current explanation suggests both rules apply simultaneously, creating redundancy.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing notation inconsistency: The gloss uses 'DU.ANIM-IMPFV-speak' for 'du-i-we-ro.ʃɑ̃nt˥' but the grammar documentation shows the morpheme ordering template as '[Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective]'. The gloss notation collapses 'du-i-' into 'DU.ANIM' (dual animate), which is correct, but the hyphenation in the gloss makes it appear that dual and animate are fused, when the grammar shows they are separate ordered elements (du- for number, then i- for gender). The gloss should clarify the morpheme boundaries more explicitly.",
+              "type": "glossing_error",
+              "correction": "Use more explicit glossing notation separating the morphemes according to actual grammatical structure. Instead of 'DU.ANIM-IMPFV', use '3DU.ANIM-IMPFV' or 'DU-ANIM-IMPFV' to show that du- and i- are separate morphological elements with distinct functions (number vs. gender). This would better reflect the stated grammar.",
+              "priority": 3
+            },
+            {
+              "issue": "New grammar rule formulation lacks integration with existing morphology: The new_grammar_rule 'Obligatory Subject Agreement in Coordinate Structures' describes 'du-i-' agreement marking but doesn't explicitly cross-reference the existing subject agreement prefix system documented in the grammar (which uses fused morphemes like 'du-i-' for 3DU.ANIM). The rule should reference the existing subject agreement documentation rather than presenting it as new information.",
+              "type": "consistency_error",
+              "correction": "Reframe the new grammar rule to emphasize the interaction between coordinate structure formation and subject agreement obligatoriness, rather than re-explaining subject agreement marking itself. The core new content is that 'subject agreement marking is obligatory in coordinate structures...overriding the neutral discourse omission rule', not the morphological form of subject agreement.",
+              "priority": 2
+            },
+            {
+              "issue": "Reciprocal marker 'ʃa-' introduces new morpheme not present in existing lexicon or grammar: The reciprocal prefix 'ʃa-' is introduced in the new_grammar_rules but does not appear in the lexicon, existing grammar documentation, or morphological templates. While the form is phonologically well-formed (ʃa- follows phonotactic constraints), its absence from the established grammatical system suggests it may be a gap in the original language specification rather than a true translation error. However, its introduction requires explicit documentation.",
+              "type": "lexical_error",
+              "correction": "Add 'ʃa-' (reciprocal marker) to the morphological documentation and potentially to the lexicon if it represents a stable, productive morpheme. Document its morphological status (bound prefix), its position in the prefix ordering template, and provide examples of its use beyond the single example given.",
+              "priority": 1
+            },
+            {
+              "issue": "Pronominal object 'o˥' (each other) requires explicit documentation: The form 'o˥' (each other) appears in the new_words list but should be clearly distinguished from the third person pronoun 'o-o' (it, inanimate). The gloss shows 'o˥' as a 'pronominal object root' taking 'object agreement marking', but the actual object agreement marking is not visible in the verb form. This creates ambiguity about whether 'o˥' is truly receiving agreement or whether the form 'ʃa-du-i-o˥' represents a distinct reciprocal construction where 'o˥' appears in a fixed position.",
+              "type": "lexical_error",
+              "correction": "Clarify the morphological status of 'o˥': Is it a pronominal object that takes object agreement infixes (in which case the verb should contain an infix), or is it a fixed pronominal element in a reciprocal construction that appears without infixation? Provide explicit documentation in the lexicon distinguishing this from the third person pronoun 'o-o' and explaining how 'o˥' interacts with the verb morphology.",
+              "priority": 1
+            },
+            {
+              "issue": "Semantic accuracy of reciprocal reading: The sentence is glossed as 'they two speak [to] each other', but the actual verb form does not explicitly encode the directional relationship ('to'). While reciprocal marking (ʃa-) presumably conveys mutual action, the gloss may over-specify the relationship. The reciprocal should indicate mutual action without necessarily implying direction.",
+              "type": "semantic_error",
+              "correction": "Adjust the gloss to remove potentially over-specified directional information. Instead of '[they two] speak [to] each other', use 'they two speak together/mutually' or simply '[they two] speak reciprocal', allowing the reciprocal marker alone to convey the mutual nature of the action without implying a specific direction.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 4608,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Object agreement infix -ɑ- appears in the corrected form but the quality assessment justification is unclear about why this specific allomorph (-ɑ-) was chosen over -i-. According to the grammar, both -ɑ- and -i- are allomorphs for 3SG.ANIM.OBJ determined by 'phonological context'. The preceding morpheme is 'we-' (imperfective); the choice of -ɑ- over -i- in this context is not explicitly justified.",
+              "type": "grammatical_violation",
+              "correction": "The grammar should clarify the phonological conditioning rule for object agreement infix allomorphs. If 'we-' conditions the -ɑ- allomorph, this should be explicitly stated in the infix selection rule rather than left to inference.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule (entry 1 in new_grammar_rules) states the prefix ordering as '[ʃa- RECIPROCAL] [du- NUMBER] [i- GENDER] [object agreement infix] [aspect prefix]'. However, the corrected form shows 'ʃa-du-i-ɑ-we-' where the aspect prefix 'we-' follows the object agreement infix -ɑ-. This contradicts the stated template which places 'aspect prefix' after the object agreement infix but doesn't clarify the exact position.",
+              "type": "grammatical_violation",
+              "correction": "The morpheme ordering template should be more precisely stated. Based on the corrected form, it should be: [ʃa-] [du-] [i-] [ɑ-] [we-] [stem], clarifying that the imperfective aspect prefix we- comes between the object agreement infix and the stem.",
+              "priority": 2
+            },
+            {
+              "issue": "The original form 'ʃa-du-i-we-ro.ʃɑ̃nt˥' lacks the object agreement infix entirely. The quality assessment identifies this as a violation and corrects it to 'ʃa-du-i-ɑ-we-ro.ʃɑ̃nt˥'. However, the grammar section states that object agreement is 'suppressed when the object is expressed as a full nominal'. In this sentence, the object 'o˥' (each other) is a pronominal, not a full nominal NP, so object agreement should indeed be present. The correction is justified, but this raises a question: should the postverbal 'o˥' suppress or trigger object agreement infix marking?",
+              "type": "grammatical_violation",
+              "correction": "The grammar should clarify whether postverbal reciprocal pronouns like 'o˥' (each other) count as 'expressed objects' (triggering suppression of object agreement infix) or as 'null/pronominal' (requiring object agreement infix). The current correction implies the latter interpretation is correct.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules state that the reciprocal prefix ʃa- 'combines with dual animate subject agreement (du-i-) and obligatory object agreement infix for the pronominal object o˥'. However, the grammar section on object agreement states object agreement infixes are used 'only with transitive verbs when the object is null or pronominal; it is suppressed when the object is expressed as a full nominal'. The term 'expressed as a full nominal' typically means an overt NP, not a pronominal. The postverbal 'o˥' is a pronominal, so this interpretation is consistent with the correction.",
+              "type": "consistency_error",
+              "correction": "Ensure consistent terminology: clarify whether 'pronominal object' in the context of object agreement infixes includes postverbal pronouns like 'o˥', or whether only null/contextually-understood pronouns require infix marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence structure shows coordinate subjects 'i-pis˥ ne˩ i-o˥' (a certain person AND he/she). The grammar states that coordinate subjects trigger dual number marking on the verb (du-). However, the corrected verb form shows 'ʃa-du-i-ɑ-we-ro.ʃɑ̃nt˥' where du- marks dual. The dual marking is correct per the new grammar rule 'Obligatory Subject Agreement in Coordinate Structures', but the question arises: does the dual marking override or coexist with the singular pronouns in the conjuncts?",
+              "type": "grammatical_violation",
+              "correction": "The grammar should clarify whether singular pronouns in coordinate structures retain their singular form (as 'i-o˥' appears in the sentence) or whether they also receive dual marking. If singular forms are retained, this represents an asymmetry where the verb marks dual but the conjuncts remain singular.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules state that 'ne˩' is a 'coordinate conjunction joining nominals and pronouns'. However, in the lexicon (entry 28), 'ne' is listed as the conjunction (without tone marking). The lexicon does not include an entry for 'ne˩' specifically. This creates ambiguity: is the conjunction 'ne' (toneless) or 'ne˩' (low tone)? The sentence uses 'ne˩' with low tone marking.",
+              "type": "lexical_error",
+              "correction": "The lexicon should clarify the tonal specification of the conjunction. If the conjunction is toneless and receives tonal marking in context (as might be expected for conjunctions), this should be explicitly stated. Alternatively, if 'ne˩' is the correct form, the lexicon entry for 'ne' should be updated to include the tonal marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for the sentence breaks down 'o˥' as 'each.other (pronominal object; appears in postverbal position following the verb complex; serves as fixed reciprocal object correlate without internal object agreement infixation; used exclusively with reciprocal marker ʃa-)'. This description contradicts the correction that added object agreement infix -ɑ- marking for 'o˥'. The description 'without internal object agreement infixation' implies the object 'o˥' itself does not carry infixation, but the corrected form shows the verb carries -ɑ- infix for the object 'o˥'.",
+              "type": "glossing_error",
+              "correction": "The gloss description of 'o˥' should be clarified to distinguish between: (1) the postverbal pronominal 'o˥' (which appears as a free word without infixation) and (2) the verb's object agreement infix -ɑ- (which marks the grammatical features of 'o˥'). These are two separate elements serving different functions in the morphosyntax.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules (rule 2) describe the postverbal positioning of 'o˥' as a 'discourse-clarifying correlate emphasizing the mutual relationship'. However, the grammar section on pronouns and agreement does not explicitly document this construction pattern for reciprocal pronominal objects. The description of the construction (postverbal reciprocal pronoun with prefix and infix marking) appears to be new and not well-integrated with existing grammar sections.",
+              "type": "consistency_error",
+              "correction": "The main grammar section should include explicit documentation of reciprocal constructions with coordinate subjects, postverbal reciprocal pronouns, and the interaction between reciprocal prefix ʃa-, object agreement infixes, and postverbal pronoun positioning.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon includes 'ro.ʃɑ̃nt˥' (speak verb) with the note that the 'nasal vowel ʃɑ̃ is inherent to stem, not nominalization marker'. This is clarified in the lexicon, but in the sentence, the verb appears as 'ro.ʃɑ̃nt˥' with the nasal vowel intact. This is correct. However, when this verb takes object agreement infix -ɑ-, the resulting form would be 'ɑ-ro.ʃɑ̃nt˥', not 'ɑ-ʃɑ̃nt˥' as might be expected if the infix is inserted post-aspect and pre-stem. The corrected form shows 'ɑ-we-ro.ʃɑ̃nt˥', suggesting the infix is inserted between the aspect prefix and the verb stem.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the exact position of object agreement infixes relative to multi-syllabic verb stems. If the infix is inserted between aspect and stem in bisyllabic verbs like 'ro.ʃɑ̃nt˥', the resulting form should be explicitly shown and exemplified.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss indicates 'ʃa-du-i-ɑ-we-ro.ʃɑ̃nt˥' should be parsed as 'RECP-DU-ANIM-3ANIM.OBJ-IMPFV-speak'. However, the prefix 'i-' in position 3 is marked as 'ANIM' (animate gender). According to the grammar, 'i-' in subject agreement position for 3rd person dual animate should be marked as 'du-i-' together as a fused morpheme meaning '3DU.ANIM', not as separate 'DU' and 'ANIM' elements. The gloss should reflect this fusion.",
+              "type": "glossing_error",
+              "correction": "The gloss should represent 'du-i-' as a single fused subject agreement morpheme (3DU.ANIM) rather than parsing 'du-' as NUMBER and 'i-' as separate GENDER morphemes. This better reflects the grammar's description of subject agreement markers as 'fused morphemes encoding both person and number'.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 6662,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Object agreement infix -ɑ- appears in the gloss as 'we-ɑ-ro.ʃɑ̃nt˥' but the phonological rule stating allomorph conditioning by imperfective aspect (rule 2) suggests -ɑ- is selected due to vowel harmony with 'we-'. However, the grammar states object agreement infixes are 'post-aspect and pre-stem', yet the linear segmentation 'we-ɑ-ro.ʃɑ̃nt˥' shows the infix appearing between aspect prefix and stem, which is correct, but the justification for why -ɑ- specifically (not -i-) relies on a phonological conditioning rule that may not be fully established elsewhere in the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether vowel harmony conditioning of object agreement allomorphs (-ɑ- vs -i-) is a productive phonological rule across the grammar or specific to imperfective contexts. If productive, cite parallel examples from other aspect prefixes (sa-, ç-) to establish the pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss indicates 'ʃa-du-i-ɑ-we-ro.ʃɑ̃nt˥' as RECP-3DU.ANIM.SUBJ-3ANIM.OBJ-IMPFV-speak, but the morpheme ordering rule (rule 1) specifies [ʃa- RECIPROCAL] [subject agreement] [inceptive] [perfective/habitual] [imperfective] [object agreement infix] [stem]. The gloss shows imperfective 'we-' appearing AFTER the object agreement infix '-ɑ-', but rule 1 and the template clearly state object agreement infix should appear AFTER imperfective aspect. The linear order in the conlang_sentence contradicts the stated morpheme ordering template.",
+              "type": "grammatical_violation",
+              "correction": "Reorder the morphemes to match the stated template: ʃa-du-i-we-ɑ-ro.ʃɑ̃nt˥ (RECP-3DU.ANIM.SUBJ-IMPFV-3ANIM.OBJ-speak), or revise the morpheme ordering template to match the actual linear order in the example.",
+              "priority": 1
+            },
+            {
+              "issue": "Rule 1 describes the prefix ordering as [ʃa- RECIPROCAL] [subject agreement] [object agreement infix] [aspect prefix] [verb stem], but rule 7 provides a different template for all verbs: [Causative/Applicative] [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement Infix (if present)] [Stem]. These two templates conflict regarding the position of object agreement infix (rule 1 places it before aspect; rule 7 places it after imperfective). The reciprocal construction example follows the order from rule 1, creating internal inconsistency.",
+              "type": "consistency_error",
+              "correction": "Align both rule 1 and rule 7 to use a consistent morpheme ordering template. Determine whether object agreement infixes appear before or after all aspect markers, and apply this consistently across reciprocal and non-reciprocal constructions.",
+              "priority": 1
+            },
+            {
+              "issue": "The new_grammar_rules describe du-i- as 'fused dual animate subject agreement' (rule 4), but the morphological analysis throughout the grammar typically treats du- and agreement markers as separate elements. Rule 4 justifies treating du-i- as a single fused morpheme due to 'Austroasiatic-influenced person-number-gender fusion patterns', but no evidence is provided that such fusion is actually productive in this language's other agreement systems (e.g., du-ɑ̃, du-ne, pɹu-i-o all appear as clearly separable morphemes in pronoun forms).",
+              "type": "consistency_error",
+              "correction": "Either demonstrate that du-i- fusing is consistent with other person-number-gender combinations in the grammar, or reanalyze du-i- as [du- NUMBER] + [i- GENDER] following the same pattern as other pronouns and agreement markers (e.g., pɹu-i-o as [pɹu- PLURAL] + [i- ANIMATE]).",
+              "priority": 2
+            },
+            {
+              "issue": "The conjunction ne is marked with low tone ne˩ in the sentence (ne˩ appearing between i-pis and i-o), but rule 6 states that the conjunction 'receives low tone marking ˩, phonologically conditioned by its postposition within the coordinate noun phrase after toned elements.' However, the rule does not explain what 'postposition within the coordinate noun phrase' means precisely, nor does it clarify whether the tone is part of the lexical entry or purely phonologically conditioned. The rule text claims the lexical form is toneless /ne/ but the lexicon entry for ne (entry 28) lists the conjunction without explicit toneless notation.",
+              "type": "glossing_error",
+              "correction": "Clarify in rule 6 and the lexicon whether ne (conjunction) is inherently toneless and receives contextual tone, or whether ne˩ (with low tone) is the lexicalized form. Provide explicit phonological conditioning context (e.g., 'appears after final-high-tone elements in coordinate structures').",
+              "priority": 2
+            },
+            {
+              "issue": "Rule 3 states that 'reciprocal pronominal objects like o˥ (each other)... are classified as pronominal rather than full nominal NPs' and therefore 'trigger object agreement infix marking within the verb complex.' However, the sentence contains o˥ in postverbal position following the complete verb, which contradicts the rule's claim that this is a 'pronominal object' in the grammatical sense—true pronominal objects appear as null/zero in many languages and are marked only through agreement. The rule attempts to reconcile overt postverbal position with pronominal status by asserting that postverbal position reflects 'discourse pragmatics' rather than syntactic status, but this conflates morphological pronominal status (which conditions agreement infix) with syntactic position.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether o˥ 'each other' is a pronominal object (triggering agreement infix) or a postverbal emphatic/correlate element (not triggering agreement infix). If o˥ triggers the infix, explain the grammatical mechanism that distinguishes postverbal pronominal objects from postverbal nominal objects (which do not trigger infixes). Alternatively, if o˥ is a postverbal emphatic correlate, explain what grammatical mechanism triggers the -ɑ- infix in its absence.",
+              "priority": 1
+            },
+            {
+              "issue": "Rule 2 describes phonological conditioning of object agreement allomorphs based on the preceding aspect prefix: 'When the imperfective aspect prefix we- precedes the infix position, the animate third person singular object agreement infix appears as -ɑ- (not -i-).' However, the grammar's phonology section (entry for we, entry 78) lists we as a 'toneless bound morpheme' with 'no vowel content' in some descriptions, while in other places it's treated as carrying the vowel /e/. This ambiguity affects whether the vowel harmony rule can apply consistently.",
+              "type": "phonological_violation",
+              "correction": "Explicitly specify whether we- is [we] with vowel /e/, allowing vowel harmony conditioning, or a consonantal-only prefix that receives a vowel through phonological rules. If [we], specify the vowel's quality to enable application of vowel harmony rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence glosses i-o˥ as 'SPEC-3SG.ANIM.he/she' but according to the grammar, i- on pronouns marks animate gender (not specificity). The specificity marker applies to nouns (e.g., i-pis 'a certain person'), not to pronouns. The gloss should read i-o˥ as '3SG.ANIM.he/she' (animate gender prefix on third person pronoun), not 'SPEC-3SG.ANIM.he/she' (specificity + gender).",
+              "type": "glossing_error",
+              "correction": "Change the gloss for i-o˥ from 'SPEC-3SG.ANIM.he/she' to '3SG.ANIM.he/she' (animate gender agreement marker on third person singular pronoun, not specificity marker).",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss for the entire verb complex 'ʃa-du-i-ɑ-we-ro.ʃɑ̃nt˥' is provided as 'RECP-3DU.ANIM.SUBJ-3ANIM.OBJ-IMPFV-speak', which treats this as a single-line gloss. However, the morpheme breakdown in rule 1 identifies six distinct morphemes: ʃa- (reciprocal), du- (number), i- (gender), ɑ- (object agreement), we- (aspect), and ro.ʃɑ̃nt˥ (stem). The gloss collapses du- and i- into '3DU.ANIM.SUBJ', which obscures the morpheme structure. A more transparent gloss would be: RECP-DU-ANIM-OBJ-IMPFV-speak.",
+              "type": "glossing_error",
+              "correction": "Revise the gloss to show individual morpheme boundaries more clearly: ʃa-du-i-ɑ-we-ro.ʃɑ̃nt˥ = RECP-DU-ANIM-OBJ-IMPFV-speak, optionally with additional field showing: ʃa- (reciprocal prefix) / du- (dual number) / i- (animate gender) / ɑ- (3SG.ANIM object agreement infix) / we- (imperfective aspect) / ro.ʃɑ̃nt˥ (speak verb stem).",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule 1 states that reciprocal prefix ʃa- 'combines with fused dual animate subject agreement (du-i- representing 3DU.ANIM as a single morpheme)' but does not address how this 'fused' morpheme is distinct from other dual forms in the grammar (e.g., du-pis, du-ɑ̃, pɹu-i-o). The grammar describes du- and i- as separate prefixes in pronoun forms and other constructions, creating inconsistency regarding whether they fuse specifically in reciprocal contexts or are always separable.",
+              "type": "consistency_error",
+              "correction": "Provide explicit morphophonological rules explaining when du- and i- fuse into a single du-i- morpheme and when they remain separate. Alternatively, revise the analysis to treat du-i- as [du-] + [i-] in all contexts, consistent with pronoun morphology.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon entry for ro.ʃɑ̃nt˥ 'speak' states it is 'transitive' but does not explicitly confirm whether the sentence construction (with i-o˥ 'he/she' as a reciprocal pronominal object) reflects normal transitive object marking or a special reciprocal construction. This ambiguity is relevant to rule 3 (pronominal object agreement), which asserts that reciprocal pronouns trigger object agreement infix -ɑ- marking.",
+              "type": "consistency_error",
+              "correction": "Confirm in the lexicon entry for ro.ʃɑ̃nt˥ that this verb takes object agreement marking with both regular pronominal objects and reciprocal pronominal objects (o˥), and that -ɑ- is the conditioned allomorph for animate third person in imperfective aspect contexts.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 12052,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Glossing inconsistency: 'i-o˥' is glossed as 'ANIM-3SG.he/she' in the sentence gloss but should be glossed as simply '3SG.ANIM' or 'ANIM.3SG' to match pronoun entry 32 which specifies this is a pronoun, not a subject agreement marker",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'ANIM-3SG.he/she' to '3SG.ANIM' or 'he/she.3SG.ANIM' to clarify this is a pronoun form, not subject agreement morphology on a verb",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss notation 'ANIM-3SG.OBJ' for the infix ɑ- is semantically inaccurate. The entry states ɑ- is 'object agreement infix for animate third person singular' but the gloss should be '3ANIM.OBJ' or 'OBJ.3ANIM' rather than combining 'ANIM' as a separate element, which suggests gender marking when this is actually an object agreement marker conditioned by animacy of the object",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'ANIM-3SG.OBJ' to '3ANIM.OBJ' or 'OBJ.3ANIM' to clarify this is a single morpheme marking object agreement, not separate gender and person marking",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss for 'ʃa-du-i-we-ɑ-ro.ʃɑ̃nt˥' breaks down as 'RECP-DU-ANIM-IMPFV-3ANIM.OBJ-speak' but according to grammar rule 1 (unified morpheme ordering), the sequence should be [ʃa- RECIPROCAL] [du- NUMBER] [i- GENDER] [we- IMPERFECTIVE] [ɑ- OBJECT.AGREEMENT.INFIX] [STEM]. The gloss is correct in structure but the abbreviation 'DU' (dual) could be clearer as 'DU.NUMBER' or similar to distinguish from other uses of 'DU'",
+              "type": "glossing_error",
+              "correction": "Consider clarifying the gloss as 'RECP-DU.NUMBER-ANIM.GENDER-IMPFV-OBJ.3ANIM-speak' or similar to make explicit which element serves which function, particularly for learners",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules establish that du-i- is a sequence of two separate morphemes (du- for number, i- for gender), not a fused morpheme. However, the glossing notation 'DU-ANIM' could ambiguously be read as a single morpheme rather than a sequence. The sentence gloss correctly shows them as separate ('ʃa-du-i-we') which is good, but the note about glossing standards (rule 7) recommends transparent morpheme decomposition",
+              "type": "consistency_error",
+              "correction": "In the gloss key, explicitly show 'du-' and 'i-' as separate entries: 'du-' (DU.NUMBER) and 'i-' (ANIM.GENDER) rather than combining them, to maintain transparency in accordance with rule 7 (Morpheme Transparency in Glossing)",
+              "priority": 2
+            },
+            {
+              "issue": "The word 'ne˩' is marked with low tone ˩ in the sentence, but the new_grammar_rules (rule 6) state that the conjunction has underlying toneless form /ne/ receiving contextual low tone ˩ when positioned postverbally within coordinate noun phrases after high-toned elements. However, in the sentence 'i-pis˥ ne˩ i-o˥', the ne appears between two nominals (not postverbally after the verb), and after a high-toned element (pis˥). The tonal marking appears correct for the stated rule, but the rule description should clarify whether 'postverbal position' means position within the nominal phrase coordinate structure (as here) or only after the verb complex",
+              "type": "consistency_error",
+              "correction": "Clarify rule 6 to specify that 'postverbal' in the coordinate noun phrase context means 'postposition within the NP after high-toned elements' (i.e., appearing after the first conjunct), not necessarily after the main verb of the clause. The marking in the sentence is correct for the intended meaning",
+              "priority": 3
+            },
+            {
+              "issue": "New_words entry for 'ro.ʃɑ̃nt˥' specifies the nasal vowel ʃɑ̃ as 'inherent to lexical stem' and describes syllable break as '/ro.ʃɑ̃nt/'. However, the phonotactic constraints do not explicitly permit nasal vowels to appear in non-final syllables of verb stems, though the grammar section on nominalizations states nasal vowels appear in non-final syllables. This creates potential ambiguity about whether ʃɑ̃ as a mid-syllable nasal vowel in the verb root violates phonotactic constraints",
+              "type": "phonological_violation",
+              "correction": "The language specification states 'Many verbs and nouns of moderate frequency adopt bisyllabic shapes, and some function items... particularly derived nouns and complex verbal forms that carry extensive morphological information. These longer words often feature nasal vowels in non-final syllables.' This appears to permit ro.ʃɑ̃nt˥, but the core phonotactic section (Phonology) does not explicitly state whether nasal vowels can appear in non-final syllables of root morphemes. Clarify that nasal vowels in non-final syllables of verbal roots are permitted as part of the lexical specification",
+              "priority": 2
+            },
+            {
+              "issue": "The entry for 'ʃa-' (reciprocal marker) states it 'combines obligatorily with subject agreement markers in reciprocal coordinate constructions' but the sentence shows 'ʃa-du-i-' where du- marks dual number and i- marks animate gender, both part of subject agreement. However, rule 3 (Object Agreement Infix Triggering) explicitly addresses that reciprocal constructions obligatorily mark the object agreement infix -ɑ-, which appears in the sentence. The entry for ʃa- should clarify this interaction with both subject agreement (du-i-) and object agreement infix (ɑ-)",
+              "type": "consistency_error",
+              "correction": "Expand the entry for 'ʃa-' to clarify: 'reciprocal marker combining with both subject agreement markers (du-, i-) and object agreement infix (ɑ-) in reciprocal coordinate constructions. The complete morpheme sequence is [ʃa- RECIPROCAL] [du- NUMBER] [i- GENDER] [we- IMPERFECTIVE] [ɑ- OBJECT.AGREEMENT.INFIX]'",
+              "priority": 2
+            },
+            {
+              "issue": "The postverbal reciprocal correlate 'o˥' is glossed simply as 'RECIP.each.other' but rule 3 clarifies it serves as a discourse element providing 'emphatic clarification' and is 'pragmatically emphasizing the mutual relationship'. The gloss should indicate this is an optional emphatic/clarifying element, not an obligatory grammatical marker",
+              "type": "glossing_error",
+              "correction": "Change gloss for 'o˥' from 'RECIP.each.other' to 'RECIP.CORR.each.other' or 'RECIP.emphatic' to clarify this is a correlate element (not obligatory) serving discourse pragmatics rather than core grammatical marking",
+              "priority": 2
+            },
+            {
+              "issue": "New_grammar_rules, rule 7 (Morpheme Transparency in Glossing) states that glosses 'must transparently represent individual morpheme boundaries and grammatical functions' and criticizes 'fused morpheme notations like 3DU.ANIM.SUBJ' as obscuring structure. However, the actual gloss provided for the sentence uses notation like '3ANIM.OBJ' which could be read as either a single fused morpheme or a transparent breakdown. The rule should provide explicit gloss notation standards (e.g., using hyphens between elements)",
+              "type": "consistency_error",
+              "correction": "Rule 7 should specify explicit gloss notation standards, such as: separate morpheme boundaries with hyphens (e.g., '3-ANIM-OBJ' or 'OBJ-3-ANIM'), or use dots for feature bundles vs. hyphens for separate morphemes, to prevent ambiguity in what counts as 'transparent'",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules establish rule 2 (Phonological Conditioning of Object Agreement Infix Allomorphs) stating that when imperfective we- precedes the infix, the animate third person object infix appears as -ɑ- (back/central vowel allomorph). However, the rule also states that when perfective sa- precedes the infix, 'the conditioned allomorph is -ɑ-' (the same back/central allomorph). This seems inconsistent with the vowel harmony principle: if /e/ from we- conditions -ɑ-, why would /a/ from sa- also condition -ɑ- rather than a different allomorph?",
+              "type": "grammatical_violation",
+              "correction": "Rule 2 needs clarification: either (1) specify that -ɑ- is the default allomorph regardless of preceding vowel (making 'vowel harmony' a misnomer), or (2) revise the rule so that sa- conditions a different allomorph than we- (following true vowel harmony where /a/ might condition -ɑ- while /e/ conditions -i-). The current statement that both condition -ɑ- contradicts the vowel harmony principle stated in the rule justification",
+              "priority": 1
+            },
+            {
+              "issue": "New_grammar_rules, rule 2 also states that when habitual ç- (non-syllabic) precedes the infix, 'the default animate third person allomorph is -i-' due to 'absence of conditioning vowel context'. However, the rule 1 expanded template shows the aspect ordering as [sa- PERFECTIVE] [ç- HABITUAL] [we- IMPERFECTIVE], suggesting habitual ç- does not appear in the verb form. Additionally, the sentence itself uses imperfective we- (marked as we-ɑ-), not habitual. If habitual ç- is actually rare or non-standard in the language, this should be clarified",
+              "type": "consistency_error",
+              "correction": "Clarify whether habitual ç- is a productive aspect marker or a rare/archaic form. If productive, provide an example showing ç- with object agreement infix. If rare, note this in the rule. The current presentation in rule 1 suggests habitual appears in the ordering template but the sentence analysis does not demonstrate its use",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence demonstrates reciprocal coordination ('i-pis ne i-o' = person and 3SG.ANIM.he/she), but rule 4 (Coordinate Subject Agreement Obligatoriness and Semantic Dual Formation) states 'singular + singular = dual, triggering du-' on the verb. The sentence does show du-i- in the verb complex (ʃa-du-i-we-ɑ-ro.ʃɑ̃nt˥), which appears consistent. However, the rule text should clarify that the 'semantic dual' refers to the aggregated number of coordinated subjects, not that coordination itself creates a dual entity. The phrasing 'singular + singular = dual' could be misread as suggesting the two singular entities merge into a dual entity, when the rule likely means 'agreement marks the aggregate as dual'",
+              "type": "semantic_error",
+              "correction": "Clarify rule 4 language: change 'singular + singular = dual' to 'coordination of two singular entities triggers dual number marking on the verb' or 'aggregate number of coordinated singular subjects is calculated as dual'. This prevents confusion about whether coordination creates a new entity or simply triggers number agreement on the verb",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 15550,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Contradictory phonological conditioning rule for object agreement allomorphs. Rule 2 states that we- (carrying /e/) should condition -i- (front vowel allomorph), but the sentence demonstrates we-ɑ- with the back vowel allomorph -ɑ-. The rule then claims this is a 'marked variant' but provides no principled explanation for when this marked variant occurs.",
+              "type": "grammatical_violation",
+              "correction": "Either: (1) explicitly define the conditions triggering the marked we-ɑ- variant (e.g., 'in reciprocal constructions' or 'with emphatic aspect'), OR (2) revise the vowel harmony rule to allow for context-dependent allomorphy that doesn't follow the simple front/back vowel correspondence.",
+              "priority": 1
+            },
+            {
+              "issue": "Ambiguity in reciprocal object agreement triggering. Rule 3 states that object agreement infix is 'triggered by the reciprocal verb's argument structure' but the relationship between 'reciprocal valence' and standard transitive valence is unclear. It's uncertain whether reciprocal verbs inherently require two arguments (agent and reciprocal patient) or whether the reciprocal marking creates a valence change.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly define reciprocal valence: (1) specify whether reciprocal verbs are inherently bi-valent or whether ʃa- adds an argument, (2) clarify whether the reciprocal patient is a true second argument or a grammaticalized element, (3) explain why object agreement is obligatory for reciprocal patients but optional/suppressed for regular nominal objects.",
+              "priority": 1
+            },
+            {
+              "issue": "Coordinate subject agreement rule (Rule 4) contains problematic terminology. The phrase 'semantic dual formation' and 'aggregate number is calculated as: singular + singular = dual number marking' treats the result as a computational operation on entities rather than a linguistic property. The rule conflates ontological counting with grammatical marking.",
+              "type": "grammatical_violation",
+              "correction": "Reframe the rule to focus on grammatical agreement: 'When two singular nominals are conjoined, the verb obligatorily marks dual agreement (du-) regardless of ontological counting. This is a grammatical rule, not a mathematical calculation.' Clarify that du- marks grammatical coordination, not necessarily that two discrete entities exist.",
+              "priority": 2
+            },
+            {
+              "issue": "Underspecified tonal conditioning on conjunction ne˩. Rule 5 states that ne receives 'contextual low tone marking ˩ when positioned postposition within the coordinate noun phrase after high-toned elements' but the rule doesn't specify: (1) whether the low tone is predictable from phonological rules or lexically stored, (2) what happens if ne appears after non-high-toned elements, (3) whether tone spreads from adjacent elements or is assigned structurally.",
+              "type": "phonological_violation",
+              "correction": "Provide explicit conditioning: 'The toneless underlying form /ne/ receives contextual low tone ˩ when appearing post-nominally in coordinate structures after high-toned first conjuncts. This is automatic tone assignment by morphosyntactic position. When appearing after low-toned elements, specify the tonal outcome.'",
+              "priority": 2
+            },
+            {
+              "issue": "Inconsistent analysis of the specificity marker i- vs. animate gender marker i-. Rule 6 acknowledges these are 'homophonous but distinct morphemes' but the glossing strategy doesn't consistently distinguish them. In the sentence gloss, 'i-o˥' is glossed as '3SG.ANIM' (gender marker) but 'i-pis˥' should be glossed to show specificity marking separately from gender agreement patterns on modifiers.",
+              "type": "glossing_error",
+              "correction": "Adopt consistent notation: (1) For nominal specificity: gloss i-pis˥ as 'SPEC-person' or 'INDEF.SPEC-person' to show specificity function, (2) For pronominal gender: gloss i-o˥ as '3SG.ANIM' or 'ANIM-3SG' to show gender function, (3) For agreement on adjectives: gloss i-pɹæ˥ as 'ANIM-big' to show agreement, with explicit notation distinguishing this from specificity marking.",
+              "priority": 1
+            },
+            {
+              "issue": "Object agreement infix ɑ- is presented as conditioning on vowel harmony with we- (imperfective aspect marker), but the lexicon specifies that we is 'toneless bound morpheme' with no vowel content explicitly listed. Rule 8 states 'we- carries vowel /e/ (mid-front vowel)' but this contradicts the morphological status if we- is a toneless consonantal morpheme.",
+              "type": "consistency_error",
+              "correction": "Clarify the phonological structure of we-: (1) if /e/ is an inherent vowel of the morpheme, explicitly state 'we- is a vocalic prefix consisting of [we]', (2) if toneless, specify whether tone-less means no tone marking but vowel content is present, OR (3) revise the phonological specification of we- in the lexicon.",
+              "priority": 1
+            },
+            {
+              "issue": "The grammatical template in Rule 1 shows object agreement infix appearing between imperfective aspect marker and verb stem: [we-ɑ-stem], but the template states 'ɑ- OBJECT.AGREEMENT.INFIX appears post-aspect'. However, the positioning of -ɑ- after we- is linear sequencing, not 'after aspect' in a hierarchical sense. The rule conflates linear order with hierarchical structure.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether -ɑ- is: (1) an infix that interrupts the verb stem (true infixal behavior), or (2) a prefix that follows aspect prefixes (linear prefix stacking). The example 'we-ɑ-roʃɑ̃nt˥' suggests prefix stacking, not infixation. Revise terminology to match actual morphological behavior.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule about object agreement infixes (Rule 3) contradicts the documented grammar. The language specification states 'object agreement occurs with transitive verbs and null/pronominal objects, and is marked through object agreement infixes inserted between the aspectual complex and the stem. When the object is expressed as a full nominal, object agreement is typically suppressed.' However, the new rule claims object agreement infixes are 'obligatory in reciprocal constructions' even though reciprocals have implicit objects. This creates an apparent exception that needs justification.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly reconcile the reciprocal construction with the standard object agreement rule: (1) define whether reciprocal objects are considered 'pronominal' or 'null' arguments that trigger the infix, (2) explain why reciprocal construction is an exception to the nominal object suppression rule, (3) state whether this exception is specific to reciprocals or applies to other constructions with implicit objects.",
+              "priority": 1
+            },
+            {
+              "issue": "The morpheme ordering rule specifies that the reciprocal prefix ʃa- appears at the 'highest position' before 'subject agreement and aspect morphology', yet Rule 1's unified template shows: [ʃa-] [du-] [i-] [we-] [ɑ-] [STEM]. The subject agreement markers du- and i- appear after the reciprocal prefix, confirming this ordering. However, the language specification shows subject agreement as a separate category appearing in a different position for non-reciprocal constructions. The integration of reciprocal marker with subject agreement markers needs clarification.",
+              "type": "grammatical_violation",
+              "correction": "Explicitly state: (1) whether du- and i- in reciprocal constructions function as subject agreement markers or as number/gender markers in the reciprocal prefix complex, (2) whether reciprocals have a dedicated morphological template that differs from non-reciprocals, (3) whether the same du-i- sequence appears in non-reciprocal dual animate subject contexts and if so, whether the morphological analysis is identical.",
+              "priority": 1
+            },
+            {
+              "issue": "New rule on nasal vowels in verbal roots (Rule 9) states 'nasal vowels are permitted in non-final syllables of bisyllabic verbal root morphemes' but the lexicon entry for roʃɑ̃nt˥ describes it as 'bisyllabic lexical stem structure /ro-ʃɑ̃nt/ with nasal vowel in non-final syllable'. The analysis of syllable structure as 'ro-ʃɑ̃nt' implies the stem is internally complex (two syllabic units), yet ro appears as [ro] (CV) and ʃɑ̃nt appears to be [ʃɑ̃nt] (CVC with nasal vowel). This syllabification is non-standard.",
+              "type": "phonological_violation",
+              "correction": "Clarify the syllable structure of roʃɑ̃nt˥: (1) is it [ro.ʃɑ̃nt] (two syllables, nasal vowel in non-final position) or [roʃ.ɑ̃nt] or [ros.ɑ̃nt]?, (2) specify phonotactic constraints on where nasal vowels can appear relative to consonants within a syllable, (3) confirm whether ʃɑ̃nt violates any coda constraints given that [nt] is a permitted coda cluster.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence demonstrates reciprocal coordination with coordinate subject 'i-pis˥ ne˩ i-o˥' (a person and he/she), yet treating this as a true 'coordinate subject' that triggers du-i- agreement is semantically odd. The first conjunct is a nominal (person) marked with specificity i-, and the second is a pronoun i-o˥ (he/she). The coordination of a nominal and pronoun is pragmatically unusual. The rule should address whether this represents true coordination or a discourse relation.",
+              "type": "semantic_error",
+              "correction": "Clarify the semantic/pragmatic status of i-pis˥ ne˩ i-o˥: (1) is this genuine NP coordination or is i-o˥ a pronoun referring back to the i-pis˥ nominal?, (2) if genuine coordination, specify how nominal+pronoun coordination triggers du- marking (which typically requires two entity-referring elements), (3) provide examples of unambiguous coordinate structures to clarify the pattern.",
+              "priority": 1
+            },
+            {
+              "issue": "The glossing in the sentence breaks down the verb as 'ʃa-du-i-we-ɑ-roʃɑ̃nt˥ (RECP) (DU.NUMBER) (ANIM.GENDER) (IMPFV) (OBJ.3ANIM) (speak)' but fails to represent subject agreement morphology explicitly. The gloss suggests the verb marks both subject agreement (through du-i-) and object agreement (through -ɑ-), yet the glossing notation makes this ambiguous. Standard morpheme-by-morpheme glossing should clarify which morphemes are subject-related and which are object-related.",
+              "type": "glossing_error",
+              "correction": "Restructure the gloss to show morpheme boundaries and grammatical functions more transparently. Example: 'ʃa-du-i-we-ɑ-roʃɑ̃nt˥ = RECP-DU.SUBJ-ANIM.SUBJ-IMPFV-OBJ.3ANIM-speak' with explicit notation showing which elements are subject-related. Alternatively, use a linear notation like 'ʃa(RECP) du(DU) i(ANIM.SUBJ) we(IMPFV) ɑ(OBJ.3ANIM) roʃɑ̃nt(speak)' with parenthetical grammatical functions.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rules assert that object agreement is 'obligatory in reciprocal constructions' (Rule 3), but the language specification allows object agreement 'infixes to appear post-aspect because they are sensitive to aspect morphology's phonological properties (vowel harmony)'. However, in the example, the -ɑ- infix appears after we- (imperfective), and Rule 2 claims we-ɑ- represents a 'marked variant where the back vowel allomorph -ɑ- appears exceptionally with we-'. This suggests -ɑ- is NOT the standard allomorph with we-, yet the rule claims it's obligatory in reciprocals. This creates an internal contradiction.",
+              "type": "consistency_error",
+              "correction": "Resolve the contradiction: (1) is we-ɑ- marked/exceptional (suggesting reciprocals trigger a special allomorph), or (2) is the standard imperfective + reciprocal construction we-i- but the sentence uses we-ɑ- for special emphasis? Rewrite Rule 2 and Rule 3 to consistently explain allomorph selection in reciprocal contexts.",
+              "priority": 1
+            },
+            {
+              "issue": "The language specification and new rules treat the dual number marker du- as a 'separate prefix' that appears 'immediately after reciprocal prefix ʃa- and before animate gender marker i-'. However, in non-reciprocal contexts, the specification shows subject agreement as fused morphemes (e.g., 'du-ɑ̃-' for 1DU). The new rules (Rule 1 and Rule 4) attempt to maintain that du- and i- are separate, but this analysis lacks consistency with how subject agreement is documented elsewhere.",
+              "type": "consistency_error",
+              "correction": "Clarify whether du- and i- are: (1) always separate prefixes that stack linearly, (2) sometimes fused into single morphemes for subject agreement (as suggested by du-ɑ̃- notation in the specification), or (3) distinct in reciprocals but fused in non-reciprocals. Reconcile this with examples of non-reciprocal dual animate subject agreement (du-i-θɑŋk˥) to show consistent analysis.",
+              "priority": 1
+            },
+            {
+              "issue": "New rule on coordinate conjunction tonal realization (Rule 5) specifies that ne receives low tone ˩ when 'postposition within the coordinate noun phrase after high-toned elements'. However, the word 'postposition' is ambiguous—does it mean the conjunction appears after the first conjunct (postnominal), or does it mean the conjunction appears in a postpositioned slot? The example 'i-pis˥ ne˩ i-o˥' shows ne appearing between conjuncts (medial position), not postnominally. The terminology should be corrected.",
+              "type": "glossing_error",
+              "correction": "Replace 'postposition' with more precise terminology: 'medial position within the coordinate structure' or 'appearing between coordinate conjuncts after the first element'. Clarify that the conjunction appears between conjuncts, not at the end of the noun phrase.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule on morpheme transparency in glossing (Rule 7) advocates for explicit notation using dots for feature bundles and hyphens for morpheme boundaries, but the existing gloss in the sentence uses spaces, hyphens, and parenthetical abbreviations inconsistently: 'ʃa- (RECP) du- (DU.NUMBER) i- (ANIM.GENDER)'. This violates the proposed standard by using parenthetical formatting rather than dots or inline notation.",
+              "type": "consistency_error",
+              "correction": "Regloss the sentence using the proposed standard notation. For example: 'ʃa-du-i-we-ɑ-roʃɑ̃nt˥ = RECP-DU.NUMBER-ANIM.GENDER-IMPFV-OBJ.3ANIM-speak' (using dots for feature bundles, hyphens for morpheme boundaries). Apply this notation consistently throughout new translations.",
+              "priority": 2
+            },
+            {
+              "issue": "The new rule on imperfective aspect marker phonological properties (Rule 8) claims that we- 'carries vowel /e/ (mid-front vowel), enabling it to participate in vowel harmony rules'. However, the phonological specification notes the language employs a 'two-tone system' with 'stress entirely absent', yet does not explicitly document vowel harmony as a phonological rule. The claim that vowel harmony conditions object agreement allomorphs is asserted in the new rules but lacks grounding in the core phonology.",
+              "type": "phonological_violation",
+              "correction": "Either: (1) add explicit vowel harmony rules to the core phonology section stating 'The language employs a vowel harmony system where back vowels (ɑ, o, u) and central vowels (ə, ɑ̃) trigger back/central allomorphs of suffixes, while front vowels (i, e, æ) trigger front allomorphs', OR (2) reanalyze the -ɑ- vs -i- distinction as not driven by vowel harmony but by some other phonological or morphological principle.",
+              "priority": 1
+            }
+          ]
+        },
+        "content_length": 16591,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Inconsistent morpheme glossing in subject agreement sequence: 'du-i-' is glossed as 'DU.SUBJ-ANIM.SUBJ' but should follow the established convention of treating du- and i- as separate morphemes. The rule states du- is 'dual number marker' and i- is 'subject agreement gender marker for animate', so glossing should be 'DU-ANIM.SUBJ' or 'DU.SUBJ-ANIM.SUBJ' consistently",
+              "type": "glossing_error",
+              "correction": "Use consistent feature bundling notation: either 'du- (DU) i- (ANIM.SUBJ)' in linear form or ensure parenthetical notation clearly separates the two morphemes: 'du (DUAL.NUMBER) i (ANIMATE.GENDER)'",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'ne˩ (CONJ-and)' uses the label 'CONJ-and' which mixes grammatical category with English translation. Standard glossing practice separates these",
+              "type": "glossing_error",
+              "correction": "Gloss should be 'ne˩ (CNJCT)' or 'ne˩ (AND)' but not combine category and translation. The 'and' meaning is implicit in the CNJCT label",
+              "priority": 3
+            },
+            {
+              "issue": "Object agreement prefix 'i-' in the gloss is labeled 'OBJ.3ANIM' which is inconsistent with the grammar section stating object agreement allomorphs are 'i-/ɑ-' conditioned by vowel harmony. The gloss should indicate this is the front vowel allomorph triggered by 'we-' (imperfective aspect with /e/)",
+              "type": "glossing_error",
+              "correction": "Clarify that this 'i-' is specifically the imperfective-conditioned allomorph: either gloss as 'OBJ.3ANIM.IMPF' or add a note that front vowel /i/ is selected due to vowel harmony with preceding 'we-'",
+              "priority": 2
+            },
+            {
+              "issue": "The rule stating 'du-i- sequence consists of du- (dual number) followed by i- (subject animate gender) as separate prefix morphemes in the linear stack' is correct, but the new_grammar_rules section (rule 1) could be clearer about this being two separate morphemes rather than a single complex morpheme. The gloss obscures this separation",
+              "type": "consistency_error",
+              "correction": "Ensure glossing consistently shows morpheme boundaries: 'ʃa-du-i-we-i-roʃɑ̃nt˥' should gloss with hyphens clearly demarcating each morpheme boundary: 'ʃa (RECP) du (DU) i (ANIM.SUBJ) we (IMPFV) i (OBJ.3ANIM) roʃɑ̃nt (speak)'",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss includes 'o˥ (each.other.EMPH)' but the grammar rules state this is an 'optional discourse-pragmatic emphasizer clarifying mutual relationship'. The gloss label 'each.other.EMPH' conflates the semantic meaning with the grammatical function. The word 'o˥' means 'each other/mutual' and carries emphatic/pragmatic function, but this should be clearer",
+              "type": "glossing_error",
+              "correction": "Gloss should be 'o˥ (RECP.EMPH)' or 'o˥ (EACH.OTHER)' with a note in the morpheme entry that it carries pragmatic emphasis function in reciprocal contexts. The 'each other' meaning is literal; the emphasis is pragmatic",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule 2 (Phonological Conditioning of Object Agreement Prefix Allomorphs) correctly identifies vowel harmony conditioning but then states 'The reciprocal construction with imperfective aspect consistently shows we-i- sequence (not we-ɑ-)'. However, the previous version's claim about 'marked we-ɑ- variant' is not explicitly addressed in the translation itself—the translation only shows we-i-, so this correction may address a problem in earlier documentation but creates potential confusion about whether the we-ɑ- variant ever appears",
+              "type": "consistency_error",
+              "correction": "Clarify in the rule or add example showing the perfective (sa-ɑ-) sequence to make vowel harmony system clear. The rule is correct but would benefit from explicit contrastive examples: 'imperfective we-i- vs. perfective sa-ɑ-'",
+              "priority": 2
+            },
+            {
+              "issue": "The 'new_grammar_rules' section includes rule 11 (Morpheme Transparency in Glossing Standards) which provides meta-linguistic guidance about glossing but is not directly about the language grammar itself. This seems inappropriately placed in grammatical rules rather than in a separate section about annotation conventions",
+              "type": "consistency_error",
+              "correction": "Move rule 11 (Morpheme Transparency in Glossing Standards) to a separate section on 'Annotation and Representation Conventions' or 'Glossing Guidelines' rather than including it as a grammatical rule about the language itself",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence 'i-pis˥ ne˩ i-o˥ ʃa-du-i-we-i-roʃɑ̃nt˥ o˥' presents a coordinate structure 'i-pis˥ ne˩ i-o˥' (a person and he/she) where the second conjunct is a pronoun. The grammar rule 10 (Reciprocal Coordinate Construction vs. Discourse Anaphora) addresses this but could be clearer about whether i-o˥ is functioning as a true coordinate conjunct or as an anaphoric pronoun. If truly coordinate, we expect a nominal; if anaphoric, it should follow the nominal, not appear as a formal coordinate conjunct",
+              "type": "semantic_error",
+              "correction": "Either: (1) explicitly justify i-o˥ as a pronominal conjunct in coordinate structures (treating pronouns as valid coordinate members), or (2) reframe the sentence to show clear coordination between nominals only, with the pronoun appearing elsewhere in the clause. Current analysis treats it as a genuine conjunct but this violates typical coordinate structure constraints",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule 3 (Object Agreement Prefix Triggering in Reciprocal Constructions) states 'The reciprocal grammatical mechanism consists of three coordinated elements: (1) ʃa- reciprocal prefix marking the reciprocal relation, (2) object agreement prefix (i- with imperfective) marking the reciprocal patient participant, (3) optional postverbal correlate o˥ providing discourse emphasis.' This treats (3) as an element of the grammatical mechanism, but earlier states o˥ is 'optional discourse-pragmatic emphasizer' suggesting it's not core to the grammatical mechanism. This is inconsistent",
+              "type": "consistency_error",
+              "correction": "Clarify whether o˥ is part of the core grammatical mechanism (then it should be obligatory or systematically present) or if it's purely pragmatic/optional (then it shouldn't be listed as one of three 'coordinated elements'). The rule should state: 'The reciprocal grammatical mechanism consists of: (1) ʃa- reciprocal prefix, (2) object agreement prefix. The postverbal o˥ is an optional discourse-pragmatic clarifier that may enhance but does not constitute the core mechanism'",
+              "priority": 2
+            },
+            {
+              "issue": "The morpheme entry for 'ɑ̃' (1SG pronoun) states 'obligatory subject agreement marker ɑ̃- on verbs' but the grammar rules indicate subject agreement marking is 'optional in neutral discourse when pronominal subject is present, obligatory in emphatic/focused contexts'. These statements conflict",
+              "type": "consistency_error",
+              "correction": "Update the morpheme entry to read: 'subject agreement marker ɑ̃- on verbs (obligatory when subject is a nominal; optional in neutral discourse when subject is this pronominal, obligatory in emphatic/focused contexts)' to align with the documented optional/emphatic conditions",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule 1 states the morpheme ordering template is '[ʃa- RECIPROCAL (optional in reciprocals)]' suggesting reciprocals are optional, but rule 3 and rule 4 indicate reciprocals are obligatory in coordinate constructions with imperfective aspect. This is contradictory",
+              "type": "consistency_error",
+              "correction": "Clarify: ʃa- is obligatory in reciprocal constructions (when reciprocal meaning is intended), but reciprocal constructions themselves are optional depending on whether the speaker intends reciprocal semantics. Rewrite as '[ʃa- RECIPROCAL (obligatory in reciprocal constructions)]'",
+              "priority": 2
+            },
+            {
+              "issue": "Rule 7 (Animate Gender and Specificity Marking on Nominals and Pronouns) correctly identifies i- as multifunctional but the glossing conventions suggested ('SPEC-person' vs. '3SG.ANIM' vs. 'DU.SUBJ-ANIM.SUBJ') are not consistently applied in the translation. The translation glosses 'i-pis˥' as 'SPEC-person' and 'i-o˥' as '3SG.ANIM' and 'du-i-' as 'DU.SUBJ-ANIM.SUBJ' but then later uses 'ANIM.SUBJ', creating inconsistency",
+              "type": "glossing_error",
+              "correction": "Standardize glossing notation: either always use 'SPEC' for specificity, '3SG.ANIM' for pronouns, 'DU.SUBJ' for dual subject agreement, etc. The current gloss mixes 'DU.SUBJ-ANIM.SUBJ' with 'OBJ.3ANIM' creating asymmetry in feature representation",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence is stated to show reciprocal construction 'speaking to each other' but the verb 'roʃɑ̃nt˥' (speak) is listed in the lexicon as 'transitive verb' with 'takes object agreement'. However, in a true reciprocal construction where subject and object are the same entity pair, calling this a 'transitive' verb may be misleading. The reciprocal revalences the verb, making it effectively intransitive (no external object), though morphologically marked for object agreement",
+              "type": "semantic_error",
+              "correction": "Clarify in the lexicon or rule that 'transitive' verbs like 'roʃɑ̃nt˥' can appear in reciprocal constructions where they retain their transitive morphology (object agreement markers) but the object is interpreted as the reciprocal patient (the other members of the subject set). This is not a reclassification but a revalencing through reciprocal derivation",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule 4 (Coordinate Subject Agreement in Reciprocal Constructions) states 'The aggregate grammatical number is determined by: singular + singular = dual number marking (du-)' but then states this is a 'grammatical rule, not mathematical calculation'. However, the rule itself appears to perform a calculation (singular + singular). The phrasing should clarify that the grammaticality rule is 'coordinate structures trigger aggregated number marking' rather than the aggregation itself being non-mathematical",
+              "type": "consistency_error",
+              "correction": "Rewrite to emphasize: 'When two singular entities are conjoined through coordination, grammatical rules require marking the resulting coordinate noun phrase with dual number (du-), regardless of mathematical aggregation. This is a grammatical requirement triggered by coordinate structure, not a computational process'",
+              "priority": 3
+            },
+            {
+              "issue": "The new_grammar_rules section contains 11 rules, but several (especially rules 1, 4, 10) are quite lengthy and repetitive. Rule 1 is duplicated/reworded in rules 4 and 10. This suggests the rules could be better consolidated",
+              "type": "consistency_error",
+              "correction": "Consolidate overlapping rules or clearly demarcate what distinguishes rule 1 (unified morpheme ordering), rule 4 (coordinate subject agreement), and rule 10 (reciprocal coordination vs. anaphora). Currently, all three address similar phenomena with considerable overlap",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 18957,
+        "amended": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "input_sentence": "The woman and the man are talking.",
+  "lexicon_available": true,
+  "sentence_index": 7,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 5,
+      "issues": [
+        {
+          "issue": "The coordinating 'and' is lost. The sentence is rendered as two separate clauses, each describing an independent act of talking, so the source's joint reading (women and men talking together/as a group) is not preserved.",
+          "type": "semantic_error",
+          "correction": "Either adopt a documented or clearly proposed coordination strategy, or reframe the sentence with a converb (-Vl) or another attested construction so the joint or shared action is represented. If juxtaposition is kept, the trade-off must be stated in the gloss, not only in the rule notes.",
+          "priority": 1
+        },
+        {
+          "issue": "The new_grammar_rules are built on unverified extensions (volitional class of 'xuli', default unmarked definiteness, unmarked present tense, comma juxtaposition as clause linkage). The specification's clause-linkage mechanism is the converb /-Vl/, which is not used even though it is the attested means of linking clauses.",
+          "type": "grammatical_violation",
+          "correction": "Use the attested converb construction for linking the two clauses, or limit the output to what the grammar licenses. Mark the unverified inferences as unconfirmed in the output rather than presenting them as the grammar's rules.",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss line uses '=' for clitic attachment ('in= ʒulu xuli'), which is not the convention in the specification. The specification says spaces are used for clitics and particles, and hyphens for suffixes.",
+          "type": "glossing_error",
+          "correction": "Gloss the clitic with a space, e.g., 'AGT woman talk (ext.), AGT man talk (ext.)', and align the morphemic line as 'in ʒulu xuli, in trilin xuli'.",
+          "priority": 3
+        },
+        {
+          "issue": "The novel nouns 'ʒulu' (woman) and 'trilin' (man) are unverified coinages but do not carry the '(ext.)' marker in the gloss line. The specification requires '(ext.)' in the gloss whenever an extension item is used, and the new_words entries for these nouns are flagged only in the separate word list.",
+          "type": "consistency_error",
+          "correction": "Mark the proposed nouns as '(ext.)' or as proposed items in the gloss line so that all unverified items are flagged consistently with the stated convention.",
+          "priority": 3
+        },
+        {
+          "issue": "The 'new_grammar_rules' entry for the agent clitic on 'xuli' says the subject takes /in/ on a provisional volitional class. This means the grammatical correctness of the whole sentence depends on an untested lexical classification, and the translation does not indicate which parts are confirmed.",
+          "type": "lexical_error",
+          "correction": "Note that 'xuli' class is provisional in the gloss, or choose an already-attested volitional verb (for example, a verb from the lexicon) to avoid building on an unverified class.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The verb form 'xulam' ends in /-am/, which is the 1SG agreement suffix form. The gloss treats it as a bare root with zero-marked 3PL agreement. This is only consistent if 'xulam' is a root, and the lexicon has no entry for it. A reader could easily parse it as 1SG 'xul-am'.",
+              "type": "glossing_error",
+              "correction": "Either add 'xulam' to the lexicon as a root with a note that it is a bare form, or choose a root whose final syllable does not coincide with the agreement suffix shape (e.g., a root with a different final vowel or ending). Add a segmentation line showing the root and the zero 3PL marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that the coordinated phrase takes the subject marker /in/ once, on the first conjunct, is presented as following 'the existing pattern of attaching /in/ to a single subject NP.' The specification contains no coordinated subject examples, so this is an extension that is not flagged as '(ext.)' in the gloss or the rule.",
+              "type": "grammatical_violation",
+              "correction": "Mark the coordination rule and the new 'fa' particle as proposed extensions, consistent with the convention used for other extension items, and include '(ext.)' in the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The new particle 'fa' is not marked as an extension in the gloss ('and (coordinator)' without '(ext.)'), violating the specification's convention that every example using an extension item carries '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Gloss 'fa' as 'and (coordinator) (ext.)' and add '(ext.)' to the gloss line for the sentence.",
+              "priority": 2
+            },
+            {
+              "issue": "The claim that TAM particles are 'omitted when the sentence is non-past and non-irrealis' is not stated in the specification. The spec only says TAM is expressed by free particles, with /ta/ (past) and /mu/ (irrealis) given. Treating the present as zero is an inference presented as an established rule.",
+              "type": "grammatical_violation",
+              "correction": "Present the zero present tense as an inferred or proposed rule, and flag it as such, rather than as a rule derived from the existing system.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb 'xulam' ('talk') is used with the volitional agent marker /in/, but the translation does not justify its volitional classification. The spec requires the agent to take /in/ only for volitional predicates, and 'talk' is not listed in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Add 'xulam' to the lexicon with a volitional classification and note that it takes /in/, citing the volitionality test (e.g., it can be done deliberately or with a purposive adverb).",
+              "priority": 3
+            },
+            {
+              "issue": "The new words 'ʒulu', 'trilin', 'fa', and 'xulam' are not entered in the lexicon in the specified format. Without entries, the words are not usable for future translation and are not checked against the existing lexicon for duplicates.",
+              "type": "consistency_error",
+              "correction": "Add entries for 'ʒulu' (woman), 'trilin' (man), 'fa' (and, coordinator), and 'xulam' (talk) with POS, final vowel/harmony information, and translation-proposed notes, matching the lexicon format.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1691,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line does not follow the required three-line format. There is no morphemic segmentation line showing the clitic boundary of /in/ or the word boundaries.",
+              "type": "glossing_error",
+              "correction": "Add a segmentation line, for example 'in ʒulu fa trilin xuli' with 'in ʒulu fa trilin xuli' segmented as 'in=ʒulu fa trilin xuli', and align it with the gloss line.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses 'AGT.VOL', which is not among the defined abbreviations. 'VOL' is undefined, and the gloss does not separate the agent clitic from the volitional class.",
+              "type": "glossing_error",
+              "correction": "Use the defined abbreviation AGT for the clitic /in/ and gloss volitionality separately or in the rule text, not as a combined undefined tag.",
+              "priority": 2
+            },
+            {
+              "issue": "The justification for the verb form is self-contradictory. It says /-i/ 'does not match the 1SG agreement shape /-am/', but the 1SG suffix is harmonizing (/-Vm/), so a root with final /i/ would take /-im/, not /-am/. The argument about misparsing is therefore invalid.",
+              "type": "grammatical_violation",
+              "correction": "Remove the misparsing justification. Note that the bare root is used because the sentence is 3PL with zero marking, and that any 1SG form would take /-im/ under /i/-harmony.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule refers to an 'earlier /xulam/' and says /xuli/ was added to avoid ambiguity with it. No such earlier form exists in the given translation or the lexicon, so this reference is unsupported.",
+              "type": "consistency_error",
+              "correction": "Delete the reference to /xulam/ or introduce it explicitly. Justify /xuli/ only from the specification.",
+              "priority": 2
+            },
+            {
+              "issue": "Classifying 'talk' as volitional is weakly justified. The specification's test is whether the predicate can be used in an imperative or with a purposive adverb such as 'deliberately'. The rule asserts this without demonstrating it, and the classification determines the choice of /in/.",
+              "type": "grammatical_violation",
+              "correction": "Demonstrate the volitionality test explicitly (for example, an imperative or 'deliberately' construction) or mark the classification as proposed (ext.) in the gloss line.",
+              "priority": 3
+            },
+            {
+              "issue": "The placement of /in/ on the first conjunct only is an extension, but the gloss marks only 'and' as (ext.). The rule about coordinated subjects and the present-tense inference are also proposed, but the gloss does not carry '(ext.)' for these, contrary to the convention that every example using an extension carries '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Mark the subject clitic /in/ and the bare non-past reading with (ext.) in the gloss line, in line with the stated convention.",
+              "priority": 3
+            },
+            {
+              "issue": "The new lexical items ʒulu, trilin, and xuli are not given with stress or a phonological check in the lexicon entries. Their forms are phonotactically valid (CV.CV, tri.lin, xu.li), but the translation does not state their stress. 'fa' is also a new function item without a lexicon-consistency note.",
+              "type": "lexical_error",
+              "correction": "Provide stress placement (ʒu.lu, tri.LIN, xu.li) and add entries to the lexicon, including the status of 'fa' as a proposed function item.",
+              "priority": 3
+            },
+            {
+              "issue": "The definiteness rule renders 'the woman and the man' as bare nouns. The rule is an inference with no source support, and the gloss does not make clear that the English definite article is being dropped by inference rather than by an attested rule.",
+              "type": "semantic_error",
+              "correction": "Mark the definiteness reading as an inferred rendering in the gloss, or translate it as an indefinite or neutral noun phrase that does not rely on the unattested article reading.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2463,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The stress placement given for the new polysyllabic words 'ʒulu', 'trilin', and 'xuli' is on the first syllable, but the phonology specifies penultimate stress for all polysyllabic words.",
+              "type": "phonological_violation",
+              "correction": "Stress should fall on the penultimate syllable: ʒu.LU, tri.LIN, xu.LI. The lexicon entries and glosses should be updated to match.",
+              "priority": 2
+            },
+            {
+              "issue": "The function item 'fa' is described as 'unstressed', but a monosyllabic word is stressed on its only syllable.",
+              "type": "phonological_violation",
+              "correction": "Describe 'fa' as monosyllabic and stressed on its only syllable (FA), consistent with the stress rule for monosyllables.",
+              "priority": 2
+            },
+            {
+              "issue": "The agent clitic /in/ is placed on the first conjunct of a coordinated NP. This creates a scope rule for the clitic that the specification does not support, since /in/ is a proclitic on the predicate's agent.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the coordinated-agent scope with a grounded example, or restructure so that /in/ attaches to the whole agent phrase in a way the specification allows. Keep the extension status explicit.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss labels the agent marker 'AGT(ext.)', but /in/ is attested in the specification. Only its placement on a coordinated NP and its use with 'talk' are proposed extensions.",
+              "type": "glossing_error",
+              "correction": "Gloss /in/ as plain AGT and mark only the coordination rule and the new verb use as (ext.).",
+              "priority": 3
+            },
+            {
+              "issue": "The volitionality status of 'xuli' 'talk' is asserted to take /in/ but is not verified against the spec's test (imperative or purposive adverb such as 'deliberately'). The sentence depends on this.",
+              "type": "lexical_error",
+              "correction": "Demonstrate the volitionality test for 'talk' (e.g., 'talk deliberately' or an imperative) before using /in/ with it, or classify it explicitly.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2610,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The subject 'woman and man' carries no alignment marker. The active-stative system assigns every subject either /in/ (volitional) or /na/ (stative), and the translation leaves the subject unclassed without a licensing rule.",
+              "type": "grammatical_violation",
+              "correction": "Classify 'talk' (xuli) explicitly as volitional or stative, state the class in the lexicon, and mark the subject accordingly (e.g., with /in/ before the coordinated subject, with a stated scope rule). Do not omit the alignment marker.",
+              "priority": 1
+            },
+            {
+              "issue": "The translation declines to classify 'xuli' even though it can be tested with the grammar's own criterion (imperative or 'deliberately'). Leaving the predicate class undetermined makes the clause incomplete rather than correctly analyzed.",
+              "type": "grammatical_violation",
+              "correction": "Apply the volitionality test to 'talk' (e.g., 'talk deliberately'). Based on the result, assign /in/ or /na/ and gloss it accordingly, rather than deferring the decision.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line does not mention alignment marking at all, so the analysis of the subject is incomplete and does not match the three-line gloss convention expected for this language.",
+              "type": "glossing_error",
+              "correction": "Add the alignment proclitic (/in/ or /na/) to the segmentation and gloss lines, or gloss its absence explicitly as an unresolved class.",
+              "priority": 2
+            },
+            {
+              "issue": "New content words 'ʒulu', 'trilin', and 'xuli' are proposed without corresponding lexicon entries that state their class, stress, or harmony, even though the lexicon is the reference for new items.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for ʒulu (noun), trilin (noun), and xuli (verb) with POS, stress, volitionality class, and harmonic vowel information.",
+              "priority": 3
+            },
+            {
+              "issue": "The extension 'fa' ('and') is introduced as a new coordinator. It is phonotactically well-formed, but it is an addition to the function-item set and is not flagged as an extension in the lexicon.",
+              "type": "lexical_error",
+              "correction": "Record 'fa' in the lexicon as a proposed (ext.) function item, with its shape, stress, and placement rule, so its status is traceable.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2652,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The translation adds 'deliberately' to the English rendering ('woman and man (deliberately) talk'). The source sentence does not contain this meaning, so the translation adds semantic content that the source did not supply.",
+              "type": "semantic_error",
+              "correction": "Remove 'deliberately' from the translation so it reads 'woman and man talk'. Any volitional force should come only from the grammatical class of the verb, and the translation should not be used to justify it.",
+              "priority": 1
+            },
+            {
+              "issue": "The volitional classification of 'xuli' ('talk') is assigned provisionally, and the translation depends on it. The spec's volitionality test (imperative or purposive adverb) has not been applied, so the choice of /in/ rests on an untested assumption.",
+              "type": "grammatical_violation",
+              "correction": "Either apply the imperative and 'deliberately' tests before finalizing the clause, or mark the classification as unverified in the gloss and avoid presenting the clause as a confirmed analysis.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line for /in/ and the coordinated-subject scope rule are both extensions, but the gloss does not mark the clitic as (ext.). The spec requires '(ext.)' in the gloss line for any example using an extension item or rule.",
+              "type": "glossing_error",
+              "correction": "Mark the clitic gloss as AGT.VOL(clitic, ext. scope) or similar, and add (ext.) to the gloss of 'xuli' and to any other extension element used in the example.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words list includes 'in', which is attested in the specification as the core agent marker. It is presented as a new word, which is inconsistent with the lexicon and misleads about what was newly coined.",
+              "type": "consistency_error",
+              "correction": "Remove 'in' from new_words, or describe it as an existing core item whose scope is extended in this sentence.",
+              "priority": 3
+            },
+            {
+              "issue": "'xuli' is described as having a lexicon entry, but it is not present in the supplied lexicon. The gloss and rules refer to it as a fixed item, so the entry is missing.",
+              "type": "consistency_error",
+              "correction": "Add an entry for 'xuli' (verb, talk, volitional provisional, final /i/, agreement harmony /-i/) to the lexicon, or flag it explicitly as an unrecorded coinage.",
+              "priority": 3
+            },
+            {
+              "issue": "The 'non-past unmarked' tense gloss and the bare-noun definiteness rule are inferences not attested in the spec. They are flagged as extensions in the rules, but the gloss presents them as settled features.",
+              "type": "glossing_error",
+              "correction": "Mark the non-past and definiteness glosses as inferred (ext.), consistent with the rules section.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3421,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The coordinated-subject scope rule is an invented extension. The spec's /in/ is a subject-class clitic on a single noun phrase, and nothing in the grammar allows one clitic to take whole-phrase scope over a coordination.",
+              "type": "grammatical_violation",
+              "correction": "Either mark each conjunct with its own clitic (e.g., in ʒulu fa in trilin xuli) or keep the scope rule but flag it more prominently as an unverified extension that needs to be checked against the alignment system.",
+              "priority": 2
+            },
+            {
+              "issue": "The volitional classification of 'xuli' 'talk' is asserted without applying the spec's diagnostic tests (imperative or purposive adverb). The translation relies on this classification to select /in/, so the whole clause's alignment depends on an untested assumption.",
+              "type": "grammatical_violation",
+              "correction": "Apply the imperative and 'deliberately' tests before finalizing the clause, or mark the sentence as provisional at the sentence level so the /in/ choice is not presented as established.",
+              "priority": 2
+            },
+            {
+              "issue": "The new content nouns 'ʒulu' ('woman') and 'trilin' ('man') are not marked as proposed or extension items in the gloss line or lexicon, unlike the coordinator and verb. Their status is inconsistent with the stated convention for new items.",
+              "type": "consistency_error",
+              "correction": "Mark ʒulu and trilin as proposed (ext.) lexical items in the gloss line and add them to the lexicon with the 'Translation proposed' note.",
+              "priority": 3
+            },
+            {
+              "issue": "The clitic /in/ is written as a separate orthographic word, but the spec defines it as a proclitic. The example format in the spec follows this convention, so the spacing is acceptable, but the gloss does not indicate the clitic boundary.",
+              "type": "glossing_error",
+              "correction": "Write the gloss as 'in=ʒulu' or use a clitic boundary marker to show that /in/ is a proclitic attached to the first conjunct.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3362,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line marks clitic boundaries with '=' (e.g., 'in=ʒulu', 'in=trilin'). The specification's glossing convention uses spaces for clitics and particles and hyphens for suffixes.",
+              "type": "glossing_error",
+              "correction": "Segment the clitics with spaces: 'in ʒulu fa in trilin xuli', with the gloss 'AGT woman and AGT man talk'.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss uses 'AGT.VOL', an abbreviation that does not appear in the specification's list of abbreviations. The specification uses 'AGT' for the agent marker.",
+              "type": "glossing_error",
+              "correction": "Use the specified abbreviation 'AGT' and state volitionality in the notes instead of inventing a compound label.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule repeating the agent clitic /in/ on each conjunct of a coordinated subject is an invented extension. The specification describes /in/ as marking a single agent dependent, and repetition across a coordinate structure is not attested. The rule is flagged as ext., but it is still an unsupported grammatical choice that is presented as the default.",
+              "type": "grammatical_violation",
+              "correction": "Either justify the repetition more carefully as an explicit extension or use a single /in/ before the coordinated subject. Mark the choice as provisional throughout the gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence-level translation relies on the classification of 'xuli' as volitional, which is provisional and untested. The translation is nonetheless rendered with /in/ as though the classification were established.",
+              "type": "lexical_error",
+              "correction": "Keep the provisional flag on the sentence and avoid building the alignment marking on an untested class, or choose an established volitional verb from the lexicon, such as 'tuʁam' 'sing', if a volitional verb is needed.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line is excessively verbose, packing metadata into the gloss field (e.g., 'proposed/ext.; bare, definiteness unmarked (ext., inferred)'). This makes the three-line format hard to read and departs from the specified gloss structure.",
+              "type": "glossing_error",
+              "correction": "Restrict the gloss line to standard abbreviations and place extension and provenance notes in a separate field.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3554,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss line omits the required segmentation line. The specification requires three lines (surface form, morphemic segmentation, gloss), but only a surface form and a gloss line are given.",
+              "type": "glossing_error",
+              "correction": "Add a morphemic segmentation line (e.g., 'in ʒulu fa trilin xuli') and a gloss line with the same clitic and word boundaries, following the three-line convention.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line uses extension items (/fa/ 'and', the coordinated-subject use of /in/, and the provisional volitional class of /xuli/) without the mandatory '(ext.)' tag. The specification requires every example using an extension item to carry '(ext.)' in its gloss line.",
+              "type": "glossing_error",
+              "correction": "Mark the gloss line with '(ext.)' on the coordinator and on the agent clitic/verb (e.g., 'AGT woman and (ext.) man talk (ext.)').",
+              "priority": 2
+            },
+            {
+              "issue": "The coordinator /fa/ 'and' is a new invented particle. The specification has no coordinating conjunction, so the sentence depends on an unattested coordination strategy, although the translator flagged it as an extension.",
+              "type": "grammatical_violation",
+              "correction": "Keep the item clearly flagged as a proposed extension, or rework the sentence to avoid coordination (for example, with a plural or a single noun phrase) if strict adherence to the attested grammar is required.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule that a single proclitic /in/ takes scope over a coordinated subject is invented. The specification only describes /in/ as marking a single agent dependent, and it does not allow a coordinate-phrase scope.",
+              "type": "grammatical_violation",
+              "correction": "Flag as a provisional extension with '(ext.)' in the gloss, or avoid the coordinated subject. Do not present the clitic-scope rule as established grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb /xuli/ 'talk' is an unrecorded coinage whose volitional class is unverified. Its /in/ marking rests on a classification the specification does not establish, and the lexicon entry is not finalized. Since alignment depends on this class, the sentence's grammatical status is uncertain.",
+              "type": "lexical_error",
+              "correction": "Either run the imperative and 'deliberately' tests before using the word, or mark the whole sentence as unverified in the output. Add a lexicon entry with the class decision recorded.",
+              "priority": 2
+            },
+            {
+              "issue": "The new nouns /ʒulu/ 'woman' and /trilin/ 'man' are proposed in the new_words list but are not added to the lexicon, so the lexicon is inconsistent with the translation output.",
+              "type": "consistency_error",
+              "correction": "Add lexicon entries for /ʒulu/ and /trilin/ with POS, locative forms, and notes, following the existing format.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation of 'the woman and the man' into bare nouns with no article and no TAM particle is an inference from the specification's silence. The result is presented as a rule without any attested basis for a non-past default.",
+              "type": "semantic_error",
+              "correction": "Flag the absence of tense and definiteness as an inference, as the translation already partly does, and note that the intended tense of the source sentence cannot be confirmed from the specification.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2785,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The coordinator /fa/ 'and' is not in the specification. The translation flags it as an unverified extension, but still uses it in the final sentence instead of rewriting without coordination, as its own justification recommends.",
+              "type": "grammatical_violation",
+              "correction": "Either rewrite the sentence without coordination (e.g., as two clauses or with a plural/collective construction), or mark the coordination rule explicitly as an extension and treat the sentence as provisional throughout. The current output does neither cleanly.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss line tags /in/ as 'AGT (ext.)', but /in/ is a core, attested agent marker in the specification, not an extension. The extension tag is misapplied.",
+              "type": "glossing_error",
+              "correction": "Gloss /in/ as 'AGT' without '(ext.)'. Reserve '(ext.)' for /fa/, the coordination rule, and the volitional classification of /xuli/.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line for /fa/ reads 'and' without the required '(ext.)' tag, even though the specification requires every example using an extension item to carry '(ext.)' in the gloss line.",
+              "type": "glossing_error",
+              "correction": "Gloss as 'and (ext.)'.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss field repeats the surface form on its first line, so the gloss is not a three-line segmentation/gloss in the specified format (surface, morphemic segmentation, gloss). Segmentation line is effectively duplicated rather than analysed.",
+              "type": "glossing_error",
+              "correction": "Provide the surface line, a separate morphemic segmentation line (e.g., 'in ʒulu fa trilin xuli' with clitic/particle spacing), and the gloss line, without duplicating the surface line.",
+              "priority": 3
+            },
+            {
+              "issue": "The scope of the agent clitic /in/ over a coordinated subject is an unverified extension. The sentence depends on this extension and on the volitional classification of /xuli/, so the whole sentence rests on several unconfirmed rules.",
+              "type": "grammatical_violation",
+              "correction": "Either avoid the unverified scope extension by restructuring the clause, or clearly state in the output that the sentence is entirely provisional and dependent on three unverified rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The verb 'xuli' 'talk' is a new coinage with a volitional classification that has not been tested (imperative or 'deliberately' test not yet run). Its /in/ marking is therefore assumed rather than established.",
+              "type": "lexical_error",
+              "correction": "Either run the stated tests and confirm the class before using /in/, or flag the sentence as provisional on the verb class. Leaving it as a coinage without verification weakens the output's reliability.",
+              "priority": 2
+            },
+            {
+              "issue": "The new nouns 'ʒulu' and 'trilin' are proposed without a lexicon entry or any note on how they relate to existing lexicon conventions (the lexicon lists its own entries with translation-proposed notes). They are phonotactically well-formed (ʒu.lu, tri.lin, with penultimate stress), but they are not integrated into the lexicon.",
+              "type": "lexical_error",
+              "correction": "Add entries for 'ʒulu', 'trilin', 'fa', and 'xuli' to the lexicon in the same format as other proposed entries, marked as proposed.",
+              "priority": 3
+            },
+            {
+              "issue": "The translation writes the clitic /in/ as a separate word before the coordinated phrase. This is consistent with the spec's example style, but the spec describes /in/ as a clitic, and the output does not note the orthographic convention.",
+              "type": "consistency_error",
+              "correction": "Note that /in/ is written as a separate word in this output by convention, consistent with the spec examples, or write it as a proclitic in the surface form.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 3003,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 5,
+          "issues": [
+            {
+              "issue": "The coordinating 'and' is lost. The sentence is rendered as two separate clauses, each describing an independent act of talking, so the source's joint reading (women and men talking together/as a group) is not preserved.",
+              "type": "semantic_error",
+              "correction": "Either adopt a documented or clearly proposed coordination strategy, or reframe the sentence with a converb (-Vl) or another attested construction so the joint or shared action is represented. If juxtaposition is kept, the trade-off must be stated in the gloss, not only in the rule notes.",
+              "priority": 1
+            },
+            {
+              "issue": "The new_grammar_rules are built on unverified extensions (volitional class of 'xuli', default unmarked definiteness, unmarked present tense, comma juxtaposition as clause linkage). The specification's clause-linkage mechanism is the converb /-Vl/, which is not used even though it is the attested means of linking clauses.",
+              "type": "grammatical_violation",
+              "correction": "Use the attested converb construction for linking the two clauses, or limit the output to what the grammar licenses. Mark the unverified inferences as unconfirmed in the output rather than presenting them as the grammar's rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line uses '=' for clitic attachment ('in= ʒulu xuli'), which is not the convention in the specification. The specification says spaces are used for clitics and particles, and hyphens for suffixes.",
+              "type": "glossing_error",
+              "correction": "Gloss the clitic with a space, e.g., 'AGT woman talk (ext.), AGT man talk (ext.)', and align the morphemic line as 'in ʒulu xuli, in trilin xuli'.",
+              "priority": 3
+            },
+            {
+              "issue": "The novel nouns 'ʒulu' (woman) and 'trilin' (man) are unverified coinages but do not carry the '(ext.)' marker in the gloss line. The specification requires '(ext.)' in the gloss whenever an extension item is used, and the new_words entries for these nouns are flagged only in the separate word list.",
+              "type": "consistency_error",
+              "correction": "Mark the proposed nouns as '(ext.)' or as proposed items in the gloss line so that all unverified items are flagged consistently with the stated convention.",
+              "priority": 3
+            },
+            {
+              "issue": "The 'new_grammar_rules' entry for the agent clitic on 'xuli' says the subject takes /in/ on a provisional volitional class. This means the grammatical correctness of the whole sentence depends on an untested lexical classification, and the translation does not indicate which parts are confirmed.",
+              "type": "lexical_error",
+              "correction": "Note that 'xuli' class is provisional in the gloss, or choose an already-attested volitional verb (for example, a verb from the lexicon) to avoid building on an unverified class.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2343,
+        "amended": false
+      }
+    ]
+  }
+}

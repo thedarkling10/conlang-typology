@@ -1,0 +1,738 @@
+{
+  "input_sentence": "Two children played in the garden.",
+  "lexicon_available": true,
+  "sentence_index": 10,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The gloss 'DU-3SG.ANIM-small' for 'du-i-pɹim˥' is inconsistent with stated grammar rules. According to the grammar, 'du-' is dual number marker and 'i-' is animate gender marker, but the gloss incorrectly represents this as '3SG.ANIM' (third singular animate). The correct gloss should be 'DU-ANIM-small' or 'DU.ANIM-small' to reflect dual number with animate gender agreement.",
+          "type": "glossing_error",
+          "correction": "Change 'DU-3SG.ANIM-small' to 'DU-ANIM-small' or 'DU.ANIM-small' to accurately reflect that 'du-i-pɹim˥' means 'the two small ones' (dual number, animate gender), not third person singular.",
+          "priority": 1
+        },
+        {
+          "issue": "The gloss 'DU-1DU-house.LOC' for 'du-ɑ̃-tʃõŋ.kɑ˩' conflates different grammatical information. According to the grammar, 'du-ɑ̃' together form the first person dual pronoun (1DU). The notation 'DU-1DU' is redundant and confusing. The gloss should represent 'du-ɑ̃' as a single first person dual pronoun unit.",
+          "type": "glossing_error",
+          "correction": "Change 'DU-1DU-house.LOC' to '1DU-house.LOC' (representing du-ɑ̃ as the unified 1DU pronoun, not as separate DU and 1DU morphemes). Or alternatively, use 'DU-1SG-house.LOC' if interpreting du- and ɑ̃- as separate morphemes, but this violates the grammar which specifies 'du-ɑ̃' as the bound form of the first person dual pronoun.",
+          "priority": 1
+        },
+        {
+          "issue": "The gloss 'DU-1DU-sleep' for 'du-ɑ̃-ɡɑp˩' has the same redundancy issue as noted above. The first person dual pronoun should be represented as a unified unit '1DU' in the gloss, not as 'DU-1DU'.",
+          "type": "glossing_error",
+          "correction": "Change 'DU-1DU-sleep' to '1DU-sleep' to properly represent the first person dual pronoun du-ɑ̃ as a single grammatical unit.",
+          "priority": 1
+        },
+        {
+          "issue": "The proposed rule 'Subject agreement retention in coordinate predicates with distinct subjects' is poorly justified and potentially inconsistent with the documented grammar. The grammar states that 'subject agreement marking is typically omitted when a pronominal subject is present' in neutral discourse, yet the example shows retention of subject agreement markers (du-i- and du-ɑ̃-) on both coordinated verbs. The justification claims this is 'consistent with the existing grammar rule that subject agreement is obligatory on finite verbs,' but the documented rule specifies that subject agreement is obligatory only when the subject is a nominal, and pragmatically optional with pronominal subjects in neutral discourse.",
+          "type": "grammatical_violation",
+          "correction": "Either revise the example to show omission of subject agreement on the second conjunct (which would be consistent with neutral discourse pragmatics), or provide a clear explanation that this coordinate construction represents an emphatic/focused context where subject agreement is obligatory even with pronominal subjects. The current justification conflates different grammatical principles and obscures whether this represents a new rule or an application of existing ones.",
+          "priority": 1
+        },
+        {
+          "issue": "The proposed rule on 'Adjective substantive usage' correctly identifies that 'du-i-pɹim˥' functions as a noun phrase argument, but this application may already be covered by existing nominalization rules. The grammar states that adjectives can be nominalized through nasal vowel marking. However, 'du-i-pɹim˥' does not show a nasal vowel on the adjective stem (pɹim, not pɹĩm), so it is unclear whether this represents a new rule or an underdocumented use of agreement morphology making adjectives substantive. The justification states 'The dual animate agreement marking (du-i-) supplies the necessary nominal content,' but the grammar does not explicitly state that agreement marking alone can nominalize adjectives without vowel nasalization.",
+          "type": "grammatical_violation",
+          "correction": "Clarify whether adjectives with agreement morphology can function as substantives without obligatory nasal vowel marking. If this is a new rule, it should be explicitly stated as such. If it is an extension of existing nominalization practice, the relationship to obligatory nasal vowel marking should be explained. The current rule appears to introduce a nominalization pathway (agreement-based) distinct from the documented one (vowel nasalization).",
+          "priority": 1
+        },
+        {
+          "issue": "The locative marking of 'tʃoŋ.kɑ' is correctly applied with nasal vowel (tʃõŋ.kɑ˩) according to documented lexicalized exceptions, and the justification correctly references entries 63, 51, and 116. However, the grammatical rule description is somewhat unclear about whether this is a 'new' rule or application of documented practice. The rule statement says 'no new rule is introduced, only consistent application of existing documented practice,' which is accurate but may confuse readers about whether this analysis introduces novel grammatical structure.",
+          "type": "consistency_error",
+          "correction": "The locative marking is grammatically correct. No correction needed, but the rule framing could be clearer: this is an application of documented lexicalized exceptions, not a new grammatical rule.",
+          "priority": 3
+        },
+        {
+          "issue": "The sentence structure 'du-i-pɹim˥ du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩' does not clearly establish the second clause subject. The grammar specifies that subjects can be elided in coordinate structures, but the gloss suggests both verbs have different subjects (du-i- for the first conjunct, du-ɑ̃- for the second). The coordination particle 'ne˩' should appear between the two verbs or clauses, but here it appears in the middle of what could be parsed as a single clause. The grammatical structure is ambiguous.",
+          "type": "grammatical_violation",
+          "correction": "Either clarify the clause boundaries and confirm that this represents two coordinate clauses with distinct subjects (which the gloss suggests), or restructure to show clearer coordination. If this is meant to show 'The two small ones kick and we two sleep,' the word order and coordination seem acceptable for SOV, but the presentation could be clearer about clause boundaries: (du-i-pɹim˥ du-i-θɑŋk˥) ne˩ (du-ɑ̃-ɡɑp˩).",
+          "priority": 2
+        },
+        {
+          "issue": "The gloss notation uses 'CONJ' for the conjunction 'ne˩' in the original gloss line, but then in the new grammar rule justification, the author refers to 'ne˩' as the coordination marker. The notation 'CONJ' is grammatically appropriate, but the rule justification should be consistent in referring to this morpheme by its phonological form or its grammatical function name.",
+          "type": "glossing_error",
+          "correction": "Ensure consistent notation: either use 'ne˩' (the actual form) or 'CONJ' (the grammatical category) consistently throughout the rule justification and examples. The current mix of notations may confuse readers.",
+          "priority": 3
+        },
+        {
+          "issue": "The rule on 'Lexicalized nasal vowel locative marking for tʃoŋ.kɑ' correctly applies the documented exception, but the phonological description could be more precise. The rule states 'The nasal feature applies to the first vowel (o→õ)' but this describes nasalization of the vowel, not the insertion of a nasal consonant. The grammar's phonological section describes 'nasal vowels' as inherent features distinct from nasalization caused by adjacent nasals. The description is accurate but could clarify that this involves nasal vowel substitution (oral o → nasal õ) rather than consonantal nasalization processes.",
+          "type": "phonological_violation",
+          "correction": "Clarify the phonological process: 'tʃoŋ.kɑ → tʃõŋ.kɑ involves substitution of the oral vowel /o/ with the nasal vowel /õ/, a lexically specified exception to productive locative marking.' This is phonologically correct but the current description could be more precise about the nature of nasal vowel substitution.",
+          "priority": 3
+        },
+        {
+          "issue": "In the adjective substantive usage rule, the example 'du-i-pɹim˥ du-i-θɑŋk˥' shows subject agreement marking 'du-i-' on the verb, but according to the grammar's pragmatic rule about subject agreement, 'subject agreement marking is typically omitted when a pronominal subject is present' in neutral discourse. If 'du-i-pɹim˥' is meant to be a noun phrase with a pronominal-like structure (substantivized adjective), then the retention of 'du-i-' on the verb would require the emphasis/focus context. This distinction should be clarified in the example.",
+          "type": "grammatical_violation",
+          "correction": "Either clarify that the example represents an emphatic/focused context where subject agreement is obligatory, or show an alternative neutral discourse version where subject agreement is omitted. The current example may appear to violate the documented pragmatic rule about optional subject agreement with pronominal-like subjects.",
+          "priority": 2
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "Locative marking on tʃoŋ.kɑ uses non-standard form tʃoŋ.kɑ˩-ɑ˩ instead of documented lexicalized nasal vowel pattern",
+              "type": "grammatical_violation",
+              "correction": "According to grammar specifications, tʃoŋ.kɑ (house) is a lexicalized locative exception that uses nasal vowel marking (tʃõŋ.kɑ˩) for LOC case, NOT the productive tæ- prefix. The form should be tʃõŋ.kɑ˩ with nasal vowel on the first syllable, not tʃoŋ.kɑ˩-ɑ˩. The new grammar rule attempts to justify -ɑ˩ as an 'alternative low-tone marking' but this contradicts the documented lexicalized pattern.",
+              "priority": 1
+            },
+            {
+              "issue": "New grammar rule about 'alternative low-tone marking' for garden referent conflicts with documented lexicalized locative exceptions",
+              "type": "consistency_error",
+              "correction": "The rule states that tʃoŋ.kɑ can use either nasal vowel (tʃõŋ.kɑ˩) OR 'alternative low-tone marking (-ɑ˩)' depending on 'performance context'. However, the grammar specification clearly states these three nouns use ONLY nasal vowel marking for locative case, with no mention of alternative marking patterns or contextual variation. This creates an unjustified exception to the documented system.",
+              "priority": 1
+            },
+            {
+              "issue": "Interpretation of tʃoŋ.kɑ as potentially referring to 'garden' is not justified by the lexicon",
+              "type": "semantic_error",
+              "correction": "The translation justification claims 'tʃoŋ.kɑ as potentially referring to a housed/enclosed space or garden area.' However, tʃoŋ.kɑ is explicitly documented as 'house' in the lexicon (entry 63). Garden is not mentioned as a meaning. The translator should either (1) accept that the sentence refers to 'house' rather than 'garden', or (2) create a new word for garden with proper phonological justification.",
+              "priority": 1
+            },
+            {
+              "issue": "Gloss line does not clearly represent the morphological structure of du-pɹim˥",
+              "type": "glossing_error",
+              "correction": "The gloss 'DU-small' for du-pɹim˥ is vague about whether pɹim is an adjective or nominal. According to the grammar, pɹim˥ is an adjective meaning 'small'. The gloss should clarify: 'DU-small.ADJ' or similar to match the stated interpretation that du-pɹim represents dual-marked adjective agreement with nominals in dual form.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule about 'diminutive as agent-marking for children' creates problematic category mixing",
+              "type": "grammatical_violation",
+              "correction": "The rule claims 'The diminutive prefix pɹi- when applied to animate nouns in dual form can function as an agent-marking for children.' However, the sentence does not use pɹi- prefix; it uses pɹim˥ (the adjective 'small'). The diminutive pɹi- is a separate derivational prefix (entry 36) with different function. This rule conflates pɹim (adjective) with pɹi- (derivational diminutive prefix) without clear justification.",
+              "priority": 1
+            },
+            {
+              "issue": "Interpretation that du-pɹim˥ means 'children' requires additional lexical or derivational justification",
+              "type": "semantic_error",
+              "correction": "The translation interprets du-pɹim˥ as 'children' (dual small ones). While semantically sensible, the grammar rule justifying this interpretation is poorly formulated. The form appears to be simply 'DU-small.ADJ' without nominal head or derivational agent morphology (like m- prefix). The interpretation would more naturally follow if pɹim were used as a noun or if agent morphology were explicitly marked.",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marking du-i- in du-i-θɑŋk˥ for 3DU.ANIM is correct per grammar, but the new rule labeling the verb as 'intransitive' needs verification",
+              "type": "grammatical_violation",
+              "correction": "The new grammar rule states: 'When dual-marked animate subjects engage in non-transitive actions (like play), subject agreement appears on the predicate verb without object agreement.' However, θɑŋk (kick) is documented as a transitive verb capable of taking object agreement (see lexicon entries). The rule should either (1) acknowledge that θɑŋk can be used intransitively here (with implied/understood object), or (2) clarify that object agreement is suppressed because the object is unexpressed nominal, following standard suppression patterns.",
+              "priority": 2
+            },
+            {
+              "issue": "Gloss for du-ɡɑp˩ as 'DU-1DU-sleep' has incorrect structure and contains apparent morphological error",
+              "type": "glossing_error",
+              "correction": "The gloss shows 'DU-1DU-sleep' but this structure is redundant and malformed. Expected structure should be either 'DU-1DU-sleep' if representing [du-][ɑ̃-][ɡɑp˩] or simply '1DU-sleep' if representing [ɑ̃-][ɡɑp˩]. The 'DU' appears twice in the gloss which is confusing. Additionally, 'ɡɑp' is documented as intransitive with no object agreement, so the gloss should not suggest complex agreement structure.",
+              "priority": 2
+            },
+            {
+              "issue": "New verb θɑŋk˥ for 'play' is listed as new but θɑŋk is already documented in the lexicon as 'kick'",
+              "type": "consistency_error",
+              "correction": "The new_words section lists 'θɑŋk˥: play; engage in playful activity' but θɑŋk is already documented as 'kick' in the lexicon (appearing in numerous examples). Either (1) θɑŋk has a secondary meaning 'play' in addition to 'kick' (should be documented as such), or (2) this is an error and a different verb should be used for 'play'.",
+              "priority": 1
+            },
+            {
+              "issue": "English translation 'two children played in the garden' does not align with actual morphological content",
+              "type": "semantic_error",
+              "correction": "The sentence structure actually appears to be closer to 'Two small ones/children performed the action of kick/play sleep at/in house'. The morphology contains du-pɹim (small.DU), du-i-θɑŋk (3DU.ANIM-kick), du-ɡɑp (1DU-sleep), and tʃoŋ.kɑ-ɑ˩ (house-LOC). This seems to describe dual entities doing multiple actions (kicking and sleeping) at a location, not simply 'playing in a garden'. A more accurate gloss might be: 'Two small ones performed kicking sleep in the house' or similar.",
+              "priority": 1
+            },
+            {
+              "issue": "Coordinate structure with two verbs (du-i-θɑŋk˥ and du-ɡɑp˩) lacks explicit conjunction marker ne˩",
+              "type": "grammatical_violation",
+              "correction": "According to grammar specifications, coordinate structures should use conjunction ne˩ between coordinate constituents. The sentence shows two verbs but no conjunction between them. If these are coordinate verbal predicates, the structure should include ne˩: 'du-i-θɑŋk˥ ne˩ du-ɡɑp˩' (kicked and slept). Alternatively, if sequential/non-coordinate, the lack of conjunction may be justified through asyndetic coordination, but this should be explicitly noted.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3432,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "Phonological violation in 'pɹim˥': The word-initial cluster 'pɹ' violates phonotactic constraints. According to the phonology specification, labial stops cannot precede alveolar fricatives or approximants in word-initial position. The approximant 'ɹ' is alveolar, and 'p' is a labial stop, making this cluster prohibited.",
+              "type": "phonological_violation",
+              "correction": "Replace 'pɹim˥' with a phonotactically valid alternative such as 'pim˥' (without the cluster) or restructure to follow permitted clusters like 'ʃprim˥' (non-alveolar fricative + stop + approximant is permitted).",
+              "priority": 1
+            },
+            {
+              "issue": "Grammatical inconsistency in coordinate structure: The gloss indicates 'DU-small.ADJ DU-3DU.ANIM-kick CONJ DU-1DU-sleep', but the grammar rule states that asyndetic coordination requires the conjunction 'ne˩' to appear BETWEEN coordinate verbal predicates. The rule states: 'with conjunction marker ne˩ obligatory between coordinate verbal predicates.' However, the conlang form shows 'ne˩' appearing between constituents, which is correct SOV ordering.",
+              "type": "grammatical_violation",
+              "correction": "Verify that 'ne˩' appears in the correct position between the two predicates in the actual conlang string. The structure 'du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩' correctly places 'ne˩' between the two verbs, so this appears correct upon closer inspection. No correction needed.",
+              "priority": 3
+            },
+            {
+              "issue": "Glossing ambiguity in 'DU-small.ADJ': The gloss uses 'DU-small.ADJ' to describe 'du-pɹim˥', but according to the grammar, 'du-' is a number prefix that attaches to nominals and adjectives alike. When 'du-pɹim˥' functions as a nominal head (the two small ones/children), the morphological analysis should clarify whether this is functioning as a noun or adjective. The gloss could be more explicit: 'DU-small.NOUN' or 'DU-small.NOMINAL' to reflect that it's functioning as a noun.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'DU-small.ADJ' to 'DU-small.NOMINAL' or 'DU-small.NOUN' to accurately reflect that the adjective is functioning as the head nominal in this elliptical construction, as stated in the new grammar rule.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential semantic ambiguity in adjective predication rule: The new grammar rule for 'Adjective predication for animates' states that 'du-pɹim˥' refers to 'two small ones/children'. However, the phonological violation in 'pɹim˥' undermines the validity of this word choice. If 'pɹim˥' is not a valid word, the entire rule based on it becomes questionable.",
+              "type": "phonological_violation",
+              "correction": "First resolve the phonological status of 'pɹim˥'. If it must be replaced with a phonotactically valid form, the entire rule and its examples must be revised accordingly.",
+              "priority": 1
+            },
+            {
+              "issue": "Internal consistency issue with lexicalized locative marking: The rule states that 'tʃoŋ.kɑ' belongs to a 'closed class of three lexicalized location nouns' and uses nasal vowel marking. The conlang form shows 'tʃõŋ.kɑ˩' with the nasal vowel on the first morpheme as stated. This is consistent with the grammar specification (entries 51, 63, 116 confirm three exceptions). However, the rule description could be clearer about which vowel undergoes nasalization in a compound like 'tʃoŋ.kɑ'.",
+              "type": "consistency_error",
+              "correction": "The rule correctly identifies that the nasal vowel appears on 'tʃõŋ' (first morpheme, first vowel), which is consistent with the grammar. No correction needed, but the rule could be more explicit about compound vowel nasalization patterns.",
+              "priority": 3
+            },
+            {
+              "issue": "Subject agreement marking consistency: The sentence shows 'du-i-θɑŋk˥' (DU-3DU.ANIM-kick) for the first predicate and 'du-ɑ̃-ɡɑp˩' (DU-1DU-sleep) for the second predicate. The first verb uses dual subject agreement 'du-i-' (third person dual animate), and the second uses dual subject agreement 'du-ɑ̃-' (first person dual). This creates an incongruence: the two predicates have different subject persons (3DU vs 1DU). The grammar rule states both should have 'dual-marked subjects', but it doesn't clarify whether the subject person should remain consistent across coordinate structures. In typical SOV languages with coordination, coordinated verbs with the same subject would show agreement reflecting that shared subject.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the semantic reading: if both verbs share the same subject (e.g., 'we two kick and sleep'), the second predicate should show 'du-ɑ̃-ɡɑp˩' (which it does, correctly). However, if the glossed meaning 'DU-small.ADJ DU-3DU.ANIM-kick CONJ DU-1DU-sleep' implies different subjects, the grammatical rule needs revision. As currently formulated, the sentence appears to coordinate two actions with the same subject (we two), which is grammatically correct.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule justification specificity: The rule 'Asyndetic coordination with dual-marked predicates' is titled 'asyndetic', but the actual example uses 'ne˩' (the syndetic conjunction). The rule description correctly states that 'ne˩' is 'obligatory between coordinate verbal predicates', so this is not asyndetic coordination but syndetic coordination. The rule title is misleading.",
+              "type": "consistency_error",
+              "correction": "Retitle the rule to 'Syndetic coordination with dual-marked predicates' or clarify that the rule describes the obligatory use of 'ne˩' in coordinate structures with dual-marked predicates. The title 'asyndetic' contradicts the content.",
+              "priority": 2
+            },
+            {
+              "issue": "Locative compound marking verification: The rule for lexicalized locative marking states that 'tʃoŋ.kɑ' has the nasal vowel extension producing 'tʃõŋ.kɑ˩'. The conlang form shows 'tʃõŋ.kɑ˩', which correctly reflects the nasal vowel on the first syllable's vowel (õ instead of o). However, the rule states this is 'nasal vowel extension on the initial syllable of the first morpheme', which is accurate. The tonal marking (˩ low tone) is preserved from the base form, which is correct. This rule is well-formulated and consistent.",
+              "type": "consistency_error",
+              "correction": "No correction needed; this rule is consistent with the phonological specification and lexicon entries.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 2583,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "New word 'sim˥' (small) uses phonotactically prohibited cluster",
+              "type": "phonological_violation",
+              "correction": "The justification claims sim˥ replaces *pɹim˥ due to phonotactic constraints, but sim˥ itself (sibilant + nasal approximant + nasal vowel) is phonologically valid. However, the claim that *pɹim˥ is prohibited is incorrect. According to phonotactics, /pɹ-/ is a valid word-initial cluster (stop + approximant). The word pɹim˥ already exists in the lexicon (entry 36). The proposed sim˥ appears to be an unnecessary alternative. Use existing pɹim˥ or provide legitimate justification for a new diminutive form.",
+              "priority": 1
+            },
+            {
+              "issue": "Contradictory nominalization claim for 'sim˥'",
+              "type": "grammatical_violation",
+              "correction": "The grammar rule states sim˥ functions as a nominal head without overt nominalization morphology in dual-marked constructions. However, all nominalizations require obligatory nasal vowel marking per the documented grammar (entry 2). The form sim˥ (oral vowel) contradicts this requirement. If this is meant to be an adjective-to-nominal conversion, it needs theoretical justification within the grammar, as this pattern is not documented for adjectives functioning as nominals in the language.",
+              "priority": 1
+            },
+            {
+              "issue": "Incorrect tonal marking on 'tʃõŋ.kɑ˩'",
+              "type": "phonological_violation",
+              "correction": "The nasal vowel is correctly marked on the first syllable (tʃõŋ), but according to the lexicon (entry 63), tʃoŋ.kɑ carries the tone marking on the FINAL syllable of the compound: tʃoŋ.kɑ˩. The correct locative form should be tʃõŋ.kɑ˩ (nasal vowel on first syllable, tone on final syllable). The current form tʃõŋ.kɑ˩ is correct, but the justification should clarify that tone remains on the final syllable when nasal vowels are applied.",
+              "priority": 2
+            },
+            {
+              "issue": "Unclear grammatical justification for syndetic coordination rule",
+              "type": "grammatical_violation",
+              "correction": "The rule states that 'dual marking (du-) appears on both subject agreement markers in the verbal complex.' In the example, du-i-θɑŋk˥ marks third person dual animate, while du-ɑ̃-ɡɑp˩ marks first person dual. These are DIFFERENT subjects (they vs. we), not the same dual-marked subject performing sequential actions. The rule should clarify whether it applies when: (1) both predicates share identical dual subjects, or (2) when dual subjects differ between clauses. The current formulation is misleading.",
+              "priority": 1
+            },
+            {
+              "issue": "Subject shift not explained in coordination example",
+              "type": "semantic_error",
+              "correction": "The gloss translates as 'the two small ones [they] kick... and [we two] sleep in the house,' indicating a shift from third person dual to first person dual. The rule justification acknowledges this ('indicating a shift in subject reference between coordinate actions') but doesn't explain whether this is a grammatical requirement or a discourse choice. Clarify whether coordinate structures with differing dual subjects require special marking beyond the conjunction ne˩.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential inconsistency with grammatical subject agreement omission rule",
+              "type": "consistency_error",
+              "correction": "According to the grammar (Pronoun System section), when the subject is a pronominal in neutral discourse, subject agreement marking on the verb is 'typically omitted.' In the translation example du-ɑ̃-ɡɑp˩ (1DU-sleep), subject agreement du-ɑ̃- appears on the verb despite the subject likely being a pronominal (implied 'we'). Clarify whether the emphatic/focused context exception applies here, or whether this violates the typical omission pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammatical rule lacks precedent in documented grammar",
+              "type": "grammatical_violation",
+              "correction": "The rule describes 'adjective-to-nominal conversion for animates' allowing adjectives to function as nominals in dual constructions without overt nominalization. The documented grammar does not establish this as a productive pattern. While nominalizations via nasal vowels are productive (entry 2), adjective-to-nominal conversion without nasal vowel marking is not documented. Either provide evidence from the grammar or reframe this as a new phenomenon requiring theoretical justification.",
+              "priority": 1
+            },
+            {
+              "issue": "Incomplete specification of du-sim˥ interpretation",
+              "type": "semantic_error",
+              "correction": "The gloss 'the two small ones' uses a definite article, but no definite marking appears in the morphology. The form du-sim˥ appears indefinite ('two small ones'). Clarify whether definiteness is implied by dual marking or context, or correct the gloss to reflect indefinite reference: 'two small ones' rather than 'the two small ones.'",
+              "priority": 2
+            },
+            {
+              "issue": "Lexicalized locative rule description omits tone handling",
+              "type": "glossing_error",
+              "correction": "The rule correctly identifies tʃoŋ.kɑ as a lexicalized locative exception using nasal vowels. However, the description should clarify that when nasal vowels are applied, the tone marking remains on the final syllable of the compound (tʃõŋ.kɑ˩, not *tʃõŋ.kɑ). This follows standard compound tonal patterns but should be explicitly stated in the rule.",
+              "priority": 3
+            },
+            {
+              "issue": "New word 'sim˥' lacks lexicographic justification",
+              "type": "lexical_error",
+              "correction": "The new word sim˥ is introduced without explanation of its relationship to existing lexical items. The lexicon already contains pɹim˥ (small) and pɹi- (diminutive prefix). Explain why a new root sim˥ is necessary rather than using existing derivational patterns. If sim˥ is meant as a dialectal or frequency-based variant, explicitly state this.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3333,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'DU-small' for 'du-pɹim˥' is misleading. The dual marker 'du-' is a number prefix, but 'pɹim˥' is an adjective meaning 'small'. The gloss should clarify that this is a dual-marked adjective, not a nominal dual.",
+              "type": "glossing_error",
+              "correction": "Change 'DU-small' to 'DU-small.ADJ' or 'DU.ANIM-small' to reflect adjective agreement with an animate dual noun (implied subject of coordination).",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DU-3DU.ANIM-kick' appears redundant or unclear. The prefix 'du-' is the dual number marker (toneless), and 'i-' is the animate gender marker. The structure should be 'du-i-θɑŋk˥' (DU-3DU.ANIM-kick), but the glossing conflates the dual marking on the subject agreement itself.",
+              "type": "glossing_error",
+              "correction": "Clarify the gloss structure: the subject agreement prefix should read as '3DU.ANIM' (combining du- for dual number with i- for animate gender in subject agreement position), not 'DU-3DU.ANIM'.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'CONJ' for 'ne˩' is correct, but the grammar rule description states that syndetic coordination with differing dual subjects requires 'ne˩' and that both predicates retain independent dual-marked subject agreement. However, the description of when subject ellipsis occurs in coordinate structures is marked as pragmatically determined rather than grammatically required by the conjunction, creating potential inconsistency with the new rule stated.",
+              "type": "consistency_error",
+              "correction": "The new grammar rule should explicitly acknowledge that subject ellipsis is pragmatically licensed, not obligatorily triggered by the conjunction, to align with the documented syntax section on coordination.",
+              "priority": 2
+            },
+            {
+              "issue": "The locative marking on 'tʃõŋ.kɑ˩' is correctly identified as using nasal vowel (õ) for the locative case. However, the gloss provided ('house.LOC') does not distinguish between the productive tæ- prefix locative marking and the lexicalized nasal vowel marking. The gloss should clarify that this is a lexically exceptional form.",
+              "type": "glossing_error",
+              "correction": "The gloss could be expanded to 'house.LOC[nasal-vowel exception]' or simply 'house.LOC' with a note in the analysis clarifying this is one of three lexicalized exceptions (entries 51, 63, 116).",
+              "priority": 3
+            },
+            {
+              "issue": "The first grammar rule states 'Both predicates retain independent dual-marked subject agreement (du-i- and du-ɑ̃-)'. However, examining the sentence structure, 'du-ɑ̃-' in 'du-ɑ̃-ɡɑp˩' represents first person dual (1DU), not third person dual. The description correctly identifies this, but the rule title and opening could be more precise in distinguishing person as well as number.",
+              "type": "grammatical_violation",
+              "correction": "Clarify the rule title to include person distinctions: 'Syndetic coordination with differing dual subjects (different person/number combinations): ...' to emphasize that this applies to coordinate predicates with different person values in their dual subjects.",
+              "priority": 2
+            },
+            {
+              "issue": "The second grammar rule states that subject agreement marking 'du-ɑ̃-' is obligatorily retained on the verb in coordinate structures to maintain subject distinction. However, the documented grammar in the Syntax section indicates that subject agreement marking is 'typically omitted when a pronominal subject is present' in neutral discourse contexts, only appearing 'in emphatic or focused contexts.' The new rule appears to override this standard pattern without fully justifying why coordinate structures automatically license emphatic/focused interpretation.",
+              "type": "consistency_error",
+              "correction": "The rule should be revised to state: 'In coordinate predicate structures where subject distinction is communicatively necessary (marked through subject contrast or coordinate structure emphasis), subject agreement marking is obligatorily retained on verbs with pronominal subjects, overriding the typical omission pattern.' This acknowledges the coordinate structure creates a focus/contrast context that triggers the exception.",
+              "priority": 1
+            },
+            {
+              "issue": "The third grammar rule correctly identifies nasal vowel marking for locative case on 'tʃoŋ.kɑ' (house) → 'tʃõŋ.kɑ˩'. The rule accurately cites the three lexicalized exceptions (entries 51, 63, 116) and correctly notes that tone remains on the final syllable. However, the phonological form 'tʃõŋ.kɑ˩' shows nasal vowel on 'õ' (the first vowel of the first morpheme of the compound), which is correctly described. No issue here, but the analysis is sound.",
+              "type": null,
+              "correction": null,
+              "priority": null
+            },
+            {
+              "issue": "The gloss line 'DU-1DU-sleep' for 'du-ɑ̃-ɡɑp˩' is redundant. The prefix 'du-' already marks dual number, so combining it with '1DU' in the gloss is redundant. The subject agreement marker 'ɑ̃-' marks first person, and 'du-' marks dual, so the gloss should read '1DU-sleep' or '1-DU-sleep', not 'DU-1DU-sleep'.",
+              "type": "glossing_error",
+              "correction": "Change 'DU-1DU-sleep' to '1DU-sleep' or '1PL.DU-sleep' to avoid redundant marking of dual number in the gloss.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3359,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'house.LOC[nasal-vowel.exception]' is awkwardly formatted and unclear. It should follow standard Leipzig glossing conventions more precisely.",
+              "type": "glossing_error",
+              "correction": "Change 'house.LOC[nasal-vowel.exception]' to 'LOC.house' or 'house-LOC' with a note that locative is marked via nasal vowel, not the tæ- prefix",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss line uses 'DU-small.ADJ' but the morpheme order and segmentation is inconsistent. The prefix 'du-' should be separated from 'pɹim' with a hyphen in the word line to match the gloss segmentation.",
+              "type": "glossing_error",
+              "correction": "Change 'du-pɹim˥' in the conlang line to match the gloss segmentation clearly, or revise the gloss to match standard conventions",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DU-ɑ̃-ɡɑp˩' glosses the subject pronoun as 'du-ɑ̃' (1DU) but then also marks it as subject agreement 'du-ɑ̃-' on the verb. The gloss doesn't clearly distinguish between the pronominal subject and the subject agreement marker on the verb.",
+              "type": "glossing_error",
+              "correction": "Clarify the gloss line to show: '1DU 3DU.ANIM-kick CONJ 1DU-sleep' or similar, making clear which du-ɑ̃- is the subject pronoun and which is verbal agreement",
+              "priority": 2
+            },
+            {
+              "issue": "The first grammar rule states that subject contrast triggers explicit dual marking on both predicates when coordinated with different subjects. However, the rule description is verbose and could be more concise. More importantly, it asserts this is a 'discourse focus context' without sufficient evidence from the single example.",
+              "type": "consistency_error",
+              "correction": "The rule is documented but should note that this is based on a single example. Additional examples or clearer scope limitations would strengthen this rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The second grammar rule about subject agreement retention on coordinate predicates with pronominal subjects creates potential overlap/redundancy with the first rule. Both rules govern coordinate predicate structures, and the distinction between 'different subjects requiring contrast' vs. 'pronominal subjects requiring emphasis' could be better integrated.",
+              "type": "consistency_error",
+              "correction": "Consolidate or clarify the relationship between these two rules; it's unclear whether they apply to the same example or represent different phenomena",
+              "priority": 2
+            },
+            {
+              "issue": "The third grammar rule about lexicalized locative marking for tʃoŋ.kɑ correctly identifies it as one of three exceptions, but the rule focuses narrowly on this noun. The statement that 'tone marking remains on the final syllable of the compound during nasal vowel application' is accurate but could be more directly integrated with the phonological rules section.",
+              "type": "consistency_error",
+              "correction": "Consider whether this rule should be integrated more closely with the case system documentation in the main grammar, or whether it's appropriately positioned here as a new discovery",
+              "priority": 3
+            },
+            {
+              "issue": "The conlang sentence contains 'tʃõŋ.kɑ˩' with a low tone marking. According to the lexicon entry for tʃoŋ.kɑ, the base form is 'tʃoŋ.kɑ˩' (already low tone). The nasal vowel alternation is correctly applied (tʃõŋ), but this should be verified against the phonological rules for nasal vowel interaction with tone.",
+              "type": "consistency_error",
+              "correction": "Verify that nasal vowel application does not change the tonal marking of the word. The lexicon shows tʃoŋ.kɑ˩ with low tone; tʃõŋ.kɑ˩ should retain that low tone marking",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'du-pɹim˥ du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩ tʃõŋ.kɑ˩' shows 'ne˩' as a conjunction. According to the lexicon, 'ne' (without tone marking) is the conjunction, while 'ne˥' and 'ne˩' appear to be variant forms. The tone marking on 'ne˩' in this example should be verified against the lexicon entry.",
+              "type": "consistency_error",
+              "correction": "Verify the tonal marking of the conjunction in the lexicon. The entry shows 'ne' without inherent tone specification for the conjunction function",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss includes 'CONJ' (conjunction) and 'LOC' (locative) markers, but the second part of the gloss shows '1DU-sleep house.LOC' without explicitly marking the subject ('we two'). This creates ambiguity about whether du-ɑ̃- on the verb is meant to be recognized as carrying both subject and agreement information.",
+              "type": "glossing_error",
+              "correction": "Regloss more clearly: 'DU-1DU-sleep' to show subject agreement explicitly, or '1DU sleep' if treating du-ɑ̃ only as verbal marking",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rules introduce complex phenomena about coordinate structures and subject agreement, but these are presented as discovered rules rather than testing against existing grammar. The language specification already documents subject agreement omission with pronominal subjects in neutral discourse (entry for pronoun system). This new rule about 'obligatory retention' in coordinate structures should be explicitly cross-referenced.",
+              "type": "consistency_error",
+              "correction": "Add cross-reference to the existing pronoun system grammar section and clarify how the new coordinate structure rule interacts with the neutral discourse omission rule",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence is marked as containing 'new_words: []' but introduces the specific use of ne˩ with coordinate structures having differing subjects. If this represents a new grammatical configuration not previously attested, it may warrant documentation as a new semantic/pragmatic use even if the morphemes are established.",
+              "type": "consistency_error",
+              "correction": "Consider whether the specific coordination pattern deserves any note in the new_words field or if it's purely a grammatical observation",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 4156,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss 'DU-small.ADJ' for 'du-pɹim˥' is inconsistent with grammar documentation. According to the grammar, 'du-' is a number prefix marking dual, and adjectives should carry gender agreement markers. The adjective 'pɹim˥' (small) should include gender marking (e.g., 'i-pɹim˥' for animate) when modifying an animate noun.",
+              "type": "glossing_error",
+              "correction": "The gloss should be 'DU-small.ADJ' only if the noun being modified is understood from context. If this is a standalone phrase, 'du-pɹim˥' needs gender agreement marking to match the head noun it modifies. The proper form should likely be 'du-i-pɹim˥' (DU-ANIM-small) if modifying an animate dual noun.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DU-3ANIM-kick' for 'du-i-θɑŋk˥' appears correct, but the grammar states that subject agreement marking is typically omitted on verbs when a pronominal subject is present in neutral discourse contexts. The rule provided claims this is an exception due to coordinate structure requiring subject contrast, but this rule needs clarification about when contrast is 'required' versus pragmatically motivated.",
+              "type": "grammatical_violation",
+              "correction": "The new grammar rule about 'Obligatory subject agreement retention on coordinated predicates' should explicitly define the structural conditions that trigger mandatory subject agreement (not just pragmatic contrast). The rule currently states 'both predicates retain independent dual-marked subject agreement to distinguish subject referents' but this might be an overgeneralization of pragmatic principles into grammar rules.",
+              "priority": 2
+            },
+            {
+              "issue": "The nominalized form 'tʃõŋ.kɑ˩' uses nasal vowel marking for locative case according to the new grammar rule. However, the rule states that 'tone marking is preserved on the final syllable during nasal vowel application.' The form shown has the low tone on the final syllable (kɑ˩), which is consistent with the base form. However, the rule justification mentions this is a 'grammaticalized remnant of diachronic locative prefix *na-' - this diachronic claim goes beyond what can be verified in the synchronic grammar and should not be presented as part of the core grammar rule.",
+              "type": "consistency_error",
+              "correction": "Remove the diachronic explanation about *na- prefix from the synchronic grammar rule justification. The rule should focus on the present-day phonological pattern: 'The noun tʃoŋ.kɑ belongs to a closed class of three lexicalized location nouns that mark locative case through nasal vowel extension on the initial syllable of the first morpheme, producing tʃõŋ.kɑ˩ for locative specification.' The diachronic origin, while interesting, is not necessary for describing the synchronic rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure 'du-pɹim˥ du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩ tʃõŋ.kɑ˩' shows coordination with the conjunction 'ne˩' between two predicates. The first predicate 'du-i-θɑŋk˥' (they two kick) has an animate object agreement implied, but no object is expressed. The second predicate 'du-ɑ̃-ɡɑp˩' (we two sleep) is intransitive and correctly has no object agreement. However, the grammar rule provided specifically addresses subject agreement retention, not the absence or presence of object agreement in coordinate structures.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether the new rule about subject agreement retention in coordinate structures also applies to object agreement, or if it only addresses subject marking. The example shows two predicates with different subjects (3DU animate vs. 1DU) but the second predicate is intransitive, so the rule's application to this specific structure may be incomplete.",
+              "priority": 2
+            },
+            {
+              "issue": "The locative marking of 'tʃõŋ.kɑ˩' in the lexicon (entry 63) is documented as a lexicalized exception, and the new grammar rule confirms this. However, the placement of this noun at the end of the sentence in LOC position ('tʃõŋ.kɑ˩') without an explicit preposition or case-marking prefix suggests the locative is marked solely through nasal vowel. The grammar documentation for locative case (entry 57) explains the productive prefix 'tæ-' and notes the three exceptions, so the usage here is consistent, but the glossing could be clearer.",
+              "type": "glossing_error",
+              "correction": "Add explicit gloss marking for locative case on 'tʃõŋ.kɑ˩'. Instead of just 'LOC-house' in the gloss line, clarify that this is 'LOC.house' or 'in-house' to show that the locative case is marked through nasal vowel alternation, not a prefix. The current gloss 'LOC-house' could be misinterpreted as requiring a prefix.",
+              "priority": 2
+            },
+            {
+              "issue": "The two new grammar rules provided both represent additions to the documented grammar. Rule 1 about 'Obligatory subject agreement retention on coordinated predicates with differing dual subjects' extends the standard subject agreement omission pattern documented in the grammar. Rule 2 about 'Lexicalized nasal vowel locative marking' confirms existing lexicon entries (63, 51, 116) but presents it as a new rule. These are not genuinely new rules but rather formalizations of patterns already documented. The question is whether this translation is introducing new grammatical rules or clarifying existing ones.",
+              "type": "consistency_error",
+              "correction": "Clarify the status of these rules: (1) Rule about coordinated predicates represents a genuine extension or specification of when subject agreement is obligatory vs. optional. (2) Rule about nasal vowel locative marking is a formalization of three documented lexicalized exceptions already in the lexicon. Only the first rule is genuinely new; the second is a restatement of existing documentation.",
+              "priority": 2
+            },
+            {
+              "issue": "The sentence 'du-pɹim˥ du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩ tʃõŋ.kɑ˩' glossed as 'DU-small.ADJ DU-3ANIM-kick CONJ DU-1-sleep LOC-house' has an unclear semantic reading. The first element 'du-pɹim˥' (the two small ones) appears to be a nominal phrase, but its syntactic relationship to the following clause is ambiguous. Is it a topic, an external argument of both verbs, or something else? The gloss doesn't clarify this relationship.",
+              "type": "semantic_error",
+              "correction": "Clarify the semantic/syntactic relationship of 'du-pɹim˥' to the coordinate clause. If it is a shared subject of both coordinated verbs, the sentence should be glossed to show this relationship more clearly: '[DU-small.ADJ] [DU-3ANIM-kick CONJ DU-1-sleep LOC-house]' or with an explicit note that the dual-marked adjective serves as a topic/shared subject. The current gloss suggests 'du-pɹim˥' is an independent constituent.",
+              "priority": 2
+            },
+            {
+              "issue": "In the first new grammar rule, the justification states 'This rule represents an exception to the pronoun system's neutral discourse omission pattern, triggered by the coordinate structure's inherent need for subject contrast signaling via ne˩.' However, the grammar documentation (Coordination section) explicitly states that 'subject ellipsis in coordinate structures is pragmatically determined rather than grammatically required by the conjunction.' The new rule contradicts this by presenting subject agreement retention as grammatically mandated by the coordinate structure.",
+              "type": "consistency_error",
+              "correction": "Reconcile the new rule with the existing grammar documentation. Either: (1) revise the new rule to acknowledge that subject agreement retention is pragmatically motivated, not grammatically required, or (2) revise the existing grammar documentation to specify conditions under which subject agreement becomes obligatory in coordinate structures. The current formulation presents conflicting claims about whether this is a grammatical rule or pragmatic convention.",
+              "priority": 1
+            },
+            {
+              "issue": "The locative case marking rule justification mentions 'grammaticalized remnant of the diachronic locative prefix *na-' but provides no synchronic evidence for this claim. The grammar documentation makes no mention of this hypothetical prefix elsewhere. This diachronic claim should not be presented as part of the synchronic grammar rule unless it is independently documented elsewhere.",
+              "type": "consistency_error",
+              "correction": "Remove diachronic explanation mentioning '*na-' prefix from the rule justification. The rule should be purely synchronic: 'The noun tʃoŋ.kɑ belongs to a closed class of three lexicalized location nouns that mark locative case through nasal vowel extension on the initial syllable of the first morpheme.' If diachronic information is desired, it should be clearly marked as speculative etymology, not core grammar documentation.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss line uses 'DU-1-sleep' for 'du-ɑ̃-ɡɑp˩'. The notation 'DU-1' could be misread as marking a single first person dual argument, but it should be parsed as '[DU-]' (dual number prefix) + '[ɑ̃-]' (first person subject agreement marker). The gloss should clarify this as 'DU-1DU-sleep' (consistent with the grammar documentation notation) or 'DU-1SG.SUBJ-sleep' to show that the first person marker is attached to the dual marker.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'DU-1-sleep' to 'DU-1DU-sleep' to match the grammatical notation used elsewhere in the documentation (e.g., '3DU.ANIM', '1DU' for first person dual).",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2723,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'DU-ANIM-small.ADJ' for 'du-i-pɹim˥' is inconsistent with the grammar documentation. According to the grammar, 'du-' marks dual number and 'i-' on adjectives marks animate gender agreement, not an ANIM class marker. The gloss should reflect this as 'DU-animate.gender-small.ADJ'.",
+              "type": "glossing_error",
+              "correction": "Change gloss from 'DU-ANIM-small.ADJ' to 'DU-animate.gender-small.ADJ' or similar notation that clarifies the morphological structure more precisely.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'DU-3DU-kick' for 'du-i-θɑŋk˥' mixes two different morphological descriptions. 'du-' is the dual number prefix, and 'i-' is the animate gender marker in subject agreement position. The gloss should read 'DU-animate.gender-kick.3DU' or use a consistent notation that separates number from gender/person agreement.",
+              "type": "glossing_error",
+              "correction": "Restructure the gloss to 'DU-animate.gender-kick.3DU.ANIM' or '3DU.ANIM-kick' (if treating du-i- as a fused dual animate agreement marker), maintaining consistency with how subject agreement is typically notated in the grammar.",
+              "priority": 2
+            },
+            {
+              "issue": "The rule description states that subject agreement retention 'represents a pragmatically motivated pattern rather than grammatically obligatory retention.' However, the grammar documentation (entry on Agreement Morphology) states that subject agreement is 'obligatory on all finite verbs when the subject is expressed nominally,' which appears to conflict with the characterization in the new grammar rule.",
+              "type": "consistency_error",
+              "correction": "Clarify whether subject agreement in coordinate structures is pragmatically motivated (as the new rule suggests) or grammatically obligatory (as the main grammar states). If pragmatic, explicitly note when subject ellipsis triggers obligatory retention vs. optional retention to avoid confusion.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'CONJ' for 'ne˩' is correct, but the glossing position appears anomalous. The conjunction 'ne˩' should appear between the two predicates being coordinated. The gloss shows 'DU-3DU-kick CONJ DU-1DU-sleep' which is correct, but the phonological form 'θɑŋk˥ ne˩ ɡɑp˩' is correct. This is acceptable, but the spacing in the display may cause confusion.",
+              "type": "glossing_error",
+              "correction": "No change needed to the actual translation; this is a minor presentational issue.",
+              "priority": 3
+            },
+            {
+              "issue": "The locative marking on 'tʃõŋ.kɑ˩' correctly uses nasal vowel (õ) in the first syllable and preserves the tone marking (˩) on the final syllable, following the documented lexicalized exception pattern. However, the new grammar rule states that 'tone marking is preserved on the final syllable during nasal vowel application,' which is accurately demonstrated here, but should be verified against the actual phonological form in context.",
+              "type": "phonological_violation",
+              "correction": "No correction needed; the phonological form is correct. This is a confirmation that the documented rule is properly applied.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'LOC.house' for 'tʃõŋ.kɑ˩' could be more explicit. It should indicate that this is a locative form of the lexicalized noun, not a productive locative construction. The gloss might be clearer as 'LOC-house.NOM.ANIM' or 'house.LOC.ANIM' to show gender and case.",
+              "type": "glossing_error",
+              "correction": "Revise gloss to 'house.LOC.ANIM' or 'LOC-house.ANIM' to explicitly mark the animate gender convention and locative case marking, making it clear this is a lexicalized exception.",
+              "priority": 2
+            },
+            {
+              "issue": "The new grammar rule on 'Subject agreement retention in coordinate predicates' claims this represents a 'pragmatically motivated pattern' that is 'consistent with the grammar documentation's statement that subject ellipsis in coordinate structures is pragmatically determined rather than grammatically required.' However, checking the grammar, the statement appears in the section on 'Coordination' which says ellipsis is 'pragmatically determined' but does NOT explicitly state that subject agreement retention is pragmatically motivated. This may overinterpret the documentation.",
+              "type": "consistency_error",
+              "correction": "Revise the new grammar rule to more precisely align with the documented pattern: state that subject agreement marks grammatically identify the subject referent across coordinate clauses, with both predicates retaining overt subject agreement markers when subjects differ in person/number. This is a grammatical requirement for subject contrast, not merely pragmatic.",
+              "priority": 1
+            },
+            {
+              "issue": "The rule description refers to 'subject person or number contrast' as the trigger for obligatory retention of subject agreement marking. However, the example shows '3DU' (they) vs '1DU' (we), which is a person AND number contrast. The rule should be clearer about whether both must differ or if either can trigger retention.",
+              "type": "consistency_error",
+              "correction": "Clarify the rule: 'When coordinate predicates marked with ne˩ contain different pronominal subjects in person and/or number, both predicates retain overt subject agreement marking.' Alternatively, specify the exact conditions triggering obligatory retention.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2552,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "New grammar rule for subject agreement retention in coordinate predicates is poorly justified and may be redundant with existing rules",
+              "type": "grammatical_violation",
+              "correction": "The rule states that subject agreement marking is 'grammatically required' to disambiguate subjects in coordinate structures with ne˩. However, the existing grammar already states that subject agreement is obligatory on all finite verbs when subjects are expressed nominally. The example shows du-i-θɑŋk˥ (3DU animate) followed by du-ɑ̃-ɡɑp˩ (1DU animate), where both have overt nominal subjects implied. The rule should be reframed as an application of the existing obligatory subject agreement rule to coordinate structures, not a new grammatical requirement. The rule also incorrectly characterizes the distinction as 'subject person' when the core distinction is dual animate (3DU) vs. dual animate (1DU) - both are dual animate, the contrast is person (3rd vs. 1st).",
+              "priority": 2
+            },
+            {
+              "issue": "Subject agreement marking inconsistency: du-ɑ̃-ɡɑp˩ shows 1DU subject agreement, but the sentence structure suggests different subjects for each conjunct",
+              "type": "grammatical_violation",
+              "correction": "In the example 'du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩', the first conjunct has 3DU animate subject (they two kick) and the second has 1DU animate subject (we two sleep). The sentence gloss indicates 'DU-animate-small.ADJ' as a prenominal modifier, not necessarily a separate clause subject. If this is meant to show two different coordinated clauses with different subjects, the grammar already requires subject agreement on both verbs when subjects are expressed/distinct. This is not a new rule but a restatement of existing obligatory agreement. The novelty claimed in the rule description does not match the actual grammatical pattern.",
+              "priority": 2
+            },
+            {
+              "issue": "Lexicalized nasal vowel locative marking rule correctly describes tʃõŋ.kɑ˩ but the morphological analysis of tone placement is unclear",
+              "type": "glossing_error",
+              "correction": "The rule states 'tone marking (˩) is preserved on the final syllable.' However, the base form tʃoŋ.kɑ˩ already has tone on the final syllable, and tʃõŋ.kɑ˩ also has tone on the final syllable in the same position. The description should clarify that the nasal vowel appears on the first syllable's vowel (o→õ) while the stem's final syllable tone (˩) remains unchanged. This is already stated correctly in the rule text but could be clearer about whether the tone 'placement' changes or simply persists.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure analysis is incomplete: 'du-i-pɹim˥' appears to be a prenominal adjective modifying the understood subject, but the gloss treats it as a full constituent with separate subject agreement",
+              "type": "glossing_error",
+              "correction": "The gloss 'DU-animate-small.ADJ' suggests that du-i-pɹim˥ is a dual animate small adjective. However, the morpheme order should follow [Number] [Gender] [Adjective]. The form du-i-pɹim˥ correctly shows dual marker du-, animate gender marker i-, and adjective pɹim˥. The gloss correctly identifies this as 'DU-animate-small.ADJ' but should clarify that this is a prenominal modifier agreeing with an understood dual animate noun, not a separate nominal phrase with subject agreement.",
+              "priority": 2
+            },
+            {
+              "issue": "Potential semantic ambiguity in coordinate structure: the sentence could be interpreted as 'small dual-animate individuals kick and sleep' or as 'small-dual-animate individuals [subject] kick and [separate subject] sleep'",
+              "type": "semantic_error",
+              "correction": "The grammar states that in coordinate structures with different subjects, subject agreement must be retained on both verbs. The example shows du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩, where both predicates retain subject agreement marking. However, without an overt subject NP in the sentence (du-i-pɹim˥ appears to be a prenominal modifier), the semantic relationship between the modifier and the two coordinated predicates is unclear. The translation should either: (1) provide an overt subject NP before the predicate complex, or (2) clarify in the gloss which element serves as the shared subject.",
+              "priority": 2
+            },
+            {
+              "issue": "New grammar rule conflicts with existing documentation about subject ellipsis in coordinate structures",
+              "type": "consistency_error",
+              "correction": "The existing grammar states: 'The conjunction may appear between any constituents (NPs, VPs, clauses) but does not obligatorily license subject ellipsis; subject ellipsis in coordinate structures is pragmatically determined rather than grammatically required by the conjunction.' The new rule about 'grammatically required' subject agreement retention suggests a mandatory grammatical pattern. These should be reconciled: subject ellipsis is pragmatic (may occur), but when different subjects appear in both conjuncts, subject agreement marking is obligatory on both verbs to signal the subject shift. The existing rule about pragmatic ellipsis and the new rule about mandatory agreement marking are not contradictory but should be explicitly linked.",
+              "priority": 2
+            },
+            {
+              "issue": "The locative nasal vowel rule justification cites 'existing documented practice' but provides no cross-reference to other documentation in the grammar of these lexicalized exceptions",
+              "type": "consistency_error",
+              "correction": "The rule states this is 'consistent with the documentation that subject agreement is obligatory on all finite verbs when subjects are expressed' but then claims 'This grammatical requirement for subject contrast marking is consistent with existing documentation.' The lexicon entries for tʃoŋ.kɑ (entry 63), pʃiʃ (entry 51), and θɑu (entry 116) all clearly document these three exceptions to productive locative marking. The rule correctly identifies this pattern, but the justification should reference these specific lexicon entries to support the claim of 'existing documented practice.'",
+              "priority": 1
+            },
+            {
+              "issue": "Tone notation inconsistency in the locative nasal vowel rule example",
+              "type": "phonological_violation",
+              "correction": "The rule states tʃõŋ.kɑ˩ as the locative form. However, the base form in the lexicon (entry 63) is listed as tʃoŋ.kɑ˩ (with low tone on final syllable). The locative form tʃõŋ.kɑ˩ maintains the final syllable tone (˩) while applying nasal vowel to the first syllable. This is correct according to the rule description. However, the original conlang sentence uses tʃõŋ.kɑ˩ which correctly applies this pattern. No correction needed; this is consistent.",
+              "priority": 3
+            },
+            {
+              "issue": "Subject agreement marker glossing appears incorrect: du-ɑ̃- should be glossed as 'DU-1DU' or 'DU-animate-1DU', not simply as subject agreement",
+              "type": "glossing_error",
+              "correction": "According to the grammar, subject agreement markers use fused morphemes encoding person and number. The form du-ɑ̃- combines the dual number prefix du- with the first person subject agreement marker ɑ̃-. The gloss should distinguish between the number marking (du-) and the person/number-fused subject agreement marker (ɑ̃-), or should use a consistent format like 'DU-1DU-ANIM' to show all components.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2696,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss line uses 'ne CONJ' for ne˩, but according to the lexicon, ne is both a conjunction AND a pronoun. The gloss should disambiguate which function ne˩ serves here. In coordinate clauses with 'du-ɑ̃-ɡɑp˩' (we two sleep), ne˩ appears to be functioning as a conjunction linking two predicates with different subjects.",
+              "type": "glossing_error",
+              "correction": "Change 'ne CONJ' to 'ne˩ CONJ' or add clarification in the new_grammar_rules that ne˩ is explicitly marked as conjunction vs. pronoun through syntactic position. The gloss is technically correct but could be clearer.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'du-ɑ̃-ɡɑp˩' is glossed as 'du-ANIM-1DU-sleep' but the morpheme order appears incorrect. According to the grammar, subject agreement follows the template: [Subject Agreement] [Inceptive] [Perfective/Habitual] [Imperfective] [Object Agreement] [Stem]. The form should be parsed as 'du-' (dual number) + 'ɑ̃-' (1SG subject agreement, not dual) + 'ɡɑp˩' (sleep). The gloss shows 'du-ANIM-1DU-sleep' which suggests the dual marker applies to the person agreement, but the actual morphology is du- (number on nominals/verbs generally) + ɑ̃- (first person marker) creating '1DU' meaning.",
+              "type": "glossing_error",
+              "correction": "The gloss should be 'DU-1DU-sleep' or more precisely 'DU-1-sleep' where DU marks dual number and ɑ̃- marks first person. The 'ANIM' label is redundant or incorrectly positioned. First and second person are inherently animate; the ANIM label should not appear separately in the gloss of du-ɑ̃-.",
+              "priority": 2
+            },
+            {
+              "issue": "The locative marking 'tʃõŋ.kɑ˩' is correctly identified as using nasal vowel marking for the lexicalized exception. However, the new_grammar_rules explanation states 'produces tʃõŋ.kɑ˩' and 'The nasal feature applies to the first vowel (o→õ)'. This is accurate, but the rule should explicitly cross-reference that this is an application of an EXISTING documented rule (lexicalized nasal vowel locatives for entries 51, 63, 116) rather than introducing a new rule. The justification correctly identifies this as a consistent application of documented practice.",
+              "type": "consistency_error",
+              "correction": "The rule is correctly identified as non-new and consistent with existing grammar. However, the phrasing 'The locative form tʃõŋ.kɑ˩ correctly applies the documented nasal vowel pattern' could be strengthened by explicitly stating that the grammar already documents this pattern for 'tʃoŋ.kɑ, pʃiʃ, and θɑu' (entries 63, 51, 116) as a closed class of lexicalized exceptions.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'LOC-house' for 'tʃõŋ.kɑ˩' may be misleading. The form is NOT marked with the productive locative prefix 'tæ-', but rather uses nasal vowel alternation. The gloss might suggest a prefix is present when in fact it is a stem alternation. This could confuse learners about the morphological structure.",
+              "type": "glossing_error",
+              "correction": "The gloss could be clarified as 'LOC:house' or 'house.LOC' or include a note that the locative marking is through nasal vowel alternation, not a prefix. Alternatively, use the form notation 'tʃõŋ.kɑ˩-LOC' to show the stem alternation.",
+              "priority": 2
+            },
+            {
+              "issue": "The first new_grammar_rules entry states: 'When finite verbs are coordinated with ne˩ and have different subjects, both predicates retain overt subject agreement marking'. However, the grammar section on Coordination (§Coordination and Subordination) states that subject agreement marking when subject is elided in the second conjunct 'may optionally remain on the verb (maintaining the subject agreement) or may be elided along with the subject NP, depending on pragmatic emphasis and discourse factors.' This seems to contradict the claim that subject agreement is OBLIGATORY in coordinate structures with different subjects.",
+              "type": "grammatical_violation",
+              "correction": "The rule should be revised to state: 'When finite verbs are coordinated with ne˩ and have different subjects, subject agreement marking may optionally remain on both verbs or may be elided depending on pragmatic emphasis, though subject agreement typically persists when subjects are distinct to disambiguate the subject shift.' The example du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩ shows retention of different subject markers (du-i- vs. du-ɑ̃-), but this should be characterized as a typical or preferred pattern rather than obligatory.",
+              "priority": 1
+            },
+            {
+              "issue": "The sentence structure uses 'ne˩ du-ɑ̃-ɡɑp˩ tʃõŋ.kɑ˩' with the locative 'tʃõŋ.kɑ˩' appearing at the end. According to the syntax rules (§Word Order and Clause Structure), 'The basic clause structure is [Subject] [Indirect Object/Obliques] [Direct Object] [Adverbials] [Verb].' The locative should appear before the verb, which it does. However, the entire coordinate structure should follow SOV order: [Subject 1] [Object/Obliques] [Verb 1] [Conjunction] [Subject 2] [Obliques] [Verb 2]. The sentence appears to be: '[du-i-pɹim˥ du-i-θɑŋk˥] [ne˩] [du-ɑ̃-ɡɑp˩] [tʃõŋ.kɑ˩]' with the locative appearing orphaned at the end rather than associated with the second verb.",
+              "type": "grammatical_violation",
+              "correction": "The word order should be: 'du-i-pɹim˥ du-i-θɑŋk˥ ne˩ du-ɑ̃˥ tʃõŋ.kɑ˩ du-ɑ̃-ɡɑp˩' (I small kick.3DU and we.two in-house sleep.1DU). The locative should precede the second verb, not follow it. The current ordering places the locative after the verb, violating SOV word order.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss for the entire sentence shows 'LOC-house' but the form 'tʃõŋ.kɑ˩' is a noun with nasal vowel locative marking, not a prefix + noun construction. The gloss should clarify the phonological derivation or note that this is a lexically-marked form.",
+              "type": "glossing_error",
+              "correction": "Change the gloss line to show the form more clearly, perhaps as: 'tʃõŋ.kɑ˩' (or add notation like 'tʃoŋ.kɑ-LOC' to show the alternation), and in the morpheme-by-morpheme gloss, indicate this as a nasal vowel locative derivation rather than prefix marking.",
+              "priority": 2
+            },
+            {
+              "issue": "The conlang sentence contains 'du-i-pɹim˥' which is glossed as 'DU-ANIM-small'. According to the grammar, adjectives agree with nouns in gender and number and appear PRENOMINALLY. 'pɹim˥' is listed as an adjective (entry 24). The form 'du-i-pɹim˥' would be a dual animate small-thing or small-entity, but there is no explicit head noun in this phrase. The phrase should either include a noun (e.g., 'du-i-pɹim˥ du-i-o' = DU-ANIM-small DU-ANIM-they 'the two small ones') or be reanalyzed as an adjective substantive (adjective functioning as noun).",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether 'du-i-pɹim˥' is meant to function as an adjective substantive (adjective used as a noun, 'the two small ones') or whether a noun is omitted. If substantive, the gloss should reflect this. If a noun is intended, it should be included: 'du-i-pɹim˥ du-i-pis˥' (the two small people) or similar. The current form is grammatically ambiguous or requires accepting adjectives as substantive nominals.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'DU-ANIM-small du-ANIM-kick.3DU' uses both 'DU-ANIM' notation (suggesting compound marking) and '.3DU' notation (suggesting subject agreement position). The notation is inconsistent. Subject agreement should be shown as a separate morpheme: 'DU-' (number) + 'I-' (3SG.ANIM subject agreement) + 'θɑŋk˥' (kick) rather than combining them as 'kick.3DU'.",
+              "type": "glossing_error",
+              "correction": "Use consistent morpheme separation in glossing. Change 'kick.3DU' to 'DU-I-kick' or 'DU-3SG.ANIM-kick' to show the dual number marker and subject agreement marker as separate morphemes in the gloss line.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 2738,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss 'DU-3SG.ANIM-small' for 'du-i-pɹim˥' is inconsistent with stated grammar rules. According to the grammar, 'du-' is dual number marker and 'i-' is animate gender marker, but the gloss incorrectly represents this as '3SG.ANIM' (third singular animate). The correct gloss should be 'DU-ANIM-small' or 'DU.ANIM-small' to reflect dual number with animate gender agreement.",
+              "type": "glossing_error",
+              "correction": "Change 'DU-3SG.ANIM-small' to 'DU-ANIM-small' or 'DU.ANIM-small' to accurately reflect that 'du-i-pɹim˥' means 'the two small ones' (dual number, animate gender), not third person singular.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'DU-1DU-house.LOC' for 'du-ɑ̃-tʃõŋ.kɑ˩' conflates different grammatical information. According to the grammar, 'du-ɑ̃' together form the first person dual pronoun (1DU). The notation 'DU-1DU' is redundant and confusing. The gloss should represent 'du-ɑ̃' as a single first person dual pronoun unit.",
+              "type": "glossing_error",
+              "correction": "Change 'DU-1DU-house.LOC' to '1DU-house.LOC' (representing du-ɑ̃ as the unified 1DU pronoun, not as separate DU and 1DU morphemes). Or alternatively, use 'DU-1SG-house.LOC' if interpreting du- and ɑ̃- as separate morphemes, but this violates the grammar which specifies 'du-ɑ̃' as the bound form of the first person dual pronoun.",
+              "priority": 1
+            },
+            {
+              "issue": "The gloss 'DU-1DU-sleep' for 'du-ɑ̃-ɡɑp˩' has the same redundancy issue as noted above. The first person dual pronoun should be represented as a unified unit '1DU' in the gloss, not as 'DU-1DU'.",
+              "type": "glossing_error",
+              "correction": "Change 'DU-1DU-sleep' to '1DU-sleep' to properly represent the first person dual pronoun du-ɑ̃ as a single grammatical unit.",
+              "priority": 1
+            },
+            {
+              "issue": "The proposed rule 'Subject agreement retention in coordinate predicates with distinct subjects' is poorly justified and potentially inconsistent with the documented grammar. The grammar states that 'subject agreement marking is typically omitted when a pronominal subject is present' in neutral discourse, yet the example shows retention of subject agreement markers (du-i- and du-ɑ̃-) on both coordinated verbs. The justification claims this is 'consistent with the existing grammar rule that subject agreement is obligatory on finite verbs,' but the documented rule specifies that subject agreement is obligatory only when the subject is a nominal, and pragmatically optional with pronominal subjects in neutral discourse.",
+              "type": "grammatical_violation",
+              "correction": "Either revise the example to show omission of subject agreement on the second conjunct (which would be consistent with neutral discourse pragmatics), or provide a clear explanation that this coordinate construction represents an emphatic/focused context where subject agreement is obligatory even with pronominal subjects. The current justification conflates different grammatical principles and obscures whether this represents a new rule or an application of existing ones.",
+              "priority": 1
+            },
+            {
+              "issue": "The proposed rule on 'Adjective substantive usage' correctly identifies that 'du-i-pɹim˥' functions as a noun phrase argument, but this application may already be covered by existing nominalization rules. The grammar states that adjectives can be nominalized through nasal vowel marking. However, 'du-i-pɹim˥' does not show a nasal vowel on the adjective stem (pɹim, not pɹĩm), so it is unclear whether this represents a new rule or an underdocumented use of agreement morphology making adjectives substantive. The justification states 'The dual animate agreement marking (du-i-) supplies the necessary nominal content,' but the grammar does not explicitly state that agreement marking alone can nominalize adjectives without vowel nasalization.",
+              "type": "grammatical_violation",
+              "correction": "Clarify whether adjectives with agreement morphology can function as substantives without obligatory nasal vowel marking. If this is a new rule, it should be explicitly stated as such. If it is an extension of existing nominalization practice, the relationship to obligatory nasal vowel marking should be explained. The current rule appears to introduce a nominalization pathway (agreement-based) distinct from the documented one (vowel nasalization).",
+              "priority": 1
+            },
+            {
+              "issue": "The locative marking of 'tʃoŋ.kɑ' is correctly applied with nasal vowel (tʃõŋ.kɑ˩) according to documented lexicalized exceptions, and the justification correctly references entries 63, 51, and 116. However, the grammatical rule description is somewhat unclear about whether this is a 'new' rule or application of documented practice. The rule statement says 'no new rule is introduced, only consistent application of existing documented practice,' which is accurate but may confuse readers about whether this analysis introduces novel grammatical structure.",
+              "type": "consistency_error",
+              "correction": "The locative marking is grammatically correct. No correction needed, but the rule framing could be clearer: this is an application of documented lexicalized exceptions, not a new grammatical rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The sentence structure 'du-i-pɹim˥ du-i-θɑŋk˥ ne˩ du-ɑ̃-ɡɑp˩' does not clearly establish the second clause subject. The grammar specifies that subjects can be elided in coordinate structures, but the gloss suggests both verbs have different subjects (du-i- for the first conjunct, du-ɑ̃- for the second). The coordination particle 'ne˩' should appear between the two verbs or clauses, but here it appears in the middle of what could be parsed as a single clause. The grammatical structure is ambiguous.",
+              "type": "grammatical_violation",
+              "correction": "Either clarify the clause boundaries and confirm that this represents two coordinate clauses with distinct subjects (which the gloss suggests), or restructure to show clearer coordination. If this is meant to show 'The two small ones kick and we two sleep,' the word order and coordination seem acceptable for SOV, but the presentation could be clearer about clause boundaries: (du-i-pɹim˥ du-i-θɑŋk˥) ne˩ (du-ɑ̃-ɡɑp˩).",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss notation uses 'CONJ' for the conjunction 'ne˩' in the original gloss line, but then in the new grammar rule justification, the author refers to 'ne˩' as the coordination marker. The notation 'CONJ' is grammatically appropriate, but the rule justification should be consistent in referring to this morpheme by its phonological form or its grammatical function name.",
+              "type": "glossing_error",
+              "correction": "Ensure consistent notation: either use 'ne˩' (the actual form) or 'CONJ' (the grammatical category) consistently throughout the rule justification and examples. The current mix of notations may confuse readers.",
+              "priority": 3
+            },
+            {
+              "issue": "The rule on 'Lexicalized nasal vowel locative marking for tʃoŋ.kɑ' correctly applies the documented exception, but the phonological description could be more precise. The rule states 'The nasal feature applies to the first vowel (o→õ)' but this describes nasalization of the vowel, not the insertion of a nasal consonant. The grammar's phonological section describes 'nasal vowels' as inherent features distinct from nasalization caused by adjacent nasals. The description is accurate but could clarify that this involves nasal vowel substitution (oral o → nasal õ) rather than consonantal nasalization processes.",
+              "type": "phonological_violation",
+              "correction": "Clarify the phonological process: 'tʃoŋ.kɑ → tʃõŋ.kɑ involves substitution of the oral vowel /o/ with the nasal vowel /õ/, a lexically specified exception to productive locative marking.' This is phonologically correct but the current description could be more precise about the nature of nasal vowel substitution.",
+              "priority": 3
+            },
+            {
+              "issue": "In the adjective substantive usage rule, the example 'du-i-pɹim˥ du-i-θɑŋk˥' shows subject agreement marking 'du-i-' on the verb, but according to the grammar's pragmatic rule about subject agreement, 'subject agreement marking is typically omitted when a pronominal subject is present' in neutral discourse. If 'du-i-pɹim˥' is meant to be a noun phrase with a pronominal-like structure (substantivized adjective), then the retention of 'du-i-' on the verb would require the emphasis/focus context. This distinction should be clarified in the example.",
+              "type": "grammatical_violation",
+              "correction": "Either clarify that the example represents an emphatic/focused context where subject agreement is obligatory, or show an alternative neutral discourse version where subject agreement is omitted. The current example may appear to violate the documented pragmatic rule about optional subject agreement with pronominal-like subjects.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 3915,
+        "amended": false
+      }
+    ]
+  }
+}

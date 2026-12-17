@@ -1,0 +1,24 @@
+{
+  "input_sentence": "This child walked to that house yesterday.",
+  "lexicon_available": true,
+  "sentence_index": 4,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "comments": "The translation accurately follows all grammatical, phonological, and lexical rules of the constructed language. Word order (SOV), postpositional constructions, case/genitive marking, and the newly introduced directional compound [xu-ʃi] are all completely consistent with the language specifications."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "comments": "The translation accurately follows all grammatical, phonological, and lexical rules of the constructed language. Word order (SOV), postpositional constructions, case/genitive marking, and the newly introduced directional compound [xu-ʃi] are all completely consistent with the language specifications."
+        },
+        "content_length": 544,
+        "amended": false
+      }
+    ]
+  }
+}

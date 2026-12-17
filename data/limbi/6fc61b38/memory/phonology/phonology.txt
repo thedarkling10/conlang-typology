@@ -1,0 +1,72 @@
+# Phonology
+
+## Consonants
+
+| | Labial | Alveolar | Velar | Glottal |
+| :--- | :---: | :---: | :---: | :---: |
+| **Plosive** | p, b | t, d | k, g | ʔ |
+| **Nasal** | m | n | ŋ | |
+| **Liquid** | | l | | |
+
+*Note: Pre-nasalized consonants (/mb/, /nd/, /ŋg/) are allophonic realizations of the voiced plosives /b/, /d/, and /g/ respectively, triggered by glottal bridging; they are not underlying phonemes.*
+
+## Vowels
+
+| | Front | Back |
+| :--- | :---: | :---: |
+| **High** | i | u |
+| **Low** | | a |
+
+*Note: All vowels possess phonemic nasalized counterparts (/ĩ/, /ũ/, /ã/). Phonemically nasalized vowels are inherently nasal and neither participate in, nor interact with, the nasal spreading rule.*
+
+## Phonotactics
+
+The language utilizes a (C)V(C) syllable structure. Words may be monosyllabic (C)V(C) or disyllabic (C)V(C)-(C)V(C). Content roots are predominantly disyllabic, though monosyllabic roots are permissible. Function items consist exclusively of open (C)V or (C)V-(C)V structures, containing no coda consonants.
+
+Clusters are disallowed within syllables. Across syllable boundaries, clusters are prohibited, with the following exceptions:
+1. **Glottal bridging:** A syllable-coda /ʔ/ followed by a voiced plosive (/b/, /d/, or /g/) triggers the pre-nasalization of the following syllable's onset (e.g., /kàʔ-bì/ is realized as /kàʔmbì/). The resulting sequence /ʔmb/, /ʔnd/, or /ʔŋg/ is permitted.
+2. The glottal stop /ʔ/ acts as a valid onset consonant, satisfying the (C) requirement.
+
+Permissible coda consonants are restricted to the set: /m, n, ŋ, l, ʔ/. All syllables must begin with an onset consonant (C) to ensure valid word structure; onsetless syllables are disallowed.
+
+## Suprasegmentals
+
+This language utilizes a contour tone system: 
+1. **High-falling** (marked with a circumflex: â, î, û).
+2. **Low-rising** (marked with a caron: ǎ, ǐ, ǔ).
+3. **High-level** (marked with an acute accent: á, í, ú).
+4. **Low-level** (marked with a grave accent: à, ì, ù).
+
+These tones must be assigned to the nucleus of every syllable. The language exhibits a "nasal cloud" effect: nasalization spreads progressively (left-to-right) from a nasal consonant (/m, n, ŋ/) through subsequent non-nasalized vowels and liquid consonants within the same morpheme. This spread is blocked by any non-nasal plosive (/p, t, k, ʔ/). If a new nasal consonant is encountered, it acts as a fresh point of origin for nasalization, continuing the spread. Phonemically nasalized vowels (/ĩ/, /ũ/, /ã/) are inherent and do not trigger spread, nor are they subject to blocking; they retain their nasal quality regardless of the environment. "Glottalized pitch" occurs when a syllable contains a /ʔ/, resulting in a compressed pitch realization and shortened vowel duration, regardless of whether the vowel is phonemically nasalized or orally produced.
+
+## Word Shapes and Lexical Statistics
+
+Content words allow for closed syllables (coda consonants), while function words are restricted to open syllables (C)V or (C)V-(C)V. The vocabulary maintains a rigid SOV structure.
+
+### Lexical Items
+
+1. /kǎlǎn/ (Content, common)
+2. /tûkì/ (Content, common)
+3. /mã̀tù/ (Content, common)
+4. /lîkǎ/ (Content, uncommon)
+5. /pàʔàm/ (Content, rare)
+6. /kĩ̀tà/ (Function, common)
+7. /nû/ (Function, common)
+8. /tàm/ (Content, rare)
+9. /lùpǐŋ/ (Content, common)
+10. /ʔâkǎ/ (Content, uncommon)
+11. /mì/ (Function, very common)
+12. /kù/ (Function, uncommon)
+13. /nã̀kì/ (Content, common)
+14. /pîʔã/ (Content, uncommon)
+15. /lã̀tù/ (Content, common)
+16. /tù/ (Function, common)
+17. /kì/ (Function, very common)
+18. /mûŋàn/ (Content, rare)
+19. /pàŋ/ (Content, uncommon)
+20. /ʔì/ (Function, rare)
+21. /nûlã/ (Content, common)
+22. /tîk/ (Content, uncommon)
+23. /lǎ/ (Function, uncommon)
+24. /kũ̀ʔù/ (Content, rare)
+25. /mã̀/ (Function, common)

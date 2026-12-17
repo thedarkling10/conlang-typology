@@ -1,0 +1,15 @@
+{
+    "sentences": [
+        {
+            "conlang_sentence": "ɖiː˧ɣa˩ ʋu˧li˧ ta˧ ʋaːɭu˧ ʔi˧ kɾa˩mi˥ɭi˧",
+            "gloss": "TWO CHILD PL SUBJ GARDEN LOC PLAY-PFV-PST.CLI",
+            "new_words": [
+                {"ʋaːɭu˧": "garden (noun) [ext.]; Class II, proposed extension; harmony class is back because the rightmost harmonizing vowel of the root is /u/, so back-vowel suffix alternants are used; distinct from ɡaɾu˩ 'dog' to avoid a near-minimal pair"},
+                {"kɾa˩mi˩": "to play (verb, citation stem) [ext.]; front-vowel suffix alternants; perfective stem kɾa˩mi˥ is formed by the stem-final low-to-high tone shift; the sentence uses the perfective stem kɾa˩mi˥"}
+            ],
+            "new_grammar_rules": [
+                {"rule": "Gloss convention: add LOC (locative postposition ʔi˧, 'at/in', which follows its noun phrase) to the official gloss conventions list in the Morphology section, alongside SUBJ and OBJ.", "justification": "LOC was used in the gloss but not listed in the gloss conventions. Recording it in the conventions list, rather than as a grammatical rule, keeps the gloss traceable and consistent with the lexicon entry for ʔi˧. The gloss also now includes ʋu˧li˧ (glossed PL), which was previously omitted, so every word in the sentence is accounted for."}
+            ]
+        }
+    ]
+}

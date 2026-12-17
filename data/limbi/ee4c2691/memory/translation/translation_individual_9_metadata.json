@@ -1,0 +1,200 @@
+{
+  "input_sentence": "There is a black mountain.",
+  "lexicon_available": true,
+  "sentence_index": 9,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [
+        {
+          "issue": "Lexical collision: The new word 'ka' (stative verb 'to be black') is phonologically identical to the existing 'ka' (deictic 'this/that') provided in the lexicon.",
+          "type": "consistency_error",
+          "correction": "Consider choosing a different root for 'to be black' to avoid ambiguity, or explicitly note the homonymy.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The word 'ʔoŋ' is listed in the 'new_words' list, but it exists in the provided lexicon ('ʔaŋ' for sky, wait, let me check the lexicon). Actually, looking at the provided lexicon, 'ʔaŋ' is listed as noun 'sky'. The translator created 'ʔoŋ' as 'to exist'. This is a lexical error.",
+              "type": "lexical_error",
+              "correction": "Use a verb root from the lexicon or derive one appropriately, ensuring the root vowel follows the storage convention (/a/). Alternatively, if the root is meant to be 'to exist', it should be 'ʔan' (with standard storage vowel) and surface as 'ʔan' or 'ʔoŋ' if /o/ is intended. Since the lexicon already lists 'ʔaŋ' (sky), using a similar sound is confusing. Better to use a different root.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'exist-DIR.OBS' is inconsistent with the grammar rule 'Existence Predication' which states to use the verb 'to exist' (ʔoŋ). The glossing of '-si' is correct, but the word 'k'o' needs to be analyzed.",
+              "type": "glossing_error",
+              "correction": "The sentence 'k'o t'uŋ ʔoŋ-si' breaks down as: 'k'o' (black - adjective/modifier), 't'uŋ' (mountain - noun), 'ʔoŋ-si' (exist-DIR.OBS). The translation is actually 'black mountain exists'. If the intention was 'there is a black mountain', the order should be 'k'o t'uŋ ʔoŋ-si' (SOV). The gloss is acceptable, but the lexical choice 'k'o' for 'black' is not in the lexicon.",
+              "priority": 3
+            },
+            {
+              "issue": "The word 'k'o' (black) is not in the lexicon. The specification does not explicitly forbid creating new words, but creating 'black' without derivation might be unnecessary if existing roots could be used (e.g., compounding).",
+              "type": "lexical_error",
+              "correction": "Check if a compound can be used, or justify the new root.",
+              "priority": 3
+            },
+            {
+              "issue": "The phonological rule for vowel shifts states that roots are stored with /a/. 'k'o' has an /o/. If 'k'o' is the root, it violates the rule that roots are stored with /a/.",
+              "type": "phonological_violation",
+              "correction": "The root should be 'ka' (black), which then surfaces as 'ko' because 'k' is peripheral.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 829,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The 'Phonological Vowel Shift' rule for 'ka' -> 'ko' is incorrectly applied. The rule states /a/ shifts to [o] when preceded by a *peripheral consonant* (p, b, m, f, v, k, g, ŋ, x, p', k'). In 'ka', the initial consonant is 'k' (peripheral), so it should surface as 'ko' regardless of the following word.",
+              "type": "phonological_violation",
+              "correction": "The rule justification is flawed. 'ka' (black) surfaces as 'ko' because of its own initial consonant 'k' (peripheral), not because of the following 'tuŋ'.",
+              "priority": 2
+            },
+            {
+              "issue": "The gloss 'black.ADJ' assumes an adjectival category. However, the lexicon and grammar do not define adjectives; properties are typically expressed as stative verbs in this language.",
+              "type": "grammatical_violation",
+              "correction": "Treat 'black' as a stative verb or a nominal modifier using the relative/reflexive marker 'ma' if the language lacks a direct adjectival class.",
+              "priority": 2
+            },
+            {
+              "issue": "The lexicon lists 't'uŋ' as 'mountain'. The user's gloss uses 'tuŋ'. The 'u' in the root is stable, but the input 'tuŋ' loses the ejective/glottalization if it is meant to be 't'uŋ'. Assuming 't'uŋ' from the lexicon was intended.",
+              "type": "lexical_error",
+              "correction": "Ensure lexical entries match exactly: use 't'uŋ' instead of 'tuŋ'.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word 'ʔaŋ' is used as a verb root for 'exist'. The lexicon already defines 'ʔaŋ' as 'sky'. Using the same word for 'sky' and 'exist' creates ambiguity.",
+              "type": "lexical_error",
+              "correction": "Choose a different root for 'exist' or check the lexicon for unused roots to avoid collision.",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 1438,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The new word 'ko' violates the defined root structure (CV, CVC, CCVC). The justification claims it is root 'k-' + harmony 'o', but 'k-' is not a valid root form in the language specifications.",
+              "type": "phonological_violation",
+              "correction": "Use a valid root or derive it from a valid root (e.g., 'ka' meaning 'black', which shifts to 'ko' post-peripheral).",
+              "priority": 1
+            },
+            {
+              "issue": "The grammatical rule for 'Stative Predication' introduces a new word 'ko' as a modifier, but the language rules state modifiers must precede the noun. The translation 'ko t'uŋ' (black mountain) follows the rule, but the explanation states 'To modify a noun, the verb must follow the noun or be used in a predicative structure', which contradicts the 'Noun Phrase Modification' section of the grammar.",
+              "type": "grammatical_violation",
+              "correction": "Align the rule with the existing specification: 'Modifiers... must strictly precede the head noun.' If 'ko' is an adjective, it should just be placed pre-nominally without calling it a 'Stative Predication' that requires different word order.",
+              "priority": 2
+            },
+            {
+              "issue": "The suffix '-li' is used, but the lexicon lists 'li' as a conjunction 'and'. The grammar rules do not define '-li' as a valid verbal suffix (only -si and -nu are defined).",
+              "type": "grammatical_violation",
+              "correction": "Remove the suffix '-li' and use the authorized evidential suffix '-si' (direct observation) or '-nu' (hearsay).",
+              "priority": 1
+            },
+            {
+              "issue": "The justification for Peripheral Vowel Harmony is redundant/incorrect. The grammar already defines the allophonic shift rules for /a/. Creating a 'new rule' that 'roots starting with a peripheral consonant trigger /o/ harmony' is simply restating the existing allophonic rule, not a new grammatical rule.",
+              "type": "consistency_error",
+              "correction": "Remove this as a 'new grammar rule' and acknowledge it as an application of the existing allophonic phonology.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'mountain.N' uses 'N' for noun, but the spec lists 't'uŋ' in the lexicon as a root, not a class-marked noun. The language is head-marking, not a noun-class language.",
+              "type": "glossing_error",
+              "correction": "Simplify the gloss to 'mountain' or use the appropriate morphological tag if required.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1321,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 4,
+          "issues": [
+            {
+              "issue": "Phonological error: The vowel 'a' in 'ka' must undergo an allophonic shift because the preceding consonant is 'k' (peripheral). 'ka' should be realized as 'ko'.",
+              "type": "phonological_violation",
+              "correction": "Change 'ka' to 'ko' to reflect the peripheral consonant vowel shift rule.",
+              "priority": 1
+            },
+            {
+              "issue": "Grammatical error: The suffix '-si' is a bound verbal suffix, but it is attached here to 't'uŋ' (mountain), which is a noun. Bound verbal suffixes cannot be attached to nouns.",
+              "type": "grammatical_violation",
+              "correction": "Insert a verb (e.g., 'to be') to carry the evidential marker, or rephrase to put the evidential on a predicate.",
+              "priority": 1
+            },
+            {
+              "issue": "Lexical ambiguity: The word 'ka' is defined in the lexicon as a deictic ('this/that'). Reusing it as an adjective ('black') creates significant lexical ambiguity.",
+              "type": "lexical_error",
+              "correction": "Coin a new word root for 'black' to avoid collision with the existing deictic system.",
+              "priority": 2
+            },
+            {
+              "issue": "Glossing inaccuracy: The gloss incorrectly implies that '-si' (DIR.OBS) can function as a nominal modifier or suffix for a noun phrase.",
+              "type": "glossing_error",
+              "correction": "Adjust the gloss to match the grammatical structure (e.g., if 'to be' is added, gloss that).",
+              "priority": 2
+            }
+          ]
+        },
+        "content_length": 883,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The justification for the phonological adjustment of 'ka' to 'ko' is flawed.",
+              "type": "consistency_error",
+              "correction": "The note states 'ko' is adjusted from 'ka' due to a peripheral consonant constraint. However, 'k' is a peripheral consonant, and the allophonic rule states that /a/ shifts to [o] when following a peripheral consonant. Therefore, the surface realization is already 'ko' without needing to 'adjust' the underlying root.",
+              "priority": 3
+            },
+            {
+              "issue": "The lexicon/grammar specification does not explicitly define 'stative verb roots' as a distinct category needing adjustment.",
+              "type": "consistency_error",
+              "correction": "Ensure the lexicon clarifies that root forms are stored as /Ca/ (e.g., /ka/) and that allophonic shifts apply automatically based on the initial consonant, rather than treating the adjusted form as a new root.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1079,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [
+            {
+              "issue": "Lexical collision: The new word 'ka' (stative verb 'to be black') is phonologically identical to the existing 'ka' (deictic 'this/that') provided in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Consider choosing a different root for 'to be black' to avoid ambiguity, or explicitly note the homonymy.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1021,
+        "amended": false
+      }
+    ]
+  }
+}

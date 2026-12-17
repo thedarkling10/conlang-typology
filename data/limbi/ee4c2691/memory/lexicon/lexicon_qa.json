@@ -1,0 +1,333 @@
+{
+  "final_qa": {
+    "overall_score": 9,
+    "issues": [
+      {
+        "issue": "Several entries classified as 'Root' are explicitly noted as being derived (e.g., 'bak-t', 'dapt'', 'k'ut').",
+        "type": "inconsistency",
+        "correction": "Update the lexical category of items 2, 11, and 41 from 'Root' to 'Derived Noun'.",
+        "priority": 3
+      },
+      {
+        "issue": "The suffix '-t' is referenced in the lexicon but is not defined in the grammar's morphological section.",
+        "type": "ambiguity",
+        "correction": "Update the description of these items in the lexicon to define the relationship as 'derivational' without explicitly citing an undefined '-t' suffix, or clarify in the derivation notes that it is a nominalizer.",
+        "priority": 3
+      }
+    ]
+  },
+  "all_iterations": [
+    {
+      "iteration": 1,
+      "qa_data": {
+        "overall_score": 6,
+        "issues": [
+          {
+            "issue": "Lexical entries 39 (/k'ul/, metal) and 40 (/k'ul/, tool) are duplicates. The lexicon should not have identical entries with different meanings.",
+            "type": "inconsistency",
+            "correction": "Rename or merge entry 40 to have a distinct phonemic form, or specify that these are homophones if distinct, but duplicates are generally not allowed in a lexicon.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical entry 96 (/xul/, to run) and 97 (/xul/, to soar) are duplicates of 95 (/xul/, to fly).",
+            "type": "inconsistency",
+            "correction": "Either provide unique phonemic forms for 'run' and 'soar' or merge them into a polysemous entry.",
+            "priority": 1
+          },
+          {
+            "issue": "Entry 2: 'balf', noun, dirt-pile. The phonotactics say 'balf' is a valid CCVC structure, but the grammar notes regarding phonology for 'a' suggest the surface form would be [bolf] because 'b' is a peripheral consonant. However, the derived notes say 'balk + suffix?'. If 'balk' is the root, 'balf' is not a standard derivation for 'dirt-pile'.",
+            "type": "ambiguity",
+            "correction": "Clarify if 'balf' is a primary root or a morphological derivation. If it is a derivation, the lexicon should reflect the suffix being used.",
+            "priority": 2
+          },
+          {
+            "issue": "Entry 51 (ni, pronoun, 1st person) and 85 (tu, pronoun, 2nd person) use 'N/A' for Grammar field, while other entries provide detailed info. These should be classified as 'Pronoun'.",
+            "type": "inconsistency",
+            "correction": "Update grammar field to 'Pronoun'.",
+            "priority": 3
+          },
+          {
+            "issue": "Entry 41 (/ka/, deictic) includes a note: 'surface [ke] or [ko]'. This contradicts the grammar's rule that 'a' becomes [e] after coronal and [o] after peripheral. Since 'k' is peripheral, it should always be [ko].",
+            "type": "inconsistency",
+            "correction": "Remove '[ke]' as a possible surface form.",
+            "priority": 2
+          },
+          {
+            "issue": "Entry 11 (/dap/) is listed as a noun 'blow/hit'. Entry 73 (/t'a/) is a verb 'to hit'. These are semantically overlapping but distinct roots. This is fine, but the derivation 'dap' (verb root variation)' for entry 11 is unclear, as 'dap'' is entry 10.",
+            "type": "ambiguity",
+            "correction": "Clarify the relationship between 10 (/dap'/) and 11 (/dap/).",
+            "priority": 3
+          },
+          {
+            "issue": "The lexicon lists some entries in the 'Lexical Items' section (at the end of the Phonology/Grammar document) that are not present in the main Lexicon list (e.g., /stak/, /vum/, /naf/, /gux/, /pal/, /si/, /ʔaŋ/, /k'at/, /nu/, /faks/, /dap'/, /t'uŋ/, /li/, /xak/, /p'is/, /ma/, /bux/, /zuv/, /hi/, /kap/). While these exist in the main lexicon, the status/categorization in the secondary list does not match the main lexicon (e.g., /stak/ is entry 70, listed as 'common' there, but the summary list is redundant).",
+            "type": "inconsistency",
+            "correction": "Remove the redundant 'Lexical Items' list at the end of the Phonology/Grammar document to ensure the main Lexicon (1-104) is the single source of truth.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4199,
+      "amended": true
+    },
+    {
+      "iteration": 2,
+      "qa_data": {
+        "overall_score": 3,
+        "issues": [
+          {
+            "issue": "Inclusion of invalid vowel phonemes /e/ and /o/ in lexicon entries. The language is explicitly defined as having a stable three-vowel system (/i/, /u/, /a/).",
+            "type": "inconsistency",
+            "correction": "Replace all instances of /e/ and /o/ with /a/ in the underlying forms provided in the lexicon. Affected items: dot, dov, glen, glet, k'ex, k'ost, k'ot, p'ex, t'eks.",
+            "priority": 1
+          },
+          {
+            "issue": "Inclusion of invalid consonant /r/ in multiple lexicon entries. The phonology table lists no /r/ phoneme.",
+            "type": "error",
+            "correction": "Remove or replace the /r/ consonant in affected words. Affected items: brap, brik, druf, drun, grik, t'raf, t'ran, trum, xur.",
+            "priority": 1
+          },
+          {
+            "issue": "Violation of the maximum CCVC syllable structure constraint. Several words exceed this length or structure.",
+            "type": "inconsistency",
+            "correction": "Reformulate words that exceed the CCVC limit (e.g., plast, balkf) to adhere to valid syllable shapes, or break them into smaller valid morphemes.",
+            "priority": 1
+          },
+          {
+            "issue": "The suffix '-f' used in 'balkf' is not defined in the grammar, which only lists -si, -nu, -x-, -um, and -in.",
+            "type": "inconsistency",
+            "correction": "Either remove the suffix '-f' from the lexicon or add it to the grammar/morphology section describing noun derivation.",
+            "priority": 2
+          },
+          {
+            "issue": "The lexicon provides underlying forms with /a/ that result in phonotactic issues when combined (e.g., the suffixing of -f to balk).",
+            "type": "ambiguity",
+            "correction": "Ensure that all derived or compounded lexical entries are verified against the phonotactic rules for clusters and syllable structures.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4137,
+      "amended": true
+    },
+    {
+      "iteration": 3,
+      "qa_data": {
+        "overall_score": 5,
+        "issues": [
+          {
+            "issue": "Duplicate lexical entry for 'gik' (items 20 and 25).",
+            "type": "error",
+            "correction": "Remove item 25 and rename or redefine to avoid duplication.",
+            "priority": 1
+          },
+          {
+            "issue": "Lexical item 'bak-f' contains an invalid final cluster 'kf' (Oral Stop + Fricative).",
+            "type": "inconsistency",
+            "correction": "Change the root or suffix to ensure the final cluster conforms to permitted types (Nasal/Fricative/Oral Stop + Oral Stop/Ejective).",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item 'dalk' contains an invalid final cluster 'lk'. Approximants are not permitted in final clusters.",
+            "type": "inconsistency",
+            "correction": "Change the consonant 'l' or the cluster structure to exclude the approximant, as only Nasals, Fricatives, and Oral Stops are permitted in final clusters.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item 'faks' contains an invalid final cluster 'ks' (Oral Stop + Fricative).",
+            "type": "inconsistency",
+            "correction": "Change the final consonant cluster to one of the permitted types, such as 'Fricative + Oral Stop' or 'Nasal + Oral Stop'.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item 'k'ult' contains an invalid final cluster 'lt'. Approximants are not permitted in final clusters.",
+            "type": "inconsistency",
+            "correction": "Remove the approximant 'l' from the final position to conform to permitted cluster phonotactics.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item 't'aks' contains an invalid final cluster 'ks' (Oral Stop + Fricative).",
+            "type": "inconsistency",
+            "correction": "Modify the final cluster to align with permitted sequences (e.g., Fricative + Oral Stop).",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical item 'vlap' contains an invalid initial cluster 'vl'. The allowed initial clusters are {Oral Stop + Liquid/Fricative} or {Fricative + Oral Stop}. 'v' is a Fricative, but 'l' is an approximant, not an Oral Stop.",
+            "type": "inconsistency",
+            "correction": "Change the word to start with a permitted cluster pattern (e.g., change the initial cluster to start with an Oral Stop or end with an Oral Stop).",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 4075,
+      "amended": true
+    },
+    {
+      "iteration": 4,
+      "qa_data": {
+        "overall_score": 7,
+        "issues": [
+          {
+            "issue": "Lexical item 'gnaf' (24) violates initial cluster phonotactics.",
+            "type": "inconsistency",
+            "correction": "The segment 'n' (Nasal) is not permitted in initial clusters, which only allow Oral Stops + {l, f, v, s, z, x, h} or Fricatives + Oral Stops. Change 'gnaf' to a valid structure like 'gaf' or 'gn' is not permitted.",
+            "priority": 1
+          },
+          {
+            "issue": "Derivation of 'k'ut' (40) from 'k'ul' + '-t' results in a missing segment.",
+            "type": "inconsistency",
+            "correction": "The derivation implies 'k'ul' + 't' becomes 'k'ut', causing the 'l' to disappear without a provided deletion rule. Either change to 'k'ult' or define a rule for liquid-deletion in compounding.",
+            "priority": 2
+          },
+          {
+            "issue": "Derivation of 'dap' (11) from 'dap'' (10) involves dropping the ejective without explanation.",
+            "type": "inconsistency",
+            "correction": "The derivation creates a new noun by removing the ejective. Define a morphophonological rule for de-ejectivization or change the derived noun to 'dap'p' (or similar) to maintain consistency.",
+            "priority": 2
+          },
+          {
+            "issue": "The root 'xua' (97) violates syllabic phonotactics.",
+            "type": "inconsistency",
+            "correction": "The language only permits CV or CVC structures and does not define diphthongs or V-V sequences. 'xua' should be revised to a valid CV or CVC form like 'xua' -> 'xu' or 'xa'.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 4075,
+      "amended": true
+    },
+    {
+      "iteration": 5,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "The noun 'dap'p'' (11) contains a final cluster 'p'p'' (Ejective + Ejective), which is not listed in the allowed final cluster combinations.",
+            "type": "inconsistency",
+            "correction": "Modify the spelling to comply with the allowed final cluster rules (e.g., change to 'dap'p' to 'dap't' if 'Oral Stop + Ejective' or 'Oral Stop + Oral Stop' were intended, or simplify to 'dap'').",
+            "priority": 1
+          },
+          {
+            "issue": "The noun 'k'ult' (40) contains a final cluster 'lt' (Liquid + Oral Stop), which is not listed in the allowed final cluster combinations.",
+            "type": "inconsistency",
+            "correction": "Change the spelling to a valid cluster, such as 'k'ust' (Fricative + Oral Stop) or remove the suffix if it violates phonotactics.",
+            "priority": 1
+          },
+          {
+            "issue": "The noun 'saks' (64) contains a final cluster 'ks' (Oral Stop + Fricative), which is not listed in the allowed final cluster combinations.",
+            "type": "inconsistency",
+            "correction": "Change the spelling to a valid cluster, such as 'sast' (Fricative + Oral Stop) or 'sak' (single consonant).",
+            "priority": 1
+          },
+          {
+            "issue": "The entry 'k'at' is listed twice (items 32 and 38) with different definitions ('to cut' and 'to open').",
+            "type": "error",
+            "correction": "Rename one of the homonyms to avoid dictionary ambiguity.",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 4077,
+      "amended": true
+    },
+    {
+      "iteration": 6,
+      "qa_data": {
+        "overall_score": 5,
+        "issues": [
+          {
+            "issue": "Lexical entries for verbal roots violate the grammatical rule stating that all verbal roots must be underlyingly stored with the vowel /a/.",
+            "type": "inconsistency",
+            "correction": "Update all verbal root entries (e.g., 'bif', 'blim', 'bik', 'fuk', 'gik', 'gikt', 'gup', 'kik', 'lup', 'p'ul', 'skit', 'skup', 'suf', 't'id', 't'ik', 't'uv', 'tum', 'tun', 'vuk', 'xul', 'xun', 'xu', 'zux') to use the underlying vowel /a/ (e.g., changing 'bif' to 'baf'), consistent with the grammar note.",
+            "priority": 1
+          },
+          {
+            "issue": "The derivation of 'k'ust' (item 40) from 'k'ul' + suffix '-t' is inconsistent with standard morphology; it implies an unexplained sound change of 'l' to 's'.",
+            "type": "inconsistency",
+            "correction": "Revise entry 40 to 'k'ult' or define a phonological rule explaining why 'l' becomes 's' before the suffix '-t'.",
+            "priority": 2
+          },
+          {
+            "issue": "The supplementary list of 'Lexical Items' in the Phonology/Grammar section contains the form 'faks', which violates the defined phonotactic rules (final clusters are restricted to specific types, and 'Oral Stop + Fricative' is not an allowed sequence).",
+            "type": "error",
+            "correction": "Correct 'faks' in the supplementary list to 'fask' (which is the form listed in the main lexicon and follows the 'Fricative + Oral Stop' rule).",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4076,
+      "amended": true
+    },
+    {
+      "iteration": 7,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "Lexical entry 11 'dap't' violates final cluster phonotactics by ending in a /p't/ sequence (Ejective + Oral Stop), which is not listed as a permitted final cluster.",
+            "type": "inconsistency",
+            "correction": "Change the noun 'dap't' to 'dapt'' (reordering to Oral Stop + Ejective) or 'dap't'' is not permitted, so 'dapt'' is the preferred correction to satisfy the 'Oral Stop + Ejective' constraint.",
+            "priority": 2
+          },
+          {
+            "issue": "Lexical entry 40 'k'ult' violates final cluster phonotactics by ending in an /lt/ sequence (Liquid + Oral Stop), which is not a permitted final cluster.",
+            "type": "inconsistency",
+            "correction": "Change the root-suffix combination 'k'ult' to a structure that avoids the final liquid-stop cluster, such as 'k'ut' or 'k'ult' (if the root is changed to include a stop instead of a liquid).",
+            "priority": 2
+          }
+        ]
+      },
+      "content_length": 4076,
+      "amended": true
+    },
+    {
+      "iteration": 8,
+      "qa_data": {
+        "overall_score": 8,
+        "issues": [
+          {
+            "issue": "Lexicon entry 40 ('k'ut') cites a root 'k'u', which is missing from the lexicon.",
+            "type": "inconsistency",
+            "correction": "Add 'k'u' as a root entry in the lexicon (e.g., 'k'u,noun,base/foundation,uncommon,N/A,Root').",
+            "priority": 2
+          },
+          {
+            "issue": "The grammar section defines the deictic 'ka' (this) as having a surface form [ke], which contradicts the phonology rule that the peripheral consonant 'k' triggers a shift to [o] (i.e., [ko]).",
+            "type": "inconsistency",
+            "correction": "Correct the grammar note for 'ka' (this) to show the surface form as [ko] to be consistent with the phonological allophonic shift rules.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4074,
+      "amended": true
+    },
+    {
+      "iteration": 9,
+      "qa_data": {
+        "overall_score": 9,
+        "issues": [
+          {
+            "issue": "Several entries classified as 'Root' are explicitly noted as being derived (e.g., 'bak-t', 'dapt'', 'k'ut').",
+            "type": "inconsistency",
+            "correction": "Update the lexical category of items 2, 11, and 41 from 'Root' to 'Derived Noun'.",
+            "priority": 3
+          },
+          {
+            "issue": "The suffix '-t' is referenced in the lexicon but is not defined in the grammar's morphological section.",
+            "type": "ambiguity",
+            "correction": "Update the description of these items in the lexicon to define the relationship as 'derivational' without explicitly citing an undefined '-t' suffix, or clarify in the derivation notes that it is a nominalizer.",
+            "priority": 3
+          }
+        ]
+      },
+      "content_length": 4122,
+      "amended": false
+    }
+  ],
+  "content_before_qa": "Lexicon entries (format: ipa,pos,translation,grammar,derivation,notes):\n1. ba,particle,the/specific,common,N/A,Function word\n2. balf,noun,dirt-pile,uncommon,balk + suffix?,Root\n3. balk,noun,dirt,uncommon,N/A,Root\n4. bif,verb,to eat,common,N/A,Root\n5. blim,verb,to laugh,rare,N/A,Root\n6. brap,verb,to hunt,common,N/A,Root\n7. brik,verb,to climb,common,N/A,Root\n8. bux,noun,wood/tree,common,N/A,Root\n9. dalk,noun,star,uncommon,N/A,Root\n10. dap',verb,to hit/strike,rare,N/A,Root\n11. dap,noun,blow/hit,common,dap' (verb root variation),Root\n12. dot,noun,path,rare,N/A,Root\n13. dov,noun,animal,common,N/A,Root\n14. druf,noun,fear,uncommon,N/A,Root\n15. drun,noun,dream,rare,N/A,Root\n16. faks,noun,bird,uncommon,N/A,Root\n17. flak,noun,cliff,common,N/A,Root\n18. fuk,verb,to sleep,common,N/A,Root\n19. fust,noun,truth,rare,N/A,Root\n20. gik,verb,to wake,common,N/A,Root\n21. gim,noun,night,common,N/A,Root\n22. glen,verb,to flow,uncommon,N/A,Root\n23. glet,noun,river,common,N/A,Root\n24. gnaf,noun,dog,common,N/A,Root\n25. grik,verb,to teach,common,N/A,Root\n26. gup,verb,to give,uncommon,N/A,Root\n27. gux,noun,fire,uncommon,N/A,Root\n28. hi,particle,interrogative marker,uncommon,N/A,Function word\n29. hul,noun,wind,uncommon,N/A,Root\n30. k'a,noun,root/base,uncommon,N/A,Root\n31. k'ap,noun,basket,uncommon,N/A,Root\n32. k'at,verb,to cut,common,N/A,Root\n33. k'ex,noun,tooth,uncommon,N/A,Root\n34. k'im,noun,seed,common,N/A,Root\n35. k'in,noun,rare thing,rare,N/A,Root\n36. k'is,noun,rain,common,N/A,Root\n37. k'ost,noun,friend,uncommon,N/A,Root\n38. k'ot,verb,to open,common,N/A,Root\n39. k'ul,noun,metal,common,N/A,Root\n40. k'ul,noun,tool,rare,N/A,Root\n41. ka,deictic,this/that,N/A,N/A,Deictic; surface [ke] or [ko]\n42. kan,noun,day,common,N/A,Root\n43. kap,verb,to break/smash,rare,N/A,Root\n44. kik,verb,to speak,common,N/A,Root\n45. lam,noun,food,common,N/A,Root\n46. li,particle,and/conjunction,rare,N/A,Function word\n47. lup,verb,to taste,rare,N/A,Root\n48. ma,pronoun,reflexive/relative marker,common,N/A,Function word\n49. mif,noun,cloud,common,N/A,Root\n50. naf,particle,not/negation marker,common,N/A,Function word; note: negate by vowel lengthening\n51. ni,pronoun,1st person,N/A,N/A,Pronoun\n52. nu,suffix,hearsay/reportative,common,N/A,Bound verbal suffix\n53. p'ak,verb,to burn,rare,N/A,Root\n54. p'ex,noun,smoke,uncommon,N/A,Root\n55. p'is,noun,fish,uncommon,N/A,Root\n56. p'ul,verb,to burn (transitive),rare,N/A,Root\n57. paf,noun,flower,uncommon,N/A,Root\n58. pal,noun,leaf,rare,N/A,Root\n59. pax,noun,hand,common,N/A,Root\n60. plak,noun,thing/object,common,N/A,Root\n61. plap',noun,mud,common,N/A,Root\n62. plast,verb,to paint,rare,N/A,Root\n63. sab,noun,skin,uncommon,N/A,Root\n64. saks,noun,house,common,N/A,Root\n65. si,suffix,direct observation,common,N/A,Bound verbal suffix\n66. skit,verb,to hide,common,N/A,Root\n67. skup,verb,to gather,common,N/A,Root\n68. spak,verb,to carry,common,N/A,Root\n69. span,noun,rope,uncommon,N/A,Root\n70. stak,noun,stone,common,N/A,Root\n71. suf,verb,to breathe,common,N/A,Root\n72. sun,noun,sand,uncommon,N/A,Root\n73. t'a,verb,to hit,N/A,N/A,Verb root\n74. t'eks,noun,ice,uncommon,N/A,Root\n75. t'id,verb,to cry,uncommon,N/A,Root\n76. t'ik,verb,to grow,rare,N/A,Root\n77. t'raf,noun,grass,uncommon,N/A,Root\n78. t'ran,noun,winter,rare,N/A,Root\n79. t'us,noun,tide,rare,N/A,Root\n80. t'ut,noun,water,common,N/A,Root\n81. t'uv,verb,to wash,rare,N/A,Root\n82. t'uŋ,noun,mountain,uncommon,N/A,Root\n83. tak,verb,to walk,common,N/A,Root\n84. trum,verb,to sing,uncommon,N/A,Root\n85. tu,pronoun,2nd person,N/A,N/A,Pronoun\n86. tun,verb,to sit,common,N/A,Root\n87. vap,verb,to kill,rare,N/A,Root\n88. vax,verb,to whisper,uncommon,N/A,Root\n89. viz,noun,shadow,rare,N/A,Root\n90. vlap,noun,wing,uncommon,N/A,Root\n91. vuk,verb,to weave,uncommon,N/A,Root\n92. vum,noun,breath,rare,N/A,Root\n93. xak,noun,clay,common,N/A,Root\n94. xip,noun,blood,uncommon,N/A,Root\n95. xul,verb,to fly,uncommon,N/A,Root\n96. xul,verb,to run,common,N/A,Root\n97. xul,verb,to soar,uncommon,N/A,Root\n98. zak,verb,to see,uncommon,N/A,Root\n99. zast,noun,winter-storm,rare,N/A,Root\n100. zuv,noun,dust,rare,N/A,Root\n101. zux,verb,to sink,rare,N/A,Root\n102. ŋal,noun,sun,rare,N/A,Root\n103. ŋup,noun,cave,uncommon,N/A,Root\n104. ʔaŋ,noun,sky,uncommon,N/A,Root",
+  "content_after_qa": "1. ba,particle,the/specific,common,N/A,Function word\n2. bak-t,noun,dirt-pile,uncommon,bak + suffix -t,Root\n3. bak,noun,dirt,uncommon,N/A,Root\n4. baf,verb,to eat,common,N/A,Root\n5. blam,verb,to laugh,rare,N/A,Root\n6. bap,verb,to hunt,common,N/A,Root\n7. bak,verb,to climb,common,N/A,Root\n8. bux,noun,wood/tree,common,N/A,Root\n9. dask,noun,star,uncommon,N/A,Root\n10. dap',verb,to hit/strike,rare,N/A,Root\n11. dapt',noun,blow/hit,common,derived from dap',Root\n12. dat,noun,path,rare,N/A,Root\n13. dav,noun,animal,common,N/A,Root\n14. duf,noun,fear,uncommon,N/A,Root\n15. dun,noun,dream,rare,N/A,Root\n16. fask,noun,bird,uncommon,N/A,Root\n17. plak,noun,cliff,common,N/A,Root\n18. fak,verb,to sleep,common,N/A,Root\n19. fust,noun,truth,rare,N/A,Root\n20. gak,verb,to wake,common,N/A,Root\n21. gim,noun,night,common,N/A,Root\n22. glan,verb,to flow,uncommon,N/A,Root\n23. glat,noun,river,common,N/A,Root\n24. gaf,noun,dog,common,N/A,Root\n25. gakt,verb,to teach,common,N/A,Root\n26. gap,verb,to give,uncommon,N/A,Root\n27. gux,noun,fire,uncommon,N/A,Root\n28. hi,particle,interrogative marker,uncommon,N/A,Function word\n29. hul,noun,wind,uncommon,N/A,Root\n30. k'a,noun,root/base,uncommon,N/A,Root\n31. k'ap,noun,basket,uncommon,N/A,Root\n32. k'at,verb,to cut,common,N/A,Root\n33. k'ax,noun,tooth,uncommon,N/A,Root\n34. k'im,noun,seed,common,N/A,Root\n35. k'in,noun,rare thing,rare,N/A,Root\n36. k'u,noun,base/foundation,uncommon,N/A,Root\n37. k'is,noun,rain,common,N/A,Root\n38. k'ast,noun,friend,uncommon,N/A,Root\n39. k'an,verb,to open,common,N/A,Root\n40. k'ul,noun,metal,common,N/A,Root\n41. k'ut,noun,tool,rare,k'u + suffix -t,Root\n42. ka,deictic,this/that,N/A,N/A,Deictic\n43. kan,noun,day,common,N/A,Root\n44. kap,verb,to break/smash,rare,N/A,Root\n45. kak,verb,to speak,common,N/A,Root\n46. lam,noun,food,common,N/A,Root\n47. li,particle,and/conjunction,rare,N/A,Function word\n48. lap,verb,to taste,rare,N/A,Root\n49. ma,pronoun,reflexive/relative marker,common,N/A,Function word\n50. mif,noun,cloud,common,N/A,Root\n51. naf,particle,not/negation marker,common,N/A,Function word\n52. ni,pronoun,1st person,common,N/A,Pronoun\n53. nu,suffix,hearsay/reportative,common,N/A,Bound verbal suffix\n54. p'ak,verb,to burn,rare,N/A,Root\n55. p'ax,noun,smoke,uncommon,N/A,Root\n56. p'is,noun,fish,uncommon,N/A,Root\n57. p'al,verb,to burn (transitive),rare,N/A,Root\n58. paf,noun,flower,uncommon,N/A,Root\n59. pal,noun,leaf,rare,N/A,Root\n60. pax,noun,hand,common,N/A,Root\n61. pask,noun,thing/object,common,N/A,Root\n62. plap',noun,mud,common,N/A,Root\n63. pat,verb,to paint,rare,N/A,Root\n64. sab,noun,skin,uncommon,N/A,Root\n65. sast,noun,house,common,N/A,Root\n66. si,suffix,direct observation,common,N/A,Bound verbal suffix\n67. skat,verb,to hide,common,N/A,Root\n68. skap,verb,to gather,common,N/A,Root\n69. spak,verb,to carry,common,N/A,Root\n70. span,noun,rope,uncommon,N/A,Root\n71. stak,noun,stone,common,N/A,Root\n72. saf,verb,to breathe,common,N/A,Root\n73. sun,noun,sand,uncommon,N/A,Root\n74. t'a,verb,to hit,common,N/A,Verb root\n75. t'ask,noun,ice,uncommon,N/A,Root\n76. t'ad,verb,to cry,uncommon,N/A,Root\n77. t'ak,verb,to grow,rare,N/A,Root\n78. t'af,noun,grass,uncommon,N/A,Root\n79. t'an,noun,winter,rare,N/A,Root\n80. t'us,noun,tide,rare,N/A,Root\n81. t'ut,noun,water,common,N/A,Root\n82. t'av,verb,to wash,rare,N/A,Root\n83. t'uŋ,noun,mountain,uncommon,N/A,Root\n84. tak,verb,to walk,common,N/A,Root\n85. tam,verb,to sing,uncommon,N/A,Root\n86. tu,pronoun,2nd person,common,N/A,Pronoun\n87. tan,verb,to sit,common,N/A,Root\n88. vap,verb,to kill,rare,N/A,Root\n89. vax,verb,to whisper,uncommon,N/A,Root\n90. viz,noun,shadow,rare,N/A,Root\n91. plav,noun,wing,uncommon,N/A,Root\n92. vak,verb,to weave,uncommon,N/A,Root\n93. vum,noun,breath,rare,N/A,Root\n94. xak,noun,clay,common,N/A,Root\n95. xip,noun,blood,uncommon,N/A,Root\n96. xal,verb,to fly,uncommon,N/A,Root\n97. xan,verb,to run,common,N/A,Root\n98. xa,verb,to soar,uncommon,N/A,Root\n99. zak,verb,to see,uncommon,N/A,Root\n100. zast,noun,winter-storm,rare,N/A,Root\n101. zuv,noun,dust,rare,N/A,Root\n102. zax,verb,to sink,rare,N/A,Root\n103. ŋal,noun,sun,rare,N/A,Root\n104. ŋup,noun,cave,uncommon,N/A,Root\n105. ʔaŋ,noun,sky,uncommon,N/A,Root",
+  "content_changed": true,
+  "content_before_qa_csv": "ipa,pos,translation,grammar,derivation,notes\nba,particle,the/specific,common,N/A,Function word\nbalf,noun,dirt-pile,uncommon,balk + suffix?,Root\nbalk,noun,dirt,uncommon,N/A,Root\nbif,verb,to eat,common,N/A,Root\nblim,verb,to laugh,rare,N/A,Root\nbrap,verb,to hunt,common,N/A,Root\nbrik,verb,to climb,common,N/A,Root\nbux,noun,wood/tree,common,N/A,Root\ndalk,noun,star,uncommon,N/A,Root\ndap',verb,to hit/strike,rare,N/A,Root\ndap,noun,blow/hit,common,dap' (verb root variation),Root\ndot,noun,path,rare,N/A,Root\ndov,noun,animal,common,N/A,Root\ndruf,noun,fear,uncommon,N/A,Root\ndrun,noun,dream,rare,N/A,Root\nfaks,noun,bird,uncommon,N/A,Root\nflak,noun,cliff,common,N/A,Root\nfuk,verb,to sleep,common,N/A,Root\nfust,noun,truth,rare,N/A,Root\ngik,verb,to wake,common,N/A,Root\ngim,noun,night,common,N/A,Root\nglen,verb,to flow,uncommon,N/A,Root\nglet,noun,river,common,N/A,Root\ngnaf,noun,dog,common,N/A,Root\ngrik,verb,to teach,common,N/A,Root\ngup,verb,to give,uncommon,N/A,Root\ngux,noun,fire,uncommon,N/A,Root\nhi,particle,interrogative marker,uncommon,N/A,Function word\nhul,noun,wind,uncommon,N/A,Root\nk'a,noun,root/base,uncommon,N/A,Root\nk'ap,noun,basket,uncommon,N/A,Root\nk'at,verb,to cut,common,N/A,Root\nk'ex,noun,tooth,uncommon,N/A,Root\nk'im,noun,seed,common,N/A,Root\nk'in,noun,rare thing,rare,N/A,Root\nk'is,noun,rain,common,N/A,Root\nk'ost,noun,friend,uncommon,N/A,Root\nk'ot,verb,to open,common,N/A,Root\nk'ul,noun,metal,common,N/A,Root\nk'ul,noun,tool,rare,N/A,Root\nka,deictic,this/that,N/A,N/A,Deictic; surface [ke] or [ko]\nkan,noun,day,common,N/A,Root\nkap,verb,to break/smash,rare,N/A,Root\nkik,verb,to speak,common,N/A,Root\nlam,noun,food,common,N/A,Root\nli,particle,and/conjunction,rare,N/A,Function word\nlup,verb,to taste,rare,N/A,Root\nma,pronoun,reflexive/relative marker,common,N/A,Function word\nmif,noun,cloud,common,N/A,Root\nnaf,particle,not/negation marker,common,N/A,Function word; note: negate by vowel lengthening\nni,pronoun,1st person,N/A,N/A,Pronoun\nnu,suffix,hearsay/reportative,common,N/A,Bound verbal suffix\np'ak,verb,to burn,rare,N/A,Root\np'ex,noun,smoke,uncommon,N/A,Root\np'is,noun,fish,uncommon,N/A,Root\np'ul,verb,to burn (transitive),rare,N/A,Root\npaf,noun,flower,uncommon,N/A,Root\npal,noun,leaf,rare,N/A,Root\npax,noun,hand,common,N/A,Root\nplak,noun,thing/object,common,N/A,Root\nplap',noun,mud,common,N/A,Root\nplast,verb,to paint,rare,N/A,Root\nsab,noun,skin,uncommon,N/A,Root\nsaks,noun,house,common,N/A,Root\nsi,suffix,direct observation,common,N/A,Bound verbal suffix\nskit,verb,to hide,common,N/A,Root\nskup,verb,to gather,common,N/A,Root\nspak,verb,to carry,common,N/A,Root\nspan,noun,rope,uncommon,N/A,Root\nstak,noun,stone,common,N/A,Root\nsuf,verb,to breathe,common,N/A,Root\nsun,noun,sand,uncommon,N/A,Root\nt'a,verb,to hit,N/A,N/A,Verb root\nt'eks,noun,ice,uncommon,N/A,Root\nt'id,verb,to cry,uncommon,N/A,Root\nt'ik,verb,to grow,rare,N/A,Root\nt'raf,noun,grass,uncommon,N/A,Root\nt'ran,noun,winter,rare,N/A,Root\nt'us,noun,tide,rare,N/A,Root\nt'ut,noun,water,common,N/A,Root\nt'uv,verb,to wash,rare,N/A,Root\nt'uŋ,noun,mountain,uncommon,N/A,Root\ntak,verb,to walk,common,N/A,Root\ntrum,verb,to sing,uncommon,N/A,Root\ntu,pronoun,2nd person,N/A,N/A,Pronoun\ntun,verb,to sit,common,N/A,Root\nvap,verb,to kill,rare,N/A,Root\nvax,verb,to whisper,uncommon,N/A,Root\nviz,noun,shadow,rare,N/A,Root\nvlap,noun,wing,uncommon,N/A,Root\nvuk,verb,to weave,uncommon,N/A,Root\nvum,noun,breath,rare,N/A,Root\nxak,noun,clay,common,N/A,Root\nxip,noun,blood,uncommon,N/A,Root\nxul,verb,to fly,uncommon,N/A,Root\nxul,verb,to run,common,N/A,Root\nxul,verb,to soar,uncommon,N/A,Root\nzak,verb,to see,uncommon,N/A,Root\nzast,noun,winter-storm,rare,N/A,Root\nzuv,noun,dust,rare,N/A,Root\nzux,verb,to sink,rare,N/A,Root\nŋal,noun,sun,rare,N/A,Root\nŋup,noun,cave,uncommon,N/A,Root\nʔaŋ,noun,sky,uncommon,N/A,Root",
+  "content_after_qa_csv": "word,translation,pos,notes\nba,particle,the/specific,common,N/A,Function word\nbak-t,noun,dirt-pile,uncommon,bak + suffix -t,Root\nbak,noun,dirt,uncommon,N/A,Root\nbaf,verb,to eat,common,N/A,Root\nblam,verb,to laugh,rare,N/A,Root\nbap,verb,to hunt,common,N/A,Root\nbak,verb,to climb,common,N/A,Root\nbux,noun,wood/tree,common,N/A,Root\ndask,noun,star,uncommon,N/A,Root\ndap',verb,to hit/strike,rare,N/A,Root\ndapt',noun,blow/hit,common,derived from dap',Root\ndat,noun,path,rare,N/A,Root\ndav,noun,animal,common,N/A,Root\nduf,noun,fear,uncommon,N/A,Root\ndun,noun,dream,rare,N/A,Root\nfask,noun,bird,uncommon,N/A,Root\nplak,noun,cliff,common,N/A,Root\nfak,verb,to sleep,common,N/A,Root\nfust,noun,truth,rare,N/A,Root\ngak,verb,to wake,common,N/A,Root\ngim,noun,night,common,N/A,Root\nglan,verb,to flow,uncommon,N/A,Root\nglat,noun,river,common,N/A,Root\ngaf,noun,dog,common,N/A,Root\ngakt,verb,to teach,common,N/A,Root\ngap,verb,to give,uncommon,N/A,Root\ngux,noun,fire,uncommon,N/A,Root\nhi,particle,interrogative marker,uncommon,N/A,Function word\nhul,noun,wind,uncommon,N/A,Root\nk'a,noun,root/base,uncommon,N/A,Root\nk'ap,noun,basket,uncommon,N/A,Root\nk'at,verb,to cut,common,N/A,Root\nk'ax,noun,tooth,uncommon,N/A,Root\nk'im,noun,seed,common,N/A,Root\nk'in,noun,rare thing,rare,N/A,Root\nk'u,noun,base/foundation,uncommon,N/A,Root\nk'is,noun,rain,common,N/A,Root\nk'ast,noun,friend,uncommon,N/A,Root\nk'an,verb,to open,common,N/A,Root\nk'ul,noun,metal,common,N/A,Root\nk'ut,noun,tool,rare,k'u + suffix -t,Root\nka,deictic,this/that,N/A,N/A,Deictic\nkan,noun,day,common,N/A,Root\nkap,verb,to break/smash,rare,N/A,Root\nkak,verb,to speak,common,N/A,Root\nlam,noun,food,common,N/A,Root\nli,particle,and/conjunction,rare,N/A,Function word\nlap,verb,to taste,rare,N/A,Root\nma,pronoun,reflexive/relative marker,common,N/A,Function word\nmif,noun,cloud,common,N/A,Root\nnaf,particle,not/negation marker,common,N/A,Function word\nni,pronoun,1st person,common,N/A,Pronoun\nnu,suffix,hearsay/reportative,common,N/A,Bound verbal suffix\np'ak,verb,to burn,rare,N/A,Root\np'ax,noun,smoke,uncommon,N/A,Root\np'is,noun,fish,uncommon,N/A,Root\np'al,verb,to burn (transitive),rare,N/A,Root\npaf,noun,flower,uncommon,N/A,Root\npal,noun,leaf,rare,N/A,Root\npax,noun,hand,common,N/A,Root\npask,noun,thing/object,common,N/A,Root\nplap',noun,mud,common,N/A,Root\npat,verb,to paint,rare,N/A,Root\nsab,noun,skin,uncommon,N/A,Root\nsast,noun,house,common,N/A,Root\nsi,suffix,direct observation,common,N/A,Bound verbal suffix\nskat,verb,to hide,common,N/A,Root\nskap,verb,to gather,common,N/A,Root\nspak,verb,to carry,common,N/A,Root\nspan,noun,rope,uncommon,N/A,Root\nstak,noun,stone,common,N/A,Root\nsaf,verb,to breathe,common,N/A,Root\nsun,noun,sand,uncommon,N/A,Root\nt'a,verb,to hit,common,N/A,Verb root\nt'ask,noun,ice,uncommon,N/A,Root\nt'ad,verb,to cry,uncommon,N/A,Root\nt'ak,verb,to grow,rare,N/A,Root\nt'af,noun,grass,uncommon,N/A,Root\nt'an,noun,winter,rare,N/A,Root\nt'us,noun,tide,rare,N/A,Root\nt'ut,noun,water,common,N/A,Root\nt'av,verb,to wash,rare,N/A,Root\nt'uŋ,noun,mountain,uncommon,N/A,Root\ntak,verb,to walk,common,N/A,Root\ntam,verb,to sing,uncommon,N/A,Root\ntu,pronoun,2nd person,common,N/A,Pronoun\ntan,verb,to sit,common,N/A,Root\nvap,verb,to kill,rare,N/A,Root\nvax,verb,to whisper,uncommon,N/A,Root\nviz,noun,shadow,rare,N/A,Root\nplav,noun,wing,uncommon,N/A,Root\nvak,verb,to weave,uncommon,N/A,Root\nvum,noun,breath,rare,N/A,Root\nxak,noun,clay,common,N/A,Root\nxip,noun,blood,uncommon,N/A,Root\nxal,verb,to fly,uncommon,N/A,Root\nxan,verb,to run,common,N/A,Root\nxa,verb,to soar,uncommon,N/A,Root\nzak,verb,to see,uncommon,N/A,Root\nzast,noun,winter-storm,rare,N/A,Root\nzuv,noun,dust,rare,N/A,Root\nzax,verb,to sink,rare,N/A,Root\nŋal,noun,sun,rare,N/A,Root\nŋup,noun,cave,uncommon,N/A,Root\nʔaŋ,noun,sky,uncommon,N/A,Root",
+  "csv_content_changed": true
+}

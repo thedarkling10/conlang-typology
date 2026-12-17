@@ -1,0 +1,24 @@
+{
+  "input_sentence": "The woman and the man are talking.",
+  "lexicon_available": true,
+  "sentence_index": 7,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 10,
+      "issues": [],
+      "evaluation_summary": "The translation accurately reflects the semantics of 'woman man-talks' following the SOV word order, head-marking/active-stative patterns (-ta for agentive present), and correct lexical roots (neɡi, mãxu, zola). The new grammatical rule regarding noun coordination is consistent with the language's head-marking and agglutinating structure."
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 10,
+          "issues": [],
+          "evaluation_summary": "The translation accurately reflects the semantics of 'woman man-talks' following the SOV word order, head-marking/active-stative patterns (-ta for agentive present), and correct lexical roots (neɡi, mãxu, zola). The new grammatical rule regarding noun coordination is consistent with the language's head-marking and agglutinating structure."
+        },
+        "content_length": 722,
+        "amended": false
+      }
+    ]
+  }
+}

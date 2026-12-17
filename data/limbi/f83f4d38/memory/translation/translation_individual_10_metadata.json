@@ -1,0 +1,295 @@
+{
+  "input_sentence": "Two children played in the garden.",
+  "lexicon_available": true,
+  "sentence_index": 10,
+  "qa_results": {
+    "final_qa": {
+      "overall_score": 7,
+      "issues": [
+        {
+          "issue": "The gloss labels ʋu˧li˧ as 'CHILD PL', but the word has no plural suffix. Plural is marked only by the suffix ti˧ or tu˧, and bare nouns are the default even for multiple referents. The 'PL' gloss has no morphological basis in the sentence.",
+          "type": "glossing_error",
+          "correction": "Remove PL from the gloss so it reads 'TWO CHILD SUBJ GARDEN LOC PLAY-PFV-PST.CLI', or, if plurality must be stressed, add the suffix to produce ʋu˧li˧ ti˧ and gloss it as CHILD-PL. Revise the new_grammar_rules justification accordingly, since it presents the PL gloss as a fix rather than an error.",
+          "priority": 2
+        },
+        {
+          "issue": "The new_grammar_rules entry is a gloss-convention addition rather than a grammar rule, and its justification relies on the incorrect PL gloss.",
+          "type": "consistency_error",
+          "correction": "Restate the entry as a convention note only, and remove the claim that ʋu˧li˧ was previously omitted as a PL-bearing word.",
+          "priority": 3
+        },
+        {
+          "issue": "The verb stem kɾa˩mi˩ appears in new_words but has no corresponding lexicon entry, and the new garden noun ʋaːɭu˧ is similarly unrecorded in the lexicon.",
+          "type": "consistency_error",
+          "correction": "Add entries for ʋaːɭu˧ and kɾa˩mi˩ to the lexicon table so that all new items are traceable.",
+          "priority": 3
+        }
+      ]
+    },
+    "all_iterations": [
+      {
+        "iteration": 1,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The locative postposition ʔi˧ is glossed as LOC, but LOC is not defined in the grammar's gloss conventions, which list only SUBJ, OBJ, GEN, DAT, and others.",
+              "type": "glossing_error",
+              "correction": "Gloss ʔi˧ with a defined label, or add LOC to the gloss conventions as an [ext.] item and note that it is a postposition.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun ɡaːɾu˧ 'garden' and the new verb stem kɾa˩mi˩ 'play' are introduced without a clear lexicon entry. The new_words format is also inconsistent: the citation form and the perfective form are placed in a single free-text note.",
+              "type": "consistency_error",
+              "correction": "Add both items to the lexicon in the standard format, with pos, class, and perfective form listed in separate fields, and mark them as [ext.] new items.",
+              "priority": 3
+            },
+            {
+              "issue": "The first new grammar rule restates existing rules (bare nouns are default, numerals are uninflected modifiers) rather than introducing a new rule, so the justification adds little.",
+              "type": "consistency_error",
+              "correction": "Remove the redundant rule or state it as a clarification of the existing modifier and bare-noun rules.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1743,
+        "amended": true
+      },
+      {
+        "iteration": 2,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new grammar rule claims the locative postposition ʔi˧ is a new rule, but ʔi˧ is already defined in the lexicon as a postposition that follows its noun phrase. The rule adds nothing new and misrepresents the lexicon as lacking this item.",
+              "type": "consistency_error",
+              "correction": "Remove the new_grammar_rules entry, or reframe it as an application of the existing lexicon entry for ʔi˧ rather than a new rule.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'at.POSTP' is not defined in the gloss conventions. The justification objects to the undefined LOC label but substitutes another undefined label.",
+              "type": "glossing_error",
+              "correction": "Gloss ʔi˧ with a defined or conventional label, such as 'at' or 'LOC' with the convention added to the grammar, or use the lexicon gloss 'at/in' as a plain English gloss.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_words entry for kɾa˩mi˩ gives the POS and perfective form but does not record a gloss for the verb in the same format as existing entries, and its key is the citation form while the sentence uses the perfective kɾa˩mi˥ with the tone shift not explicitly noted as applied.",
+              "type": "lexical_error",
+              "correction": "State in the entry that the citation form is kɾa˩mi˩ and the sentence uses the perfective kɾa˩mi˥ derived by the stem-final tone shift from low to high, matching the lexicon convention.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 929,
+        "amended": true
+      },
+      {
+        "iteration": 3,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The new noun ɡaːɾu˧ 'garden' and verb kɾa˩mi˩ 'play' are not in the provided lexicon. They are otherwise well-formed, but they should be added to the lexicon for consistency.",
+              "type": "consistency_error",
+              "correction": "Add ɡaːɾu˧ (noun, garden, Class II, back harmony) and kɾa˩mi˩ (verb stem, play, perfective kɾa˩mi˥) to the lexicon with their notes.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss 'child' does not indicate that the noun is unmarked for number, so it is ambiguous with the numeral 'two' even though the bare-noun default is correct.",
+              "type": "glossing_error",
+              "correction": "Optionally gloss the noun as 'child' with a note that bare nouns are unmarked for number, or gloss the numeral phrase as 'two child(ren)'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 477,
+        "amended": true
+      },
+      {
+        "iteration": 4,
+        "qa_data": {
+          "overall_score": 6,
+          "issues": [
+            {
+              "issue": "The gloss and the new grammar rule treat 'ɣa˩' as the noun 'child'. In the lexicon, 'ɣa˩' is the NEG prefix, and the numeral 'two' is ɖiː˧ɣa˩. The noun for 'child' is ʋu˧li˧, which the sentence already uses.",
+              "type": "glossing_error",
+              "correction": "Gloss ɖiː˧ɣa˩ as 'two' (NUM, modifier) and ʋu˧li˧ as 'child(ren)'. Remove the claim that ɣa˩ means 'child'."
+            },
+            {
+              "issue": "The new grammar rule about 'ɣa˩' taking its number from context is based on the false identification of ɣa˩ as a noun. It also conflicts with the existing lexicon entry for ɖiː˧ɣa˩ as a numeral meaning 'two'.",
+              "type": "grammatical_violation",
+              "correction": "Delete the rule about ɣa˩ and replace it with a rule or gloss that states the numeral ɖiː˧ɣa˩ 'two' precedes the bare noun ʋu˧li˧ 'child'. The existing rule that bare nouns are unmarked for number already covers this."
+            },
+            {
+              "issue": "The new word ɡaːɾu˧ 'garden' is not entered in the lexicon in the required format. The new_words field also gives a non-standard structure and does not give the stem's full lexical entry.",
+              "type": "consistency_error",
+              "correction": "Add ɡaːɾu˧ 'garden' (Class II, back harmony, optional plural with tu˧) and kɾa˩mi˩ 'play' (verb stem, perfective kɾa˩mi˥, front suffix alternants) to the LEXICON in the standard CSV format."
+            },
+            {
+              "issue": "The gloss uses 'LOC' for ʔi˧, which the grammar does not define. The grammar lists ʔi˧ as 'at/in (locative)', a postposition, and does not list a LOC gloss in its conventions.",
+              "type": "glossing_error",
+              "correction": "Gloss ʔi˧ as 'at/in' (postposition) or add LOC to the grammar's list of gloss conventions."
+            },
+            {
+              "issue": "The new grammar rule about perfective marking is presented as new, but it repeats the existing tone-shift rule already defined in the grammar. The rule is also restricted to kɾa˩mi˩, and the justification does not say that the rule applies generally.",
+              "type": "consistency_error",
+              "correction": "Remove the duplicate rule, or state that it applies the existing perfective tone-shift rule to the verb kɾa˩mi˩."
+            }
+          ]
+        },
+        "content_length": 1131,
+        "amended": true
+      },
+      {
+        "iteration": 5,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new word ɡaːɾu˧ 'garden' is not added to the lexicon in the expected lexicon format (word, translation, pos, notes). It is given only as a list item in new_words.",
+              "type": "consistency_error",
+              "correction": "Add ɡaːɾu˧ to the lexicon with pos noun, Class II, the harmony note (rightmost harmonizing vowel /u/, back suffix alternants), and an optional plural ɡaːɾu˧ tu˧.",
+              "priority": 3
+            },
+            {
+              "issue": "The new verb kɾa˩mi˩ 'play' is not added to the lexicon in the standard format, and its entry lacks the stem-class information (front suffix alternants, perfective form) that other verb stems carry.",
+              "type": "consistency_error",
+              "correction": "Add kɾa˩mi˩ to the lexicon as a verb stem with notes on front suffix alternants and perfective form kɾa˩mi˥, matching the format of existing verb entries such as ʒa˧mi˩.",
+              "priority": 3
+            },
+            {
+              "issue": "The new grammar rule on numeral placement merely restates the existing rule that modifiers precede the nouns they modify. It introduces no genuinely new rule, so it is redundant.",
+              "type": "consistency_error",
+              "correction": "Remove the new grammar rule or reword it as a note that numerals follow the general modifier-before-head rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 893,
+        "amended": true
+      },
+      {
+        "iteration": 6,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new_words note for ɡaːɾu˧ justifies its suffix behaviour by saying word-final /u/ triggers back-vowel alternants. The spec says harmony is determined by the rightmost harmonizing vowel in the root, not by the word-final vowel.",
+              "type": "consistency_error",
+              "correction": "Rewrite the note to say the harmony class is back because the rightmost harmonizing vowel of the root is /u/, and remove the claim about word-final /u/.",
+              "priority": 3
+            },
+            {
+              "issue": "The new words ɡaːɾu˧ ('garden') and kɾa˩mi˩ ('to play') are introduced without being added to the lexicon, and the garden entry's Class II assignment is not explained.",
+              "type": "consistency_error",
+              "correction": "Add both items to the lexicon with their word class, gender class, tone, and perfective form, and note that the Class II assignment for 'garden' is a proposed extension.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 540,
+        "amended": true
+      },
+      {
+        "iteration": 7,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The new words 'garden' (ɡaːɾu˧) and 'play' (kɾa˩mi˩) are not marked as proposed extensions with the [ext.] convention used in the grammar, though the notes call them proposed.",
+              "type": "consistency_error",
+              "correction": "Mark both new entries with [ext.] in their notes and add them to the lexicon with matching annotations.",
+              "priority": 3
+            },
+            {
+              "issue": "The gloss uses lowercase and a non-standard form 'child(ren)' and 'at/in(POSTP)', whereas the grammar specifies upper-case gloss conventions (e.g., SUBJ, PFV, PST.CLI). The number 'two(NUM)' also does not follow the specified abbreviation style.",
+              "type": "glossing_error",
+              "correction": "Render glosses in upper case following the grammar's conventions, e.g., TWO or NUM, CHILD (PL optional), SUBJ, GARDEN, LOC/POSTP, PLAY-PFV-PST.CLI, and resolve 'child(ren)' to 'CHILD' since bare nouns are number-unmarked.",
+              "priority": 3
+            },
+            {
+              "issue": "The new noun ɡaːɾu˧ shares its segments with the existing lexical item ɡaɾu˩ 'dog' differing only in vowel length and tone, which risks confusion; no justification is given for the near-minimal pair.",
+              "type": "lexical_error",
+              "correction": "Note the minimal-pair relationship with ɡaɾu˩ 'dog' in the new-word entry, or choose a more distinct form for 'garden'.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 636,
+        "amended": true
+      },
+      {
+        "iteration": 8,
+        "qa_data": {
+          "overall_score": 8,
+          "issues": [
+            {
+              "issue": "The gloss uses the abbreviation LOC for the postposition ʔi˧, but LOC is not among the defined gloss conventions in the grammar. The lexicon lists ʔi˧ only as 'at/in (locative)'.",
+              "type": "glossing_error",
+              "correction": "Either add LOC to the documented gloss abbreviations or gloss ʔi˧ with an existing convention, such as a postposition label, and note it in the lexicon entry.",
+              "priority": 3
+            },
+            {
+              "issue": "The new word kɾa˩mi˩ is listed as a verb stem, but the sentence uses it with the perfective form kɾa˩mi˥. The new_words entry does not record the citation-to-perfective tone alternation in a form that matches the sentence's glossing. Its notes are otherwise consistent with the grammar.",
+              "type": "consistency_error",
+              "correction": "Confirm that kɾa˩mi˩ is the citation form and kɾa˩mi˥ the perfective stem, and state this explicitly in the lexicon entry so that the gloss PLAY-PFV-PST.CLI is traceable.",
+              "priority": 3
+            },
+            {
+              "issue": "The numeral ɖiː˧ɣa˩ contains the syllable ɣa˩, identical to the NEG prefix ɣa˩-. This is not a rule violation, but it creates a potential homophony or parsing ambiguity in a sentence without negation.",
+              "type": "consistency_error",
+              "correction": "Consider noting the homophony or choosing a different numeral form. This is optional, since the grammar does not forbid it.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 687,
+        "amended": true
+      },
+      {
+        "iteration": 9,
+        "qa_data": {
+          "overall_score": 9,
+          "issues": [
+            {
+              "issue": "The gloss convention 'LOC' is added as a new rule, but it is not listed in the grammar's gloss conventions. The new rule is a gloss convention rather than a grammatical rule, so it is filed under the wrong category.",
+              "type": "consistency_error",
+              "correction": "Add LOC to the grammar's official gloss conventions list in the Morphology section, alongside SUBJ and OBJ, rather than recording it as a new grammar rule.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1075,
+        "amended": true
+      },
+      {
+        "iteration": 10,
+        "qa_data": {
+          "overall_score": 7,
+          "issues": [
+            {
+              "issue": "The gloss labels ʋu˧li˧ as 'CHILD PL', but the word has no plural suffix. Plural is marked only by the suffix ti˧ or tu˧, and bare nouns are the default even for multiple referents. The 'PL' gloss has no morphological basis in the sentence.",
+              "type": "glossing_error",
+              "correction": "Remove PL from the gloss so it reads 'TWO CHILD SUBJ GARDEN LOC PLAY-PFV-PST.CLI', or, if plurality must be stressed, add the suffix to produce ʋu˧li˧ ti˧ and gloss it as CHILD-PL. Revise the new_grammar_rules justification accordingly, since it presents the PL gloss as a fix rather than an error.",
+              "priority": 2
+            },
+            {
+              "issue": "The new_grammar_rules entry is a gloss-convention addition rather than a grammar rule, and its justification relies on the incorrect PL gloss.",
+              "type": "consistency_error",
+              "correction": "Restate the entry as a convention note only, and remove the claim that ʋu˧li˧ was previously omitted as a PL-bearing word.",
+              "priority": 3
+            },
+            {
+              "issue": "The verb stem kɾa˩mi˩ appears in new_words but has no corresponding lexicon entry, and the new garden noun ʋaːɭu˧ is similarly unrecorded in the lexicon.",
+              "type": "consistency_error",
+              "correction": "Add entries for ʋaːɭu˧ and kɾa˩mi˩ to the lexicon table so that all new items are traceable.",
+              "priority": 3
+            }
+          ]
+        },
+        "content_length": 1341,
+        "amended": false
+      }
+    ]
+  }
+}
