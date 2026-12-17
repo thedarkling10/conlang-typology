@@ -1,4 +1,13 @@
 id,model,has_consonants,has_vowels,has_phonotactics,has_suprasegmentals,has_word_shapes_and_lexical_statistics,phonology_length,lexicon_is_qa_report,lexicon_has_header,lexicon_size,has_morphology,has_syntax,grammar_is_qa_report,phonology_complete,grammar_complete,usable
+0a54335d,claude-haiku-5-5,True,True,True,True,True,7806,False,True,109,True,True,False,True,True,True
+12f5de55,claude-haiku-5-5,True,True,True,True,True,3021,False,False,114,True,True,False,True,True,True
+16731c2a,gemini-3.1-flash-lite,True,True,True,True,True,4433,False,True,110,True,True,False,True,True,True
+6fc61b38,gemini-3.1-flash-lite,True,True,True,True,True,3815,False,True,100,True,True,False,True,True,True
+cee8dac5,gemini-3.5-flash-lite,True,True,True,True,True,3054,False,True,105,True,True,False,True,True,True
+e5b70699,claude-haiku-5-5,True,True,True,True,True,6929,False,True,108,True,True,False,True,True,True
+ee4c2691,gemini-3.1-flash-lite,True,True,True,True,True,4554,False,True,105,True,True,False,True,True,True
+f5d59157,claude-haiku-4-5,True,True,True,True,True,9246,False,True,97,True,True,False,True,True,True
+f83f4d38,claude-haiku-5-5,True,True,True,True,True,7865,False,True,111,True,True,False,True,True,True
 01862491,Gemini-2.5-Pro,True,True,True,True,True,4698,False,True,100,True,True,False,True,True,True
 026310cd,DeepSeek-R1,True,True,True,True,True,3903,False,True,106,True,True,False,True,True,True
 036e7547,Gemini-2.5-Pro,True,True,True,True,True,3052,False,True,118,True,True,False,True,True,True
