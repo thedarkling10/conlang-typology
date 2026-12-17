@@ -52,3 +52,5 @@ logs/
 .Trashes
 ehthumbs.db
 Thumbs.db
+# Copii de lucru pentru extragerea WALS (nu se pun in Git)
+wals_input/

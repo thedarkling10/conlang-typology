@@ -1,0 +1,67 @@
+{
+  "analysis_timestamp_utc": "2024-05-23T14:30:00Z",
+  "typology": {
+    "wals_81A_svo_order": {
+      "value": "SOV",
+      "confidence": "High"
+    },
+    "wals_85A_adpositions": {
+      "value": "Prepositions",
+      "confidence": "High"
+    },
+    "wals_87A_adjective_noun": {
+      "value": "Adjective-Noun",
+      "confidence": "High"
+    },
+    "wals_20A_fusion": {
+      "value": "Agglutinative",
+      "confidence": "High"
+    },
+    "wals_26A_affixation": {
+      "value": "Strongly Prefixing",
+      "confidence": "High"
+    },
+    "wals_13A_tone": {
+      "value": "Tonal",
+      "confidence": "High"
+    },
+    "wals_30A_gender_count": {
+      "value": "Three",
+      "confidence": "High"
+    },
+    "wals_49A_case_count": {
+      "value": "Extensive (6+)",
+      "confidence": "High"
+    },
+    "wals_alignment": {
+      "value": "Accusative",
+      "confidence": "High"
+    },
+    "wals_87B_relative_clause_order": {
+      "value": "Head-final",
+      "confidence": "High"
+    },
+    "wals_genitive_order": {
+      "value": "Noun-Genitive",
+      "confidence": "High"
+    },
+    "wals_question_marking": {
+      "value": "null",
+      "confidence": "Low"
+    },
+    "phoneme_inventory": {
+      "vowels": "Large (≥9)",
+      "consonants": "Large (≥36)",
+      "confidence": "High"
+    },
+    "valence_morphology": {
+      "causative": "Yes",
+      "passive": "No",
+      "applicative": "Yes"
+    },
+    "numeral_classifiers": {
+      "value": "Non-classifier",
+      "confidence": "High"
+    }
+  }
+}
